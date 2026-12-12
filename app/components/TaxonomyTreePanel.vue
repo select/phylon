@@ -541,9 +541,6 @@ async function handleNodeClick(data: TreeNodeData, ancestorGray = false) {
     return
   }
 
-  // Show taxon info in right sidepanel for any clicked internal node
-  emit('select-taxon', data.taxid)
-
   // Clicking Life always shows the 4 showcase domains (Bacteria, Viruses, Archaea, Eukaryota)
   if (data.taxid === 1) {
     expanded.clear()
@@ -568,7 +565,9 @@ async function handleNodeClick(data: TreeNodeData, ancestorGray = false) {
     if (props.activeCladeTaxid !== null) {
       skipNextCladeWatch = true
       emit('filter-clade', null)
+      await nextTick()
     }
+    emit('select-taxon', data.taxid)
     return
   }
 
@@ -588,7 +587,9 @@ async function handleNodeClick(data: TreeNodeData, ancestorGray = false) {
     if (!grayed && data.taxid !== 1) {
       skipNextCladeWatch = true
       emit('filter-clade', { taxid: data.taxid, name: data.name })
+      await nextTick()
     }
+    emit('select-taxon', data.taxid)
     return
   }
 
@@ -620,10 +621,13 @@ async function handleNodeClick(data: TreeNodeData, ancestorGray = false) {
     } else {
       emit('filter-clade', { taxid: data.taxid, name: data.name })
     }
+    await nextTick()
   } else if (data.taxid === 1 && props.activeCladeTaxid !== null) {
     skipNextCladeWatch = true
     emit('filter-clade', null)
+    await nextTick()
   }
+  emit('select-taxon', data.taxid)
 }
 
 async function handleDomainLegendClick(taxid: number, name: string) {
