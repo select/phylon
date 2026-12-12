@@ -1,0 +1,248 @@
+export type GlossaryTermId =
+  | 'genome-size'
+  | 'total-genes'
+  | 'protein-coding'
+  | 'assembly-level'
+  | 'gc-content'
+  | 'genome-composition'
+  | 'gene-length'
+  | 'evolutionary-timeline'
+  | 'geologic-timescale'
+
+export interface GlossaryTerm {
+  id: GlossaryTermId
+  title: string
+  category: string
+  shortSummary: string
+  summary: string
+  details: string[]
+  assemblyLevels?: { level: string; description: string }[]
+  examples?: { label: string; value: string; note?: string }[]
+  compositionItems?: {
+    label: string
+    dotClass: string
+    description: string
+    geoKind?: 'Period' | 'Era' | 'Eon'
+  }[]
+}
+
+export const GLOSSARY_TERMS: GlossaryTerm[] = [
+  {
+    id: 'assembly-level',
+    title: 'Assembly Level',
+    category: 'Genome Quality',
+    shortSummary: 'Completeness & contiguity of the RefSeq genome assembly (4 stages).',
+    summary:
+      'Indicates how contiguous and complete the sequenced genome assembly is in NCBI RefSeq, from fragmented contigs up to gapless chromosomes.',
+    details: [
+      'Higher assembly levels reduce missing genes, split exons, and underestimated repeat or transposon fractions.',
+    ],
+    assemblyLevels: [
+      {
+        level: 'Complete Genome',
+        description:
+          'All chromosomes are gapless with no unplaced scaffolds or ambiguous bases (common in bacteria and viruses).',
+      },
+      {
+        level: 'Chromosome',
+        description:
+          'Sequences are anchored to chromosomes, though some internal gaps or unlocalized scaffolds may remain.',
+      },
+      {
+        level: 'Scaffold',
+        description:
+          'Contigs are ordered and oriented into scaffolds using paired reads or long-range links, with gaps between them.',
+      },
+      {
+        level: 'Contig',
+        description:
+          'Contiguous overlapping sequence reads without higher-level scaffolding into chromosomes.',
+      },
+    ],
+  },
+  {
+    id: 'gc-content',
+    title: 'GC Content (%)',
+    category: 'Sequence Composition',
+    shortSummary: 'Share of G+C base pairs vs A+T across the genome.',
+    summary:
+      'The percentage of nitrogenous bases in the genome that are guanine (G) or cytosine (C) rather than adenine (A) or thymine (T).',
+    details: [
+      'G–C pairs form three hydrogen bonds (versus two for A–T), giving high-GC DNA higher thermal stability.',
+      'In eukaryotes, regional GC variation ("isochores") correlates with gene density, recombination rate, and codon usage.',
+    ],
+    examples: [
+      { label: 'Endosymbiotic bacteria', value: '~13–20%', note: 'Extreme AT-bias' },
+      { label: 'Homo sapiens', value: '41.0%', note: 'Mammalian typical' },
+      { label: 'Actinomycetota (e.g. Streptomyces)', value: '~70–75%', note: 'High-GC bacteria' },
+    ],
+  },
+  {
+    id: 'genome-size',
+    title: 'Genome Size',
+    category: 'Genome Architecture',
+    shortSummary: 'Total haploid assembly length in bp, kb, Mb, or Gb.',
+    summary:
+      'Total haploid length of the reference genome assembly in base pairs (bp), kilobases (kb), megabases (Mb), or gigabases (Gb).',
+    details: [
+      'Across the Tree of Life, genome size varies by more than 100,000-fold—largely driven by non-coding DNA, introns, and transposable elements rather than gene count alone.',
+    ],
+    examples: [
+      { label: 'Typical RNA/DNA Virus', value: '2 kb – 300 kb' },
+      { label: 'Escherichia coli', value: '~4.6 Mb' },
+      { label: 'Homo sapiens', value: '3.10 Gb' },
+      { label: 'Lungfish / Salamanders', value: '30 – 120+ Gb' },
+    ],
+  },
+  {
+    id: 'total-genes',
+    title: 'Total Genes',
+    category: 'Gene Annotation',
+    shortSummary: 'All annotated RefSeq gene loci (coding + non-coding + pseudogenes).',
+    summary:
+      'Total number of annotated gene loci in the NCBI RefSeq feature table, combining protein-coding genes, non-coding RNAs, and pseudogenes.',
+    details: [
+      'Gene density (genes per Mb) is tightly packed in prokaryotes (~900–1,000 genes/Mb) and much sparser in large multicellular eukaryotes (e.g. ~19 genes/Mb in humans).',
+    ],
+    examples: [
+      { label: 'Bacteria (typical)', value: '1,000 – 8,000 genes', note: '~950 genes/Mb' },
+      { label: 'Homo sapiens', value: '59,807 loci', note: '~19 genes/Mb' },
+    ],
+  },
+  {
+    id: 'protein-coding',
+    title: 'Protein-Coding & bp / Coding Gene',
+    category: 'Gene Annotation',
+    shortSummary: 'Translated gene count and average genomic footprint per coding gene.',
+    summary:
+      'Count of genes translated into proteins, alongside the average genomic footprint (genome size divided by protein-coding gene count).',
+    details: [
+      'While bacteria typically carry 500–10,000 protein-coding genes with ~1 kb/gene, complex eukaryotes rarely exceed 20,000–40,000 protein-coding genes (excluding polyploids) but expand bp/gene via long introns and regulatory regions.',
+    ],
+    examples: [
+      { label: 'Bacteria (typical)', value: '~1.0 kb / gene' },
+      { label: 'Caenorhabditis elegans', value: '~5.0 kb / gene' },
+      { label: 'Homo sapiens', value: '~155 kb / gene' },
+    ],
+  },
+  {
+    id: 'genome-composition',
+    title: 'Genome Composition Breakdown',
+    category: 'Genome Architecture',
+    shortSummary:
+      'Partition into exons, introns, ncRNAs, transposons, repeats, and intergenic DNA.',
+    summary:
+      'Estimated partition of the assembly into coding exons, introns & UTRs, non-coding RNAs & pseudogenes, transposable elements, tandem repeats, and regulatory/intergenic DNA.',
+    details: [
+      'Exon and gene spans come directly from RefSeq annotations; transposon, repeat, and regulatory shares are modeled from kingdom/clade-specific genomic proportions.',
+    ],
+    compositionItems: [
+      {
+        label: 'Coding exons',
+        dotClass: 'bg-[#2383e2]',
+        description: 'Protein-coding sequence (CDS) translated into amino acids.',
+      },
+      {
+        label: 'Introns & UTRs',
+        dotClass: 'bg-[#34a853]',
+        description: 'Spliced-out intronic regions and 5′/3′ untranslated regions within genes.',
+      },
+      {
+        label: 'ncRNA & pseudogenes',
+        dotClass: 'bg-[#9a6dd7]',
+        description: 'rRNA, tRNA, lncRNA, miRNA, and non-functional gene copies.',
+      },
+      {
+        label: 'Transposons & ERVs',
+        dotClass: 'bg-[#d9730d]',
+        description: 'Mobile genetic elements (LINEs, SINEs, DNA transposons, retroviruses).',
+      },
+      {
+        label: 'Repeats',
+        dotClass: 'bg-[#06b6d4]',
+        description: 'Tandem repeats, microsatellites, and centromeric satellite DNA.',
+      },
+      {
+        label: 'Regulatory & intergenic',
+        dotClass: 'bg-[#9b9b9b]',
+        description: 'Promoters, enhancers, insulators, and intergenic spacers.',
+      },
+    ],
+  },
+  {
+    id: 'gene-length',
+    title: 'Gene Length Distribution',
+    category: 'Gene Annotation',
+    shortSummary: 'Log₁₀ histogram of individual gene lengths from RefSeq feature tables.',
+    summary:
+      'Log₁₀-spaced histogram of individual annotated gene lengths (from transcription start to stop, including introns) parsed from RefSeq feature tables.',
+    details: [
+      'Prokaryotes show a narrow unimodal peak around ~900 bp, whereas eukaryotes display a broader, right-skewed distribution extending past 100 kb due to multi-intron genes.',
+    ],
+  },
+  {
+    id: 'evolutionary-timeline',
+    title: 'Evolutionary & Geological Timeline',
+    category: 'Phylogenetics',
+    shortSummary: 'Stem divergence, crown diversification, and Earth’s 4.2-billion-year Eras/Eons.',
+    summary:
+      'Shows when a lineage diverged from its sister clade (stem branch in blue) and when it diversified into its extant crown group (in purple), mapped against Earth’s 4.2-billion-year geological Eras and Eons.',
+    details: [
+      'Divergence ages are anchored to TimeTree 5 median molecular clock estimates and mapped onto the Open Tree of Life resolved backbone.',
+    ],
+    compositionItems: [
+      {
+        label: 'Gray — Shared history before this group branched off',
+        dotClass: 'bg-[#9b9b9b]',
+        description:
+          'From the origin of life (~4.2 billion years ago) up until this group’s ancestor split away from its closest relatives. During this gray span, its ancestors were still shared with other major groups (for example, before mammals separated from reptiles).',
+      },
+      {
+        label: 'Blue — One single lineage before it started branching',
+        dotClass: 'bg-[#2383e2]',
+        description:
+          'Starts when this group first broke away on its own (the blue date on the top-left) and lasts until it began splitting into different sub-groups. Think of it as the "trunk" of the branch—for example, early mammal ancestors evolving on their own before splitting into marsupials and placental mammals. When viewing a single species, the blue bar runs all the way to Today.',
+      },
+      {
+        label: 'Purple — Branching into all living members today',
+        dotClass: 'bg-[#6366f1]',
+        description:
+          'Starts when this group began splitting into its modern branches (the purple date on the top-right) and continues to Today. Every living family, genus, and species inside this group diversified during this purple span. For a single species, there is no purple segment because it is already at Today.',
+      },
+    ],
+  },
+  {
+    id: 'geologic-timescale',
+    title: 'Geologic Timescale',
+    category: 'Phylogenetics',
+    shortSummary: 'Periods, Eras, and Eons across Earth’s 4.2-billion-year timeline.',
+    summary:
+      'Divides Earth’s 4.2-billion-year history into nested intervals—Eons, Eras, and Periods—following the International Commission on Stratigraphy (ICS) color standard.',
+    details: [
+      'Eras are shown by default so the timeline stays compact. You can toggle Periods, Eras, and Eons below or directly from any timeline widget; clicking any colored segment opens its geological detail panel.',
+    ],
+    compositionItems: [
+      {
+        label: 'Periods — Fine-grained chapters (Cambrian, Jurassic, Cretaceous…)',
+        dotClass: 'bg-[#34b2c9]',
+        geoKind: 'Period',
+        description:
+          'Subdivisions within each Era (tens of millions of years each), marking major evolutionary radiations and extinction events such as the Cambrian explosion, Jurassic, and Cretaceous.',
+      },
+      {
+        label: 'Eras — Major chapters of life (default)',
+        dotClass: 'bg-[#99c08d]',
+        geoKind: 'Era',
+        description:
+          'Broad intervals within Eons—such as Paleoproterozoic, Mesoproterozoic, Neoproterozoic, Paleozoic, Mesozoic, and Cenozoic—shown by default.',
+      },
+      {
+        label: 'Eons — Longest planetary spans (billions of years)',
+        dotClass: 'bg-[#f0047f]',
+        geoKind: 'Eon',
+        description:
+          'The four largest intervals of Earth’s history: Hadean, Archean, Proterozoic, and Phanerozoic.',
+      },
+    ],
+  },
+]

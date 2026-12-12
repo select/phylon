@@ -1,0 +1,302 @@
+<script setup lang="ts">
+import { computed } from '#imports'
+import AssemblyGauge from '~/components/AssemblyGauge.vue'
+import EvolutionaryTimeline from '~/components/EvolutionaryTimeline.vue'
+import { useRightPanelResize } from '~/composables/useRightPanelResize'
+import { useTimelineLevels, type TimelineLevelKey } from '~/composables/useTimelineLevels'
+import { formatHumanYearsAgo } from '~/utils/format'
+import { GEO_EONS, GEO_ERAS, GEO_PERIODS, type GeoSpan } from '~/utils/geology'
+import { GLOSSARY_TERMS, type GlossaryTermId } from '~/utils/glossary'
+
+const props = defineProps<{
+  termId: GlossaryTermId | null
+  canGoBack?: boolean
+}>()
+
+const emit = defineEmits<{
+  close: []
+  back: []
+  'select-term': [id: GlossaryTermId | null]
+}>()
+
+const { panelWidth, isResizing, startResize, resetWidth } = useRightPanelResize()
+const { levels, activeCount, toggleLevel, resetLevels } = useTimelineLevels()
+
+function levelKeyForGeoKind(kind: 'Period' | 'Era' | 'Eon'): TimelineLevelKey {
+  return kind === 'Period' ? 'periods' : kind === 'Eon' ? 'eons' : 'eras'
+}
+
+function geoSpansForKind(kind: 'Period' | 'Era' | 'Eon'): GeoSpan[] {
+  return kind === 'Period' ? GEO_PERIODS : kind === 'Eon' ? GEO_EONS : GEO_ERAS
+}
+
+function geoSpanStyle(span: GeoSpan) {
+  const left = ((4200 - span.startMya) / 4200) * 100
+  const width = ((span.startMya - span.endMya) / 4200) * 100
+  return {
+    left: `${left}%`,
+    width: `${width}%`,
+    backgroundColor: span.color,
+  }
+}
+
+const activeTerm = computed(() =>
+  props.termId ? (GLOSSARY_TERMS.find(t => t.id === props.termId) ?? null) : null
+)
+</script>
+
+<template>
+  <aside
+    class="relative flex h-full w-full shrink-0 flex-col overflow-y-auto border-l border-theme-border bg-theme-background p-5 scrollbar-thin"
+    :class="[panelWidth != null ? '' : 'md:w-[400px] lg:w-[440px]']"
+    :style="panelWidth != null ? { width: `${panelWidth}px` } : undefined"
+    aria-label="Genome & phylogeny glossary"
+  >
+    <!-- Draggable left-edge resize handle -->
+    <div
+      role="separator"
+      aria-orientation="vertical"
+      aria-label="Resize right panel"
+      title="Drag to resize panel (double-click to reset)"
+      class="absolute inset-y-0 left-0 z-30 w-1.5 -translate-x-1/2 cursor-col-resize select-none transition-colors hover:bg-[#2383e2]/40"
+      :class="isResizing ? 'bg-[#2383e2]/55' : ''"
+      @pointerdown.prevent="startResize"
+      @dblclick.prevent="resetWidth"
+    />
+
+    <!-- Header -->
+    <div class="flex items-start justify-between gap-2 border-b border-theme-border pb-3">
+      <div class="min-w-0">
+        <div class="flex flex-wrap items-center gap-1.5">
+          <button
+            v-if="canGoBack"
+            type="button"
+            class="n-btn -ml-1.5 px-1.5 py-0.5 text-xs text-theme-textmuted hover:text-theme-text"
+            @click="emit('back')"
+          >
+            <span class="i-mdi-arrow-left text-sm" aria-hidden="true" />
+            <span>Back</span>
+          </button>
+          <button
+            v-if="activeTerm"
+            type="button"
+            class="n-btn px-1.5 py-0.5 text-xs text-theme-textmuted hover:text-theme-text"
+            @click="emit('select-term', null)"
+          >
+            <span class="i-mdi-book-open-variant-outline text-sm" aria-hidden="true" />
+            <span>All terms</span>
+          </button>
+          <span v-else class="n-chip bg-theme-hover text-theme-textmuted">Glossary</span>
+        </div>
+
+        <h2 class="mt-2 text-lg font-bold leading-tight text-theme-text">
+          {{ activeTerm ? activeTerm.title : 'Metrics & Terminology' }}
+        </h2>
+        <p v-if="!activeTerm" class="mt-1 text-xs text-theme-textmuted">
+          Click any entry below for detailed explanations, visual scales, and examples.
+        </p>
+      </div>
+
+      <button
+        type="button"
+        class="n-btn shrink-0 px-1.5 text-theme-textmuted"
+        aria-label="Close glossary"
+        @click="emit('close')"
+      >
+        <span class="i-mdi-close text-base" />
+      </button>
+    </div>
+
+    <!-- Dedicated single-entry view -->
+    <div v-if="activeTerm" class="mt-4 space-y-4">
+      <div class="flex items-center gap-2">
+        <span class="n-chip bg-theme-hover text-theme-textmuted">
+          {{ activeTerm.category }}
+        </span>
+      </div>
+
+      <div class="rounded-lg border border-theme-border bg-theme-surface/40 p-4">
+        <p class="text-base leading-relaxed text-theme-text">
+          {{ activeTerm.summary }}
+        </p>
+        <p
+          v-for="(para, idx) in activeTerm.details"
+          :key="idx"
+          class="mt-2.5 text-base leading-relaxed text-theme-textmuted"
+        >
+          {{ para }}
+        </p>
+      </div>
+
+      <!-- Assembly level circular progress gauges -->
+      <div
+        v-if="activeTerm.assemblyLevels?.length"
+        class="rounded-lg border border-theme-border bg-theme-surface/40 p-3.5"
+      >
+        <div class="mb-2.5 text-xs font-medium text-theme-textmuted">RefSeq Assembly Stages</div>
+        <div class="space-y-3">
+          <div
+            v-for="item in activeTerm.assemblyLevels"
+            :key="item.level"
+            class="flex items-start gap-3 rounded-md border border-theme-border/60 bg-theme-background/70 p-3"
+          >
+            <AssemblyGauge :level="item.level" :size="22" class="mt-0.5 shrink-0" />
+            <div class="min-w-0">
+              <div class="text-sm font-semibold text-theme-text">{{ item.level }}</div>
+              <p class="mt-0.5 text-sm leading-relaxed text-theme-textmuted">
+                {{ item.description }}
+              </p>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Live Evolutionary Timeline example (Gray / Blue / Purple) -->
+      <div
+        v-if="activeTerm.id === 'evolutionary-timeline' || activeTerm.id === 'geologic-timescale'"
+        class="rounded-lg border border-theme-border bg-theme-surface/40 p-3.5"
+      >
+        <div class="mb-2 flex items-center justify-between gap-2">
+          <span class="text-xs font-medium text-theme-textmuted">
+            Example Timeline (e.g. a 724 Ma crown clade diverging 965 Ma)
+          </span>
+          <button
+            v-if="levels.periods || !levels.eras || levels.eons"
+            type="button"
+            class="cursor-pointer text-[11px] text-theme-textmuted hover:text-theme-text hover:underline"
+            @click="resetLevels"
+          >
+            Reset to Eras only
+          </button>
+        </div>
+        <EvolutionaryTimeline :age-mya="724" :branch-length-mya="241" :interactive-geo="true" />
+      </div>
+
+      <!-- Color-coded legend items (Composition / Timeline) -->
+      <div v-if="activeTerm.compositionItems?.length" class="py-1">
+        <div class="mb-2.5 text-xs font-medium text-theme-textmuted">Components</div>
+        <div class="space-y-3">
+          <div
+            v-for="item in activeTerm.compositionItems"
+            :key="item.label"
+            class="flex items-start gap-2.5"
+          >
+            <button
+              v-if="item.geoKind"
+              type="button"
+              class="mt-1 shrink-0 cursor-pointer transition-colors disabled:cursor-not-allowed disabled:opacity-60"
+              :class="
+                levels[levelKeyForGeoKind(item.geoKind)]
+                  ? 'text-[#2383e2] dark:text-[#4ea1f3]'
+                  : 'text-theme-textmuted hover:text-theme-text'
+              "
+              :aria-pressed="levels[levelKeyForGeoKind(item.geoKind)]"
+              :aria-label="`Toggle ${item.geoKind}s`"
+              :disabled="levels[levelKeyForGeoKind(item.geoKind)] && activeCount === 1"
+              @click="toggleLevel(levelKeyForGeoKind(item.geoKind))"
+            >
+              <span
+                class="text-base"
+                :class="
+                  levels[levelKeyForGeoKind(item.geoKind)]
+                    ? 'i-mdi-checkbox-marked'
+                    : 'i-mdi-checkbox-blank-outline'
+                "
+                aria-hidden="true"
+              />
+            </button>
+            <span
+              v-else
+              class="mt-1.5 inline-block size-2.5 shrink-0 rounded-xs"
+              :class="item.dotClass"
+              aria-hidden="true"
+            />
+            <div class="min-w-0 flex-1">
+              <button
+                v-if="item.geoKind"
+                type="button"
+                class="cursor-pointer text-left text-base font-medium text-theme-text transition-colors hover:text-[#2383e2] dark:hover:text-[#4ea1f3]"
+                :disabled="levels[levelKeyForGeoKind(item.geoKind)] && activeCount === 1"
+                @click="toggleLevel(levelKeyForGeoKind(item.geoKind))"
+              >
+                {{ item.label }}
+              </button>
+              <div v-else class="text-base font-medium text-theme-text">{{ item.label }}</div>
+              <p class="mt-0.5 text-sm leading-relaxed text-theme-textmuted">
+                {{ item.description }}
+              </p>
+              <div v-if="item.geoKind" class="relative mt-2 h-4 w-full overflow-hidden rounded">
+                <div
+                  v-for="span in geoSpansForKind(item.geoKind)"
+                  :key="`${item.geoKind}-${span.label}`"
+                  class="absolute inset-y-0 flex items-center justify-center border-r border-theme-background/70 text-[8.5px] font-medium leading-none last:border-r-0"
+                  :class="span.darkText ? 'text-[#1f2937]' : 'text-white'"
+                  :style="geoSpanStyle(span)"
+                  :title="`${span.label} ${item.geoKind} (${formatHumanYearsAgo(span.startMya)} – ${formatHumanYearsAgo(span.endMya)})`"
+                >
+                  <span v-if="span.startMya - span.endMya >= 220" class="truncate px-0.5">
+                    {{ span.startMya - span.endMya >= 600 ? span.label : span.shortLabel }}
+                  </span>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Benchmark examples -->
+      <div
+        v-if="activeTerm.examples?.length"
+        class="rounded-lg border border-theme-border bg-theme-surface/40 p-3.5"
+      >
+        <div class="mb-2 text-xs font-medium text-theme-textmuted">Typical Values</div>
+        <div class="divide-y divide-theme-border/60 text-xs">
+          <div
+            v-for="ex in activeTerm.examples"
+            :key="ex.label"
+            class="flex items-baseline justify-between gap-2 py-2 first:pt-0 last:pb-0"
+          >
+            <div class="min-w-0">
+              <div class="font-medium text-theme-text">{{ ex.label }}</div>
+              <div v-if="ex.note" class="text-[11px] text-theme-textmuted">{{ ex.note }}</div>
+            </div>
+            <span class="shrink-0 font-mono text-xs font-semibold tabular-nums text-theme-text">
+              {{ ex.value }}
+            </span>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Glossary Overview page (all entries) -->
+    <div v-else class="mt-4 flex flex-col gap-3.5">
+      <button
+        v-for="term in GLOSSARY_TERMS"
+        :key="term.id"
+        type="button"
+        class="group flex w-full cursor-pointer items-start justify-between gap-3 rounded-lg border border-theme-border bg-theme-surface/40 p-3.5 text-left transition-colors hover:border-[#2383e2]/60 hover:bg-theme-hover/60"
+        @click="emit('select-term', term.id)"
+      >
+        <div class="min-w-0">
+          <div class="flex flex-wrap items-center gap-2">
+            <span
+              class="text-base font-semibold text-theme-text group-hover:text-[#2383e2] dark:group-hover:text-[#4ea1f3]"
+            >
+              {{ term.title }}
+            </span>
+            <span class="rounded bg-theme-hover px-1.5 py-0.5 text-xs text-theme-textmuted">
+              {{ term.category }}
+            </span>
+          </div>
+          <p class="mt-1.5 text-sm leading-relaxed text-theme-textmuted">
+            {{ term.shortSummary }}
+          </p>
+        </div>
+        <span
+          class="i-mdi-chevron-right mt-0.5 shrink-0 text-base text-theme-textmuted transition-transform group-hover:translate-x-0.5 group-hover:text-[#2383e2] dark:group-hover:text-[#4ea1f3]"
+          aria-hidden="true"
+        />
+      </button>
+    </div>
+  </aside>
+</template>
