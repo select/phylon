@@ -351,8 +351,19 @@ const layout = computed(() => {
       if (s.maxY > maxY) maxY = s.maxY
     }
 
+    // If this node has known-biomass children, align the parent pill so the main trunk
+    // flows straight horizontally into its largest/primary known child (and smaller upper
+    // children curve gently upward), rather than offsetting for unknown-biomass leaves!
     const totalSpanH = maxY - minY
-    if (needsCenterSlot) {
+    const knownKids = kids.filter(k => k.hasBiomass)
+    if (fNode.hasBiomass && knownKids.length === 1) {
+      fNode.y = knownKids[0]!.y
+    } else if (fNode.hasBiomass && knownKids.length > 1) {
+      // Align bottom of parent pill with bottom of the last (largest) known child so the main
+      // trunk flows straight and upper branches curve gently upwards
+      const lastKnown = knownKids[knownKids.length - 1]!
+      fNode.y = lastKnown.y + lastKnown.h - fNode.h
+    } else if (needsCenterSlot) {
       fNode.y = centerSlotTop + (LABEL_ROW_H - fNode.h) / 2
     } else {
       fNode.y = minY + (totalSpanH - fNode.h) / 2
@@ -434,18 +445,26 @@ const layout = computed(() => {
       }
     }
 
-    // Unknown-biomass children get thin dashed hairlines from parent's bottom/center
+    // Unknown-biomass children use crisp phylogram elbow edges (vertical drop + 4px rounded corner + horizontal)
     if (unknownKids.length > 0) {
       const startY =
         parent.hasBiomass && knownKids.length > 0
           ? parent.y + parent.h - 2
           : parent.y + parent.h / 2
-      const x0 = parent.x + parent.w
+      const x0 = parent.x + parent.w / 2
+      const cornerR = 4
       for (const kid of unknownKids) {
-        const x1 = kid.x
+        const x1 = kid.x + kid.w / 2
         const y1 = kid.y + kid.h / 2
-        const midX = (x0 + x1) / 2
-        const d = `M ${x0} ${startY} C ${midX} ${startY}, ${midX} ${y1}, ${x1} ${y1}`
+        const dy = y1 - startY
+        let d: string
+        if (Math.abs(dy) < 1) {
+          d = `M ${x0} ${startY} L ${x1} ${y1}`
+        } else {
+          const signY = dy > 0 ? 1 : -1
+          const r = Math.min(cornerR, Math.abs(dy) / 2, Math.max(0, (x1 - x0) / 2))
+          d = `M ${x0} ${startY} L ${x0} ${y1 - signY * r} Q ${x0} ${y1} ${x0 + r} ${y1} L ${x1} ${y1}`
+        }
         unknownLinks.push({
           id: `${parent.id}->${kid.id}`,
           source: parent,
@@ -466,6 +485,41 @@ const layout = computed(() => {
     knownRibbons,
     unknownLinks,
   }
+})
+
+function getSubtreeBox(nodes: FlowNode[], taxid: number | null | undefined, canvasW: number) {
+  if (taxid == null) return null
+  const root = nodes.find(n => n.data.taxid === taxid)
+  if (!root) return null
+
+  let minY = root.y
+  let maxY = root.y + root.h
+  const queue: FlowNode[] = [root]
+  while (queue.length > 0) {
+    const cur = queue.shift()
+    if (!cur) continue
+    minY = Math.min(minY, cur.y, cur.labelY - LABEL_ROW_H / 2)
+    maxY = Math.max(maxY, cur.y + cur.h, cur.labelY + LABEL_ROW_H / 2)
+    for (const kid of cur.children) {
+      queue.push(kid)
+    }
+  }
+
+  const x = Math.max(2, root.x - 8)
+  const y = Math.max(2, minY - 4)
+  const width = Math.max(24, canvasW - x - 8)
+  const height = Math.max(LABEL_ROW_H, maxY - minY + 8)
+  return { x, y, width, height }
+}
+
+const activeCladeBox = computed(() => {
+  if (!layout.value) return null
+  return getSubtreeBox(layout.value.nodes, props.activeCladeTaxid, layout.value.canvasW)
+})
+
+const selectedSpeciesBox = computed(() => {
+  if (!layout.value) return null
+  return getSubtreeBox(layout.value.nodes, props.selectedSpeciesTaxid, layout.value.canvasW)
 })
 
 const activeHighlightId = computed(() => hoveredNodeId.value)
@@ -601,17 +655,43 @@ onBeforeUnmount(() => {
           :height="layout.canvasH"
           class="pointer-events-none absolute inset-0 block"
         >
+          <!-- Active clade & selected species subtree highlight boxes (matching Phylogram) -->
+          <rect
+            v-if="activeCladeBox"
+            :x="activeCladeBox.x"
+            :y="activeCladeBox.y"
+            :width="activeCladeBox.width"
+            :height="activeCladeBox.height"
+            rx="4"
+            fill="#2383e2"
+            fill-opacity="0.07"
+            stroke="#2383e2"
+            stroke-opacity="0.28"
+            stroke-width="1"
+          />
+          <rect
+            v-if="selectedSpeciesBox"
+            :x="selectedSpeciesBox.x"
+            :y="selectedSpeciesBox.y"
+            :width="selectedSpeciesBox.width"
+            :height="selectedSpeciesBox.height"
+            rx="4"
+            fill="#2383e2"
+            fill-opacity="0.12"
+            stroke="#2383e2"
+            stroke-opacity="0.42"
+            stroke-width="1"
+          />
+
           <g v-for="ribbon in layout.knownRibbons" :key="ribbon.id">
             <path
               :d="ribbon.d"
               :fill="ribbon.color"
               class="transition-[fill-opacity] duration-150"
               :fill-opacity="
-                activeHighlightId
-                  ? isLinkHighlighted(ribbon.source.id, ribbon.target.id)
-                    ? 0.72
-                    : 0.1
-                  : 0.36
+                activeHighlightId && isLinkHighlighted(ribbon.source.id, ribbon.target.id)
+                  ? 0.68
+                  : 0.38
               "
             />
             <path
@@ -627,21 +707,16 @@ onBeforeUnmount(() => {
             />
           </g>
 
-          <!-- Thin dashed hairlines for taxa without global biomass estimates -->
+          <!-- Phylogram-style elbow edges for taxa without global biomass estimates -->
           <g v-for="link in layout.unknownLinks" :key="link.id">
             <path
               :d="link.d"
               fill="none"
               :stroke="link.color"
-              stroke-width="1.5"
-              stroke-dasharray="4 3"
+              stroke-width="1.25"
               class="transition-[stroke-opacity] duration-150"
               :stroke-opacity="
-                activeHighlightId
-                  ? isLinkHighlighted(link.source.id, link.target.id)
-                    ? 0.85
-                    : 0.15
-                  : 0.45
+                activeHighlightId && isLinkHighlighted(link.source.id, link.target.id) ? 0.95 : 0.55
               "
             />
             <path
@@ -666,34 +741,42 @@ onBeforeUnmount(() => {
               :stroke="item.color"
               stroke-width="1"
               :stroke-dasharray="item.hasBiomass ? undefined : '2 2'"
-              :stroke-opacity="activeHighlightId && !highlightedIds.has(item.id) ? 0.15 : 0.45"
+              :stroke-opacity="0.45"
             />
           </g>
         </svg>
 
-        <!-- Vertical pills: solid proportional for known biomass, thin dashed outline for unknown -->
+        <!-- Vertical pills for known biomass; compact phylogram dots for unknown biomass -->
         <button
           v-for="item in layout.nodes"
           :key="item.id"
           type="button"
-          class="absolute cursor-pointer rounded-[2px] transition-all duration-150 focus:outline-none focus-visible:ring-2 focus-visible:ring-theme-accent"
+          class="absolute cursor-pointer transition-all duration-150 focus:outline-none focus-visible:ring-2 focus-visible:ring-theme-accent"
           :class="[
-            item.hasBiomass ? '' : 'border border-dashed bg-theme-background',
+            item.hasBiomass ? 'rounded-[2px]' : 'rounded-full',
             hoveredNodeId === item.id ||
             activeCladeTaxid === item.data.taxid ||
             selectedSpeciesTaxid === item.data.taxid
               ? 'z-10 brightness-110'
               : 'hover:brightness-110',
-            activeHighlightId && !highlightedIds.has(item.id) ? 'opacity-35' : 'opacity-100',
           ]"
-          :style="{
-            left: `${item.x}px`,
-            top: `${item.y}px`,
-            width: `${item.w}px`,
-            height: `${item.h}px`,
-            backgroundColor: item.hasBiomass ? item.color : undefined,
-            borderColor: item.hasBiomass ? undefined : `${item.color}99`,
-          }"
+          :style="
+            item.hasBiomass
+              ? {
+                  left: `${item.x}px`,
+                  top: `${item.y}px`,
+                  width: `${item.w}px`,
+                  height: `${item.h}px`,
+                  backgroundColor: item.color,
+                }
+              : {
+                  left: `${item.x + item.w / 2 - 2.5}px`,
+                  top: `${item.y + item.h / 2 - 2.5}px`,
+                  width: '5px',
+                  height: '5px',
+                  backgroundColor: item.color,
+                }
+          "
           :aria-label="
             item.biomass
               ? `${item.data.name}: ${formatGtC(item.biomass.gtC)}`
@@ -722,7 +805,6 @@ onBeforeUnmount(() => {
                 : item.hasBiomass
                   ? 'border-theme-border/80 bg-theme-background/90 backdrop-blur-xs hover:border-theme-text/30'
                   : 'border-dashed border-theme-border/70 bg-theme-background/85 text-theme-textmuted hover:border-theme-text/30 hover:text-theme-text',
-            activeHighlightId && !highlightedIds.has(item.id) ? 'opacity-40' : 'opacity-100',
           ]"
           :style="{
             left: `${item.labelX}px`,
