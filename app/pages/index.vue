@@ -1172,7 +1172,7 @@ const COMPOSITION_LEGEND: {
                     class="inline-flex cursor-pointer items-center gap-1 hover:text-theme-text"
                     @click="toggleColumnSort('size')"
                   >
-                    <span class="i-carbon-ruler" />Size
+                    <span class="i-carbon-ruler" />Genome size
                     <span
                       v-if="sort === 'size'"
                       :class="dir === 'asc' ? 'i-carbon-arrow-up' : 'i-carbon-arrow-down'"
