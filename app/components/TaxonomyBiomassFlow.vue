@@ -286,118 +286,105 @@ const layout = computed(() => {
     }
   }
 
-  // Center Depth 0 around midY, then for each deeper column center each sibling group
-  // around its parent's Y-center (with 1D collision avoidance) so flows never cross!
-  const depths = Array.from(nodesByDepth.keys()).sort((a, b) => a - b)
-  const availH = Math.max(BASE_ROOT_H, Math.floor((containerHeight.value || 460) - 96))
+  // Post-order Y assignment (matching TaxonomyPhylogram.vue):
+  // Every subtree gets its own non-overlapping vertical span, and internal nodes sit centered
+  // between their upper & lower child subtrees so labels NEVER collide even on 100+ leaf clades!
+  let cursorY = PAD_T
 
-  // First pass: estimate total height needed across columns for canvasH
-  const colMinHeights = depths.map(d => {
-    const colNodes = nodesByDepth.get(d) ?? []
-    const totalPillH = colNodes.reduce((sum, n) => sum + n.h, 0)
-    const totalGapH = Math.max(0, colNodes.length - 1) * NODE_GAP
-    return Math.max(totalPillH + totalGapH, colNodes.length * LABEL_ROW_H)
-  })
-  const maxStackH = Math.max(availH, ...colMinHeights)
-  const midY = PAD_T + maxStackH / 2
+  function assignSubtreeY(fNode: FlowNode): { minY: number; maxY: number } {
+    const kids = fNode.children
+    const ownSlotH = Math.max(fNode.h + NODE_GAP, LABEL_ROW_H)
+
+    if (kids.length === 0) {
+      const top = cursorY
+      fNode.y = top + (ownSlotH - fNode.h) / 2
+      fNode.labelSide = 'right'
+      fNode.labelX = fNode.x + fNode.w + 8
+      fNode.labelY = fNode.y + fNode.h / 2
+      cursorY += ownSlotH
+      return { minY: top, maxY: top + ownSlotH }
+    }
+
+    if (kids.length === 1) {
+      // Single child: reserve a clean row above if parent label could collide with child label
+      const parentTop = cursorY
+      if (!fNode.hasBiomass) {
+        cursorY += LABEL_ROW_H
+      }
+      const childSpan = assignSubtreeY(kids[0]!)
+      const spanH = childSpan.maxY - childSpan.minY
+      if (fNode.hasBiomass && fNode.h >= LABEL_ROW_H) {
+        fNode.y = childSpan.minY + (spanH - fNode.h) / 2
+      } else {
+        fNode.y = parentTop + (LABEL_ROW_H - fNode.h) / 2
+      }
+      fNode.labelSide = 'right'
+      fNode.labelX = fNode.x + fNode.w + 8
+      fNode.labelY = fNode.y + fNode.h / 2
+      return {
+        minY: Math.min(parentTop, childSpan.minY, fNode.y),
+        maxY: Math.max(childSpan.maxY, fNode.y + fNode.h + NODE_GAP),
+      }
+    }
+
+    // 2+ children: split upper & lower halves and reserve a center row for the parent pill/label
+    // when the parent is compact (unknown biomass or short pill) so its label never touches kids
+    const midIdx = Math.ceil(kids.length / 2)
+    let minY = Infinity
+    let maxY = -Infinity
+
+    for (let i = 0; i < midIdx; i++) {
+      const s = assignSubtreeY(kids[i]!)
+      if (s.minY < minY) minY = s.minY
+      if (s.maxY > maxY) maxY = s.maxY
+    }
+
+    const centerSlotTop = cursorY
+    const needsCenterSlot = !fNode.hasBiomass || fNode.h < LABEL_ROW_H * 1.5
+    if (needsCenterSlot) {
+      cursorY += LABEL_ROW_H
+    }
+
+    for (let i = midIdx; i < kids.length; i++) {
+      const s = assignSubtreeY(kids[i]!)
+      if (s.minY < minY) minY = s.minY
+      if (s.maxY > maxY) maxY = s.maxY
+    }
+
+    const totalSpanH = maxY - minY
+    if (needsCenterSlot) {
+      fNode.y = centerSlotTop + (LABEL_ROW_H - fNode.h) / 2
+    } else {
+      fNode.y = minY + (totalSpanH - fNode.h) / 2
+    }
+    fNode.labelSide = 'right'
+    fNode.labelX = fNode.x + fNode.w + 8
+    fNode.labelY = fNode.y + fNode.h / 2
+
+    return {
+      minY: Math.min(minY, fNode.y),
+      maxY: Math.max(maxY, fNode.y + fNode.h + NODE_GAP),
+    }
+  }
+
+  const rootSpan = assignSubtreeY(rootFlow)
 
   const allNodes: FlowNode[] = []
-
-  // Depth 0 (root) centered at midY
-  const rootNodes = nodesByDepth.get(0) ?? []
-  const rootTotalH =
-    rootNodes.reduce((sum, n) => sum + n.h, 0) + Math.max(0, rootNodes.length - 1) * NODE_GAP
-  let rootCursorY = midY - rootTotalH / 2
-  for (const rNode of rootNodes) {
-    rNode.y = rootCursorY
-    rNode.labelSide = 'right'
-    rNode.labelX = rNode.x + rNode.w + 8
-    rNode.labelY = rNode.y + rNode.h / 2
-    allNodes.push(rNode)
-    rootCursorY += rNode.h + NODE_GAP
-  }
-
-  // Depths >= 1: group by parent, center each group around parent's Y center, resolve overlaps
-  for (let dIdx = 1; dIdx < depths.length; dIdx++) {
-    const d = depths[dIdx]!
-    const colNodes = nodesByDepth.get(d) ?? []
-    if (colNodes.length === 0) continue
-
-    // Group contiguous nodes sharing the same parent (preserving tree order)
-    const groups: { parent: FlowNode | null; nodes: FlowNode[]; totalH: number; y: number }[] = []
-    for (const fNode of colNodes) {
-      const last = groups[groups.length - 1]
-      if (last && last.parent === fNode.parent) {
-        last.nodes.push(fNode)
-      } else {
-        groups.push({ parent: fNode.parent, nodes: [fNode], totalH: 0, y: 0 })
-      }
-    }
-
-    for (const g of groups) {
-      g.totalH =
-        g.nodes.reduce((sum, n) => sum + n.h, 0) + Math.max(0, g.nodes.length - 1) * NODE_GAP
-      const parentCenterY = g.parent ? g.parent.y + g.parent.h / 2 : midY
-      g.y = parentCenterY - g.totalH / 2
-    }
-
-    // Forward collision resolution between adjacent sibling groups
-    for (let i = 1; i < groups.length; i++) {
-      const prev = groups[i - 1]!
-      const cur = groups[i]!
-      const minAllowed = prev.y + prev.totalH + NODE_GAP * 1.5
-      if (cur.y < minAllowed) {
-        cur.y = minAllowed
-      }
-    }
-
-    for (const g of groups) {
-      let cursorY = g.y
-      for (const fNode of g.nodes) {
-        fNode.y = cursorY
-        fNode.labelSide = 'right'
-        fNode.labelX = fNode.x + fNode.w + 8
-        fNode.labelY = fNode.y + fNode.h / 2
-        allNodes.push(fNode)
-        cursorY += fNode.h + NODE_GAP
-      }
+  function collectNodes(fNode: FlowNode) {
+    allNodes.push(fNode)
+    for (const kid of fNode.children) {
+      collectNodes(kid)
     }
   }
+  collectNodes(rootFlow)
 
-  // Shift all nodes down if any group went above PAD_T, then compute exact canvasH
-  const minY = Math.min(...allNodes.map(n => n.y), PAD_T)
-  if (minY < PAD_T) {
-    const downShift = PAD_T - minY
+  const availH = Math.max(BASE_ROOT_H, Math.floor((containerHeight.value || 460) - 96))
+  const usedSpanH = rootSpan.maxY - rootSpan.minY
+  if (usedSpanH < availH) {
+    const centerShift = (availH - usedSpanH) / 2
     for (const n of allNodes) {
-      n.y += downShift
-      n.labelY += downShift
-    }
-  }
-
-  // 1D collision-avoidance on labelY per column so dense/unknown leaves never overlap
-  for (const d of depths) {
-    const colNodes = nodesByDepth.get(d) ?? []
-    if (colNodes.length <= 1) continue
-    const targetCenters = colNodes.map(n => n.y + n.h / 2)
-    const adjusted = [...targetCenters]
-    for (let i = 1; i < adjusted.length; i++) {
-      const minAllowed = adjusted[i - 1]! + LABEL_ROW_H
-      if (adjusted[i]! < minAllowed) {
-        adjusted[i] = minAllowed
-      }
-    }
-    const origCenter = (targetCenters[0]! + targetCenters[targetCenters.length - 1]!) / 2
-    const adjCenter = (adjusted[0]! + adjusted[adjusted.length - 1]!) / 2
-    const shift = origCenter - adjCenter
-    for (let i = 0; i < colNodes.length; i++) {
-      colNodes[i]!.labelY = Math.max(PAD_T + 10, (adjusted[i] ?? 0) + shift)
-    }
-    for (let i = 1; i < colNodes.length; i++) {
-      const prev = colNodes[i - 1]!
-      const cur = colNodes[i]!
-      if (cur.labelY < prev.labelY + LABEL_ROW_H) {
-        cur.labelY = prev.labelY + LABEL_ROW_H
-      }
+      n.y += centerShift
+      n.labelY += centerShift
     }
   }
 
@@ -406,7 +393,7 @@ const layout = computed(() => {
     ...allNodes.map(n => Math.max(n.y + n.h, n.labelY + LABEL_ROW_H / 2))
   )
   const canvasH = Math.ceil(maxBottomY + PAD_B)
-  const effectiveMidY = rootNodes[0] ? rootNodes[0].y + rootNodes[0].h / 2 : midY
+  const effectiveMidY = rootFlow.y + rootFlow.h / 2
 
   // Build known-biomass flush cubic-bezier ribbons & unknown-biomass thin dashed hairlines
   const knownRibbons: KnownRibbon[] = []
