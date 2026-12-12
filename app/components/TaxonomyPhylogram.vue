@@ -888,15 +888,6 @@ const selectedSpeciesNode = computed(() => {
             </button>
           </div>
         </div>
-
-        <NuxtLink
-          to="/biomass"
-          class="inline-flex shrink-0 items-center gap-1 rounded border border-theme-border/60 bg-theme-surface/70 px-1.5 py-0.5 text-[10.5px] leading-none text-theme-textmuted transition-colors hover:border-[#2383e2]/50 hover:bg-theme-hover hover:text-theme-text"
-          title="Explore Earth Biomass Flow (~550 Gt C)"
-        >
-          <span class="i-mdi-chart-sankey text-xs" aria-hidden="true" />
-          <span>Biomass</span>
-        </NuxtLink>
       </div>
     </div>
 

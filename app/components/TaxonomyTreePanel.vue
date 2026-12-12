@@ -2,6 +2,7 @@
 import { hierarchy } from 'd3-hierarchy'
 import { computed, nextTick, onBeforeUnmount, onMounted, reactive, ref, watch } from '#imports'
 import { refDebounced, useLocalStorage } from '@vueuse/core'
+import TaxonomyBiomassFlow from '~/components/TaxonomyBiomassFlow.vue'
 import TaxonomyPhylogram from '~/components/TaxonomyPhylogram.vue'
 import { useGenomesDb } from '~/composables/useGenomesDb'
 import { useSelectedSpecies } from '~/composables/useSelectedSpecies'
@@ -95,9 +96,14 @@ const MAJOR_RANKS = new Set([
   'species',
 ])
 const simplified = useLocalStorage('tree-of-life-tree-simplified', true, { initOnMounted: true })
-const viewMode = useLocalStorage<'tree' | 'phylo'>('tree-of-life-tree-view-mode', 'phylo', {
-  initOnMounted: true,
-})
+const viewMode = useLocalStorage<'tree' | 'phylo' | 'biomass'>(
+  'tree-of-life-tree-view-mode',
+  'phylo',
+  {
+    initOnMounted: true,
+  }
+)
+const isPhyloLike = computed(() => viewMode.value === 'phylo' || viewMode.value === 'biomass')
 const panelWidth = useLocalStorage<number | null>('tree-of-life-tree-panel-width', null, {
   initOnMounted: true,
 })
@@ -147,7 +153,7 @@ async function ensureChildren(taxid: number) {
     const res = await getTaxa({
       parent_taxid: taxid,
       simplified: simplified.value,
-      mode: viewMode.value === 'phylo' ? 'phylo' : 'taxonomy',
+      mode: isPhyloLike.value ? 'phylo' : 'taxonomy',
     })
     if (res.parent) {
       nodeMap.set(res.parent.taxid, res.parent)
@@ -167,7 +173,7 @@ async function reloadTree() {
   showcaseOnlyNodes.clear()
   expanded.clear()
   expanded.add(1)
-  if (viewMode.value === 'phylo') {
+  if (isPhyloLike.value) {
     expanded.add(2157)
     showcaseOnlyNodes.set(2157, new Set([simplified.value ? 2759 : -100001]))
     if (!simplified.value) {
@@ -210,7 +216,7 @@ async function expandForSearch(q: string) {
     showcaseOnlyNodes.clear()
     expanded.clear()
     expanded.add(1)
-    if (viewMode.value === 'phylo') {
+    if (isPhyloLike.value) {
       expanded.add(2157)
       showcaseOnlyNodes.set(2157, new Set([simplified.value ? 2759 : -100001]))
       if (!simplified.value) {
@@ -227,7 +233,7 @@ async function expandForSearch(q: string) {
     const res = (await getTaxaSearchPaths({
       q,
       simplified: simplified.value,
-      mode: viewMode.value === 'phylo' ? 'phylo' : 'taxonomy',
+      mode: isPhyloLike.value ? 'phylo' : 'taxonomy',
     })) as unknown as {
       expandTaxids: number[]
       matchTaxids?: number[]
@@ -269,7 +275,7 @@ async function expandToTaxon(taxid: number, expandSelf: boolean) {
   try {
     const detail = await getTaxonDetail({
       taxid,
-      mode: viewMode.value === 'phylo' ? 'phylo' : 'taxonomy',
+      mode: isPhyloLike.value ? 'phylo' : 'taxonomy',
     })
     if (seq !== selectSeq) return
 
@@ -290,7 +296,7 @@ async function expandToTaxon(taxid: number, expandSelf: boolean) {
       expanded.add(taxid)
     }
 
-    const limit = viewMode.value === 'phylo' ? 8 : INITIAL_LIMIT
+    const limit = isPhyloLike.value ? 8 : INITIAL_LIMIT
     const pathSet = new Set([...ancestorIds, taxid])
     for (const parentId of ancestorIds) {
       const kids = childrenCache.get(parentId) ?? []
@@ -347,7 +353,7 @@ watch([() => props.activeCladeTaxid, treeNavTick], ([taxid, tick], [, prevTick])
       showAllChildren.clear()
       expanded.clear()
       expanded.add(1)
-      if (viewMode.value === 'phylo') {
+      if (isPhyloLike.value) {
         expanded.add(2157)
         expanded.add(-100001)
       } else if (!simplified.value) {
@@ -397,7 +403,7 @@ function buildTreeData(taxid: number, ancestorGray = false): TreeNodeData {
     const allKids = childrenCache.get(taxid) ?? []
     const showAll = showAllChildren.has(taxid)
     const showcaseSet = !showAll ? showcaseOnlyNodes.get(taxid) : undefined
-    const limit = viewMode.value === 'phylo' ? 8 : INITIAL_LIMIT
+    const limit = isPhyloLike.value ? 8 : INITIAL_LIMIT
     const visibleKids = showAll
       ? allKids
       : showcaseSet
@@ -492,7 +498,7 @@ async function expandShowcaseEukaryota() {
       SHOWCASE_EUKARYOTA_KINGDOMS.map(id =>
         getTaxonDetail({
           taxid: id,
-          mode: viewMode.value === 'phylo' ? 'phylo' : 'taxonomy',
+          mode: isPhyloLike.value ? 'phylo' : 'taxonomy',
         }).catch(() => null)
       )
     )
@@ -505,7 +511,7 @@ async function expandShowcaseEukaryota() {
         const anc = detail.ancestors[i]!
         if (
           !simplified.value ||
-          viewMode.value === 'phylo' ||
+          isPhyloLike.value ||
           anc.taxid === 2759 ||
           MAJOR_RANKS.has(anc.rank)
         ) {
@@ -547,7 +553,7 @@ async function handleNodeClick(data: TreeNodeData, ancestorGray = false) {
     showAllChildren.clear()
     showcaseOnlyNodes.clear()
     expanded.add(1)
-    if (viewMode.value === 'phylo') {
+    if (isPhyloLike.value) {
       await ensureChildren(1)
       await ensureChildren(2157)
       expanded.add(2157)
@@ -596,7 +602,7 @@ async function handleNodeClick(data: TreeNodeData, ancestorGray = false) {
   if (expanded.has(data.taxid)) {
     collapseSubtree(data.taxid)
   } else {
-    if (viewMode.value === 'phylo' && data.taxid === 2759 && !expanded.has(2157)) {
+    if (isPhyloLike.value && data.taxid === 2759 && !expanded.has(2157)) {
       await ensureChildren(2157)
       expanded.add(2157)
       showcaseOnlyNodes.set(2157, new Set([simplified.value ? 2759 : -100001]))
@@ -631,7 +637,7 @@ async function handleNodeClick(data: TreeNodeData, ancestorGray = false) {
 }
 
 async function handleDomainLegendClick(taxid: number, name: string) {
-  if (viewMode.value === 'phylo' && taxid === 2759 && !expanded.has(2157)) {
+  if (isPhyloLike.value && taxid === 2759 && !expanded.has(2157)) {
     await ensureChildren(2157)
     expanded.add(2157)
     showcaseOnlyNodes.set(2157, new Set([simplified.value ? 2759 : -100001]))
@@ -673,7 +679,7 @@ function isNodeGrayed(d: {
       !isResizing ? 'transition-[min-width] duration-150' : '',
       panelWidth != null
         ? ''
-        : viewMode === 'phylo'
+        : isPhyloLike
           ? 'w-fit min-w-[440px] max-w-[48vw]'
           : 'w-fit min-w-[260px] max-w-[40vw]',
     ]"
@@ -712,6 +718,19 @@ function isNodeGrayed(d: {
             @click="viewMode = 'tree'"
           >
             Tree
+          </button>
+          <button
+            type="button"
+            class="cursor-pointer rounded px-1.5 py-0.5 transition-colors"
+            :class="
+              viewMode === 'biomass'
+                ? 'bg-theme-background font-medium text-theme-text shadow-xs'
+                : 'text-theme-textmuted hover:text-theme-text'
+            "
+            title="Earth biomass flow view (edge width by Gt C; dashed for unknown biomass)"
+            @click="viewMode = 'biomass'"
+          >
+            Biomass
           </button>
         </div>
         <div
@@ -783,6 +802,18 @@ function isNodeGrayed(d: {
       @node-click="handleNodeClick"
       @domain-legend-click="handleDomainLegendClick"
       @select-geo="emit('select-geo', $event)"
+    />
+
+    <TaxonomyBiomassFlow
+      v-else-if="viewMode === 'biomass'"
+      :tree-data="rootTreeData"
+      :active-clade-taxid="activeCladeTaxid"
+      :selected-species-taxid="selectedSpecies?.species_taxid ?? null"
+      :search-match-taxids="searchMatchTaxids"
+      :loading-nodes="loadingNodes"
+      :expanded="expanded"
+      @node-click="handleNodeClick"
+      @domain-legend-click="handleDomainLegendClick"
     />
 
     <div

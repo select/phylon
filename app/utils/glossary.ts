@@ -264,6 +264,5 @@ export const GLOSSARY_TERMS: GlossaryTerm[] = [
       { label: 'Animals (Metazoa)', value: '~2 Gt C', note: '~0.36% of Earth biomass' },
       { label: 'Homo sapiens', value: '~0.06 Gt C', note: 'vs ~0.007 Gt C wild mammals' },
     ],
-    link: { label: 'Open Biomass Flow Diagram', to: '/biomass' },
   },
 ]

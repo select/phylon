@@ -1,0 +1,866 @@
+<script setup lang="ts">
+import { hierarchy, type HierarchyNode } from 'd3-hierarchy'
+import { computed, nextTick, onBeforeUnmount, ref } from '#imports'
+import { useElementSize, useLocalStorage } from '@vueuse/core'
+import { useGlossary } from '~/composables/useGlossary'
+import {
+  formatGtC,
+  getBiomassByTaxid,
+  getBiomassReference,
+  type BiomassNode,
+  type BiomassScaleMode,
+} from '~/utils/biomass'
+import { TAXON_ICON_BY_TAXID, formatNumber } from '~/utils/format'
+
+export interface PhyloTreeNodeData {
+  id: string
+  taxid: number
+  name: string
+  rank: string
+  species_count: number
+  total_species_count: number
+  child_count: number
+  age_mya?: number | null
+  branch_length_mya?: number | null
+  isMoreNode?: boolean
+  parentTaxid?: number
+  remainingCount?: number
+  children?: PhyloTreeNodeData[]
+}
+
+const props = defineProps<{
+  treeData: PhyloTreeNodeData | null
+  activeCladeTaxid: number | null
+  selectedSpeciesTaxid?: number | null
+  searchMatchTaxids: Set<number>
+  loadingNodes: Set<number>
+  expanded: Set<number>
+}>()
+
+const emit = defineEmits<{
+  'node-click': [data: PhyloTreeNodeData, ancestorGray: boolean]
+  'domain-legend-click': [taxid: number, name: string]
+}>()
+
+const { openGlossary } = useGlossary()
+
+const scaleMode = useLocalStorage<BiomassScaleMode>('tree-of-life-biomass-scale', 'sqrt', {
+  initOnMounted: true,
+})
+
+const DOMAIN_COLORS: Record<number, string> = {
+  2: '#6366f1',
+  2759: '#10b981',
+  2157: '#f59e0b',
+  10239: '#a855f7',
+}
+
+const DOMAIN_LEGEND = [
+  { taxid: 2, name: 'Bacteria', color: DOMAIN_COLORS[2] },
+  { taxid: 2759, name: 'Eukaryota', color: DOMAIN_COLORS[2759] },
+  { taxid: 2157, name: 'Archaea', color: DOMAIN_COLORS[2157] },
+  { taxid: 10239, name: 'Viruses', color: DOMAIN_COLORS[10239] },
+]
+
+const PAD_L = 128
+const PAD_R = 215
+const PAD_T = 24
+const PAD_B = 24
+const PILL_W = 10
+const NODE_GAP = 10
+const LABEL_ROW_H = 24
+const BASE_ROOT_H = 340
+const UNKNOWN_PILL_H = 8
+const TOOLTIP_W = 300
+
+interface FlowNode {
+  id: string
+  data: PhyloTreeNodeData
+  depth: number
+  parent: FlowNode | null
+  children: FlowNode[]
+  biomass: BiomassNode | null
+  hasBiomass: boolean
+  color: string
+  weight: number
+  x: number
+  y: number
+  w: number
+  h: number
+  labelX: number
+  labelY: number
+  labelSide: 'left' | 'right'
+  grayed: boolean
+}
+
+interface KnownRibbon {
+  id: string
+  source: FlowNode
+  target: FlowNode
+  color: string
+  thickness: number
+  d: string
+  centerLineD: string
+}
+
+interface UnknownLink {
+  id: string
+  source: FlowNode
+  target: FlowNode
+  color: string
+  d: string
+}
+
+const scrollEl = ref<HTMLElement | null>(null)
+const { width: containerWidth, height: containerHeight } = useElementSize(scrollEl)
+
+const tooltipEl = ref<HTMLElement | null>(null)
+const hoveredNodeId = ref<string | null>(null)
+let pendingMouse: { clientX: number; clientY: number } | null = null
+let hoverRafId: number | null = null
+let lastPointer = { x: 0, y: 0 }
+
+function getScaledWeight(gtC: number, mode: BiomassScaleMode): number {
+  const safe = Math.max(0.0001, gtC)
+  if (mode === 'linear') return safe
+  if (mode === 'sqrt') return Math.sqrt(safe)
+  return Math.max(0.08, Math.log10(Math.max(0.001, gtC) / 0.001))
+}
+
+function getDomainColor(node: HierarchyNode<PhyloTreeNodeData>): string {
+  const ownBiomass = getBiomassByTaxid(node.data.taxid)
+  if (ownBiomass) return ownBiomass.color
+  let cur: HierarchyNode<PhyloTreeNodeData> | null = node
+  while (cur) {
+    const dc = DOMAIN_COLORS[cur.data.taxid]
+    if (dc) return dc
+    cur = cur.parent
+  }
+  return '#64748b'
+}
+
+function allocatePortHeights(
+  children: FlowNode[],
+  availPortH: number,
+  minHeights: number[]
+): number[] {
+  if (children.length === 0) return []
+  const count = children.length
+  const totalMin = minHeights.reduce((sum, m) => sum + m, 0)
+  if (availPortH <= totalMin) {
+    return [...minHeights]
+  }
+
+  const weights = children.map(c => c.weight)
+  const totalWeight = weights.reduce((sum, w) => sum + w, 0) || 1
+  const heights = weights.map(w => (w / totalWeight) * availPortH)
+
+  const fixed = Array.from({ length: count }, () => false)
+  let remainingH = availPortH
+  let remainingWeight = totalWeight
+
+  let changed = true
+  while (changed) {
+    changed = false
+    for (let i = 0; i < count; i++) {
+      if (fixed[i]) continue
+      const floorH = minHeights[i] ?? 0
+      const share = remainingWeight > 0 ? (weights[i]! / remainingWeight) * remainingH : floorH
+      if (share < floorH) {
+        heights[i] = floorH
+        fixed[i] = true
+        remainingH -= floorH
+        remainingWeight -= weights[i]!
+        changed = true
+      }
+    }
+  }
+
+  for (let i = 0; i < count; i++) {
+    if (!fixed[i]) {
+      const floorH = minHeights[i] ?? 0
+      heights[i] = remainingWeight > 0 ? (weights[i]! / remainingWeight) * remainingH : floorH
+    }
+  }
+
+  return heights
+}
+
+const layout = computed(() => {
+  if (!props.treeData) return null
+  const rootH = hierarchy<PhyloTreeNodeData>(props.treeData, d => d.children)
+  const allHierarchyNodes = rootH.descendants()
+  if (allHierarchyNodes.length === 0) return null
+
+  const maxDepth = Math.max(0, ...allHierarchyNodes.map(n => n.depth))
+  const rawW = Math.floor(containerWidth.value || 560)
+  const canvasW = Math.max(rawW, PAD_L + PAD_R + Math.max(1, maxDepth) * 165)
+  const spanW = Math.max(160, canvasW - PAD_L - PAD_R)
+  const colStep = maxDepth > 0 ? Math.floor(spanW / maxDepth) : 0
+  const colX = (depth: number) => PAD_L + depth * colStep
+
+  const minRibbonH = scaleMode.value === 'linear' ? 4 : 6
+
+  // Build FlowNode tree
+  const flowByHierarchy = new Map<HierarchyNode<PhyloTreeNodeData>, FlowNode>()
+  const flowById = new Map<string, FlowNode>()
+  const nodesByDepth = new Map<number, FlowNode[]>()
+
+  for (const hNode of allHierarchyNodes) {
+    const biomass = hNode.data.isMoreNode ? null : (getBiomassByTaxid(hNode.data.taxid) ?? null)
+    const hasBiomass = biomass != null
+    const parentFlow = hNode.parent ? (flowByHierarchy.get(hNode.parent) ?? null) : null
+    const grayed =
+      !hNode.data.isMoreNode && hNode.data.species_count === 0 && hNode.data.total_species_count > 0
+
+    const fNode: FlowNode = {
+      id: hNode.data.id,
+      data: hNode.data,
+      depth: hNode.depth,
+      parent: parentFlow,
+      children: [],
+      biomass,
+      hasBiomass,
+      color: biomass?.color ?? getDomainColor(hNode),
+      weight: biomass ? getScaledWeight(biomass.gtC, scaleMode.value) : 0,
+      x: colX(hNode.depth),
+      y: PAD_T,
+      w: PILL_W,
+      h: hasBiomass ? minRibbonH : UNKNOWN_PILL_H,
+      labelX: 0,
+      labelY: 0,
+      labelSide: hNode.depth === 0 && maxDepth > 0 ? 'left' : 'right',
+      grayed,
+    }
+
+    flowByHierarchy.set(hNode, fNode)
+    flowById.set(fNode.id, fNode)
+    if (parentFlow) {
+      parentFlow.children.push(fNode)
+    }
+    const colList = nodesByDepth.get(hNode.depth) ?? []
+    colList.push(fNode)
+    nodesByDepth.set(hNode.depth, colList)
+  }
+
+  // Bottom-up minimum height for known-biomass branches
+  const minKnownH = new Map<string, number>()
+  for (let d = maxDepth; d >= 0; d--) {
+    for (const fNode of nodesByDepth.get(d) ?? []) {
+      if (!fNode.hasBiomass) {
+        minKnownH.set(fNode.id, UNKNOWN_PILL_H)
+        continue
+      }
+      const knownKids = fNode.children.filter(c => c.hasBiomass)
+      if (knownKids.length === 0) {
+        minKnownH.set(fNode.id, minRibbonH)
+      } else {
+        const sumMin = knownKids.reduce((s, k) => s + (minKnownH.get(k.id) ?? minRibbonH), 0)
+        minKnownH.set(fNode.id, sumMin)
+      }
+    }
+  }
+
+  // Top-down exact flow conservation for known-biomass nodes
+  const rootFlow = flowByHierarchy.get(rootH)!
+  const availH = Math.max(BASE_ROOT_H, Math.floor((containerHeight.value || 460) - 96))
+  if (rootFlow.hasBiomass) {
+    rootFlow.h = Math.max(availH * 0.72, minKnownH.get(rootFlow.id) ?? minRibbonH)
+  }
+
+  const ribbonThicknessByTargetId = new Map<string, number>()
+  for (let d = 0; d <= maxDepth; d++) {
+    for (const parent of nodesByDepth.get(d) ?? []) {
+      if (!parent.hasBiomass) continue
+      const knownKids = parent.children.filter(c => c.hasBiomass)
+      if (knownKids.length === 0) continue
+
+      const kidMins = knownKids.map(k => minKnownH.get(k.id) ?? minRibbonH)
+      const thicknesses = allocatePortHeights(knownKids, parent.h, kidMins)
+      knownKids.forEach((kid, idx) => {
+        const t = thicknesses[idx] ?? minRibbonH
+        ribbonThicknessByTargetId.set(kid.id, t)
+        kid.h = t
+      })
+    }
+  }
+
+  // Center every depth column vertically around midY (fanning UP and DOWN from vertical center)
+  const depths = Array.from(nodesByDepth.keys()).sort((a, b) => a - b)
+  const colStacks = depths.map(d => {
+    const colNodes = nodesByDepth.get(d) ?? []
+    const totalPillH = colNodes.reduce((sum, n) => sum + n.h, 0)
+    const totalGapH = Math.max(0, colNodes.length - 1) * NODE_GAP
+    const minLabelStackH = colNodes.length * LABEL_ROW_H
+    return {
+      depth: d,
+      colNodes,
+      usedH: totalPillH + totalGapH,
+      stackH: Math.max(totalPillH + totalGapH, minLabelStackH),
+    }
+  })
+
+  const maxStackH = Math.max(availH, ...colStacks.map(s => s.stackH))
+  const midY = PAD_T + maxStackH / 2
+  const canvasH = Math.ceil(PAD_T + maxStackH + PAD_B)
+
+  const allNodes: FlowNode[] = []
+  for (const stack of colStacks) {
+    const { colNodes, usedH } = stack
+    let cursorY = midY - usedH / 2
+
+    for (const fNode of colNodes) {
+      fNode.y = cursorY
+      fNode.labelSide = fNode.depth === 0 && maxDepth > 0 ? 'left' : 'right'
+      fNode.labelX = fNode.labelSide === 'left' ? fNode.x - 8 : fNode.x + fNode.w + 8
+      fNode.labelY = fNode.y + fNode.h / 2
+      allNodes.push(fNode)
+      cursorY += fNode.h + NODE_GAP
+    }
+
+    // 1D collision-avoidance on labelY so dense/unknown leaves never overlap
+    if (colNodes.length > 1) {
+      const targetCenters = colNodes.map(n => n.y + n.h / 2)
+      const adjusted = [...targetCenters]
+      for (let i = 1; i < adjusted.length; i++) {
+        const minAllowed = adjusted[i - 1]! + LABEL_ROW_H
+        if (adjusted[i]! < minAllowed) {
+          adjusted[i] = minAllowed
+        }
+      }
+      const origCenter = (targetCenters[0]! + targetCenters[targetCenters.length - 1]!) / 2
+      const adjCenter = (adjusted[0]! + adjusted[adjusted.length - 1]!) / 2
+      const shift = origCenter - adjCenter
+
+      for (let i = 0; i < colNodes.length; i++) {
+        colNodes[i]!.labelY = Math.max(
+          PAD_T + 10,
+          Math.min(canvasH - PAD_B - 10, (adjusted[i] ?? 0) + shift)
+        )
+      }
+      for (let i = 1; i < colNodes.length; i++) {
+        const prev = colNodes[i - 1]!
+        const cur = colNodes[i]!
+        if (cur.labelY < prev.labelY + LABEL_ROW_H) {
+          cur.labelY = prev.labelY + LABEL_ROW_H
+        }
+      }
+    }
+  }
+
+  // Build known-biomass flush cubic-bezier ribbons & unknown-biomass thin dashed hairlines
+  const knownRibbons: KnownRibbon[] = []
+  const unknownLinks: UnknownLink[] = []
+
+  for (const parent of allNodes) {
+    const knownKids = parent.children.filter(c => c.hasBiomass)
+    const unknownKids = parent.children.filter(c => !c.hasBiomass)
+
+    if (parent.hasBiomass && knownKids.length > 0) {
+      let exitCursorY = parent.y
+      for (const kid of knownKids) {
+        const thickness = ribbonThicknessByTargetId.get(kid.id) ?? minRibbonH
+        const x0 = parent.x + parent.w
+        const y0Top = exitCursorY
+        const y0Bot = exitCursorY + thickness
+        exitCursorY = y0Bot
+
+        const x1 = kid.x
+        const kidCenterY = kid.y + kid.h / 2
+        const y1Top = kidCenterY - thickness / 2
+        const y1Bot = kidCenterY + thickness / 2
+        const midX = (x0 + x1) / 2
+
+        const d = `M ${x0} ${y0Top} C ${midX} ${y0Top}, ${midX} ${y1Top}, ${x1} ${y1Top} L ${x1} ${y1Bot} C ${midX} ${y1Bot}, ${midX} ${y0Bot}, ${x0} ${y0Bot} Z`
+        const y0Mid = (y0Top + y0Bot) / 2
+        const centerLineD = `M ${x0} ${y0Mid} C ${midX} ${y0Mid}, ${midX} ${kidCenterY}, ${x1} ${kidCenterY}`
+
+        knownRibbons.push({
+          id: `${parent.id}->${kid.id}`,
+          source: parent,
+          target: kid,
+          color: kid.color,
+          thickness,
+          d,
+          centerLineD,
+        })
+      }
+    }
+
+    // Unknown-biomass children get thin dashed hairlines from parent's bottom/center
+    if (unknownKids.length > 0) {
+      const startY =
+        parent.hasBiomass && knownKids.length > 0
+          ? parent.y + parent.h - 2
+          : parent.y + parent.h / 2
+      const x0 = parent.x + parent.w
+      for (const kid of unknownKids) {
+        const x1 = kid.x
+        const y1 = kid.y + kid.h / 2
+        const midX = (x0 + x1) / 2
+        const d = `M ${x0} ${startY} C ${midX} ${startY}, ${midX} ${y1}, ${x1} ${y1}`
+        unknownLinks.push({
+          id: `${parent.id}->${kid.id}`,
+          source: parent,
+          target: kid,
+          color: kid.color,
+          d,
+        })
+      }
+    }
+  }
+
+  return {
+    canvasW,
+    canvasH,
+    midY,
+    nodes: allNodes,
+    flowById,
+    knownRibbons,
+    unknownLinks,
+  }
+})
+
+const activeHighlightId = computed(() => hoveredNodeId.value)
+
+const highlightedIds = computed(() => {
+  const id = activeHighlightId.value
+  const set = new Set<string>()
+  if (!id || !layout.value) return set
+  const start = layout.value.flowById.get(id)
+  if (!start) return set
+
+  set.add(id)
+  let cur = start.parent
+  while (cur) {
+    set.add(cur.id)
+    cur = cur.parent
+  }
+  const queue = [start]
+  while (queue.length > 0) {
+    const next = queue.shift()
+    if (!next) continue
+    for (const kid of next.children) {
+      if (!set.has(kid.id)) {
+        set.add(kid.id)
+        queue.push(kid)
+      }
+    }
+  }
+  return set
+})
+
+const hoveredFlowNode = computed(() => {
+  if (!hoveredNodeId.value || !layout.value) return null
+  return layout.value.flowById.get(hoveredNodeId.value) ?? null
+})
+
+const hoveredRefs = computed(() => {
+  const b = hoveredFlowNode.value?.biomass
+  if (!b) return []
+  return b.refIds
+    .map(id => getBiomassReference(id))
+    .filter((r): r is NonNullable<typeof r> => Boolean(r))
+})
+
+function applyTooltipTransform() {
+  const el = tooltipEl.value
+  if (!el) return
+  const elH = el.offsetHeight || 180
+  const maxX = window.innerWidth - TOOLTIP_W - 12
+  const maxY = window.innerHeight - elH - 12
+  const left =
+    lastPointer.x + 16 + TOOLTIP_W <= window.innerWidth - 12
+      ? lastPointer.x + 16
+      : Math.max(12, lastPointer.x - TOOLTIP_W - 14)
+  const top = Math.min(Math.max(12, lastPointer.y - 24), Math.max(12, maxY))
+  el.style.transform = `translate3d(${Math.min(left, Math.max(12, maxX))}px, ${top}px, 0)`
+}
+
+function scheduleTooltipPosition(event: MouseEvent) {
+  pendingMouse = { clientX: event.clientX, clientY: event.clientY }
+  if (hoverRafId == null) {
+    hoverRafId = requestAnimationFrame(() => {
+      hoverRafId = null
+      if (!pendingMouse) return
+      lastPointer = { x: pendingMouse.clientX, y: pendingMouse.clientY }
+      applyTooltipTransform()
+    })
+  }
+}
+
+function onNodeEnter(nodeId: string, event: MouseEvent) {
+  if (hoveredNodeId.value !== nodeId) {
+    hoveredNodeId.value = nodeId
+    lastPointer = { x: event.clientX, y: event.clientY }
+    void nextTick(applyTooltipTransform)
+  } else {
+    scheduleTooltipPosition(event)
+  }
+}
+
+function onHoverMove(event: MouseEvent) {
+  scheduleTooltipPosition(event)
+}
+
+function onHoverLeave() {
+  pendingMouse = null
+  if (hoverRafId != null) {
+    cancelAnimationFrame(hoverRafId)
+    hoverRafId = null
+  }
+  hoveredNodeId.value = null
+}
+
+function isLinkHighlighted(sourceId: string, targetId: string): boolean {
+  if (highlightedIds.value.size === 0) return false
+  return highlightedIds.value.has(sourceId) && highlightedIds.value.has(targetId)
+}
+
+function getNodeIcon(fNode: FlowNode): string | undefined {
+  return fNode.biomass?.icon ?? TAXON_ICON_BY_TAXID[fNode.data.taxid]
+}
+
+onBeforeUnmount(() => {
+  if (hoverRafId != null) {
+    cancelAnimationFrame(hoverRafId)
+    hoverRafId = null
+  }
+})
+</script>
+
+<template>
+  <div class="relative flex min-h-0 flex-1 flex-col">
+    <div ref="scrollEl" class="relative min-h-0 flex-1 overflow-auto scrollbar-thin">
+      <div v-if="!layout" class="my-auto space-y-2 p-3">
+        <div class="skeleton h-4 w-32" />
+        <div class="skeleton ml-6 h-4 w-40" />
+      </div>
+
+      <div
+        v-else
+        class="relative select-none"
+        :style="{ width: `${layout.canvasW}px`, height: `${layout.canvasH}px` }"
+      >
+        <!-- Subtle vertical center axis -->
+        <div
+          class="pointer-events-none absolute inset-x-3 border-t border-dashed border-theme-border/45"
+          :style="{ top: `${layout.midY}px` }"
+        />
+
+        <!-- SVG ribbons (solid proportional for known biomass, thin dashed hairlines for unknown) -->
+        <svg
+          :width="layout.canvasW"
+          :height="layout.canvasH"
+          class="pointer-events-none absolute inset-0 block"
+        >
+          <g v-for="ribbon in layout.knownRibbons" :key="ribbon.id">
+            <path
+              :d="ribbon.d"
+              :fill="ribbon.color"
+              class="transition-[fill-opacity] duration-150"
+              :fill-opacity="
+                activeHighlightId
+                  ? isLinkHighlighted(ribbon.source.id, ribbon.target.id)
+                    ? 0.72
+                    : 0.1
+                  : 0.36
+              "
+            />
+            <path
+              :d="ribbon.centerLineD"
+              fill="none"
+              stroke="transparent"
+              :stroke-width="Math.max(12, ribbon.thickness)"
+              class="pointer-events-auto cursor-pointer"
+              @mouseenter="onNodeEnter(ribbon.target.id, $event)"
+              @mousemove="onHoverMove"
+              @mouseleave="onHoverLeave"
+              @click="emit('node-click', ribbon.target.data, ribbon.target.grayed)"
+            />
+          </g>
+
+          <!-- Thin dashed hairlines for taxa without global biomass estimates -->
+          <g v-for="link in layout.unknownLinks" :key="link.id">
+            <path
+              :d="link.d"
+              fill="none"
+              :stroke="link.color"
+              stroke-width="1.5"
+              stroke-dasharray="4 3"
+              class="transition-[stroke-opacity] duration-150"
+              :stroke-opacity="
+                activeHighlightId
+                  ? isLinkHighlighted(link.source.id, link.target.id)
+                    ? 0.85
+                    : 0.15
+                  : 0.45
+              "
+            />
+            <path
+              :d="link.d"
+              fill="none"
+              stroke="transparent"
+              stroke-width="12"
+              class="pointer-events-auto cursor-pointer"
+              @mouseenter="onNodeEnter(link.target.id, $event)"
+              @mousemove="onHoverMove"
+              @mouseleave="onHoverLeave"
+              @click="emit('node-click', link.target.data, link.target.grayed)"
+            />
+          </g>
+
+          <!-- Leader line when collision-avoidance shifts a label away from its pill -->
+          <g v-for="item in layout.nodes" :key="`leader-${item.id}`">
+            <path
+              v-if="Math.abs(item.labelY - (item.y + item.h / 2)) > 2"
+              :d="`M ${item.labelSide === 'left' ? item.x : item.x + item.w} ${item.y + item.h / 2} L ${item.labelX} ${item.labelY}`"
+              fill="none"
+              :stroke="item.color"
+              stroke-width="1"
+              :stroke-dasharray="item.hasBiomass ? undefined : '2 2'"
+              :stroke-opacity="activeHighlightId && !highlightedIds.has(item.id) ? 0.15 : 0.45"
+            />
+          </g>
+        </svg>
+
+        <!-- Vertical pills: solid proportional for known biomass, thin dashed outline for unknown -->
+        <button
+          v-for="item in layout.nodes"
+          :key="item.id"
+          type="button"
+          class="absolute cursor-pointer rounded-[2px] transition-all duration-150 focus:outline-none focus-visible:ring-2 focus-visible:ring-theme-accent"
+          :class="[
+            item.hasBiomass ? '' : 'border border-dashed bg-theme-background',
+            hoveredNodeId === item.id ||
+            activeCladeTaxid === item.data.taxid ||
+            selectedSpeciesTaxid === item.data.taxid
+              ? 'z-10 brightness-110'
+              : 'hover:brightness-110',
+            activeHighlightId && !highlightedIds.has(item.id) ? 'opacity-35' : 'opacity-100',
+          ]"
+          :style="{
+            left: `${item.x}px`,
+            top: `${item.y}px`,
+            width: `${item.w}px`,
+            height: `${item.h}px`,
+            backgroundColor: item.hasBiomass ? item.color : undefined,
+            borderColor: item.hasBiomass ? undefined : `${item.color}99`,
+          }"
+          :aria-label="
+            item.biomass
+              ? `${item.data.name}: ${formatGtC(item.biomass.gtC)}`
+              : `${item.data.name}: unknown biomass`
+          "
+          @mouseenter="onNodeEnter(item.id, $event)"
+          @mousemove="onHoverMove"
+          @mouseleave="onHoverLeave"
+          @click="emit('node-click', item.data, item.grayed)"
+        />
+
+        <!-- Phylo-tree style icon + label pills -->
+        <button
+          v-for="item in layout.nodes"
+          :key="`label-${item.id}`"
+          type="button"
+          class="absolute inline-flex -translate-y-1/2 cursor-pointer items-center gap-1 whitespace-nowrap rounded-md border px-1.5 py-0.5 text-[11px] transition-all duration-150 focus:outline-none focus-visible:ring-2 focus-visible:ring-theme-accent"
+          :class="[
+            item.labelSide === 'left' ? '-translate-x-full' : '',
+            activeCladeTaxid === item.data.taxid ||
+            selectedSpeciesTaxid === item.data.taxid ||
+            searchMatchTaxids.has(item.data.taxid)
+              ? 'z-20 border-[#2383e2] bg-[#2383e2]/10 font-semibold text-[#2383e2] dark:text-[#4ea1f3]'
+              : hoveredNodeId === item.id
+                ? 'z-20 border-theme-text/40 bg-theme-surface shadow-sm'
+                : item.hasBiomass
+                  ? 'border-theme-border/80 bg-theme-background/90 backdrop-blur-xs hover:border-theme-text/30'
+                  : 'border-dashed border-theme-border/70 bg-theme-background/85 text-theme-textmuted hover:border-theme-text/30 hover:text-theme-text',
+            activeHighlightId && !highlightedIds.has(item.id) ? 'opacity-40' : 'opacity-100',
+          ]"
+          :style="{
+            left: `${item.labelX}px`,
+            top: `${item.labelY}px`,
+          }"
+          @mouseenter="onNodeEnter(item.id, $event)"
+          @mousemove="onHoverMove"
+          @mouseleave="onHoverLeave"
+          @click="emit('node-click', item.data, item.grayed)"
+        >
+          <span
+            v-if="getNodeIcon(item)"
+            class="inline-block size-3 shrink-0"
+            :class="getNodeIcon(item)"
+            :style="{ color: item.hasBiomass ? item.color : undefined }"
+            aria-hidden="true"
+          />
+          <span :class="item.data.isMoreNode ? 'text-[#2383e2] dark:text-[#4ea1f3]' : ''">
+            {{ item.data.name }}
+          </span>
+          <span v-if="item.biomass" class="font-semibold tabular-nums text-theme-text/90">
+            {{ formatGtC(item.biomass.gtC) }}
+          </span>
+          <span v-if="loadingNodes.has(item.data.taxid)" class="text-[10px] text-theme-textmuted">
+            …
+          </span>
+        </button>
+      </div>
+    </div>
+
+    <!-- Compact footer legend & scale toggle (matching Phylogram footer) -->
+    <div
+      class="flex shrink-0 flex-wrap items-center justify-between gap-2 border-t border-theme-border px-3 py-1.5 text-[10px] text-theme-textmuted"
+    >
+      <div class="flex flex-wrap items-center gap-2">
+        <button
+          v-for="dom in DOMAIN_LEGEND"
+          :key="dom.taxid"
+          type="button"
+          class="inline-flex cursor-pointer items-center gap-1 rounded px-1 py-0.5 hover:bg-theme-hover"
+          :class="
+            activeCladeTaxid === dom.taxid ? 'bg-theme-hover font-semibold text-theme-text' : ''
+          "
+          @click="emit('domain-legend-click', dom.taxid, dom.name)"
+        >
+          <span class="size-2 rounded-full" :style="{ backgroundColor: dom.color }" />
+          {{ dom.name }}
+        </button>
+
+        <span
+          class="inline-flex items-center gap-1 pl-1"
+          title="Dashed line = no global biomass estimate"
+        >
+          <span class="inline-block w-3 border-t border-dashed border-theme-textmuted" />
+          No biomass data
+        </span>
+      </div>
+
+      <div class="flex items-center gap-2">
+        <div
+          class="inline-flex rounded border border-theme-border bg-theme-surface p-0.5 text-[9.5px]"
+          role="group"
+          aria-label="Biomass width scale"
+        >
+          <button
+            type="button"
+            class="cursor-pointer rounded px-1.5 py-0.5 transition-colors"
+            :class="
+              scaleMode === 'sqrt'
+                ? 'bg-theme-background font-medium text-theme-text shadow-2xs'
+                : 'text-theme-textmuted hover:text-theme-text'
+            "
+            @click="scaleMode = 'sqrt'"
+          >
+            Sqrt
+          </button>
+          <button
+            type="button"
+            class="cursor-pointer rounded px-1.5 py-0.5 transition-colors"
+            :class="
+              scaleMode === 'linear'
+                ? 'bg-theme-background font-medium text-theme-text shadow-2xs'
+                : 'text-theme-textmuted hover:text-theme-text'
+            "
+            @click="scaleMode = 'linear'"
+          >
+            Linear
+          </button>
+          <button
+            type="button"
+            class="cursor-pointer rounded px-1.5 py-0.5 transition-colors"
+            :class="
+              scaleMode === 'log'
+                ? 'bg-theme-background font-medium text-theme-text shadow-2xs'
+                : 'text-theme-textmuted hover:text-theme-text'
+            "
+            @click="scaleMode = 'log'"
+          >
+            Log
+          </button>
+        </div>
+
+        <button
+          type="button"
+          class="inline-flex cursor-pointer items-center gap-1 rounded px-1.5 py-0.5 text-theme-textmuted hover:bg-theme-hover hover:text-theme-text"
+          title="Open Biomass Breakdown & References in Glossary"
+          @click="openGlossary('biomass')"
+        >
+          <span class="i-mdi-book-open-page-variant-outline size-3" aria-hidden="true" />
+          Breakdown &amp; refs
+        </button>
+      </div>
+    </div>
+
+    <!-- Floating tooltip -->
+    <Teleport to="body">
+      <div
+        v-if="hoveredFlowNode"
+        ref="tooltipEl"
+        role="tooltip"
+        class="pointer-events-none fixed left-0 top-0 z-50 w-[300px] rounded-lg border border-theme-border bg-theme-background/95 p-2.5 text-xs shadow-lg backdrop-blur-sm will-change-transform"
+      >
+        <div class="flex items-center gap-1.5">
+          <span
+            class="inline-block size-2.5 shrink-0 rounded-full"
+            :style="{
+              backgroundColor: hoveredFlowNode.hasBiomass ? hoveredFlowNode.color : 'transparent',
+              border: hoveredFlowNode.hasBiomass
+                ? undefined
+                : `1.5px dashed ${hoveredFlowNode.color}`,
+            }"
+            aria-hidden="true"
+          />
+          <span class="truncate font-semibold text-theme-text">
+            {{ hoveredFlowNode.data.name }}
+          </span>
+          <span
+            v-if="hoveredFlowNode.data.rank && hoveredFlowNode.data.rank !== 'no rank'"
+            class="ml-auto shrink-0 rounded bg-theme-surface px-1.5 py-0.5 text-[10px] text-theme-textmuted"
+          >
+            {{ hoveredFlowNode.data.rank }}
+          </span>
+        </div>
+
+        <div
+          v-if="hoveredFlowNode.biomass"
+          class="mt-2 space-y-1.5 border-t border-theme-border/60 pt-2 text-[11px]"
+        >
+          <div class="flex items-baseline justify-between tabular-nums">
+            <span class="font-semibold text-theme-text">
+              {{ formatGtC(hoveredFlowNode.biomass.gtC) }}
+            </span>
+            <span class="text-theme-textmuted">
+              {{ hoveredFlowNode.biomass.sharePct }}% of Earth ·
+              {{ hoveredFlowNode.biomass.uncertaintyFold }}
+            </span>
+          </div>
+          <p class="leading-relaxed text-theme-textmuted">
+            {{ hoveredFlowNode.biomass.uncertaintyNote }}
+          </p>
+          <div v-if="hoveredRefs.length > 0" class="flex flex-wrap gap-1 pt-0.5">
+            <span
+              v-for="r in hoveredRefs"
+              :key="r.id"
+              class="rounded bg-theme-surface px-1.5 py-0.5 text-[10px] text-theme-textmuted"
+            >
+              {{ r.shortLabel }}
+            </span>
+          </div>
+        </div>
+
+        <div
+          v-else
+          class="mt-2 border-t border-theme-border/60 pt-2 text-[11px] text-theme-textmuted"
+        >
+          No global biomass estimate mapped to this taxon (dashed hairline).
+          <template v-if="hoveredFlowNode.data.species_count > 0">
+            {{ formatNumber(hoveredFlowNode.data.species_count) }} sequenced species.
+          </template>
+        </div>
+
+        <div class="mt-1.5 text-[10px] text-theme-textmuted/80">
+          Click to expand / filter species table
+        </div>
+      </div>
+    </Teleport>
+  </div>
+</template>

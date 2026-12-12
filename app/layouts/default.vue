@@ -321,16 +321,6 @@ function navigateFromRightPanel(payload: { taxid: number; name: string; speciesC
         </div>
 
         <div class="relative z-10 flex items-center gap-1">
-          <NuxtLink
-            to="/biomass"
-            class="n-btn px-2 text-xs"
-            :class="route.path === '/biomass' ? 'bg-theme-hover text-theme-text' : ''"
-            title="Explore Earth Biomass Flow (~550 Gt C)"
-            aria-label="Biomass"
-          >
-            <span class="i-mdi-chart-sankey text-sm" aria-hidden="true" />
-            <span class="hidden sm:inline">Biomass</span>
-          </NuxtLink>
           <button
             v-if="isSpeciesPage"
             type="button"

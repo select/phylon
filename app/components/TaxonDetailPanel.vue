@@ -1,8 +1,9 @@
 <script setup lang="ts">
-import { onBeforeUnmount, onMounted, ref, watch } from '#imports'
+import { computed, onBeforeUnmount, onMounted, ref, watch } from '#imports'
 import EvolutionaryTimeline from '~/components/EvolutionaryTimeline.vue'
 import { useGenomesDb } from '~/composables/useGenomesDb'
 import { useRightPanelResize } from '~/composables/useRightPanelResize'
+import { formatGtC, getBiomassByTaxid, getBiomassReference } from '~/utils/biomass'
 import {
   ASSEMBLY_LEVEL_CHIP,
   DOMAIN_META,
@@ -38,6 +39,18 @@ const emit = defineEmits<{
 const detail = ref<TaxonDetailResponse | null>(null)
 const lifeSummary = ref<SummaryResponse | null>(null)
 const loading = ref(false)
+
+const taxonBiomass = computed(() => {
+  const taxid = detail.value?.node.taxid
+  return taxid != null ? (getBiomassByTaxid(taxid) ?? null) : null
+})
+
+const taxonBiomassRefs = computed(() => {
+  if (!taxonBiomass.value) return []
+  return taxonBiomass.value.refIds
+    .map(id => getBiomassReference(id))
+    .filter((r): r is NonNullable<typeof r> => Boolean(r))
+})
 let detailSeq = 0
 
 interface WikiSummary {
@@ -382,6 +395,62 @@ onBeforeUnmount(() => window.removeEventListener('keydown', onKeydown))
         class="mt-4 rounded-lg border border-theme-border bg-theme-surface/40 p-3 text-xs text-theme-textmuted"
       >
         No sequenced RefSeq genomes in this branch yet.
+      </div>
+
+      <!-- Earth Biomass (when available for this taxon) -->
+      <div
+        v-if="taxonBiomass"
+        class="mt-4 rounded-lg border border-theme-border bg-theme-surface/40 p-3.5"
+      >
+        <div class="flex items-center justify-between gap-2">
+          <button
+            type="button"
+            class="cursor-pointer text-xs font-medium text-theme-textmuted transition-colors hover:text-theme-text hover:underline"
+            title="Open Biomass Breakdown & References in Glossary"
+            @click="emit('select-glossary', 'biomass')"
+          >
+            Earth Biomass
+          </button>
+          <span
+            class="rounded bg-theme-surface px-1.5 py-0.5 font-mono text-[10px] text-theme-textmuted"
+          >
+            {{ taxonBiomass.uncertaintyFold }} uncertainty
+          </span>
+        </div>
+
+        <div class="mt-2 flex items-baseline justify-between gap-2 tabular-nums">
+          <div class="flex items-center gap-2">
+            <span
+              class="inline-block size-2.5 shrink-0 rounded-full"
+              :style="{ backgroundColor: taxonBiomass.color }"
+              aria-hidden="true"
+            />
+            <span class="text-lg font-semibold text-theme-text">
+              {{ formatGtC(taxonBiomass.gtC) }}
+            </span>
+          </div>
+          <span class="text-xs text-theme-textmuted">
+            {{ taxonBiomass.sharePct }}% of Earth (~550 Gt C)
+          </span>
+        </div>
+
+        <p class="mt-1.5 text-xs leading-relaxed text-theme-textmuted">
+          {{ taxonBiomass.uncertaintyNote }}
+        </p>
+
+        <div v-if="taxonBiomassRefs.length" class="mt-2.5 flex flex-wrap gap-1.5">
+          <a
+            v-for="refItem in taxonBiomassRefs"
+            :key="refItem.id"
+            :href="refItem.url"
+            target="_blank"
+            rel="noopener noreferrer"
+            class="inline-flex items-center gap-1 rounded border border-theme-border bg-theme-background px-2 py-0.5 text-[11px] text-theme-textmuted transition-colors hover:border-[#2383e2]/60 hover:text-theme-text"
+          >
+            <span class="i-mdi-open-in-new size-3" aria-hidden="true" />
+            {{ refItem.shortLabel }}
+          </a>
+        </div>
       </div>
 
       <!-- Evolutionary Timeline -->

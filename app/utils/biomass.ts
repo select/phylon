@@ -554,6 +554,17 @@ export function getBiomassReference(id: string): BiomassReference | undefined {
   return REF_BY_ID.get(id)
 }
 
+/** Primary biomass entry per NCBI taxid (habitat-only sub-splits share taxid 2 with Bacteria). */
+export const BIOMASS_BY_TAXID: ReadonlyMap<number, BiomassNode> = new Map(
+  BIOMASS_NODES.filter(
+    n => n.taxid != null && n.id !== 'bacteria-subsurface' && n.id !== 'bacteria-surface'
+  ).map(n => [n.taxid as number, n])
+)
+
+export function getBiomassByTaxid(taxid: number): BiomassNode | undefined {
+  return BIOMASS_BY_TAXID.get(taxid)
+}
+
 export function getAncestorIds(id: string): Set<string> {
   const ancestors = new Set<string>()
   let current = NODE_BY_ID.get(id)

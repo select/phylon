@@ -7,6 +7,7 @@ import { useRightPanelResize } from '~/composables/useRightPanelResize'
 import { useTimelineLevels, type TimelineLevelKey } from '~/composables/useTimelineLevels'
 import { formatHumanYearsAgo } from '~/utils/format'
 import { GEO_EONS, GEO_ERAS, GEO_PERIODS, type GeoSpan } from '~/utils/geology'
+import { BIOMASS_NODES, BIOMASS_REFERENCES, formatGtC } from '~/utils/biomass'
 import { GLOSSARY_TERMS, type GlossaryTermId } from '~/utils/glossary'
 
 const props = defineProps<{
@@ -256,6 +257,91 @@ const activeTerm = computed(() =>
           </div>
         </div>
       </div>
+
+      <!-- Biomass Breakdown & Methodology / References (for 'biomass' glossary entry) -->
+      <template v-if="activeTerm.id === 'biomass'">
+        <div class="rounded-lg border border-theme-border bg-theme-surface/40 p-3.5">
+          <div class="mb-2.5 flex items-baseline justify-between gap-2">
+            <span class="text-xs font-medium text-theme-textmuted">Biomass Breakdown</span>
+            <span class="text-[11px] text-theme-textmuted">Total ~550 Gt C</span>
+          </div>
+          <div class="overflow-x-auto">
+            <table class="w-full border-collapse text-left text-xs">
+              <thead>
+                <tr class="border-b border-theme-border text-[10.5px] text-theme-textmuted">
+                  <th class="pb-1.5 pr-2 font-medium">Clade / Group</th>
+                  <th class="pb-1.5 pr-2 text-right font-medium">Gt C</th>
+                  <th class="pb-1.5 pr-2 text-right font-medium">% Earth</th>
+                  <th class="pb-1.5 text-right font-medium">Uncert.</th>
+                </tr>
+              </thead>
+              <tbody class="divide-y divide-theme-border/50 tabular-nums">
+                <tr v-for="row in [...BIOMASS_NODES].sort((a, b) => b.gtC - a.gtC)" :key="row.id">
+                  <td class="py-1.5 pr-2">
+                    <div class="flex items-center gap-1.5">
+                      <span
+                        class="inline-block size-2 shrink-0 rounded-full"
+                        :style="{ backgroundColor: row.color }"
+                        aria-hidden="true"
+                      />
+                      <span class="font-medium text-theme-text">
+                        {{ row.shortLabel ?? row.label }}
+                      </span>
+                    </div>
+                  </td>
+                  <td class="py-1.5 pr-2 text-right font-mono font-semibold text-theme-text">
+                    {{ formatGtC(row.gtC) }}
+                  </td>
+                  <td class="py-1.5 pr-2 text-right font-mono text-theme-textmuted">
+                    {{ row.sharePct }}%
+                  </td>
+                  <td class="py-1.5 text-right font-mono text-[10.5px] text-theme-textmuted">
+                    {{ row.uncertaintyFold }}
+                  </td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+        </div>
+
+        <div class="rounded-lg border border-theme-border bg-theme-surface/40 p-3.5">
+          <div class="mb-2 text-xs font-medium text-theme-textmuted">
+            Methodology &amp; References
+          </div>
+          <p class="mb-3 text-xs leading-relaxed text-theme-textmuted">
+            Bar-On et al. (2018) report total Earth biomass as ~550 Gt C (sum of domain medians =
+            545.2 Gt C: Eukaryota 468, Bacteria 70, Archaea 7, Viruses 0.2). Within Animals (~2 Gt C
+            headline), individual phylum medians sum to ~2.59 Gt C due to independent log-normal
+            uncertainty distributions.
+          </p>
+          <ol class="space-y-2.5 text-xs">
+            <li
+              v-for="(refItem, idx) in BIOMASS_REFERENCES"
+              :key="refItem.id"
+              class="border-t border-theme-border/50 pt-2 first:border-t-0 first:pt-0"
+            >
+              <div class="font-medium text-theme-text">
+                {{ idx + 1 }}. {{ refItem.authors }} ({{ refItem.year }})
+              </div>
+              <div class="mt-0.5 text-theme-textmuted">
+                <em>{{ refItem.title }}</em> · {{ refItem.journal }}
+              </div>
+              <div class="mt-0.5 text-[11px] text-theme-textmuted">
+                {{ refItem.note }}
+              </div>
+              <a
+                :href="refItem.url"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="mt-1 inline-flex items-center gap-1 text-[11px] font-medium text-[#2383e2] hover:underline dark:text-[#4ea1f3]"
+              >
+                <span class="i-mdi-open-in-new size-3" aria-hidden="true" />
+                doi:{{ refItem.doi }}
+              </a>
+            </li>
+          </ol>
+        </div>
+      </template>
 
       <!-- Benchmark examples -->
       <div
