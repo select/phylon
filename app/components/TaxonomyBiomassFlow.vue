@@ -62,7 +62,7 @@ const DOMAIN_LEGEND = [
   { taxid: 10239, name: 'Viruses', color: DOMAIN_COLORS[10239] },
 ]
 
-const PAD_L = 128
+const PAD_L = 16
 const PAD_R = 215
 const PAD_T = 24
 const PAD_B = 24
@@ -229,7 +229,7 @@ const layout = computed(() => {
       h: hasBiomass ? minRibbonH : UNKNOWN_PILL_H,
       labelX: 0,
       labelY: 0,
-      labelSide: hNode.depth === 0 && maxDepth > 0 ? 'left' : 'right',
+      labelSide: 'right',
       grayed,
     }
 
@@ -311,8 +311,8 @@ const layout = computed(() => {
 
     for (const fNode of colNodes) {
       fNode.y = cursorY
-      fNode.labelSide = fNode.depth === 0 && maxDepth > 0 ? 'left' : 'right'
-      fNode.labelX = fNode.labelSide === 'left' ? fNode.x - 8 : fNode.x + fNode.w + 8
+      fNode.labelSide = 'right'
+      fNode.labelX = fNode.x + fNode.w + 8
       fNode.labelY = fNode.y + fNode.h / 2
       allNodes.push(fNode)
       cursorY += fNode.h + NODE_GAP
