@@ -28,7 +28,11 @@ withDefaults(
     <div v-if="cover" class="h-[28vh] max-h-60 min-h-32 w-full" :class="cover" />
     <div
       :class="[
-        fluid ? 'w-full px-2 sm:px-3 md:px-4' : wide ? 'page-column-wide' : 'page-column',
+        fluid
+          ? 'mx-auto w-full max-w-[1280px] px-2 sm:px-3 md:px-4'
+          : wide
+            ? 'page-column-wide'
+            : 'page-column',
         cover ? '-mt-10' : compact ? 'pt-3' : 'pt-12',
       ]"
     >

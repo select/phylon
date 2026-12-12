@@ -692,7 +692,7 @@ const COMPOSITION_LEGEND: {
 
 <template>
   <article class="@container flex h-full min-w-0 flex-col overflow-hidden">
-    <PageHeader fluid compact title="Species" class="shrink-0" />
+    <PageHeader fluid compact title="Sequenced Genomes" class="shrink-0" />
 
     <div
       class="mx-auto mt-1 flex min-h-0 w-full max-w-[1280px] min-w-0 flex-1 flex-col px-2 pb-2 sm:px-3 sm:pb-3 md:px-4"
