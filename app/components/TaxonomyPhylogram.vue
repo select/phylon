@@ -1,6 +1,7 @@
 <script setup lang="ts">
 import { hierarchy } from 'd3-hierarchy'
 import { computed, nextTick, onBeforeUnmount, ref } from '#imports'
+import { NuxtLink } from '#components'
 import { useElementSize } from '@vueuse/core'
 import EvolutionaryTimeline from '~/components/EvolutionaryTimeline.vue'
 import { useGlossary } from '~/composables/useGlossary'
@@ -852,10 +853,12 @@ const selectedSpeciesNode = computed(() => {
         </foreignObject>
       </svg>
 
-      <!-- Timescale glossary link & level toggles aligned to the timeline bar width -->
-      <div class="border-t border-theme-border/40 py-1 text-[11px] text-theme-textmuted">
+      <!-- Timescale glossary link, level toggles & Biomass link -->
+      <div
+        class="flex items-center justify-between gap-2 border-t border-theme-border/40 py-1 pr-2 text-[11px] text-theme-textmuted"
+      >
         <div
-          class="flex items-center justify-between gap-2"
+          class="flex shrink-0 items-center justify-between gap-2"
           :style="{ marginLeft: `${PAD_L}px`, width: `${Math.max(160, layout.tipX - PAD_L)}px` }"
         >
           <button
@@ -885,6 +888,15 @@ const selectedSpeciesNode = computed(() => {
             </button>
           </div>
         </div>
+
+        <NuxtLink
+          to="/biomass"
+          class="inline-flex shrink-0 items-center gap-1 rounded border border-theme-border/60 bg-theme-surface/70 px-1.5 py-0.5 text-[10.5px] leading-none text-theme-textmuted transition-colors hover:border-[#2383e2]/50 hover:bg-theme-hover hover:text-theme-text"
+          title="Explore Earth Biomass Flow (~550 Gt C)"
+        >
+          <span class="i-mdi-chart-sankey text-xs" aria-hidden="true" />
+          <span>Biomass</span>
+        </NuxtLink>
       </div>
     </div>
 

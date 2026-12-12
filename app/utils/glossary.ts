@@ -8,6 +8,7 @@ export type GlossaryTermId =
   | 'gene-length'
   | 'evolutionary-timeline'
   | 'geologic-timescale'
+  | 'biomass'
 
 export interface GlossaryTerm {
   id: GlossaryTermId
@@ -16,6 +17,7 @@ export interface GlossaryTerm {
   shortSummary: string
   summary: string
   details: string[]
+  link?: { label: string; to: string }
   assemblyLevels?: { level: string; description: string }[]
   examples?: { label: string; value: string; note?: string }[]
   compositionItems?: {
@@ -244,5 +246,24 @@ export const GLOSSARY_TERMS: GlossaryTerm[] = [
           'The four largest intervals of Earth’s history: Hadean, Archean, Proterozoic, and Phanerozoic.',
       },
     ],
+  },
+  {
+    id: 'biomass',
+    title: 'Earth Biomass (Gt C)',
+    category: 'Global Ecology',
+    shortSummary: 'Distribution of ~550 gigatons of carbon across all living organisms on Earth.',
+    summary:
+      'Total global biomass is estimated at ~550 gigatons of carbon (Gt C) across all domains of life (Bar-On et al., 2018, PNAS).',
+    details: [
+      'Terrestrial plants dominate Earth’s living carbon at ~450 Gt C (~82%), followed by bacteria (~70 Gt C, ~13%, mostly in deep subsurface aquifers and sediments), fungi (~12 Gt C), archaea (~7 Gt C), and protists (~4 Gt C).',
+      'All animals combined account for only ~2 Gt C (~0.36% of total biomass), led by arthropods (~1.2 Gt C) and fish (~0.7 Gt C). Humans (~0.06 Gt C) and domesticated livestock (~0.1 Gt C) outweigh all wild mammals (~0.007 Gt C) by more than 20-fold.',
+    ],
+    examples: [
+      { label: 'Plants (Viridiplantae)', value: '~450 Gt C', note: '~82% of Earth biomass' },
+      { label: 'Bacteria', value: '~70 Gt C', note: '~13% (mostly deep subsurface)' },
+      { label: 'Animals (Metazoa)', value: '~2 Gt C', note: '~0.36% of Earth biomass' },
+      { label: 'Homo sapiens', value: '~0.06 Gt C', note: 'vs ~0.007 Gt C wild mammals' },
+    ],
+    link: { label: 'Open Biomass Flow Diagram', to: '/biomass' },
   },
 ]

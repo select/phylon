@@ -1,5 +1,6 @@
 <script setup lang="ts">
 import { computed, ref, useRoute, useRouter, watch } from '#imports'
+import { NuxtLink } from '#components'
 import { useMediaQuery } from '@vueuse/core'
 import GeoSpanDetailPanel from '~/components/GeoSpanDetailPanel.vue'
 import GlossaryDetailPanel from '~/components/GlossaryDetailPanel.vue'
@@ -213,6 +214,14 @@ function backFromGlossary() {
   pushPanelQuery(base)
 }
 
+function onTitleClick() {
+  if (route.path !== '/' && !isSpeciesPage.value) {
+    void router.push('/')
+    return
+  }
+  navigateFromRightPanel({ taxid: 1, name: 'Life', speciesCount: 0 })
+}
+
 function navigateFromRightPanel(payload: { taxid: number; name: string; speciesCount: number }) {
   if (payload.taxid === 1) {
     speciesClade.value = null
@@ -304,7 +313,7 @@ function navigateFromRightPanel(payload: { taxid: number; name: string; speciesC
             type="button"
             class="pointer-events-auto flex cursor-pointer items-center gap-1.5 rounded px-2 py-1 text-sm font-medium text-theme-text transition-colors hover:bg-theme-hover"
             title="Show Tree of Life overview"
-            @click="navigateFromRightPanel({ taxid: 1, name: 'Life', speciesCount: 0 })"
+            @click="onTitleClick"
           >
             <span class="i-mdi-dna text-base text-theme-textmuted" aria-hidden="true" />
             <span>Tree of Life</span>
@@ -312,6 +321,16 @@ function navigateFromRightPanel(payload: { taxid: number; name: string; speciesC
         </div>
 
         <div class="relative z-10 flex items-center gap-1">
+          <NuxtLink
+            to="/biomass"
+            class="n-btn px-2 text-xs"
+            :class="route.path === '/biomass' ? 'bg-theme-hover text-theme-text' : ''"
+            title="Explore Earth Biomass Flow (~550 Gt C)"
+            aria-label="Biomass"
+          >
+            <span class="i-mdi-chart-sankey text-sm" aria-hidden="true" />
+            <span class="hidden sm:inline">Biomass</span>
+          </NuxtLink>
           <button
             v-if="isSpeciesPage"
             type="button"

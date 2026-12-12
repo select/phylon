@@ -1,5 +1,6 @@
 <script setup lang="ts">
 import { computed } from '#imports'
+import { NuxtLink } from '#components'
 import AssemblyGauge from '~/components/AssemblyGauge.vue'
 import EvolutionaryTimeline from '~/components/EvolutionaryTimeline.vue'
 import { useRightPanelResize } from '~/composables/useRightPanelResize'
@@ -126,6 +127,18 @@ const activeTerm = computed(() =>
         >
           {{ para }}
         </p>
+      </div>
+
+      <!-- Optional cross-link action -->
+      <div v-if="activeTerm.link">
+        <NuxtLink
+          :to="activeTerm.link.to"
+          class="n-btn inline-flex items-center gap-1.5 border border-theme-border bg-theme-surface/60 px-3 py-1.5 text-sm font-medium text-theme-text transition-colors hover:border-[#2383e2]/60 hover:bg-theme-hover hover:text-[#2383e2] dark:hover:text-[#4ea1f3]"
+        >
+          <span class="i-mdi-chart-sankey text-base" aria-hidden="true" />
+          <span>{{ activeTerm.link.label }}</span>
+          <span class="i-mdi-arrow-right text-sm" aria-hidden="true" />
+        </NuxtLink>
       </div>
 
       <!-- Assembly level circular progress gauges -->
