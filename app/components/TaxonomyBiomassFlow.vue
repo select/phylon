@@ -63,12 +63,12 @@ const DOMAIN_LEGEND = [
 ]
 
 const PAD_L = 16
-const PAD_R = 215
-const PAD_T = 24
-const PAD_B = 24
-const PILL_W = 10
-const NODE_GAP = 10
-const LABEL_ROW_H = 24
+const PAD_R = 148
+const PAD_T = 20
+const PAD_B = 20
+const PILL_W = 8
+const NODE_GAP = 8
+const LABEL_ROW_H = 22
 const BASE_ROOT_H = 340
 const UNKNOWN_PILL_H = 8
 const TOOLTIP_W = 300
@@ -193,10 +193,11 @@ const layout = computed(() => {
   if (allHierarchyNodes.length === 0) return null
 
   const maxDepth = Math.max(0, ...allHierarchyNodes.map(n => n.depth))
-  const rawW = Math.floor(containerWidth.value || 560)
-  const canvasW = Math.max(rawW, PAD_L + PAD_R + Math.max(1, maxDepth) * 165)
-  const spanW = Math.max(160, canvasW - PAD_L - PAD_R)
-  const colStep = maxDepth > 0 ? Math.floor(spanW / maxDepth) : 0
+  const rawW = Math.floor(containerWidth.value || 460)
+  // Compact phylogram-style X step: 56px for shallow trees, shrinking smoothly to 28px for deep trees
+  const colStep =
+    maxDepth > 0 ? Math.max(28, Math.min(64, Math.floor((rawW - PAD_L - PAD_R) / maxDepth))) : 0
+  const canvasW = Math.max(rawW, PAD_L + PAD_R + maxDepth * colStep)
   const colX = (depth: number) => PAD_L + depth * colStep
 
   const minRibbonH = scaleMode.value === 'linear' ? 4 : 6
