@@ -1,8 +1,11 @@
 <script setup lang="ts">
-import { $fetch, computed, ref } from '#imports'
+import { computed, ref } from '#imports'
 import TaxonToggle from '~/components/TaxonToggle.vue'
+import { useGenomesDb } from '~/composables/useGenomesDb'
 import { formatNumber } from '~/utils/format'
-import type { TaxaResponse, TaxonNode } from '#shared/types/genomes'
+import type { TaxonNode } from '#shared/types/genomes'
+
+const { getTaxa } = useGenomesDb()
 
 const props = withDefaults(defineProps<{ node: TaxonNode; depth?: number }>(), { depth: 0 })
 
@@ -21,9 +24,7 @@ async function toggle() {
   loading.value = true
   error.value = null
   try {
-    const res = await $fetch<TaxaResponse>('/api/taxa', {
-      query: { parent_taxid: props.node.taxid },
-    })
+    const res = await getTaxa({ parent_taxid: props.node.taxid })
     children.value = res.children
   } catch {
     error.value = 'Could not load children'

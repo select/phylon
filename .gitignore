@@ -37,3 +37,6 @@ data/human-pdb/
 
 # Backup files
 *.bak
+
+# Generated SQLite WASM assets (copied on postinstall)
+public/sqlite-wasm/

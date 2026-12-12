@@ -3,15 +3,13 @@ import { hierarchy } from 'd3-hierarchy'
 import { computed, nextTick, onBeforeUnmount, onMounted, reactive, ref, watch } from '#imports'
 import { refDebounced, useLocalStorage } from '@vueuse/core'
 import TaxonomyPhylogram from '~/components/TaxonomyPhylogram.vue'
+import { useGenomesDb } from '~/composables/useGenomesDb'
 import { useSelectedSpecies } from '~/composables/useSelectedSpecies'
 import { useSpeciesSearch, useTreeNavTick } from '~/composables/useSpeciesTree'
 import { TAXON_ICON_BY_TAXID as DOMAIN_ICON_BY_TAXID } from '~/utils/format'
-import type {
-  GeoSpanSelection,
-  TaxaResponse,
-  TaxonDetailResponse,
-  TaxonNode,
-} from '#shared/types/genomes'
+import type { GeoSpanSelection, TaxonNode } from '#shared/types/genomes'
+
+const { getTaxa, getTaxaSearchPaths, getTaxonDetail } = useGenomesDb()
 
 const search = useSpeciesSearch()
 const treeNavTick = useTreeNavTick()
@@ -146,12 +144,10 @@ async function ensureChildren(taxid: number) {
   if (childrenCache.has(taxid) || loadingNodes.has(taxid)) return
   loadingNodes.add(taxid)
   try {
-    const res = await globalThis.$fetch<TaxaResponse>('/api/taxa', {
-      query: {
-        parent_taxid: taxid,
-        simplified: simplified.value ? '1' : undefined,
-        mode: viewMode.value,
-      },
+    const res = await getTaxa({
+      parent_taxid: taxid,
+      simplified: simplified.value,
+      mode: viewMode.value === 'phylo' ? 'phylo' : 'taxonomy',
     })
     if (res.parent) {
       nodeMap.set(res.parent.taxid, res.parent)
@@ -228,11 +224,18 @@ async function expandForSearch(q: string) {
   }
 
   try {
-    const res = await globalThis.$fetch<{ expandTaxids: number[]; matchTaxids: number[] }>(
-      '/api/taxa/search-paths',
-      { query: { q, simplified: simplified.value ? '1' : undefined, mode: viewMode.value } }
-    )
+    const res = (await getTaxaSearchPaths({
+      q,
+      simplified: simplified.value,
+      mode: viewMode.value === 'phylo' ? 'phylo' : 'taxonomy',
+    })) as unknown as {
+      expandTaxids: number[]
+      matchTaxids?: number[]
+      results?: { taxid: number }[]
+    }
     if (seq !== searchSeq) return
+
+    const matchTaxids = res.matchTaxids ?? res.results?.map(r => r.taxid) ?? []
 
     await Promise.all(res.expandTaxids.map(id => ensureChildren(id)))
     if (seq !== searchSeq) return
@@ -241,10 +244,10 @@ async function expandForSearch(q: string) {
     expanded.clear()
     showAllChildren.clear()
     searchMatchTaxids.clear()
-    for (const id of res.matchTaxids) searchMatchTaxids.add(id)
+    for (const id of matchTaxids) searchMatchTaxids.add(id)
     for (const id of res.expandTaxids) expanded.add(id)
 
-    const importantSet = new Set([...res.expandTaxids, ...res.matchTaxids])
+    const importantSet = new Set([...res.expandTaxids, ...matchTaxids])
     for (const parentId of res.expandTaxids) {
       const kids = childrenCache.get(parentId) ?? []
       if (kids.slice(INITIAL_LIMIT).some(k => importantSet.has(k.taxid))) {
@@ -264,8 +267,9 @@ let selectSeq = 0
 async function expandToTaxon(taxid: number, expandSelf: boolean) {
   const seq = ++selectSeq
   try {
-    const detail = await globalThis.$fetch<TaxonDetailResponse>('/api/taxa/detail', {
-      query: { taxid, mode: viewMode.value },
+    const detail = await getTaxonDetail({
+      taxid,
+      mode: viewMode.value === 'phylo' ? 'phylo' : 'taxonomy',
     })
     if (seq !== selectSeq) return
 
@@ -486,14 +490,10 @@ async function expandShowcaseEukaryota() {
   try {
     const details = await Promise.all(
       SHOWCASE_EUKARYOTA_KINGDOMS.map(id =>
-        globalThis
-          .$fetch<TaxonDetailResponse>('/api/taxa/detail', {
-            query: {
-              taxid: id,
-              mode: viewMode.value,
-            },
-          })
-          .catch(() => null)
+        getTaxonDetail({
+          taxid: id,
+          mode: viewMode.value === 'phylo' ? 'phylo' : 'taxonomy',
+        }).catch(() => null)
       )
     )
     const toExpand = new Set<number>()

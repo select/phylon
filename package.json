@@ -10,7 +10,8 @@
     "build:prod": "nuxt generate",
     "generate": "nuxt generate",
     "preview": "nuxt preview",
-    "postinstall": "nuxt prepare",
+    "db:shards": "tsx scripts/build-db-shards.ts",
+    "postinstall": "nuxt prepare && tsx scripts/copy-sqlite-wasm.ts",
     "prepare": "simple-git-hooks",
     "commitlint": "commitlint --edit",
     "lint": "oxlint",
@@ -38,6 +39,7 @@
   },
   "dependencies": {
     "@pinia/nuxt": "1.0.3",
+    "@sqlite.org/sqlite-wasm": "3.55.0-build1",
     "@vueuse/core": "15.0.0",
     "@vueuse/nuxt": "15.0.0",
     "better-sqlite3": "13.2.0",

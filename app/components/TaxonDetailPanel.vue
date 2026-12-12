@@ -1,6 +1,7 @@
 <script setup lang="ts">
 import { onBeforeUnmount, onMounted, ref, watch } from '#imports'
 import EvolutionaryTimeline from '~/components/EvolutionaryTimeline.vue'
+import { useGenomesDb } from '~/composables/useGenomesDb'
 import { useRightPanelResize } from '~/composables/useRightPanelResize'
 import {
   ASSEMBLY_LEVEL_CHIP,
@@ -13,6 +14,7 @@ import {
 import type { GlossaryTermId } from '~/utils/glossary'
 import type { GeoSpanSelection, SummaryResponse, TaxonDetailResponse } from '#shared/types/genomes'
 
+const { getTaxonDetail, getSummary } = useGenomesDb()
 const { panelWidth, isResizing, startResize, resetWidth } = useRightPanelResize()
 
 const DOMAIN_TAXID_MAP: Record<string, number> = {
@@ -36,7 +38,7 @@ const emit = defineEmits<{
 const detail = ref<TaxonDetailResponse | null>(null)
 const lifeSummary = ref<SummaryResponse | null>(null)
 const loading = ref(false)
-let detailAbort: AbortController | null = null
+let detailSeq = 0
 
 interface WikiSummary {
   title: string
@@ -53,10 +55,7 @@ let wikiAbort: AbortController | null = null
 watch(
   () => props.taxid,
   async id => {
-    if (detailAbort) {
-      detailAbort.abort()
-      detailAbort = null
-    }
+    const seq = ++detailSeq
     if (wikiAbort) {
       wikiAbort.abort()
       wikiAbort = null
@@ -70,20 +69,13 @@ watch(
       return
     }
 
-    const controller = new AbortController()
-    detailAbort = controller
     loading.value = true
     try {
       const [res, summaryRes] = await Promise.all([
-        globalThis.$fetch<TaxonDetailResponse>('/api/taxa/detail', {
-          query: { taxid: id },
-          signal: controller.signal,
-        }),
-        id === 1
-          ? globalThis.$fetch<SummaryResponse>('/api/summary', { signal: controller.signal })
-          : Promise.resolve(null),
+        getTaxonDetail({ taxid: id }),
+        id === 1 ? getSummary() : Promise.resolve(null),
       ])
-      if (controller.signal.aborted) return
+      if (seq !== detailSeq) return
       detail.value = res
       lifeSummary.value = summaryRes
 
@@ -120,9 +112,9 @@ watch(
         }
       }
     } catch {
-      // Ignore abort / transient errors
+      // Ignore transient errors
     } finally {
-      if (!controller.signal.aborted) loading.value = false
+      if (seq === detailSeq) loading.value = false
     }
   },
   { immediate: true }

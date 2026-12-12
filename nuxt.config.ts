@@ -2,7 +2,7 @@
 export default defineNuxtConfig({
   compatibilityDate: '2025-07-15',
   devtools: { enabled: true },
-  ssr: true,
+  ssr: false,
 
   // TypeScript configuration
   typescript: {
@@ -25,6 +25,7 @@ export default defineNuxtConfig({
   css: ['@unocss/reset/tailwind.css'],
 
   app: {
+    baseURL: process.env.NUXT_APP_BASE_URL || '/',
     head: {
       title: 'Tree of Life',
       bodyAttrs: {
@@ -65,7 +66,25 @@ export default defineNuxtConfig({
     },
   },
 
+  vite: {
+    optimizeDeps: {
+      exclude: ['@sqlite.org/sqlite-wasm'],
+    },
+    worker: {
+      format: 'es',
+    },
+  },
+
   ignore: ['.output', 'dist', 'data'],
 
-  nitro: process.env.NITRO_OUTPUT_DIR ? { output: { dir: process.env.NITRO_OUTPUT_DIR } } : {},
+  nitro: {
+    ...(process.env.NITRO_OUTPUT_DIR ? { output: { dir: process.env.NITRO_OUTPUT_DIR } } : {}),
+    routeRules: {
+      '/**/*.wasm': {
+        headers: {
+          'Content-Type': 'application/wasm',
+        },
+      },
+    },
+  },
 })

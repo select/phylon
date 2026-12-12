@@ -3,6 +3,7 @@ import { computed, onBeforeUnmount, onMounted, ref, watch } from '#imports'
 import AssemblyGauge from '~/components/AssemblyGauge.vue'
 import EvolutionaryTimeline from '~/components/EvolutionaryTimeline.vue'
 import HistogramChart from '~/components/HistogramChart.vue'
+import { useGenomesDb } from '~/composables/useGenomesDb'
 import { useRightPanelResize } from '~/composables/useRightPanelResize'
 import { DOMAIN_META, TAXON_ICON_BY_TAXID, formatGenomeSize, formatNumber } from '~/utils/format'
 import type { GlossaryTermId } from '~/utils/glossary'
@@ -13,6 +14,7 @@ import type {
   TaxonDetailResponse,
 } from '#shared/types/genomes'
 
+const { getTaxonDetail, getGeneLengths } = useGenomesDb()
 const { panelWidth, isResizing, startResize, resetWidth } = useRightPanelResize()
 
 const props = defineProps<{
@@ -150,39 +152,26 @@ const ancestorByRankAndName = ref(new Map<string, number>())
 const speciesTaxonNode = ref<TaxonDetailResponse['node'] | null>(null)
 const geneLenHistogram = ref<HistogramData | null>(null)
 const geneLenLoading = ref(false)
-let lineageAbort: AbortController | null = null
+let lineageSeq = 0
 
 watch(
   () => props.species?.species_taxid ?? null,
   async taxid => {
-    if (lineageAbort) {
-      lineageAbort.abort()
-      lineageAbort = null
-    }
+    const seq = ++lineageSeq
     ancestorByRankAndName.value = new Map()
     speciesTaxonNode.value = null
     geneLenHistogram.value = null
-    if (!taxid) return
-    const controller = new AbortController()
-    lineageAbort = controller
+    if (!taxid) {
+      geneLenLoading.value = false
+      return
+    }
     geneLenLoading.value = true
     try {
       const [res, geneRes] = await Promise.all([
-        globalThis.$fetch<TaxonDetailResponse>('/api/taxa/detail', {
-          query: { taxid },
-          signal: controller.signal,
-        }),
-        globalThis
-          .$fetch<{ available: boolean; histogram: HistogramData | null }>(
-            '/api/species/gene-lengths',
-            {
-              query: { taxid },
-              signal: controller.signal,
-            }
-          )
-          .catch(() => ({ available: false, histogram: null })),
+        getTaxonDetail({ taxid }),
+        getGeneLengths(taxid).catch(() => ({ available: false, histogram: null })),
       ])
-      if (controller.signal.aborted) return
+      if (seq !== lineageSeq) return
       const map = new Map<string, number>()
       for (const anc of res.ancestors) {
         map.set(anc.name.toLowerCase(), anc.taxid)
@@ -191,9 +180,9 @@ watch(
       speciesTaxonNode.value = res.node
       geneLenHistogram.value = geneRes.histogram
     } catch {
-      // Ignore abort / transient error
+      // Ignore transient error
     } finally {
-      if (!controller.signal.aborted) {
+      if (seq === lineageSeq) {
         geneLenLoading.value = false
       }
     }

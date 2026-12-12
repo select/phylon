@@ -5,7 +5,6 @@ import {
   onBeforeUnmount,
   onMounted,
   ref,
-  useFetch,
   useHead,
   useRoute,
   useRouter,
@@ -16,6 +15,7 @@ import AssemblyGauge from '~/components/AssemblyGauge.vue'
 import GenomeSizeBar from '~/components/GenomeSizeBar.vue'
 import HistogramChart from '~/components/HistogramChart.vue'
 import PageHeader from '~/components/PageHeader.vue'
+import { useGenomesDb } from '~/composables/useGenomesDb'
 import { useSelectedSpecies } from '~/composables/useSelectedSpecies'
 import {
   usePendingTreeSpeciesSelect,
@@ -30,12 +30,11 @@ import type {
   HistogramRange,
   HistogramsResponse,
   SortDir,
-  SpeciesBatchResponse,
   SpeciesIdsResponse,
   SpeciesRow,
   SpeciesSortKey,
-  TaxonDetailResponse,
 } from '#shared/types/genomes'
+import type { HistogramsQueryParams, SpeciesIdsQueryParams } from '#shared/types/worker'
 
 useHead({ title: 'Species · Tree of Life' })
 
@@ -43,6 +42,9 @@ const BATCH_SIZE = 200
 const ROW_HEIGHT = 44
 const OVERSCAN = 8
 const DEFAULT_VISIBLE_ROWS = 30
+
+const db = useGenomesDb()
+const { loadingShards } = db
 
 const route = useRoute()
 const router = useRouter()
@@ -107,10 +109,9 @@ watch(
       cladeBreadcrumbs.value = []
       return
     }
+    if (!import.meta.client) return
     try {
-      const res = await globalThis.$fetch<TaxonDetailResponse>('/api/taxa/detail', {
-        query: { taxid: id },
-      })
+      const res = await db.getTaxonDetail({ taxid: id })
       const trail = [
         ...res.ancestors
           .filter(a => a.taxid !== 1)
@@ -183,38 +184,83 @@ function serializeRanges(ranges: HistogramRange[]): string | undefined {
   return ranges.map(r => `${r.min}:${r.max}`).join(',')
 }
 
-const { data, status, error } = await useFetch<SpeciesIdsResponse>('/api/species/ids', {
-  query: computed(() => ({
-    q: q.value || undefined,
-    sort: sort.value,
-    dir: dir.value,
-    excludeOutliers: excludeOutliers.value ? '1' : undefined,
-    clade: cladeTaxid.value ?? undefined,
-    sizeRanges: serializeRanges(sizeRanges.value),
-    codingShareRanges: serializeRanges(codingShareRanges.value),
-    geneDensityRanges: serializeRanges(geneDensityRanges.value),
-    bpPerGeneRanges: serializeRanges(bpPerGeneRanges.value),
-    genePctRanges: serializeRanges(genePctRanges.value),
-    gcRanges: serializeRanges(gcRanges.value),
-  })),
-})
+const speciesIdsParams = computed<SpeciesIdsQueryParams>(() => ({
+  q: q.value || undefined,
+  sort: sort.value,
+  dir: dir.value,
+  excludeOutliers: excludeOutliers.value,
+  clade: cladeTaxid.value ?? undefined,
+  sizeRanges: serializeRanges(sizeRanges.value),
+  codingShareRanges: serializeRanges(codingShareRanges.value),
+  geneDensityRanges: serializeRanges(geneDensityRanges.value),
+  bpPerGeneRanges: serializeRanges(bpPerGeneRanges.value),
+  genePctRanges: serializeRanges(genePctRanges.value),
+  gcRanges: serializeRanges(gcRanges.value),
+}))
+
+const data = ref<SpeciesIdsResponse | null>(null)
+const status = ref<'idle' | 'pending' | 'success' | 'error'>('pending')
+const error = ref<Error | null>(null)
+let idsReqSeq = 0
+
+watch(
+  speciesIdsParams,
+  async params => {
+    if (!import.meta.client) return
+    const seq = ++idsReqSeq
+    status.value = 'pending'
+    error.value = null
+    try {
+      const res = await db.getSpeciesIds(params)
+      if (seq !== idsReqSeq) return
+      data.value = res
+      status.value = 'success'
+    } catch (err) {
+      if (seq !== idsReqSeq) return
+      error.value = err instanceof Error ? err : new Error(String(err))
+      status.value = 'error'
+    }
+  },
+  { immediate: true }
+)
 
 // Live histogram stats for the currently filtered subset (search, clade, outliers + partial-filled selection).
-const { data: histData, status: histStatus } = useFetch<HistogramsResponse>('/api/histograms', {
-  query: computed(() => ({
-    q: q.value || undefined,
-    clade: cladeTaxid.value ?? undefined,
-    excludeOutliers: excludeOutliers.value ? '1' : undefined,
-    sizeRanges: serializeRanges(sizeRanges.value),
-    codingShareRanges: serializeRanges(codingShareRanges.value),
-    geneDensityRanges: serializeRanges(geneDensityRanges.value),
-    bpPerGeneRanges: serializeRanges(bpPerGeneRanges.value),
-    genePctRanges: serializeRanges(genePctRanges.value),
-    gcRanges: serializeRanges(gcRanges.value),
-  })),
-  lazy: true,
-})
-const histLoading = computed(() => histStatus.value === 'pending')
+const histogramsParams = computed<HistogramsQueryParams>(() => ({
+  q: q.value || undefined,
+  clade: cladeTaxid.value ?? undefined,
+  excludeOutliers: excludeOutliers.value,
+  sizeRanges: serializeRanges(sizeRanges.value),
+  codingShareRanges: serializeRanges(codingShareRanges.value),
+  geneDensityRanges: serializeRanges(geneDensityRanges.value),
+  bpPerGeneRanges: serializeRanges(bpPerGeneRanges.value),
+  genePctRanges: serializeRanges(genePctRanges.value),
+  gcRanges: serializeRanges(gcRanges.value),
+}))
+
+const histData = ref<HistogramsResponse | null>(null)
+const histLoading = ref(false)
+let histReqSeq = 0
+
+watch(
+  histogramsParams,
+  async params => {
+    if (!import.meta.client) return
+    const seq = ++histReqSeq
+    histLoading.value = true
+    try {
+      const res = await db.getHistograms(params)
+      if (seq !== histReqSeq) return
+      histData.value = res
+    } catch {
+      // Keep previous histogram data on transient error
+    } finally {
+      if (seq === histReqSeq) {
+        histLoading.value = false
+      }
+    }
+  },
+  { immediate: true }
+)
 const geneMetric = ref<'density' | 'footprint'>('density')
 const HIST_BAR_CLASS = 'text-[#2383e2] dark:text-[#4ea1f3]'
 
@@ -380,12 +426,9 @@ async function prefetchLandmarkRows() {
   const missing = LANDMARK_SPECIES.map(s => s.taxid).filter(id => !rowCache.value.has(id))
   if (!missing.length) return
   try {
-    const res = await globalThis.$fetch<{ rows: SpeciesRow[] }>('/api/species/batch', {
-      method: 'POST',
-      body: { ids: missing },
-    })
+    const res = await db.getSpeciesBatch(missing)
     const next = new Map(rowCache.value)
-    for (const row of res.rows) {
+    for (const row of res.species) {
       next.set(row.species_taxid, row)
     }
     rowCache.value = next
@@ -416,11 +459,8 @@ async function selectLandmarkMarker(taxid: number, index: number) {
   let row = rowCache.value.get(taxid)
   if (!row) {
     try {
-      const res = await globalThis.$fetch<{ rows: SpeciesRow[] }>('/api/species/batch', {
-        method: 'POST',
-        body: { ids: [taxid] },
-      })
-      row = res.rows[0]
+      const res = await db.getSpeciesBatch([taxid])
+      row = res.species[0]
       if (row) {
         const next = new Map(rowCache.value)
         next.set(taxid, row)
@@ -465,10 +505,7 @@ async function handleSelectSpeciesFromTree(taxid: number) {
   let row = rowCache.value.get(taxid)
   if (!row) {
     try {
-      const res = await globalThis.$fetch<SpeciesBatchResponse>('/api/species/batch', {
-        method: 'POST',
-        body: { ids: [taxid] },
-      })
+      const res = await db.getSpeciesBatch([taxid])
       const first = res.species[0]
       if (first) {
         row = first
@@ -550,10 +587,7 @@ async function fetchMissingBatch(start: number, end: number) {
   for (const id of missing) inflightIds.add(id)
   fetchingWindow.value = true
   try {
-    const res = await globalThis.$fetch<SpeciesBatchResponse>('/api/species/batch', {
-      method: 'POST',
-      body: { ids: missing },
-    })
+    const res = await db.getSpeciesBatch(missing)
     if (res.species.length > 0) {
       const nextMap = new Map(rowCache.value)
       for (const item of res.species) {
@@ -592,22 +626,6 @@ function updateVisibleWindow() {
 
   if (hasMissingInWindow(start, end)) {
     debouncedFetchBatch(start, end)
-  }
-}
-
-// Seed initial visible batch during SSR/setup so the first screen renders immediately
-if (ids.value.length > 0) {
-  const initialIds = ids.value.slice(0, Math.min(BATCH_SIZE, ids.value.length))
-  if (initialIds.some(id => !rowCache.value.has(id))) {
-    const initialBatch = await globalThis.$fetch<SpeciesBatchResponse>('/api/species/batch', {
-      method: 'POST',
-      body: { ids: initialIds },
-    })
-    const nextMap = new Map(rowCache.value)
-    for (const item of initialBatch.species) {
-      nextMap.set(item.species_taxid, item)
-    }
-    rowCache.value = nextMap
   }
 }
 
@@ -745,6 +763,13 @@ const COMPOSITION_LEGEND: {
           <template v-else-if="error">Could not load species.</template>
           <template v-else>Loading…</template>
         </div>
+        <span
+          v-if="loadingShards.length > 0"
+          class="inline-flex items-center gap-1 rounded-full border border-theme-border bg-theme-surface px-2 py-0.5 text-[11px] text-theme-textmuted"
+        >
+          <span class="i-mdi-loading animate-spin text-xs" aria-hidden="true" />
+          <span>Loading {{ loadingShards.join(', ') }} shard…</span>
+        </span>
       </div>
 
       <!-- Live distributions for the current filtered list (1 scrollable row on narrow panes, 3-col grid on wider panes) -->

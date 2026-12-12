@@ -1,16 +1,18 @@
 <script setup lang="ts">
-import { computed, ref, useFetch, watch } from '#imports'
+import { computed, ref, watch } from '#imports'
 import { useDebounceFn } from '@vueuse/core'
+import { useGenomesDb } from '~/composables/useGenomesDb'
 import { DOMAIN_META, formatGenomeSize, formatNumber } from '~/utils/format'
 import type {
   Domain,
   SpeciesCompareResponse,
   SpeciesCompareRow,
-  SpeciesResponse,
   SpeciesRow,
 } from '#shared/types/genomes'
 
 const DEFAULT_TAXIDS = [9606, 10090, 7955, 7227, 3702, 6239, 4932, 562, 2190]
+
+const db = useGenomesDb()
 
 const selectedTaxids = ref<number[]>([...DEFAULT_TAXIDS])
 const scaleMode = ref<'log' | 'linear'>('log')
@@ -20,11 +22,28 @@ const searchResults = ref<SpeciesRow[]>([])
 const searching = ref(false)
 const dropdownOpen = ref(false)
 
-const taxidsParam = computed(() => selectedTaxids.value.join(','))
+const data = ref<SpeciesCompareResponse | null>(null)
+const status = ref<'idle' | 'pending' | 'success' | 'error'>('idle')
+let compareReqSeq = 0
 
-const { data, status } = await useFetch<SpeciesCompareResponse>('/api/species-compare', {
-  query: computed(() => ({ taxids: taxidsParam.value })),
-})
+watch(
+  selectedTaxids,
+  async taxids => {
+    if (!import.meta.client) return
+    const seq = ++compareReqSeq
+    status.value = 'pending'
+    try {
+      const res = await db.getSpeciesCompare(taxids)
+      if (seq !== compareReqSeq) return
+      data.value = res
+      status.value = 'success'
+    } catch {
+      if (seq !== compareReqSeq) return
+      status.value = 'error'
+    }
+  },
+  { immediate: true }
+)
 
 function activeGeneCount(item: SpeciesCompareRow): number | null {
   return geneBasis.value === 'protein' ? item.protein_coding_gene_count : item.total_gene_count
@@ -91,9 +110,7 @@ const runSearch = useDebounceFn(async (q: string) => {
   }
   searching.value = true
   try {
-    const res = await globalThis.$fetch<SpeciesResponse>('/api/species', {
-      query: { q: trimmed, limit: 8 },
-    })
+    const res = await db.searchSpecies({ q: trimmed, limit: 8 })
     searchResults.value = res.items
   } catch {
     searchResults.value = []
