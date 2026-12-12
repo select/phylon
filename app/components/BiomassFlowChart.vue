@@ -26,13 +26,14 @@ const COLUMN_TITLES: Record<number, string> = {
   3: 'Major Clades',
 }
 
-const PAD_X = 16
-const PAD_T = 10
-const PAD_B = 18
-const HEADER_H = 38
-const NODE_GAP = 10
-const MIN_CARD_H = 52
-const BASE_ROOT_H = 420
+const PAD_L = 165
+const PAD_R = 230
+const PAD_T = 48
+const PAD_B = 24
+const PILL_W = 10
+const NODE_GAP = 14
+const LABEL_ROW_H = 24
+const BASE_ROOT_H = 380
 const TOOLTIP_W = 320
 
 interface PositionedNode {
@@ -43,6 +44,9 @@ interface PositionedNode {
   w: number
   h: number
   weight: number
+  labelX: number
+  labelY: number
+  labelSide: 'left' | 'right'
 }
 
 interface FlowRibbon {
@@ -130,7 +134,6 @@ function allocatePortHeights(
 const layout = computed(() => {
   const allById = new Map(props.nodes.map(n => [n.id, n]))
 
-  // Filter visible nodes when focused on a subtree
   let visibleNodes: BiomassNode[]
   const focusRoot = allById.get(props.focusRootId)
   if (focusRoot && props.focusRootId !== 'life') {
@@ -160,28 +163,22 @@ const layout = computed(() => {
   const colToDisplay = new Map(activeColumns.map((col, idx) => [col, idx]))
 
   const rawContainerW = Math.floor(containerWidth.value || 960)
-  const minCanvasW =
-    rawContainerW < 768 ? Math.max(rawContainerW, colCount * 220) : Math.max(720, rawContainerW)
-  const canvasW = minCanvasW
-  const innerW = Math.max(300, canvasW - PAD_X * 2)
+  const canvasW =
+    rawContainerW < 768 ? Math.max(rawContainerW, colCount * 240) : Math.max(820, rawContainerW)
 
-  const cardW =
-    colCount === 1
-      ? Math.min(280, innerW)
-      : Math.max(150, Math.min(220, Math.floor((innerW * 0.56) / colCount)))
-  const colGap =
-    colCount > 1 ? Math.max(48, Math.floor((innerW - cardW * colCount) / (colCount - 1))) : 0
+  const padL = colCount === 1 ? Math.floor(canvasW / 2) - 40 : PAD_L
+  const padR = colCount === 1 ? 80 : PAD_R
+  const spanW = Math.max(260, canvasW - padL - padR)
+  const colStep = colCount > 1 ? Math.floor(spanW / (colCount - 1)) : 0
+  const colX = (displayCol: number) => padL + displayCol * colStep
 
-  const colX = (displayCol: number) => PAD_X + displayCol * (cardW + colGap)
-
-  // Determine root reference weight for vertical scaling
   const firstColNodes = visibleNodes.filter(n => n.column === activeColumns[0])
   const rootWeightSum =
     firstColNodes.reduce((sum, n) => sum + getScaledWeight(n.gtC, props.scaleMode), 0) || 1
 
-  const minRibbonH = props.scaleMode === 'linear' ? 1.5 : 2.5
+  const minRibbonH = props.scaleMode === 'linear' ? 4 : 6
 
-  // Build positioned node stubs with initial heights
+  // Build positioned node stubs with continuous proportional heights
   const positionedById = new Map<string, PositionedNode>()
   const childrenByParent = new Map<string, PositionedNode[]>()
 
@@ -193,10 +190,13 @@ const layout = computed(() => {
       node,
       displayCol,
       x: colX(displayCol),
-      y: HEADER_H + PAD_T,
-      w: cardW,
-      h: Math.max(MIN_CARD_H, scaledH),
+      y: PAD_T,
+      w: PILL_W,
+      h: Math.max(minRibbonH, scaledH),
       weight,
+      labelX: 0,
+      labelY: 0,
+      labelSide: displayCol === 0 && colCount > 1 ? 'left' : 'right',
     }
     positionedById.set(node.id, pNode)
     if (node.parentId) {
@@ -206,69 +206,126 @@ const layout = computed(() => {
     }
   }
 
-  // Ensure every parent card is tall enough to hold all child exit ports
-  for (const [parentId, kids] of childrenByParent.entries()) {
-    const parent = positionedById.get(parentId)
-    if (!parent) continue
-    const minNeededH = Math.ceil(kids.length * minRibbonH + 14)
-    if (parent.h < minNeededH) {
-      parent.h = minNeededH
+  // Ensure every parent pill is tall enough to hold all child exit ribbons contiguously
+  // Walk bottom-up (rightmost column -> leftmost) so pill heights are strictly continuous
+  for (let cIdx = activeColumns.length - 1; cIdx >= 0; cIdx--) {
+    const col = activeColumns[cIdx]!
+    for (const node of visibleNodes.filter(n => n.column === col)) {
+      const pNode = positionedById.get(node.id)
+      const kids = childrenByParent.get(node.id)
+      if (!pNode || !kids || kids.length === 0) continue
+      const minNeeded = kids.length * minRibbonH
+      if (pNode.h < minNeeded) {
+        pNode.h = minNeeded
+      }
     }
   }
 
-  // Allocate ribbon thicknesses and ensure child cards are at least as tall as their incoming ribbon
+  // Allocate exact contiguous ribbon thicknesses (sum === parent.h)
   const ribbonThicknessByTargetId = new Map<string, number>()
-  for (const [parentId, kids] of childrenByParent.entries()) {
-    const parent = positionedById.get(parentId)
-    if (!parent) continue
-    const availPortH = Math.max(kids.length * minRibbonH, parent.h - 14)
-    const thicknesses = allocatePortHeights(kids, availPortH, minRibbonH)
-    kids.forEach((kid, idx) => {
-      const t = thicknesses[idx] ?? minRibbonH
-      ribbonThicknessByTargetId.set(kid.node.id, t)
-      if (kid.h < Math.ceil(t + 10)) {
-        kid.h = Math.ceil(t + 10)
-      }
-    })
+  for (const col of activeColumns) {
+    for (const node of visibleNodes.filter(n => n.column === col)) {
+      const parent = positionedById.get(node.id)
+      const kids = childrenByParent.get(node.id)
+      if (!parent || !kids || kids.length === 0) continue
+      const thicknesses = allocatePortHeights(kids, parent.h, minRibbonH)
+      kids.forEach((kid, idx) => {
+        const t = thicknesses[idx] ?? minRibbonH
+        ribbonThicknessByTargetId.set(kid.node.id, t)
+        // Child pill height matches its incoming ribbon (or sum of its own children if larger)
+        const kidChildren = childrenByParent.get(kid.node.id)
+        if (!kidChildren || kidChildren.length === 0) {
+          kid.h = t
+        } else if (kid.h < t) {
+          kid.h = t
+        }
+      })
+    }
   }
 
-  // Stack nodes vertically in each column
-  let maxBottomY = HEADER_H + PAD_T + MIN_CARD_H
-  const positionedNodes: PositionedNode[] = []
-
-  for (const col of activeColumns) {
+  // Compute each column's total stacked height so all columns center around the vertical middle
+  const colStacks = activeColumns.map(col => {
     const colNodes = visibleNodes
       .filter(n => n.column === col)
       .map(n => positionedById.get(n.id)!)
       .filter(Boolean)
 
-    let cursorY = HEADER_H + PAD_T
+    // For columns with many compact leaf nodes (e.g. Animal clades), ensure enough label room
+    const isLastCol = col === activeColumns[activeColumns.length - 1]
+    const totalPillH = colNodes.reduce((sum, n) => sum + n.h, 0)
+    const totalGapH = Math.max(0, colNodes.length - 1) * NODE_GAP
+    const minLabelStackH = isLastCol ? colNodes.length * LABEL_ROW_H : 0
+    const stackH = Math.max(totalPillH + totalGapH, minLabelStackH)
+    return { col, colNodes, totalPillH, totalGapH, stackH }
+  })
+
+  const maxStackH = Math.max(BASE_ROOT_H, ...colStacks.map(s => s.stackH))
+  const midY = PAD_T + maxStackH / 2
+  const canvasH = Math.ceil(PAD_T + maxStackH + PAD_B)
+
+  // Center every column vertically around midY so branches fan UP and DOWN symmetrically
+  const positionedNodes: PositionedNode[] = []
+  for (const stack of colStacks) {
+    const { col, colNodes, totalPillH, totalGapH } = stack
+    const isLastCol = col === activeColumns[activeColumns.length - 1]
+    const usedH = totalPillH + totalGapH
+    let cursorY = midY - usedH / 2
+
     for (const pNode of colNodes) {
       pNode.y = cursorY
+      pNode.labelSide = pNode.displayCol === 0 && colCount > 1 ? 'left' : 'right'
+      pNode.labelX = pNode.labelSide === 'left' ? pNode.x - 8 : pNode.x + pNode.w + 8
+      pNode.labelY = pNode.y + pNode.h / 2
       positionedNodes.push(pNode)
       cursorY += pNode.h + NODE_GAP
     }
-    const colBottom = cursorY - NODE_GAP
-    if (colBottom > maxBottomY) {
-      maxBottomY = colBottom
+
+    // 1D collision-avoidance pass on labelY so tiny clades (e.g. Wild Birds) never overlap labels
+    if (colNodes.length > 1) {
+      const targetCenters = colNodes.map(n => n.y + n.h / 2)
+      const adjusted = [...targetCenters]
+
+      // Forward push down
+      for (let i = 1; i < adjusted.length; i++) {
+        const minAllowed = adjusted[i - 1]! + LABEL_ROW_H
+        if (adjusted[i]! < minAllowed) {
+          adjusted[i] = minAllowed
+        }
+      }
+
+      // Re-center adjusted label group around original median/midY if it overflowed downward
+      const firstAdj = adjusted[0]!
+      const lastAdj = adjusted[adjusted.length - 1]!
+      const adjCenter = (firstAdj + lastAdj) / 2
+      const origCenter = (targetCenters[0]! + targetCenters[targetCenters.length - 1]!) / 2
+      const shift = isLastCol ? origCenter - adjCenter : 0
+
+      for (let i = 0; i < colNodes.length; i++) {
+        const clamped = Math.max(
+          PAD_T + 8,
+          Math.min(canvasH - PAD_B - 8, (adjusted[i] ?? 0) + shift)
+        )
+        colNodes[i]!.labelY = clamped
+      }
+
+      // Final forward pass after clamping to guarantee zero overlap
+      for (let i = 1; i < colNodes.length; i++) {
+        const prev = colNodes[i - 1]!
+        const cur = colNodes[i]!
+        if (cur.labelY < prev.labelY + LABEL_ROW_H) {
+          cur.labelY = prev.labelY + LABEL_ROW_H
+        }
+      }
     }
   }
 
-  const canvasH = maxBottomY + PAD_B
-
-  // Build smooth cubic-bezier ribbons from parent exit ports to child entry ports
+  // Build continuous cubic-bezier ribbons flush with parent & child pill edges
   const ribbons: FlowRibbon[] = []
   for (const [parentId, kids] of childrenByParent.entries()) {
     const parent = positionedById.get(parentId)
     if (!parent) continue
 
-    const totalPortH = kids.reduce(
-      (sum, k) => sum + (ribbonThicknessByTargetId.get(k.node.id) ?? minRibbonH),
-      0
-    )
-    const portStartY = parent.y + 3 + Math.max(4, (parent.h - 3 - totalPortH) / 2)
-    let exitCursorY = portStartY
-
+    let exitCursorY = parent.y
     for (const kid of kids) {
       const thickness = ribbonThicknessByTargetId.get(kid.node.id) ?? minRibbonH
       const x0 = parent.x + parent.w
@@ -277,7 +334,7 @@ const layout = computed(() => {
       exitCursorY = y0Bot
 
       const x1 = kid.x
-      const kidCenterY = kid.y + 3 + (kid.h - 3) / 2
+      const kidCenterY = kid.y + kid.h / 2
       const y1Top = kidCenterY - thickness / 2
       const y1Bot = kidCenterY + thickness / 2
       const midX = (x0 + x1) / 2
@@ -302,12 +359,12 @@ const layout = computed(() => {
     col,
     title: COLUMN_TITLES[col] ?? `Level ${col + 1}`,
     x: colX(idx),
-    w: cardW,
   }))
 
   return {
     canvasW,
     canvasH,
+    midY,
     headers,
     nodes: positionedNodes,
     nodeById: positionedById,
@@ -327,7 +384,6 @@ const highlightedIds = computed(() => {
 
   set.add(id)
 
-  // Walk ancestors within visible nodes
   let cur = nodeById.get(id)?.node
   while (cur?.parentId && nodeById.has(cur.parentId)) {
     if (set.has(cur.parentId)) break
@@ -335,7 +391,6 @@ const highlightedIds = computed(() => {
     cur = nodeById.get(cur.parentId)?.node
   }
 
-  // Walk descendants within visible nodes
   const queue = [id]
   while (queue.length > 0) {
     const nextId = queue.shift()
@@ -465,28 +520,33 @@ onBeforeUnmount(() => {
       class="relative select-none"
       :style="{ width: `${layout.canvasW}px`, height: `${layout.canvasH}px` }"
     >
-      <!-- Column header pills -->
+      <!-- Column header pills centered on each thin vertical node column -->
       <div
         v-for="header in layout.headers"
         :key="header.col"
-        class="pointer-events-none absolute top-2.5 flex items-center"
-        :style="{ left: `${header.x}px`, width: `${header.w}px` }"
+        class="pointer-events-none absolute top-2.5 -translate-x-1/2"
+        :style="{ left: `${header.x + PILL_W / 2}px` }"
       >
         <span
-          class="inline-flex items-center rounded-full border border-theme-border bg-theme-surface px-2.5 py-0.5 text-[11px] font-medium tracking-tight text-theme-textmuted"
+          class="inline-flex items-center whitespace-nowrap rounded-full border border-theme-border bg-theme-surface px-2.5 py-0.5 text-[11px] font-medium tracking-tight text-theme-textmuted"
         >
           {{ header.title }}
         </span>
       </div>
 
-      <!-- SVG cubic-bezier flow ribbons -->
+      <!-- Subtle vertical-center axis guideline -->
+      <div
+        class="pointer-events-none absolute inset-x-4 border-t border-dashed border-theme-border/45"
+        :style="{ top: `${layout.midY}px` }"
+      />
+
+      <!-- SVG cubic-bezier flow ribbons + label leader ticks -->
       <svg
         :width="layout.canvasW"
         :height="layout.canvasH"
         class="pointer-events-none absolute inset-0 block"
       >
         <g v-for="ribbon in layout.ribbons" :key="ribbon.id">
-          <!-- Visible proportional flow ribbon -->
           <path
             :d="ribbon.d"
             :fill="ribbon.color"
@@ -499,12 +559,11 @@ onBeforeUnmount(() => {
                 : 0.36
             "
           />
-          <!-- Invisible wider hit target for thin/hairline ribbons -->
           <path
             :d="ribbon.centerLineD"
             fill="none"
             stroke="transparent"
-            :stroke-width="Math.max(12, ribbon.thickness)"
+            :stroke-width="Math.max(14, ribbon.thickness)"
             class="pointer-events-auto cursor-pointer"
             @mouseenter="onRibbonEnter(ribbon, $event)"
             @mousemove="onHoverMove"
@@ -512,74 +571,87 @@ onBeforeUnmount(() => {
             @click="onSelectNode(ribbon.target.node.id)"
           />
         </g>
+
+        <!-- Leader line when collision-avoidance shifts a tiny leaf label away from its pill -->
+        <g v-for="item in layout.nodes" :key="`leader-${item.node.id}`">
+          <path
+            v-if="Math.abs(item.labelY - (item.y + item.h / 2)) > 2"
+            :d="`M ${item.labelSide === 'left' ? item.x : item.x + item.w} ${item.y + item.h / 2} L ${item.labelX} ${item.labelY}`"
+            fill="none"
+            :stroke="item.node.color"
+            stroke-width="1"
+            :stroke-opacity="activeHighlightId && !highlightedIds.has(item.node.id) ? 0.15 : 0.45"
+          />
+        </g>
       </svg>
 
-      <!-- Crisp Goal-Flow node cards -->
+      <!-- Thin continuous vertical pill nodes -->
       <button
         v-for="item in layout.nodes"
         :key="item.node.id"
         type="button"
-        class="group absolute flex cursor-pointer flex-col justify-between overflow-hidden rounded-lg border bg-theme-background text-left transition-all duration-150 focus:outline-none focus-visible:ring-2 focus-visible:ring-theme-accent"
+        class="absolute cursor-pointer rounded-full transition-all duration-150 focus:outline-none focus-visible:ring-2 focus-visible:ring-theme-accent"
         :class="[
           selectedNodeId === item.node.id || hoveredNodeId === item.node.id
-            ? 'z-10 border-theme-text/40 shadow-md'
-            : 'border-theme-border shadow-2xs hover:border-theme-text/30',
-          activeHighlightId && !highlightedIds.has(item.node.id) ? 'opacity-45' : 'opacity-100',
+            ? 'z-10 brightness-110'
+            : 'hover:brightness-110',
+          activeHighlightId && !highlightedIds.has(item.node.id) ? 'opacity-35' : 'opacity-100',
         ]"
         :style="{
           left: `${item.x}px`,
           top: `${item.y}px`,
           width: `${item.w}px`,
           height: `${item.h}px`,
-          boxShadow: selectedNodeId === item.node.id ? `0 0 0 2px ${item.node.color}55` : undefined,
+          backgroundColor: item.node.color,
+          boxShadow:
+            selectedNodeId === item.node.id
+              ? `0 0 0 2px var(--color-theme-background, #fff), 0 0 0 4px ${item.node.color}`
+              : undefined,
+        }"
+        :aria-label="`${item.node.label}: ${formatGtC(item.node.gtC)}`"
+        @mouseenter="onNodeEnter(item.node.id, $event)"
+        @mousemove="onHoverMove"
+        @mouseleave="onHoverLeave"
+        @click="onSelectNode(item.node.id)"
+      />
+
+      <!-- Phylo-tree style icon + label pills anchored to each thin vertical node -->
+      <button
+        v-for="item in layout.nodes"
+        :key="`label-${item.node.id}`"
+        type="button"
+        class="absolute inline-flex -translate-y-1/2 cursor-pointer items-center gap-1.5 whitespace-nowrap rounded-md border px-2 py-0.5 text-xs transition-all duration-150 focus:outline-none focus-visible:ring-2 focus-visible:ring-theme-accent"
+        :class="[
+          item.labelSide === 'left' ? '-translate-x-full' : '',
+          selectedNodeId === item.node.id || hoveredNodeId === item.node.id
+            ? 'z-20 border-theme-text/45 bg-theme-surface shadow-sm'
+            : 'border-theme-border/80 bg-theme-background/90 backdrop-blur-xs hover:border-theme-text/30 hover:bg-theme-surface/90',
+          activeHighlightId && !highlightedIds.has(item.node.id) ? 'opacity-40' : 'opacity-100',
+        ]"
+        :style="{
+          left: `${item.labelX}px`,
+          top: `${item.labelY}px`,
         }"
         @mouseenter="onNodeEnter(item.node.id, $event)"
         @mousemove="onHoverMove"
         @mouseleave="onHoverLeave"
         @click="onSelectNode(item.node.id)"
       >
-        <!-- Top 3px colored accent bar -->
-        <div class="h-[3px] w-full shrink-0" :style="{ backgroundColor: item.node.color }" />
-
-        <!-- Subtle parent share fill strip -->
-        <div v-if="item.node.parentId" class="h-[3px] w-full shrink-0 bg-theme-surface">
-          <div
-            class="h-full transition-all duration-200"
-            :style="{
-              width: `${Math.min(100, Math.max(2, item.node.parentSharePct))}%`,
-              backgroundColor: item.node.color,
-              opacity: 0.42,
-            }"
-          />
-        </div>
-
-        <!-- Card content -->
-        <div class="flex min-h-0 flex-1 flex-col justify-center gap-0.5 px-2.5 py-1.5">
-          <div class="flex items-center gap-1.5">
-            <span
-              class="inline-block size-3.5 shrink-0"
-              :class="item.node.icon"
-              :style="{ color: item.node.color }"
-              aria-hidden="true"
-            />
-            <span class="truncate text-xs font-medium leading-tight text-theme-text">
-              {{ item.node.shortLabel ?? item.node.label }}
-            </span>
-          </div>
-
-          <div class="flex items-baseline justify-between gap-1.5 tabular-nums">
-            <span class="text-xs font-bold leading-tight text-theme-text">
-              {{ formatGtC(item.node.gtC) }}
-            </span>
-            <span class="truncate text-[10.5px] leading-tight text-theme-textmuted">
-              <template v-if="item.node.parentId">
-                {{ formatSharePct(item.node.sharePct) }} ·
-                {{ formatSharePct(item.node.parentSharePct) }}p
-              </template>
-              <template v-else> {{ formatSharePct(item.node.sharePct) }} of Earth </template>
-            </span>
-          </div>
-        </div>
+        <span
+          class="inline-block size-3.5 shrink-0"
+          :class="item.node.icon"
+          :style="{ color: item.node.color }"
+          aria-hidden="true"
+        />
+        <span class="font-medium text-theme-text">
+          {{ item.node.shortLabel ?? item.node.label }}
+        </span>
+        <span class="font-semibold tabular-nums text-theme-text/90">
+          {{ formatGtC(item.node.gtC) }}
+        </span>
+        <span class="text-[10.5px] tabular-nums text-theme-textmuted">
+          {{ formatSharePct(item.node.sharePct) }}
+        </span>
       </button>
     </div>
 
