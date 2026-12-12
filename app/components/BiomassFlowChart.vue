@@ -26,14 +26,14 @@ const COLUMN_TITLES: Record<number, string> = {
   3: 'Major Clades',
 }
 
-const PAD_L = 165
-const PAD_R = 230
+const PAD_L = 195
+const PAD_R = 235
 const PAD_T = 48
 const PAD_B = 24
 const PILL_W = 10
 const NODE_GAP = 14
 const LABEL_ROW_H = 24
-const BASE_ROOT_H = 380
+const BASE_ROOT_H = 440
 const TOOLTIP_W = 320
 
 interface PositionedNode {
@@ -88,20 +88,20 @@ function formatSharePct(pct: number): string {
 function allocatePortHeights(
   children: PositionedNode[],
   availPortH: number,
-  minRibbonH: number
+  minHeights: number[]
 ): number[] {
   if (children.length === 0) return []
   const count = children.length
-  const totalMin = count * minRibbonH
+  const totalMin = minHeights.reduce((sum, m) => sum + m, 0)
   if (availPortH <= totalMin) {
-    return children.map(() => minRibbonH)
+    return [...minHeights]
   }
 
   const weights = children.map(c => c.weight)
   const totalWeight = weights.reduce((sum, w) => sum + w, 0) || 1
   const heights = weights.map(w => (w / totalWeight) * availPortH)
 
-  // Water-filling floor: clamp items below minRibbonH and redistribute remaining space
+  // Water-filling floor: clamp items below their individual minHeight and redistribute remaining space
   const fixed = Array.from({ length: count }, () => false)
   let remainingH = availPortH
   let remainingWeight = totalWeight
@@ -111,11 +111,12 @@ function allocatePortHeights(
     changed = false
     for (let i = 0; i < count; i++) {
       if (fixed[i]) continue
-      const share = remainingWeight > 0 ? (weights[i]! / remainingWeight) * remainingH : minRibbonH
-      if (share < minRibbonH) {
-        heights[i] = minRibbonH
+      const floorH = minHeights[i] ?? 0
+      const share = remainingWeight > 0 ? (weights[i]! / remainingWeight) * remainingH : floorH
+      if (share < floorH) {
+        heights[i] = floorH
         fixed[i] = true
-        remainingH -= minRibbonH
+        remainingH -= floorH
         remainingWeight -= weights[i]!
         changed = true
       }
@@ -124,7 +125,8 @@ function allocatePortHeights(
 
   for (let i = 0; i < count; i++) {
     if (!fixed[i]) {
-      heights[i] = remainingWeight > 0 ? (weights[i]! / remainingWeight) * remainingH : minRibbonH
+      const floorH = minHeights[i] ?? 0
+      heights[i] = remainingWeight > 0 ? (weights[i]! / remainingWeight) * remainingH : floorH
     }
   }
 
@@ -173,26 +175,22 @@ const layout = computed(() => {
   const colX = (displayCol: number) => padL + displayCol * colStep
 
   const firstColNodes = visibleNodes.filter(n => n.column === activeColumns[0])
-  const rootWeightSum =
-    firstColNodes.reduce((sum, n) => sum + getScaledWeight(n.gtC, props.scaleMode), 0) || 1
-
   const minRibbonH = props.scaleMode === 'linear' ? 4 : 6
 
-  // Build positioned node stubs with continuous proportional heights
+  // Build positioned node stubs
   const positionedById = new Map<string, PositionedNode>()
   const childrenByParent = new Map<string, PositionedNode[]>()
 
   for (const node of visibleNodes) {
     const displayCol = colToDisplay.get(node.column) ?? 0
     const weight = getScaledWeight(node.gtC, props.scaleMode)
-    const scaledH = Math.round((weight / rootWeightSum) * BASE_ROOT_H)
     const pNode: PositionedNode = {
       node,
       displayCol,
       x: colX(displayCol),
       y: PAD_T,
       w: PILL_W,
-      h: Math.max(minRibbonH, scaledH),
+      h: minRibbonH,
       weight,
       labelX: 0,
       labelY: 0,
@@ -206,39 +204,54 @@ const layout = computed(() => {
     }
   }
 
-  // Ensure every parent pill is tall enough to hold all child exit ribbons contiguously
-  // Walk bottom-up (rightmost column -> leftmost) so pill heights are strictly continuous
+  // Bottom-up pass: compute minimum required height for every node so all descendants fit
+  const minHeightById = new Map<string, number>()
   for (let cIdx = activeColumns.length - 1; cIdx >= 0; cIdx--) {
     const col = activeColumns[cIdx]!
     for (const node of visibleNodes.filter(n => n.column === col)) {
-      const pNode = positionedById.get(node.id)
       const kids = childrenByParent.get(node.id)
-      if (!pNode || !kids || kids.length === 0) continue
-      const minNeeded = kids.length * minRibbonH
-      if (pNode.h < minNeeded) {
-        pNode.h = minNeeded
+      if (!kids || kids.length === 0) {
+        minHeightById.set(node.id, minRibbonH)
+      } else {
+        const sumChildMins = kids.reduce(
+          (s, k) => s + (minHeightById.get(k.node.id) ?? minRibbonH),
+          0
+        )
+        minHeightById.set(node.id, sumChildMins)
       }
     }
   }
 
-  // Allocate exact contiguous ribbon thicknesses (sum === parent.h)
+  // Top-down flow conservation pass:
+  // Root starts at max(BASE_ROOT_H, sum of root mins), and EVERY parent's height is partitioned
+  // exact-sum across its children -> incoming ribbon thickness === kid.h === sum(outgoing ribbons)!
+  const rootMinTotal = firstColNodes.reduce(
+    (s, n) => s + (minHeightById.get(n.id) ?? minRibbonH),
+    0
+  )
+  const rootTotalH = Math.max(BASE_ROOT_H, rootMinTotal)
+  const firstColPositioned = firstColNodes.map(n => positionedById.get(n.id)!).filter(Boolean)
+  const firstColHeights = allocatePortHeights(
+    firstColPositioned,
+    rootTotalH,
+    firstColPositioned.map(n => minHeightById.get(n.node.id) ?? minRibbonH)
+  )
+  firstColPositioned.forEach((p, idx) => {
+    p.h = firstColHeights[idx] ?? minRibbonH
+  })
+
   const ribbonThicknessByTargetId = new Map<string, number>()
   for (const col of activeColumns) {
     for (const node of visibleNodes.filter(n => n.column === col)) {
       const parent = positionedById.get(node.id)
       const kids = childrenByParent.get(node.id)
       if (!parent || !kids || kids.length === 0) continue
-      const thicknesses = allocatePortHeights(kids, parent.h, minRibbonH)
+      const kidMins = kids.map(k => minHeightById.get(k.node.id) ?? minRibbonH)
+      const thicknesses = allocatePortHeights(kids, parent.h, kidMins)
       kids.forEach((kid, idx) => {
         const t = thicknesses[idx] ?? minRibbonH
         ribbonThicknessByTargetId.set(kid.node.id, t)
-        // Child pill height matches its incoming ribbon (or sum of its own children if larger)
-        const kidChildren = childrenByParent.get(kid.node.id)
-        if (!kidChildren || kidChildren.length === 0) {
-          kid.h = t
-        } else if (kid.h < t) {
-          kid.h = t
-        }
+        kid.h = t
       })
     }
   }
@@ -590,7 +603,7 @@ onBeforeUnmount(() => {
         v-for="item in layout.nodes"
         :key="item.node.id"
         type="button"
-        class="absolute cursor-pointer rounded-full transition-all duration-150 focus:outline-none focus-visible:ring-2 focus-visible:ring-theme-accent"
+        class="absolute cursor-pointer rounded-[2px] transition-all duration-150 focus:outline-none focus-visible:ring-2 focus-visible:ring-theme-accent"
         :class="[
           selectedNodeId === item.node.id || hoveredNodeId === item.node.id
             ? 'z-10 brightness-110'
