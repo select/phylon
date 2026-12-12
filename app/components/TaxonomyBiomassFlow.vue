@@ -230,7 +230,7 @@ const layout = computed(() => {
       h: hasBiomass ? minRibbonH : UNKNOWN_PILL_H,
       labelX: 0,
       labelY: 0,
-      labelSide: 'right',
+      labelSide: hNode.depth === 0 || !hasBiomass ? 'right' : 'left',
       grayed,
     }
 
@@ -298,8 +298,8 @@ const layout = computed(() => {
     if (kids.length === 0) {
       const top = cursorY
       fNode.y = top + (ownSlotH - fNode.h) / 2
-      fNode.labelSide = 'right'
-      fNode.labelX = fNode.x + fNode.w + 8
+      fNode.labelSide = fNode.depth === 0 || !fNode.hasBiomass ? 'right' : 'left'
+      fNode.labelX = fNode.labelSide === 'right' ? fNode.x + fNode.w + 8 : fNode.x - 8
       fNode.labelY = fNode.y + fNode.h / 2
       cursorY += ownSlotH
       return { minY: top, maxY: top + ownSlotH }
@@ -318,8 +318,8 @@ const layout = computed(() => {
       } else {
         fNode.y = parentTop + (LABEL_ROW_H - fNode.h) / 2
       }
-      fNode.labelSide = 'right'
-      fNode.labelX = fNode.x + fNode.w + 8
+      fNode.labelSide = fNode.depth === 0 || !fNode.hasBiomass ? 'right' : 'left'
+      fNode.labelX = fNode.labelSide === 'right' ? fNode.x + fNode.w + 8 : fNode.x - 8
       fNode.labelY = fNode.y + fNode.h / 2
       return {
         minY: Math.min(parentTop, childSpan.minY, fNode.y),
@@ -368,8 +368,8 @@ const layout = computed(() => {
     } else {
       fNode.y = minY + (totalSpanH - fNode.h) / 2
     }
-    fNode.labelSide = 'right'
-    fNode.labelX = fNode.x + fNode.w + 8
+    fNode.labelSide = fNode.depth === 0 || !fNode.hasBiomass ? 'right' : 'left'
+    fNode.labelX = fNode.labelSide === 'right' ? fNode.x + fNode.w + 8 : fNode.x - 8
     fNode.labelY = fNode.y + fNode.h / 2
 
     return {
@@ -522,6 +522,11 @@ const selectedSpeciesBox = computed(() => {
   return getSubtreeBox(layout.value.nodes, props.selectedSpeciesTaxid, layout.value.canvasW)
 })
 
+const hoveredSubtreeBox = computed(() => {
+  if (!layout.value || !hoveredFlowNode.value) return null
+  return getSubtreeBox(layout.value.nodes, hoveredFlowNode.value.data.taxid, layout.value.canvasW)
+})
+
 const activeHighlightId = computed(() => hoveredNodeId.value)
 
 const highlightedIds = computed(() => {
@@ -613,11 +618,6 @@ function onHoverLeave() {
   hoveredNodeId.value = null
 }
 
-function isLinkHighlighted(sourceId: string, targetId: string): boolean {
-  if (highlightedIds.value.size === 0) return false
-  return highlightedIds.value.has(sourceId) && highlightedIds.value.has(targetId)
-}
-
 function getNodeIcon(fNode: FlowNode): string | undefined {
   return fNode.biomass?.icon ?? TAXON_ICON_BY_TAXID[fNode.data.taxid]
 }
@@ -683,17 +683,23 @@ onBeforeUnmount(() => {
             stroke-width="1"
           />
 
+          <!-- Hover subtree box (matching Phylogram hover feel) -->
+          <rect
+            v-if="hoveredSubtreeBox"
+            :x="hoveredSubtreeBox.x"
+            :y="hoveredSubtreeBox.y"
+            :width="hoveredSubtreeBox.width"
+            :height="hoveredSubtreeBox.height"
+            rx="4"
+            fill="#2383e2"
+            fill-opacity="0.05"
+            stroke="#2383e2"
+            stroke-opacity="0.22"
+            stroke-width="1"
+          />
+
           <g v-for="ribbon in layout.knownRibbons" :key="ribbon.id">
-            <path
-              :d="ribbon.d"
-              :fill="ribbon.color"
-              class="transition-[fill-opacity] duration-150"
-              :fill-opacity="
-                activeHighlightId && isLinkHighlighted(ribbon.source.id, ribbon.target.id)
-                  ? 0.68
-                  : 0.38
-              "
-            />
+            <path :d="ribbon.d" :fill="ribbon.color" fill-opacity="0.38" />
             <path
               :d="ribbon.centerLineD"
               fill="none"
@@ -714,10 +720,7 @@ onBeforeUnmount(() => {
               fill="none"
               :stroke="link.color"
               stroke-width="1.25"
-              class="transition-[stroke-opacity] duration-150"
-              :stroke-opacity="
-                activeHighlightId && isLinkHighlighted(link.source.id, link.target.id) ? 0.95 : 0.55
-              "
+              stroke-opacity="0.6"
             />
             <path
               :d="link.d"
@@ -751,15 +754,8 @@ onBeforeUnmount(() => {
           v-for="item in layout.nodes"
           :key="item.id"
           type="button"
-          class="absolute cursor-pointer transition-all duration-150 focus:outline-none focus-visible:ring-2 focus-visible:ring-theme-accent"
-          :class="[
-            item.hasBiomass ? 'rounded-[2px]' : 'rounded-full',
-            hoveredNodeId === item.id ||
-            activeCladeTaxid === item.data.taxid ||
-            selectedSpeciesTaxid === item.data.taxid
-              ? 'z-10 brightness-110'
-              : 'hover:brightness-110',
-          ]"
+          class="absolute cursor-pointer focus:outline-none focus-visible:ring-2 focus-visible:ring-theme-accent"
+          :class="item.hasBiomass ? 'rounded-[2px]' : 'rounded-full'"
           :style="
             item.hasBiomass
               ? {
@@ -788,23 +784,19 @@ onBeforeUnmount(() => {
           @click="emit('node-click', item.data, item.grayed)"
         />
 
-        <!-- Phylo-tree style icon + label pills -->
+        <!-- Phylo-tree style borderless icon + label pills -->
         <button
           v-for="item in layout.nodes"
           :key="`label-${item.id}`"
           type="button"
-          class="absolute inline-flex -translate-y-1/2 cursor-pointer items-center gap-1 whitespace-nowrap rounded-md border px-1.5 py-0.5 text-[11px] transition-all duration-150 focus:outline-none focus-visible:ring-2 focus-visible:ring-theme-accent"
+          class="absolute inline-flex -translate-y-1/2 cursor-pointer items-center gap-1 whitespace-nowrap rounded px-1.5 py-0.5 text-[11px] focus:outline-none focus-visible:ring-2 focus-visible:ring-theme-accent"
           :class="[
             item.labelSide === 'left' ? '-translate-x-full' : '',
             activeCladeTaxid === item.data.taxid ||
             selectedSpeciesTaxid === item.data.taxid ||
             searchMatchTaxids.has(item.data.taxid)
-              ? 'z-20 border-[#2383e2] bg-[#2383e2]/10 font-semibold text-[#2383e2] dark:text-[#4ea1f3]'
-              : hoveredNodeId === item.id
-                ? 'z-20 border-theme-text/40 bg-theme-surface shadow-sm'
-                : item.hasBiomass
-                  ? 'border-theme-border/80 bg-theme-background/90 backdrop-blur-xs hover:border-theme-text/30'
-                  : 'border-dashed border-theme-border/70 bg-theme-background/85 text-theme-textmuted hover:border-theme-text/30 hover:text-theme-text',
+              ? 'z-20 bg-[#2383e2]/12 font-semibold text-[#2383e2] dark:text-[#4ea1f3]'
+              : 'bg-theme-background/75 text-theme-text backdrop-blur-[1px]',
           ]"
           :style="{
             left: `${item.labelX}px`,
