@@ -1,5 +1,6 @@
 // @unocss-include
 import { TAXON_ICON_BY_TAXID } from './format'
+import type { SpeciesRow } from '#shared/types/genomes'
 
 export type BiomassDomain = 'Life' | 'Eukaryota' | 'Bacteria' | 'Archaea' | 'Viruses'
 
@@ -110,6 +111,40 @@ export const BIOMASS_REFERENCES: BiomassReference[] = [
     doi: '10.1038/s41586-019-1418-6',
     url: 'https://doi.org/10.1038/s41586-019-1418-6',
     note: 'Maps ~4.4×10²⁰ topsoil nematodes globally, corresponding to ~0.3 Gt wet biomass (~0.03 Gt C), slightly higher than Bar-On et al. (2018) 0.02 Gt C.',
+  },
+  {
+    id: 'signore-galilei-2026',
+    shortLabel: 'Signore Galilei 2026',
+    authors: 'Signore Galilei',
+    year: 2026,
+    title: "What's Earth's dominant species by mass?",
+    journal: 'Signore Galilei Blog (citing FAO, Canada NFI, Rosleshoz, USFS, Atkinson 2009)',
+    doi: '10.1073/pnas.1711842115',
+    url: 'https://signoregalilei.com/2026/09/27/whats-earths-dominant-species-by-mass/',
+    note: 'Compares dominant single species by biomass: Black Spruce (>11 Gt wet, ~5.6 Gt C), Dahurian Larch (>=8.4 Gt wet), Sugar cane (~2 Gt/yr harvest), Maize (~1.1 Gt/yr), Cattle (61 Mt C), Humans (60 Mt C), Krill (~379 Mt wet), Pigs (~140 Mt wet).',
+  },
+  {
+    id: 'schultheiss-2022',
+    shortLabel: 'Schultheiss et al. 2022 (PNAS)',
+    authors:
+      'Schultheiss, P., Nooten, S. S., Wang, R., Wong, M. K. L., Brassard, F., & Guénard, B.',
+    year: 2022,
+    title: 'The abundance, biomass, and distribution of ants on Earth',
+    journal: 'PNAS, 119(40), e2201550119',
+    doi: '10.1073/pnas.2201550119',
+    url: 'https://doi.org/10.1073/pnas.2201550119',
+    note: 'Estimates ~2×10¹⁶ ants globally (~12 Mt C / 0.012 Gt C), roughly 20% of human biomass.',
+  },
+  {
+    id: 'atkinson-2009',
+    shortLabel: 'Atkinson et al. 2009',
+    authors: 'Atkinson, A., Siegel, V., Pakhomov, E. A., Jessopp, M. J., & Loeb, V.',
+    year: 2009,
+    title: 'A re-appraisal of the total biomass and annual production of Antarctic krill',
+    journal: 'Deep-Sea Research Part I, 56(5), 727–740',
+    doi: '10.1016/j.dsr.2008.12.007',
+    url: 'https://doi.org/10.1016/j.dsr.2008.12.007',
+    note: 'Estimates ~379 Mt wet biomass (~0.038 Gt C) of Antarctic krill (Euphausia superba) in the Southern Ocean.',
   },
 ]
 
@@ -555,14 +590,191 @@ export function getBiomassReference(id: string): BiomassReference | undefined {
 }
 
 /** Primary biomass entry per NCBI taxid (habitat-only sub-splits share taxid 2 with Bacteria). */
-export const BIOMASS_BY_TAXID: ReadonlyMap<number, BiomassNode> = new Map(
-  BIOMASS_NODES.filter(
-    n => n.taxid != null && n.id !== 'bacteria-subsurface' && n.id !== 'bacteria-surface'
-  ).map(n => [n.taxid as number, n])
-)
+export const BIOMASS_SPECIES_NODES: BiomassNode[] = [
+  {
+    id: 'zea-mays',
+    label: 'Maize (Zea mays)',
+    shortLabel: 'Zea mays',
+    parentId: 'land-plants',
+    column: 3,
+    domain: 'Eukaryota',
+    gtC: 0.2,
+    sharePct: 0.036,
+    parentSharePct: 0.045,
+    taxid: 4577,
+    linkType: 'species',
+    icon: 'i-mdi-sprout-outline',
+    color: '#16a34a',
+    uncertaintyFold: '~2-fold',
+    uncertaintyNote:
+      '~1.1 Gt annual global harvest (~0.2 Gt C standing/annual biomass; FAO / Signore Galilei 2026).',
+    refIds: ['signore-galilei-2026', 'bar-on-2018'],
+  },
+  {
+    id: 'bos-taurus',
+    label: 'Cattle (Bos taurus)',
+    shortLabel: 'Bos taurus',
+    parentId: 'livestock',
+    column: 3,
+    domain: 'Eukaryota',
+    gtC: 0.061,
+    sharePct: 0.011,
+    parentSharePct: 61,
+    taxid: 9913,
+    linkType: 'species',
+    icon: 'i-mdi-cow',
+    color: '#ea580c',
+    uncertaintyFold: '~1.2-fold',
+    uncertaintyNote:
+      '~650 Mt wet mass (~61 Mt C / 0.061 Gt C); largest domesticated animal species by biomass.',
+    refIds: ['bar-on-2018', 'greenspoon-2023', 'signore-galilei-2026'],
+  },
+  {
+    id: 'sus-scrofa',
+    label: 'Pig (Sus scrofa)',
+    shortLabel: 'Sus scrofa',
+    parentId: 'livestock',
+    column: 3,
+    domain: 'Eukaryota',
+    gtC: 0.02,
+    sharePct: 0.0036,
+    parentSharePct: 20,
+    taxid: 9823,
+    linkType: 'species',
+    icon: 'i-mdi-pig-variant-outline',
+    color: '#ea580c',
+    uncertaintyFold: '~1.3-fold',
+    uncertaintyNote:
+      '~140 Mt wet mass (~20 Mt C / 0.02 Gt C); second-largest domesticated mammal after cattle.',
+    refIds: ['bar-on-2018', 'greenspoon-2023', 'signore-galilei-2026'],
+  },
+  {
+    id: 'picea-mariana',
+    label: 'Black Spruce (Picea mariana)',
+    shortLabel: 'Picea mariana',
+    parentId: 'land-plants',
+    column: 3,
+    domain: 'Eukaryota',
+    gtC: 5.5,
+    sharePct: 1,
+    parentSharePct: 1.22,
+    taxid: 3335,
+    linkType: 'species',
+    icon: 'i-mdi-pine-tree',
+    color: '#16a34a',
+    uncertaintyFold: '~2-fold',
+    uncertaintyNote:
+      'Estimated >11 Gt wet mass (~5.5 Gt C) across North American & boreal forests; likely Earth’s most massive single species (unsequenced in RefSeq).',
+    refIds: ['signore-galilei-2026', 'bar-on-2018'],
+  },
+  {
+    id: 'larix-gmelinii',
+    label: 'Dahurian Larch (Larix gmelinii)',
+    shortLabel: 'Larix gmelinii',
+    parentId: 'land-plants',
+    column: 3,
+    domain: 'Eukaryota',
+    gtC: 4.2,
+    sharePct: 0.764,
+    parentSharePct: 0.933,
+    taxid: 71402,
+    linkType: 'species',
+    icon: 'i-mdi-pine-tree',
+    color: '#16a34a',
+    uncertaintyFold: '~2-fold',
+    uncertaintyNote:
+      'At least ~8.4 Gt wet mass (~4.2 Gt C) in Russian forest inventories (Rosleshoz); dominant boreal tree species (unsequenced in RefSeq).',
+    refIds: ['signore-galilei-2026', 'bar-on-2018'],
+  },
+  {
+    id: 'saccharum-officinarum',
+    label: 'Sugar cane (Saccharum officinarum)',
+    shortLabel: 'Saccharum officinarum',
+    parentId: 'land-plants',
+    column: 3,
+    domain: 'Eukaryota',
+    gtC: 0.3,
+    sharePct: 0.055,
+    parentSharePct: 0.067,
+    taxid: 4547,
+    linkType: 'species',
+    icon: 'i-mdi-sprout-outline',
+    color: '#16a34a',
+    uncertaintyFold: '~2-fold',
+    uncertaintyNote:
+      '~2 Gt annual global harvest (~0.3 Gt C standing/annual biomass; FAO / Signore Galilei 2026; unsequenced in RefSeq).',
+    refIds: ['signore-galilei-2026', 'bar-on-2018'],
+  },
+  {
+    id: 'euphausia-superba',
+    label: 'Antarctic krill (Euphausia superba)',
+    shortLabel: 'Euphausia superba',
+    parentId: 'arthropods',
+    column: 3,
+    domain: 'Eukaryota',
+    gtC: 0.038,
+    sharePct: 0.0069,
+    parentSharePct: 3.17,
+    taxid: 6819,
+    linkType: 'species',
+    icon: 'i-mdi-shrimp',
+    color: '#a855f7',
+    uncertaintyFold: '~2-fold',
+    uncertaintyNote:
+      '~379 Mt wet biomass (~0.038 Gt C) in the Southern Ocean; largest wild animal species by biomass (Atkinson et al. 2009; unsequenced in RefSeq).',
+    refIds: ['atkinson-2009', 'bar-on-2018', 'signore-galilei-2026'],
+  },
+]
 
-export function getBiomassByTaxid(taxid: number): BiomassNode | undefined {
-  return BIOMASS_BY_TAXID.get(taxid)
+export const BIOMASS_BY_TAXID: ReadonlyMap<number, BiomassNode> = new Map([
+  ...BIOMASS_NODES.filter(
+    n => n.taxid != null && n.id !== 'bacteria-subsurface' && n.id !== 'bacteria-surface'
+  ).map(n => [n.taxid as number, n] as const),
+  ...BIOMASS_SPECIES_NODES.filter(n => n.taxid != null).map(n => [n.taxid as number, n] as const),
+])
+
+export function getBiomassByTaxid(
+  taxid: number,
+  speciesRow?: SpeciesRow | null
+): BiomassNode | undefined {
+  const curated = BIOMASS_BY_TAXID.get(taxid)
+  if (curated) return curated
+
+  if (!speciesRow || speciesRow.biomass_gtc == null) return undefined
+
+  const gtC = speciesRow.biomass_gtc
+  const isDomesticated = speciesRow.biomass_kind === 'domesticated'
+  const isMarine = speciesRow.biomass_kind === 'wild-marine'
+  const parentId = isDomesticated ? 'livestock' : 'wild-mammals'
+  const parentGtC = isDomesticated ? 0.1 : 0.007
+  const foldRatio =
+    speciesRow.biomass_high_gtc && gtC > 0 ? Math.max(1.2, speciesRow.biomass_high_gtc / gtC) : 2
+  const uncertaintyFold = `~${foldRatio >= 10 ? Math.round(foldRatio) : foldRatio.toFixed(1)}-fold`
+  const wetText =
+    speciesRow.biomass_wet_mt != null ? `~${formatWetMt(speciesRow.biomass_wet_mt)} wet mass` : ''
+
+  return {
+    id: `species-${speciesRow.species_taxid}`,
+    label: speciesRow.scientific_name,
+    shortLabel: speciesRow.scientific_name,
+    parentId,
+    column: 3,
+    domain: speciesRow.domain,
+    gtC,
+    sharePct: Number(((gtC / BIOMASS_TOTAL_GTC) * 100).toPrecision(3)),
+    parentSharePct: Number(((gtC / parentGtC) * 100).toPrecision(3)),
+    taxid: speciesRow.species_taxid,
+    linkType: 'species',
+    icon: isMarine ? 'i-mdi-fish' : 'i-mdi-paw',
+    color: isDomesticated ? '#ea580c' : isMarine ? '#38bdf8' : '#fb7185',
+    uncertaintyFold,
+    uncertaintyNote: isDomesticated
+      ? `${wetText}; domesticated mammal biomass from FAO / Greenspoon et al. (2023).`
+      : isMarine
+        ? `${wetText}; wild marine mammal biomass from Greenspoon et al. (2023).`
+        : `${wetText}; wild terrestrial mammal biomass inferred by Greenspoon et al. (2023).`,
+    refIds: ['greenspoon-2023'],
+  }
 }
 
 export function getAncestorIds(id: string): Set<string> {
@@ -592,6 +804,28 @@ export function getDescendantIds(id: string): Set<string> {
   return descendants
 }
 
+export function formatWetMt(wetMt: number): string {
+  if (wetMt >= 1000) {
+    return `${Number((wetMt / 1000).toFixed(2))} Gt`
+  }
+  if (wetMt >= 1) {
+    return `${Number(wetMt.toFixed(wetMt >= 10 ? 1 : 2))} Mt`
+  }
+  const kt = wetMt * 1000
+  if (kt >= 1) {
+    return `${Number(kt.toFixed(kt >= 10 ? 0 : 1))} kt`
+  }
+  const t = wetMt * 1e6
+  if (t >= 1) {
+    return `${Number(t.toFixed(t >= 10 ? 0 : 1))} t`
+  }
+  const kg = wetMt * 1e9
+  if (kg >= 1) {
+    return `${Math.round(kg)} kg`
+  }
+  return `${Math.round(wetMt * 1e12)} g`
+}
+
 export function formatGtC(gtC: number): string {
   if (gtC >= 1) {
     return `${Number.isInteger(gtC) ? gtC : Number(gtC.toFixed(1))} Gt C`
@@ -599,7 +833,27 @@ export function formatGtC(gtC: number): string {
   if (gtC >= 0.01) {
     return `${Number(gtC.toFixed(2))} Gt C`
   }
-  return `${Math.round(gtC * 1000)} Mt C`
+  const mtC = gtC * 1000
+  if (mtC >= 1) {
+    return `${Number(mtC.toFixed(mtC >= 10 ? 0 : 1))} Mt C`
+  }
+  const ktC = gtC * 1e6
+  if (ktC >= 1) {
+    return `${Number(ktC.toFixed(ktC >= 10 ? 0 : 1))} kt C`
+  }
+  const tC = gtC * 1e9
+  if (tC >= 1) {
+    return `${Number(tC.toFixed(tC >= 10 ? 0 : 1))} t C`
+  }
+  const kgC = gtC * 1e12
+  if (kgC >= 1) {
+    return `${Math.round(kgC)} kg C`
+  }
+  const gC = gtC * 1e15
+  if (gC >= 1) {
+    return `${Math.round(gC)} g C`
+  }
+  return '< 1 g C'
 }
 
 export function buildTreeOfLifeRoute(

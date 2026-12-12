@@ -9,6 +9,8 @@ import type {
   SpeciesSortKey,
 } from '#shared/types/genomes'
 
+export const SPECIES_BIOMASS_MAX_GTC = 5.5
+
 export const DOMAIN_GROUPS: Record<Domain, string[]> = {
   Bacteria: ['bacteria'],
   Eukaryota: [
@@ -30,7 +32,10 @@ export const DOMAIN_SQL = `CASE
   ELSE 'Eukaryota'
 END`
 
-export const NCBI_URL_SQL = `'https://www.ncbi.nlm.nih.gov/datasets/genome/' || best_accession || '/'`
+export const NCBI_URL_SQL = `CASE
+  WHEN best_accession != '' THEN 'https://www.ncbi.nlm.nih.gov/datasets/genome/' || best_accession || '/'
+  ELSE 'https://www.ncbi.nlm.nih.gov/datasets/taxonomy/' || species_taxid || '/'
+END`
 
 export const SPECIES_SELECT_COLUMNS = `
   species_taxid,
@@ -52,7 +57,12 @@ export const SPECIES_SELECT_COLUMNS = `
   release_date,
   ${NCBI_URL_SQL} AS ncbi_url,
   wikipedia_id,
-  wikipedia_source
+  wikipedia_source,
+  biomass_gtc,
+  biomass_low_gtc,
+  biomass_high_gtc,
+  biomass_wet_mt,
+  biomass_kind
 `
 
 export function deriveFtpPath(
@@ -143,6 +153,8 @@ const REST_BP_SQL =
 const IS_EUKARYOTE_SQL =
   "ncbi_group IN ('fungi', 'invertebrate', 'plant', 'protozoa', 'vertebrate_mammalian', 'vertebrate_other')"
 
+const BIOMASS_SQL = 'biomass_gtc'
+
 export const SORT_EXPRESSIONS: Record<SpeciesSortKey, string> = {
   name: 'scientific_name',
   domain: DOMAIN_SQL,
@@ -164,6 +176,7 @@ export const SORT_EXPRESSIONS: Record<SpeciesSortKey, string> = {
   noncoding_bp: REST_BP_SQL,
   coding_pct:
     'CASE WHEN genome_size_bp > 0 AND total_gene_count IS NOT NULL THEN MIN(100.0, total_gene_count * 100000.0 / genome_size_bp) ELSE NULL END',
+  biomass: BIOMASS_SQL,
   accession: 'best_accession',
 }
 

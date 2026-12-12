@@ -49,6 +49,11 @@ export interface SpeciesRow {
   ncbi_url: string
   wikipedia_id: string | null
   wikipedia_source: string | null
+  biomass_gtc: number | null
+  biomass_low_gtc: number | null
+  biomass_high_gtc: number | null
+  biomass_wet_mt: number | null
+  biomass_kind: string | null
 }
 
 export const SPECIES_SORT_KEYS = [
@@ -68,6 +73,7 @@ export const SPECIES_SORT_KEYS = [
   'intergenic_bp',
   'noncoding_bp',
   'coding_pct',
+  'biomass',
   'accession',
 ] as const
 

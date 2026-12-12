@@ -1,9 +1,10 @@
 <script setup lang="ts">
-import { computed, onBeforeUnmount, onMounted, ref, watch } from '#imports'
-import EvolutionaryTimeline from '~/components/EvolutionaryTimeline.vue'
+import { ref, watch } from '#imports'
+import BiomassCard from '~/components/BiomassCard.vue'
+import EvolutionaryTimelineCard from '~/components/EvolutionaryTimelineCard.vue'
+import RightDetailDrawer from '~/components/RightDetailDrawer.vue'
+import WikipediaCard from '~/components/WikipediaCard.vue'
 import { useGenomesDb } from '~/composables/useGenomesDb'
-import { useRightPanelResize } from '~/composables/useRightPanelResize'
-import { formatGtC, getBiomassByTaxid, getBiomassReference } from '~/utils/biomass'
 import {
   ASSEMBLY_LEVEL_CHIP,
   DOMAIN_META,
@@ -16,7 +17,6 @@ import type { GlossaryTermId } from '~/utils/glossary'
 import type { GeoSpanSelection, SummaryResponse, TaxonDetailResponse } from '#shared/types/genomes'
 
 const { getTaxonDetail, getSummary } = useGenomesDb()
-const { panelWidth, isResizing, startResize, resetWidth } = useRightPanelResize()
 
 const DOMAIN_TAXID_MAP: Record<string, number> = {
   Bacteria: 2,
@@ -39,46 +39,16 @@ const emit = defineEmits<{
 const detail = ref<TaxonDetailResponse | null>(null)
 const lifeSummary = ref<SummaryResponse | null>(null)
 const loading = ref(false)
-
-const taxonBiomass = computed(() => {
-  const taxid = detail.value?.node.taxid
-  return taxid != null ? (getBiomassByTaxid(taxid) ?? null) : null
-})
-
-const taxonBiomassRefs = computed(() => {
-  if (!taxonBiomass.value) return []
-  return taxonBiomass.value.refIds
-    .map(id => getBiomassReference(id))
-    .filter((r): r is NonNullable<typeof r> => Boolean(r))
-})
 let detailSeq = 0
-
-interface WikiSummary {
-  title: string
-  description?: string
-  extract?: string
-  thumbnail?: { source: string; width: number; height: number }
-  url?: string
-}
-
-const wikiSummary = ref<WikiSummary | null>(null)
-const wikiLoading = ref(false)
-let wikiAbort: AbortController | null = null
 
 watch(
   () => props.taxid,
   async id => {
     const seq = ++detailSeq
-    if (wikiAbort) {
-      wikiAbort.abort()
-      wikiAbort = null
-    }
     detail.value = null
     lifeSummary.value = null
-    wikiSummary.value = null
     if (!id) {
       loading.value = false
-      wikiLoading.value = false
       return
     }
 
@@ -91,39 +61,6 @@ watch(
       if (seq !== detailSeq) return
       detail.value = res
       lifeSummary.value = summaryRes
-
-      const wikiId = res.node.wikipedia_id
-      if (wikiId && typeof window !== 'undefined') {
-        const wController = new AbortController()
-        wikiAbort = wController
-        wikiLoading.value = true
-        try {
-          const wRes = await fetch(
-            `https://en.wikipedia.org/api/rest_v1/page/summary/${encodeURIComponent(wikiId)}`,
-            { signal: wController.signal }
-          )
-          if (wRes.ok && !wController.signal.aborted) {
-            const wData = (await wRes.json()) as {
-              title?: string
-              description?: string
-              extract?: string
-              thumbnail?: { source: string; width: number; height: number }
-              content_urls?: { desktop?: { page?: string } }
-            }
-            wikiSummary.value = {
-              title: wData.title ?? wikiId.replace(/_/g, ' '),
-              description: wData.description,
-              extract: wData.extract,
-              thumbnail: wData.thumbnail,
-              url: wData.content_urls?.desktop?.page,
-            }
-          }
-        } catch {
-          // Ignore abort / network errors
-        } finally {
-          if (!wController.signal.aborted) wikiLoading.value = false
-        }
-      }
     } catch {
       // Ignore transient errors
     } finally {
@@ -132,34 +69,10 @@ watch(
   },
   { immediate: true }
 )
-
-function onKeydown(event: KeyboardEvent) {
-  if (event.key === 'Escape' && props.taxid) emit('close')
-}
-
-onMounted(() => window.addEventListener('keydown', onKeydown))
-onBeforeUnmount(() => window.removeEventListener('keydown', onKeydown))
 </script>
 
 <template>
-  <aside
-    v-if="taxid"
-    class="relative flex h-full w-full shrink-0 flex-col overflow-y-auto border-l border-theme-border bg-theme-background p-5 scrollbar-thin"
-    :class="[panelWidth != null ? '' : 'md:w-[400px] lg:w-[440px]']"
-    :style="panelWidth != null ? { width: `${panelWidth}px` } : undefined"
-    aria-label="Taxon details"
-  >
-    <!-- Draggable left-edge resize handle -->
-    <div
-      role="separator"
-      aria-orientation="vertical"
-      aria-label="Resize right panel"
-      title="Drag to resize panel (double-click to reset)"
-      class="absolute inset-y-0 left-0 z-30 w-1.5 -translate-x-1/2 cursor-col-resize select-none transition-colors hover:bg-[#2383e2]/40"
-      :class="isResizing ? 'bg-[#2383e2]/55' : ''"
-      @pointerdown.prevent="startResize"
-      @dblclick.prevent="resetWidth"
-    />
+  <RightDetailDrawer v-if="taxid" label="Taxon details" @close="emit('close')">
     <div v-if="loading && !detail" class="space-y-4">
       <div class="flex items-center justify-between">
         <div class="skeleton h-5 w-28" />
@@ -233,62 +146,7 @@ onBeforeUnmount(() => window.removeEventListener('keydown', onKeydown))
       </div>
 
       <!-- Wikipedia Preview Card -->
-      <div
-        v-if="detail.node.wikipedia_id && (wikiLoading || wikiSummary)"
-        class="mt-4 rounded-lg border border-theme-border bg-theme-surface/40 p-3.5"
-      >
-        <div v-if="wikiLoading" class="flex gap-3">
-          <div class="flex-1 space-y-2">
-            <div class="skeleton h-3.5 w-32" />
-            <div class="skeleton h-3 w-48" />
-            <div class="skeleton h-12 w-full" />
-          </div>
-          <div class="skeleton size-18 shrink-0 rounded-md" />
-        </div>
-
-        <div v-else-if="wikiSummary" class="flex items-start gap-3">
-          <div class="min-w-0 flex-1">
-            <div class="flex items-center gap-1.5">
-              <span
-                class="i-mdi-wikipedia shrink-0 text-base text-theme-textmuted"
-                aria-hidden="true"
-              />
-              <a
-                :href="
-                  wikiSummary.url ??
-                  `https://en.wikipedia.org/wiki/${encodeURIComponent(detail.node.wikipedia_id)}`
-                "
-                target="_blank"
-                rel="noopener noreferrer"
-                class="inline-flex min-w-0 items-center gap-1 text-base font-semibold text-theme-text hover:underline"
-              >
-                <span class="truncate">{{ wikiSummary.title }}</span>
-                <span
-                  class="i-mdi-open-in-new shrink-0 text-sm text-theme-textmuted"
-                  aria-hidden="true"
-                />
-              </a>
-            </div>
-            <p v-if="wikiSummary.description" class="mt-0.5 text-sm text-theme-textmuted">
-              {{ wikiSummary.description }}
-            </p>
-            <p
-              v-if="wikiSummary.extract"
-              class="mt-2 line-clamp-5 text-base leading-relaxed text-theme-text"
-            >
-              {{ wikiSummary.extract }}
-            </p>
-          </div>
-
-          <img
-            v-if="wikiSummary.thumbnail"
-            :src="wikiSummary.thumbnail.source"
-            :alt="wikiSummary.title"
-            class="size-20 shrink-0 rounded-md border border-theme-border object-cover"
-            loading="lazy"
-          />
-        </div>
-      </div>
+      <WikipediaCard :wikipedia-id="detail.node.wikipedia_id" />
 
       <!-- Life Overview: Callout + Domains + Portals -->
       <template v-if="detail.node.taxid === 1 && lifeSummary">
@@ -398,81 +256,15 @@ onBeforeUnmount(() => window.removeEventListener('keydown', onKeydown))
       </div>
 
       <!-- Earth Biomass (when available for this taxon) -->
-      <div
-        v-if="taxonBiomass"
-        class="mt-4 rounded-lg border border-theme-border bg-theme-surface/40 p-3.5"
-      >
-        <div class="flex items-center justify-between gap-2">
-          <button
-            type="button"
-            class="cursor-pointer text-xs font-medium text-theme-textmuted transition-colors hover:text-theme-text hover:underline"
-            title="Open Biomass Breakdown & References in Glossary"
-            @click="emit('select-glossary', 'biomass')"
-          >
-            Earth Biomass
-          </button>
-          <span
-            class="rounded bg-theme-surface px-1.5 py-0.5 font-mono text-[10px] text-theme-textmuted"
-          >
-            {{ taxonBiomass.uncertaintyFold }} uncertainty
-          </span>
-        </div>
-
-        <div class="mt-2 flex items-baseline justify-between gap-2 tabular-nums">
-          <div class="flex items-center gap-2">
-            <span
-              class="inline-block size-2.5 shrink-0 rounded-full"
-              :style="{ backgroundColor: taxonBiomass.color }"
-              aria-hidden="true"
-            />
-            <span class="text-lg font-semibold text-theme-text">
-              {{ formatGtC(taxonBiomass.gtC) }}
-            </span>
-          </div>
-          <span class="text-xs text-theme-textmuted">
-            {{ taxonBiomass.sharePct }}% of Earth (~550 Gt C)
-          </span>
-        </div>
-
-        <p class="mt-1.5 text-xs leading-relaxed text-theme-textmuted">
-          {{ taxonBiomass.uncertaintyNote }}
-        </p>
-
-        <div v-if="taxonBiomassRefs.length" class="mt-2.5 flex flex-wrap gap-1.5">
-          <a
-            v-for="refItem in taxonBiomassRefs"
-            :key="refItem.id"
-            :href="refItem.url"
-            target="_blank"
-            rel="noopener noreferrer"
-            class="inline-flex items-center gap-1 rounded border border-theme-border bg-theme-background px-2 py-0.5 text-[11px] text-theme-textmuted transition-colors hover:border-[#2383e2]/60 hover:text-theme-text"
-          >
-            <span class="i-mdi-open-in-new size-3" aria-hidden="true" />
-            {{ refItem.shortLabel }}
-          </a>
-        </div>
-      </div>
+      <BiomassCard :taxid="detail.node.taxid" @select-glossary="emit('select-glossary', $event)" />
 
       <!-- Evolutionary Timeline -->
-      <div
-        v-if="detail.node.age_mya != null || detail.node.branch_length_mya != null"
-        class="mt-4 rounded-lg border border-theme-border bg-theme-surface/40 p-3.5"
-      >
-        <button
-          type="button"
-          class="mb-2 cursor-pointer text-xs font-medium text-theme-textmuted transition-colors hover:text-theme-text hover:underline"
-          title="About Evolutionary Timeline"
-          @click="emit('select-glossary', 'evolutionary-timeline')"
-        >
-          Evolutionary Timeline
-        </button>
-        <EvolutionaryTimeline
-          interactive-geo
-          :age-mya="detail.node.age_mya"
-          :branch-length-mya="detail.node.branch_length_mya"
-          @select-geo="emit('select-geo', $event)"
-        />
-      </div>
+      <EvolutionaryTimelineCard
+        :age-mya="detail.node.age_mya"
+        :branch-length-mya="detail.node.branch_length_mya"
+        @select-geo="emit('select-geo', $event)"
+        @select-glossary="emit('select-glossary', $event)"
+      />
 
       <!-- Genome Coverage & Assembly Levels -->
       <div
@@ -745,5 +537,5 @@ onBeforeUnmount(() => window.removeEventListener('keydown', onKeydown))
         </a>
       </div>
     </template>
-  </aside>
+  </RightDetailDrawer>
 </template>

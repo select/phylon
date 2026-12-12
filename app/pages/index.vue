@@ -24,7 +24,9 @@ import {
   useSpeciesSearch,
   useTreeNavTick,
 } from '~/composables/useSpeciesTree'
+import { formatGtC } from '~/utils/biomass'
 import { TAXON_ICON_BY_TAXID, formatGenomeSize, formatNumber } from '~/utils/format'
+import { SPECIES_BIOMASS_MAX_GTC } from '#shared/utils/speciesSql'
 import { SPECIES_SORT_KEYS } from '#shared/types/genomes'
 import type {
   HistogramRange,
@@ -686,6 +688,7 @@ const SORT_OPTIONS: { value: SpeciesSortKey; label: string }[] = [
   { value: 'intergenic_bp', label: 'Regulatory & intergenic (%)' },
   { value: 'genes', label: 'Total genes' },
   { value: 'coding_pct', label: 'Coding % of genome' },
+  { value: 'biomass', label: 'Biomass' },
   { value: 'assembly', label: 'Assembly level' },
   { value: 'domain', label: 'Domain' },
   { value: 'phylum', label: 'Phylum' },
@@ -1194,12 +1197,26 @@ const COMPOSITION_LEGEND: {
                     />
                   </button>
                 </th>
+                <th class="n-th hidden w-28 pr-3 @[720px]:table-cell">
+                  <button
+                    type="button"
+                    class="inline-flex cursor-pointer items-center gap-1 hover:text-theme-text"
+                    @click="toggleColumnSort('biomass')"
+                  >
+                    <span class="i-mdi-sprout-outline" />Biomass
+                    <span
+                      v-if="sort === 'biomass'"
+                      :class="dir === 'asc' ? 'i-carbon-arrow-up' : 'i-carbon-arrow-down'"
+                      class="text-[10px] text-theme-text"
+                    />
+                  </button>
+                </th>
               </tr>
             </thead>
             <tbody>
               <tr v-if="topSpacerHeight > 0" aria-hidden="true">
                 <td
-                  :colspan="7"
+                  :colspan="8"
                   :style="{ height: `${topSpacerHeight}px`, padding: 0, border: 0 }"
                 />
               </tr>
@@ -1288,6 +1305,36 @@ const COMPOSITION_LEGEND: {
                     </div>
                     <span v-else class="text-xs text-theme-textmuted">—</span>
                   </td>
+                  <td class="n-td hidden pr-3 @[720px]:table-cell">
+                    <div
+                      v-if="slot.row.biomass_gtc != null"
+                      class="flex w-32 items-center gap-1.5"
+                      :title="`${formatGtC(slot.row.biomass_gtc)} global biomass`"
+                    >
+                      <div class="h-1.5 flex-1 overflow-hidden rounded-full bg-theme-hover">
+                        <div
+                          class="h-full rounded-full bg-[#10b981]"
+                          :style="{
+                            width: `${Math.min(
+                              100,
+                              Math.max(
+                                4,
+                                ((Math.log10(Math.max(1e-7, slot.row.biomass_gtc)) + 7) /
+                                  (Math.log10(SPECIES_BIOMASS_MAX_GTC) + 7)) *
+                                  100
+                              )
+                            )}%`,
+                          }"
+                        />
+                      </div>
+                      <span
+                        class="shrink-0 whitespace-nowrap font-mono text-[11px] tabular-nums text-theme-textmuted"
+                      >
+                        {{ formatGtC(slot.row.biomass_gtc) }}
+                      </span>
+                    </div>
+                    <span v-else class="text-xs text-theme-textmuted">—</span>
+                  </td>
                 </template>
                 <template v-else>
                   <td class="n-td px-3"><span class="skeleton block h-3.5 w-40" /></td>
@@ -1299,16 +1346,17 @@ const COMPOSITION_LEGEND: {
                   </td>
                   <td class="n-td"><span class="skeleton block h-3 w-40" /></td>
                   <td class="n-td pr-3"><span class="skeleton block h-2 w-16" /></td>
+                  <td class="n-td pr-3"><span class="skeleton block h-2 w-20" /></td>
                 </template>
               </tr>
               <tr v-if="bottomSpacerHeight > 0" aria-hidden="true">
                 <td
-                  :colspan="7"
+                  :colspan="8"
                   :style="{ height: `${bottomSpacerHeight}px`, padding: 0, border: 0 }"
                 />
               </tr>
               <tr v-if="data && total === 0">
-                <td colspan="7" class="n-td py-10 text-center text-theme-textmuted">
+                <td colspan="8" class="n-td py-10 text-center text-theme-textmuted">
                   No species match your filters.
                 </td>
               </tr>

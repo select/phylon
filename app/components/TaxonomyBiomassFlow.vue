@@ -6,11 +6,10 @@ import { useGlossary } from '~/composables/useGlossary'
 import {
   formatGtC,
   getBiomassByTaxid,
-  getBiomassReference,
   type BiomassNode,
   type BiomassScaleMode,
 } from '~/utils/biomass'
-import { TAXON_ICON_BY_TAXID, formatNumber } from '~/utils/format'
+import { TAXON_ICON_BY_TAXID } from '~/utils/format'
 
 export interface PhyloTreeNodeData {
   id: string
@@ -81,6 +80,8 @@ interface FlowNode {
   children: FlowNode[]
   biomass: BiomassNode | null
   hasBiomass: boolean
+  hasFlow: boolean
+  projectedGtC: number
   color: string
   weight: number
   x: number
@@ -194,9 +195,9 @@ const layout = computed(() => {
 
   const maxDepth = Math.max(0, ...allHierarchyNodes.map(n => n.depth))
   const rawW = Math.floor(containerWidth.value || 460)
-  // Compact phylogram-style X step: up to 108px for shallow trees, shrinking smoothly to 32px for deep trees
+  // Compact phylogram-style X step: up to 124px for shallow trees, shrinking smoothly to 32px for deep trees
   const colStep =
-    maxDepth > 0 ? Math.max(32, Math.min(108, Math.floor((rawW - PAD_L - PAD_R) / maxDepth))) : 0
+    maxDepth > 0 ? Math.max(32, Math.min(124, Math.floor((rawW - PAD_L - PAD_R) / maxDepth))) : 0
   const canvasW = Math.max(rawW, PAD_L + PAD_R + maxDepth * colStep)
   const colX = (depth: number) => PAD_L + depth * colStep
 
@@ -222,6 +223,8 @@ const layout = computed(() => {
       children: [],
       biomass,
       hasBiomass,
+      hasFlow: hasBiomass,
+      projectedGtC: biomass?.gtC ?? 0,
       color: biomass?.color ?? getDomainColor(hNode),
       weight: biomass ? getScaledWeight(biomass.gtC, scaleMode.value) : 0,
       x: colX(hNode.depth),
@@ -244,45 +247,110 @@ const layout = computed(() => {
     nodesByDepth.set(hNode.depth, colList)
   }
 
-  // Bottom-up minimum height for known-biomass branches
+  // Bottom-up effective Gt C & minimum height:
+  // 1. Direct biomass nodes propagate upward even through intermediate taxa without direct
+  //    entries (e.g. Chordata -> Mammalia -> Primates -> Hominidae -> Homo -> Homo sapiens),
+  //    so Sankey flow ribbons stay continuous from Life down to every known species/clade.
+  // 2. In phylo mode, Eukaryota (468 Gt C) is a child of Archaea (domain 7 Gt C), so the
+  //    Archaea clade carries 7 + 468 = 475 Gt C (leaving a 7 Gt C remainder step on Archaea).
+  const effectiveGtCById = new Map<string, number>()
+  const restGtCById = new Map<string, number>()
   const minKnownH = new Map<string, number>()
+
   for (let d = maxDepth; d >= 0; d--) {
     for (const fNode of nodesByDepth.get(d) ?? []) {
-      if (!fNode.hasBiomass) {
+      const flowKids = fNode.children.filter(c => c.hasFlow)
+      if (!fNode.hasBiomass && flowKids.length === 0) {
+        fNode.hasFlow = false
+        effectiveGtCById.set(fNode.id, 0)
         minKnownH.set(fNode.id, UNKNOWN_PILL_H)
         continue
       }
-      const knownKids = fNode.children.filter(c => c.hasBiomass)
-      if (knownKids.length === 0) {
+
+      fNode.hasFlow = true
+      if (flowKids.length === 0 && fNode.biomass) {
+        fNode.projectedGtC = fNode.biomass.gtC
+        effectiveGtCById.set(fNode.id, fNode.biomass.gtC)
         minKnownH.set(fNode.id, minRibbonH)
       } else {
-        const sumMin = knownKids.reduce((s, k) => s + (minKnownH.get(k.id) ?? minRibbonH), 0)
-        minKnownH.set(fNode.id, sumMin)
+        const sumKidGtC = flowKids.reduce((s, k) => s + (effectiveGtCById.get(k.id) ?? 0), 0)
+        const ownGtC = fNode.biomass?.gtC ?? 0
+        const isInclusiveRemainder = fNode.hasBiomass && fNode.data.taxid === 2157
+        const effGtC = fNode.hasBiomass
+          ? isInclusiveRemainder
+            ? ownGtC + sumKidGtC
+            : Math.max(ownGtC, sumKidGtC)
+          : sumKidGtC
+        const restGtC = fNode.hasBiomass
+          ? isInclusiveRemainder
+            ? ownGtC
+            : Math.max(0, effGtC - sumKidGtC)
+          : 0
+
+        fNode.projectedGtC = effGtC
+        if (!fNode.hasBiomass && flowKids.length === 1) {
+          fNode.color = flowKids[0]!.color
+        }
+        effectiveGtCById.set(fNode.id, effGtC)
+        if (restGtC > 0.5) {
+          restGtCById.set(fNode.id, restGtC)
+        }
+        const sumMin = flowKids.reduce((s, k) => s + (minKnownH.get(k.id) ?? minRibbonH), 0)
+        minKnownH.set(fNode.id, sumMin + (restGtC > 0.5 ? minRibbonH : 0))
       }
     }
   }
 
-  // Top-down exact flow conservation for known-biomass nodes
+  for (let d = 0; d <= maxDepth; d++) {
+    for (const fNode of nodesByDepth.get(d) ?? []) {
+      if (fNode.hasFlow) {
+        fNode.weight = getScaledWeight(effectiveGtCById.get(fNode.id) ?? 0.0001, scaleMode.value)
+        fNode.h = minRibbonH
+      }
+    }
+  }
+
+  // Top-down exact flow conservation for flow-carrying nodes (including remainder step)
   const rootFlow = flowByHierarchy.get(rootH)!
   const rootAvailH = Math.max(BASE_ROOT_H, Math.floor((containerHeight.value || 460) - 96))
-  if (rootFlow.hasBiomass) {
+  if (rootFlow.hasFlow) {
     rootFlow.h = Math.max(rootAvailH * 0.72, minKnownH.get(rootFlow.id) ?? minRibbonH)
   }
 
   const ribbonThicknessByTargetId = new Map<string, number>()
+  const restThicknessByParentId = new Map<string, number>()
   for (let d = 0; d <= maxDepth; d++) {
     for (const parent of nodesByDepth.get(d) ?? []) {
-      if (!parent.hasBiomass) continue
-      const knownKids = parent.children.filter(c => c.hasBiomass)
+      if (!parent.hasFlow) continue
+      const knownKids = parent.children.filter(c => c.hasFlow)
       if (knownKids.length === 0) continue
 
-      const kidMins = knownKids.map(k => minKnownH.get(k.id) ?? minRibbonH)
-      const thicknesses = allocatePortHeights(knownKids, parent.h, kidMins)
-      knownKids.forEach((kid, idx) => {
-        const t = thicknesses[idx] ?? minRibbonH
-        ribbonThicknessByTargetId.set(kid.id, t)
-        kid.h = t
-      })
+      const restGtC = restGtCById.get(parent.id) ?? 0
+      const hasRest = restGtC > 0.5
+      if (hasRest) {
+        const restDummy: FlowNode = {
+          ...parent,
+          id: `${parent.id}__rest`,
+          weight: getScaledWeight(restGtC, scaleMode.value),
+        }
+        const items = [...knownKids, restDummy]
+        const mins = [...knownKids.map(k => minKnownH.get(k.id) ?? minRibbonH), minRibbonH]
+        const thicknesses = allocatePortHeights(items, parent.h, mins)
+        knownKids.forEach((kid, idx) => {
+          const t = thicknesses[idx] ?? minRibbonH
+          ribbonThicknessByTargetId.set(kid.id, t)
+          kid.h = t
+        })
+        restThicknessByParentId.set(parent.id, thicknesses[knownKids.length] ?? minRibbonH)
+      } else {
+        const kidMins = knownKids.map(k => minKnownH.get(k.id) ?? minRibbonH)
+        const thicknesses = allocatePortHeights(knownKids, parent.h, kidMins)
+        knownKids.forEach((kid, idx) => {
+          const t = thicknesses[idx] ?? minRibbonH
+          ribbonThicknessByTargetId.set(kid.id, t)
+          kid.h = t
+        })
+      }
     }
   }
 
@@ -298,84 +366,78 @@ const layout = computed(() => {
     if (kids.length === 0) {
       const top = cursorY
       fNode.y = top + (ownSlotH - fNode.h) / 2
-      fNode.labelSide = fNode.depth === 0 || !fNode.hasBiomass ? 'right' : 'left'
-      fNode.labelX = fNode.labelSide === 'right' ? fNode.x + fNode.w + 8 : fNode.x - 8
+      fNode.labelSide = fNode.depth === 0 || !fNode.hasFlow ? 'right' : 'left'
+      fNode.labelX = fNode.labelSide === 'right' ? fNode.x + fNode.w + 6 : fNode.x + fNode.w
       fNode.labelY = fNode.y + fNode.h / 2
-      cursorY += ownSlotH
-      return { minY: top, maxY: top + ownSlotH }
+      cursorY = Math.max(cursorY + ownSlotH, fNode.y + fNode.h + NODE_GAP)
+      return { minY: top, maxY: cursorY }
     }
 
-    if (kids.length === 1) {
-      // Single child: reserve a clean row above if parent label could collide with child label
-      const parentTop = cursorY
-      if (!fNode.hasBiomass) {
-        cursorY += LABEL_ROW_H
-      }
-      const childSpan = assignSubtreeY(kids[0]!)
-      const spanH = childSpan.maxY - childSpan.minY
-      if (fNode.hasBiomass && fNode.h >= LABEL_ROW_H) {
-        fNode.y = childSpan.minY + (spanH - fNode.h) / 2
-      } else {
-        fNode.y = parentTop + (LABEL_ROW_H - fNode.h) / 2
-      }
-      fNode.labelSide = fNode.depth === 0 || !fNode.hasBiomass ? 'right' : 'left'
-      fNode.labelX = fNode.labelSide === 'right' ? fNode.x + fNode.w + 8 : fNode.x - 8
-      fNode.labelY = fNode.y + fNode.h / 2
-      return {
-        minY: Math.min(parentTop, childSpan.minY, fNode.y),
-        maxY: Math.max(childSpan.maxY, fNode.y + fNode.h + NODE_GAP),
-      }
-    }
-
-    // 2+ children: split upper & lower halves and reserve a center row for the parent pill/label
-    // when the parent is compact (unknown biomass or short pill) so its label never touches kids
-    const midIdx = Math.ceil(kids.length / 2)
+    const knownKids = kids.filter(k => k.hasFlow)
+    const unknownKids = kids.filter(k => !k.hasFlow)
+    const startY = cursorY
     let minY = Infinity
     let maxY = -Infinity
 
-    for (let i = 0; i < midIdx; i++) {
-      const s = assignSubtreeY(kids[i]!)
-      if (s.minY < minY) minY = s.minY
-      if (s.maxY > maxY) maxY = s.maxY
-    }
+    if (knownKids.length > 0) {
+      // 1. Lay out known-biomass children first (top)
+      for (const k of knownKids) {
+        const s = assignSubtreeY(k)
+        if (s.minY < minY) minY = s.minY
+        if (s.maxY > maxY) maxY = s.maxY
+      }
 
-    const centerSlotTop = cursorY
-    const needsCenterSlot = !fNode.hasBiomass || fNode.h < LABEL_ROW_H * 1.5
-    if (needsCenterSlot) {
-      cursorY += LABEL_ROW_H
-    }
+      // 2. Align parent pill cleanly with known-biomass children (+ remainder step at bottom)
+      if (knownKids.length === 1) {
+        fNode.y = knownKids[0]!.y
+      } else {
+        const restT = restThicknessByParentId.get(fNode.id) ?? 0
+        const lastKnown = knownKids[knownKids.length - 1]!
+        fNode.y = lastKnown.y + lastKnown.h + restT - fNode.h
+      }
+      if (fNode.y < startY) {
+        const delta = startY - fNode.y
+        const shiftSubtree = (n: FlowNode) => {
+          n.y += delta
+          n.labelY += delta
+          for (const c of n.children) shiftSubtree(c)
+        }
+        for (const k of knownKids) shiftSubtree(k)
+        fNode.y += delta
+        minY += delta
+        maxY += delta
+        cursorY += delta
+      }
 
-    for (let i = midIdx; i < kids.length; i++) {
-      const s = assignSubtreeY(kids[i]!)
-      if (s.minY < minY) minY = s.minY
-      if (s.maxY > maxY) maxY = s.maxY
-    }
+      minY = Math.min(minY, fNode.y)
+      maxY = Math.max(maxY, fNode.y + fNode.h + NODE_GAP)
+      cursorY = Math.max(cursorY, fNode.y + fNode.h + NODE_GAP)
 
-    // If this node has known-biomass children, align the parent pill so the main trunk
-    // flows straight horizontally into its largest/primary known child (and smaller upper
-    // children curve gently upward), rather than offsetting for unknown-biomass leaves!
-    const totalSpanH = maxY - minY
-    const knownKids = kids.filter(k => k.hasBiomass)
-    if (fNode.hasBiomass && knownKids.length === 1) {
-      fNode.y = knownKids[0]!.y
-    } else if (fNode.hasBiomass && knownKids.length > 1) {
-      // Align bottom of parent pill with bottom of the last (largest) known child so the main
-      // trunk flows straight and upper branches curve gently upwards
-      const lastKnown = knownKids[knownKids.length - 1]!
-      fNode.y = lastKnown.y + lastKnown.h - fNode.h
-    } else if (needsCenterSlot) {
-      fNode.y = centerSlotTop + (LABEL_ROW_H - fNode.h) / 2
+      // 3. Lay out unknown-biomass children cleanly BELOW the parent bar (like Screenshot 2)
+      for (const k of unknownKids) {
+        const s = assignSubtreeY(k)
+        if (s.minY < minY) minY = s.minY
+        if (s.maxY > maxY) maxY = s.maxY
+      }
     } else {
-      fNode.y = minY + (totalSpanH - fNode.h) / 2
+      // Only unknown-biomass children (e.g. Bacteria): lay out children, center parent, advance cursorY
+      for (const k of unknownKids) {
+        const s = assignSubtreeY(k)
+        if (s.minY < minY) minY = s.minY
+        if (s.maxY > maxY) maxY = s.maxY
+      }
+      const totalSpanH = maxY - minY
+      fNode.y = Math.max(startY, minY + (totalSpanH - fNode.h) / 2)
+      minY = Math.min(minY, fNode.y)
+      maxY = Math.max(maxY, fNode.y + fNode.h + NODE_GAP)
+      cursorY = Math.max(cursorY, maxY)
     }
-    fNode.labelSide = fNode.depth === 0 || !fNode.hasBiomass ? 'right' : 'left'
-    fNode.labelX = fNode.labelSide === 'right' ? fNode.x + fNode.w + 8 : fNode.x - 8
+
+    fNode.labelSide = fNode.depth === 0 || !fNode.hasFlow ? 'right' : 'left'
+    fNode.labelX = fNode.labelSide === 'right' ? fNode.x + fNode.w + 6 : fNode.x + fNode.w
     fNode.labelY = fNode.y + fNode.h / 2
 
-    return {
-      minY: Math.min(minY, fNode.y),
-      maxY: Math.max(maxY, fNode.y + fNode.h + NODE_GAP),
-    }
+    return { minY, maxY }
   }
 
   const rootSpan = assignSubtreeY(rootFlow)
@@ -411,10 +473,10 @@ const layout = computed(() => {
   const unknownLinks: UnknownLink[] = []
 
   for (const parent of allNodes) {
-    const knownKids = parent.children.filter(c => c.hasBiomass)
-    const unknownKids = parent.children.filter(c => !c.hasBiomass)
+    const knownKids = parent.children.filter(c => c.hasFlow)
+    const unknownKids = parent.children.filter(c => !c.hasFlow)
 
-    if (parent.hasBiomass && knownKids.length > 0) {
+    if (parent.hasFlow && knownKids.length > 0) {
       let exitCursorY = parent.y
       for (const kid of knownKids) {
         const thickness = ribbonThicknessByTargetId.get(kid.id) ?? minRibbonH
@@ -447,9 +509,10 @@ const layout = computed(() => {
 
     // Unknown-biomass children use crisp phylogram elbow edges (vertical drop + 4px rounded corner + horizontal)
     if (unknownKids.length > 0) {
+      const restT = restThicknessByParentId.get(parent.id) ?? 0
       const startY =
         parent.hasBiomass && knownKids.length > 0
-          ? parent.y + parent.h - 2
+          ? parent.y + parent.h - Math.max(2, restT / 2)
           : parent.y + parent.h / 2
       const x0 = parent.x + parent.w / 2
       const cornerR = 4
@@ -561,12 +624,27 @@ const hoveredFlowNode = computed(() => {
   return layout.value.flowById.get(hoveredNodeId.value) ?? null
 })
 
-const hoveredRefs = computed(() => {
+function parseUncertaintyFold(foldStr: string): number {
+  const m = foldStr.match(/([\d.]+)/)
+  const val = m ? Number(m[1]) : 1
+  return Number.isFinite(val) && val > 1 ? val : 1
+}
+
+const hoveredProgress = computed(() => {
   const b = hoveredFlowNode.value?.biomass
-  if (!b) return []
-  return b.refIds
-    .map(id => getBiomassReference(id))
-    .filter((r): r is NonNullable<typeof r> => Boolean(r))
+  if (!b) return null
+  const fold = parseUncertaintyFold(b.uncertaintyFold)
+  const pct = Math.min(100, Math.max(0, b.sharePct))
+  const lowPct = Math.min(100, Math.max(0, pct / fold))
+  const highPct = Math.min(100, Math.max(pct, pct * fold))
+  return {
+    pct,
+    lowPct,
+    highPct,
+    fold,
+    lowGtC: b.gtC / fold,
+    highGtC: Math.min(550, b.gtC * fold),
+  }
 })
 
 function applyTooltipTransform() {
@@ -749,21 +827,22 @@ onBeforeUnmount(() => {
           </g>
         </svg>
 
-        <!-- Vertical pills for known biomass; compact phylogram dots for unknown biomass -->
+        <!-- Vertical pills for flow-carrying nodes; compact phylogram dots for unknown biomass -->
         <button
           v-for="item in layout.nodes"
           :key="item.id"
           type="button"
           class="absolute cursor-pointer focus:outline-none focus-visible:ring-2 focus-visible:ring-theme-accent"
-          :class="item.hasBiomass ? 'rounded-[2px]' : 'rounded-full'"
+          :class="item.hasFlow ? 'rounded-[2px]' : 'rounded-full'"
           :style="
-            item.hasBiomass
+            item.hasFlow
               ? {
                   left: `${item.x}px`,
                   top: `${item.y}px`,
                   width: `${item.w}px`,
                   height: `${item.h}px`,
                   backgroundColor: item.color,
+                  opacity: item.hasBiomass ? 1 : 0.65,
                 }
               : {
                   left: `${item.x + item.w / 2 - 2.5}px`,
@@ -776,7 +855,9 @@ onBeforeUnmount(() => {
           :aria-label="
             item.biomass
               ? `${item.data.name}: ${formatGtC(item.biomass.gtC)}`
-              : `${item.data.name}: unknown biomass`
+              : item.hasFlow
+                ? `${item.data.name}: at least ${formatGtC(item.projectedGtC)} (projected)`
+                : `${item.data.name}: unknown biomass`
           "
           @mouseenter="onNodeEnter(item.id, $event)"
           @mousemove="onHoverMove"
@@ -784,23 +865,35 @@ onBeforeUnmount(() => {
           @click="emit('node-click', item.data, item.grayed)"
         />
 
-        <!-- Phylo-tree style borderless icon + label pills -->
+        <!-- Phylo-tree style icon + label pills (known-biomass & flow-projected labels get node-colored border) -->
         <button
           v-for="item in layout.nodes"
           :key="`label-${item.id}`"
           type="button"
-          class="absolute inline-flex -translate-y-1/2 cursor-pointer items-center gap-1 whitespace-nowrap rounded px-1.5 py-0.5 text-[11px] focus:outline-none focus-visible:ring-2 focus-visible:ring-theme-accent"
+          class="absolute inline-flex -translate-y-1/2 cursor-pointer items-center gap-1 whitespace-nowrap rounded border px-1.5 py-0.5 text-[11px] focus:outline-none focus-visible:ring-2 focus-visible:ring-theme-accent"
           :class="[
             item.labelSide === 'left' ? '-translate-x-full' : '',
             activeCladeTaxid === item.data.taxid ||
             selectedSpeciesTaxid === item.data.taxid ||
             searchMatchTaxids.has(item.data.taxid)
-              ? 'z-20 bg-[#2383e2]/12 font-semibold text-[#2383e2] dark:text-[#4ea1f3]'
-              : 'bg-theme-background/75 text-theme-text backdrop-blur-[1px]',
+              ? 'z-20 border-[#2383e2]/60 bg-[#2383e2]/12 font-semibold text-[#2383e2] dark:text-[#4ea1f3]'
+              : item.hasFlow
+                ? 'bg-theme-background/85 text-theme-text backdrop-blur-[1px]'
+                : 'border-transparent bg-theme-background/75 text-theme-text backdrop-blur-[1px]',
           ]"
           :style="{
             left: `${item.labelX}px`,
             top: `${item.labelY}px`,
+            borderColor:
+              item.hasFlow &&
+              activeCladeTaxid !== item.data.taxid &&
+              selectedSpeciesTaxid !== item.data.taxid &&
+              !searchMatchTaxids.has(item.data.taxid)
+                ? item.hasBiomass
+                  ? `${item.color}88`
+                  : `${item.color}55`
+                : undefined,
+            borderStyle: item.hasFlow && !item.hasBiomass ? 'dashed' : undefined,
           }"
           @mouseenter="onNodeEnter(item.id, $event)"
           @mousemove="onHoverMove"
@@ -816,9 +909,6 @@ onBeforeUnmount(() => {
           />
           <span :class="item.data.isMoreNode ? 'text-[#2383e2] dark:text-[#4ea1f3]' : ''">
             {{ item.data.name }}
-          </span>
-          <span v-if="item.biomass" class="font-semibold tabular-nums text-theme-text/90">
-            {{ formatGtC(item.biomass.gtC) }}
           </span>
           <span v-if="loadingNodes.has(item.data.taxid)" class="text-[10px] text-theme-textmuted">
             …
@@ -911,23 +1001,18 @@ onBeforeUnmount(() => {
       </div>
     </div>
 
-    <!-- Floating tooltip -->
+    <!-- Floating tooltip (only for known-biomass nodes, matching Phylogram tooltip style) -->
     <Teleport to="body">
       <div
-        v-if="hoveredFlowNode"
+        v-if="hoveredFlowNode?.hasBiomass && hoveredFlowNode.biomass && hoveredProgress"
         ref="tooltipEl"
         role="tooltip"
-        class="pointer-events-none fixed left-0 top-0 z-50 w-[300px] rounded-lg border border-theme-border bg-theme-background/95 p-2.5 text-xs shadow-lg backdrop-blur-sm will-change-transform"
+        class="pointer-events-none fixed left-0 top-0 z-50 w-72 rounded-lg border border-theme-border bg-theme-background/95 p-2.5 text-xs shadow-lg backdrop-blur-sm will-change-transform"
       >
         <div class="flex items-center gap-1.5">
           <span
             class="inline-block size-2.5 shrink-0 rounded-full"
-            :style="{
-              backgroundColor: hoveredFlowNode.hasBiomass ? hoveredFlowNode.color : 'transparent',
-              border: hoveredFlowNode.hasBiomass
-                ? undefined
-                : `1.5px dashed ${hoveredFlowNode.color}`,
-            }"
+            :style="{ backgroundColor: hoveredFlowNode.color }"
             aria-hidden="true"
           />
           <span class="truncate font-semibold text-theme-text">
@@ -935,51 +1020,51 @@ onBeforeUnmount(() => {
           </span>
           <span
             v-if="hoveredFlowNode.data.rank && hoveredFlowNode.data.rank !== 'no rank'"
-            class="ml-auto shrink-0 rounded bg-theme-surface px-1.5 py-0.5 text-[10px] text-theme-textmuted"
+            class="ml-auto shrink-0 rounded bg-theme-surface px-1.5 py-0.5 text-[10px] capitalize text-theme-textmuted"
           >
             {{ hoveredFlowNode.data.rank }}
           </span>
         </div>
 
-        <div
-          v-if="hoveredFlowNode.biomass"
-          class="mt-2 space-y-1.5 border-t border-theme-border/60 pt-2 text-[11px]"
-        >
-          <div class="flex items-baseline justify-between tabular-nums">
-            <span class="font-semibold text-theme-text">
-              {{ formatGtC(hoveredFlowNode.biomass.gtC) }}
-            </span>
-            <span class="text-theme-textmuted">
-              {{ hoveredFlowNode.biomass.sharePct }}% of Earth ·
-              {{ hoveredFlowNode.biomass.uncertaintyFold }}
+        <div class="mt-2 border-t border-theme-border/60 pt-2 text-[11px] tabular-nums">
+          <div class="flex items-center justify-between gap-2">
+            <span class="text-theme-textmuted">Earth biomass</span>
+            <span class="font-mono font-medium tabular-nums text-theme-text">
+              {{ formatGtC(hoveredFlowNode.biomass.gtC) }} / 550 Gt C
+              <span class="text-theme-textmuted">({{ hoveredFlowNode.biomass.sharePct }}%)</span>
             </span>
           </div>
-          <p class="leading-relaxed text-theme-textmuted">
-            {{ hoveredFlowNode.biomass.uncertaintyNote }}
-          </p>
-          <div v-if="hoveredRefs.length > 0" class="flex flex-wrap gap-1 pt-0.5">
-            <span
-              v-for="r in hoveredRefs"
-              :key="r.id"
-              class="rounded bg-theme-surface px-1.5 py-0.5 text-[10px] text-theme-textmuted"
+
+          <!-- Global vs node progress bar with uncertainty error bar -->
+          <div class="relative mt-1.5 h-1.5 w-full rounded-full bg-[#e4e4e7] dark:bg-white/15">
+            <div
+              class="h-full rounded-full"
+              :style="{
+                width: `${Math.max(2, hoveredProgress.pct)}%`,
+                backgroundColor: hoveredFlowNode.color,
+              }"
+            />
+            <div
+              v-if="hoveredProgress.fold > 1"
+              class="absolute top-1/2 -translate-y-1/2"
+              :style="{
+                left: `${hoveredProgress.lowPct}%`,
+                width: `${Math.max(1, hoveredProgress.highPct - hoveredProgress.lowPct)}%`,
+              }"
             >
-              {{ r.shortLabel }}
+              <div class="relative h-px w-full bg-theme-text/80">
+                <span class="absolute left-0 top-1/2 h-2 w-px -translate-y-1/2 bg-theme-text/80" />
+                <span class="absolute right-0 top-1/2 h-2 w-px -translate-y-1/2 bg-theme-text/80" />
+              </div>
+            </div>
+          </div>
+
+          <div class="mt-1 flex items-center justify-between text-[10px] text-theme-textmuted">
+            <span>{{ hoveredFlowNode.biomass.uncertaintyFold }} uncertainty</span>
+            <span class="font-mono tabular-nums">
+              {{ formatGtC(hoveredProgress.lowGtC) }} – {{ formatGtC(hoveredProgress.highGtC) }}
             </span>
           </div>
-        </div>
-
-        <div
-          v-else
-          class="mt-2 border-t border-theme-border/60 pt-2 text-[11px] text-theme-textmuted"
-        >
-          No global biomass estimate mapped to this taxon (dashed hairline).
-          <template v-if="hoveredFlowNode.data.species_count > 0">
-            {{ formatNumber(hoveredFlowNode.data.species_count) }} sequenced species.
-          </template>
-        </div>
-
-        <div class="mt-1.5 text-[10px] text-theme-textmuted/80">
-          Click to expand / filter species table
         </div>
       </div>
     </Teleport>

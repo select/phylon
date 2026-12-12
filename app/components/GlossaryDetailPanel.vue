@@ -3,7 +3,7 @@ import { computed } from '#imports'
 import { NuxtLink } from '#components'
 import AssemblyGauge from '~/components/AssemblyGauge.vue'
 import EvolutionaryTimeline from '~/components/EvolutionaryTimeline.vue'
-import { useRightPanelResize } from '~/composables/useRightPanelResize'
+import RightDetailDrawer from '~/components/RightDetailDrawer.vue'
 import { useTimelineLevels, type TimelineLevelKey } from '~/composables/useTimelineLevels'
 import { formatHumanYearsAgo } from '~/utils/format'
 import { GEO_EONS, GEO_ERAS, GEO_PERIODS, type GeoSpan } from '~/utils/geology'
@@ -21,7 +21,6 @@ const emit = defineEmits<{
   'select-term': [id: GlossaryTermId | null]
 }>()
 
-const { panelWidth, isResizing, startResize, resetWidth } = useRightPanelResize()
 const { levels, activeCount, toggleLevel, resetLevels } = useTimelineLevels()
 
 function levelKeyForGeoKind(kind: 'Period' | 'Era' | 'Eon'): TimelineLevelKey {
@@ -48,24 +47,7 @@ const activeTerm = computed(() =>
 </script>
 
 <template>
-  <aside
-    class="relative flex h-full w-full shrink-0 flex-col overflow-y-auto border-l border-theme-border bg-theme-background p-5 scrollbar-thin"
-    :class="[panelWidth != null ? '' : 'md:w-[400px] lg:w-[440px]']"
-    :style="panelWidth != null ? { width: `${panelWidth}px` } : undefined"
-    aria-label="Genome & phylogeny glossary"
-  >
-    <!-- Draggable left-edge resize handle -->
-    <div
-      role="separator"
-      aria-orientation="vertical"
-      aria-label="Resize right panel"
-      title="Drag to resize panel (double-click to reset)"
-      class="absolute inset-y-0 left-0 z-30 w-1.5 -translate-x-1/2 cursor-col-resize select-none transition-colors hover:bg-[#2383e2]/40"
-      :class="isResizing ? 'bg-[#2383e2]/55' : ''"
-      @pointerdown.prevent="startResize"
-      @dblclick.prevent="resetWidth"
-    />
-
+  <RightDetailDrawer label="Genome & phylogeny glossary" @close="emit('close')">
     <!-- Header -->
     <div class="flex items-start justify-between gap-2 border-b border-theme-border pb-3">
       <div class="min-w-0">
@@ -397,5 +379,5 @@ const activeTerm = computed(() =>
         />
       </button>
     </div>
-  </aside>
+  </RightDetailDrawer>
 </template>

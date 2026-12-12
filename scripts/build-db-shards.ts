@@ -68,6 +68,11 @@ interface SourceSpeciesRow {
   ftp_path: string | null
   wikipedia_id: string | null
   wikipedia_source: string | null
+  biomass_gtc: number | null
+  biomass_low_gtc: number | null
+  biomass_high_gtc: number | null
+  biomass_wet_mt: number | null
+  biomass_kind: string | null
 }
 
 interface SourceTaxaRow {
@@ -326,7 +331,8 @@ function main() {
           species_taxid, scientific_name, phylum, class, family, genus, ncbi_group,
           best_accession, assembly_name, assembly_level, refseq_category, assembly_count,
           genome_size_bp, gc_percent, total_gene_count, protein_coding_gene_count,
-          release_date, ncbi_url, ftp_path, wikipedia_id, wikipedia_source
+          release_date, ncbi_url, ftp_path, wikipedia_id, wikipedia_source,
+          biomass_gtc, biomass_low_gtc, biomass_high_gtc, biomass_wet_mt, biomass_kind
         FROM species`
       )
       .all() as SourceSpeciesRow[]
@@ -364,7 +370,9 @@ function main() {
     }
 
     for (const sp of allSpecies) {
-      const expectedNcbiUrl = `https://www.ncbi.nlm.nih.gov/datasets/genome/${sp.best_accession}/`
+      const expectedNcbiUrl = sp.best_accession
+        ? `https://www.ncbi.nlm.nih.gov/datasets/genome/${sp.best_accession}/`
+        : `https://www.ncbi.nlm.nih.gov/datasets/taxonomy/${sp.species_taxid}/`
       if (sp.ncbi_url !== expectedNcbiUrl) {
         ncbiUrlMismatch++
       }
@@ -616,6 +624,11 @@ function main() {
           release_date TEXT,
           wikipedia_id TEXT,
           wikipedia_source TEXT,
+          biomass_gtc REAL,
+          biomass_low_gtc REAL,
+          biomass_high_gtc REAL,
+          biomass_wet_mt REAL,
+          biomass_kind TEXT,
           parent_taxid INTEGER,
           age_mya REAL,
           branch_length_mya REAL
@@ -628,8 +641,9 @@ function main() {
           best_accession, assembly_name, assembly_level, refseq_category, assembly_count,
           genome_size_bp, gc_percent, total_gene_count, protein_coding_gene_count,
           release_date, wikipedia_id, wikipedia_source,
+          biomass_gtc, biomass_low_gtc, biomass_high_gtc, biomass_wet_mt, biomass_kind,
           parent_taxid, age_mya, branch_length_mya
-        ) VALUES (?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?)
+        ) VALUES (?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?)
       `)
 
       shardDb.transaction(() => {
@@ -655,6 +669,11 @@ function main() {
             sp.release_date,
             sp.wikipedia_id,
             sp.wikipedia_source,
+            sp.biomass_gtc,
+            sp.biomass_low_gtc,
+            sp.biomass_high_gtc,
+            sp.biomass_wet_mt,
+            sp.biomass_kind,
             tn?.parent_taxid ?? null,
             tn?.age_mya ?? null,
             tn?.branch_length_mya ?? null
