@@ -95,80 +95,83 @@ export function buildTimeStory(
 }
 
 // ---------------------------------------------------------------------------
-// Act II - Physical Size
+// Size
 // ---------------------------------------------------------------------------
 
-const SIZE_BENCHMARKS = [
-  { label: 'a typical virus', lengthM: 1e-7, skipTaxids: new Set<number>() },
-  { label: 'an E. coli cell', lengthM: 2e-6, skipTaxids: new Set([562]) },
-  { label: 'a grain of sand', lengthM: 1e-3, skipTaxids: new Set<number>() },
-  { label: 'a human', lengthM: 1.7, skipTaxids: new Set([9606]) },
-  { label: 'a blue whale', lengthM: 25, skipTaxids: new Set([9771]) },
-] as const
-
 export function buildSizeStory(sp: SpeciesRow): StoryToken[] {
-  const len = sp.body_length_m
-  const mass = sp.body_mass_g
-  const vol = sp.body_volume_m3
+  const len = sp.body_length_m != null && sp.body_length_m > 0 ? sp.body_length_m : null
+  const width = sp.body_width_m != null && sp.body_width_m > 0 ? sp.body_width_m : null
+  const mass = sp.body_mass_g != null && sp.body_mass_g > 0 ? sp.body_mass_g : null
+  const vol = sp.body_volume_m3 != null && sp.body_volume_m3 > 0 ? sp.body_volume_m3 : null
   if (len == null && mass == null && vol == null) return []
 
   const t: StoryToken[] = []
-  const isEstimate = sp.size_basis === 'genus' || sp.size_basis === 'family'
-
-  if (len != null && len > 0) {
-    t.push(
-      isEstimate ? 'Estimated at ' : 'Measures roughly ',
-      num(formatPhysicalLength(len)),
-      ' in ',
-      term('length', 'body-size')
-    )
-    if (mass != null && mass > 0) {
-      t.push(' with a body mass of ', num(formatPhysicalMass(mass)))
-    } else if (vol != null && vol > 0) {
-      t.push(' with a biovolume of ', num(formatPhysicalVolume(vol)))
-    }
-
-    // Pick closest benchmark by log10 distance
-    const logLen = Math.log10(len)
-    let best = SIZE_BENCHMARKS[0] as (typeof SIZE_BENCHMARKS)[number]
-    let bestDist = Infinity
-    for (const b of SIZE_BENCHMARKS) {
-      if (b.skipTaxids.has(sp.species_taxid)) continue
-      const d = Math.abs(logLen - Math.log10(b.lengthM))
-      if (d < bestDist) {
-        bestDist = d
-        best = b
-      }
-    }
-    const ratio = len / best.lengthM
-    if (ratio >= 0.75 && ratio <= 1.35) {
-      t.push(' — comparable in scale to ', best.label, '.')
-    } else if (ratio > 1.35) {
-      t.push(' — roughly ', num(`${formatRatio(ratio)}×`), ' the length of ', best.label, '.')
-    } else {
-      t.push(' — roughly ', num(`1/${formatRatio(1 / ratio)}`), ' the length of ', best.label, '.')
-    }
-    return t
+  if (len != null) {
+    t.push('Measures ', num(`~${formatPhysicalLength(len)}`), ' in ', term('length', 'body-size'))
+    if (width != null) t.push(' and ', num(`~${formatPhysicalLength(width)}`), ' across')
   }
-
-  if (mass != null && mass > 0) {
+  if (mass != null) {
     t.push(
-      isEstimate ? 'Estimated body mass of ' : 'Typical body mass of ',
-      num(formatPhysicalMass(mass))
+      t.length ? ', with a mass of ' : 'Has a body mass of ',
+      num(`~${formatPhysicalMass(mass)}`)
     )
-    if (vol != null && vol > 0) {
-      t.push(' (', num(formatPhysicalVolume(vol)), ' ', term('biovolume', 'body-size'), ')')
-    }
-    t.push('.')
-    return t
   }
-
-  if (vol != null && vol > 0) {
+  if (vol != null) {
     t.push(
-      isEstimate ? 'Estimated ' : 'Typical ',
+      t.length ? ' and a ' : 'Has a ',
       term('biovolume', 'body-size'),
       ' of ',
-      num(formatPhysicalVolume(vol)),
+      num(`~${formatPhysicalVolume(vol)}`)
+    )
+  }
+  t.push('.')
+  if (sp.size_basis === 'genus' || sp.size_basis === 'family') {
+    t.push(` Values are a ${sp.size_basis}-level median, not a species measurement.`)
+  }
+  return t
+}
+
+export interface CladeSizeInput {
+  sized: number
+  sequenced: number
+  minLengthM: number | null
+  maxLengthM: number | null
+  medianLengthM: number | null
+  medianVolumeM3: number | null
+}
+
+export function buildCladeSizeStory(s: CladeSizeInput): StoryToken[] {
+  if (s.sized <= 0) return []
+  const t: StoryToken[] = [
+    term('Body sizes', 'body-size'),
+    ' are recorded for ',
+    num(formatNumber(s.sized)),
+  ]
+  if (s.sequenced > 0) t.push(' of ', num(formatNumber(s.sequenced)), ' sequenced species.')
+  else t.push(' species.')
+
+  if (s.minLengthM && s.maxLengthM && s.maxLengthM > s.minLengthM) {
+    const orders = Math.log10(s.maxLengthM / s.minLengthM)
+    t.push(
+      ' Lengths range from ',
+      num(formatPhysicalLength(s.minLengthM)),
+      ' to ',
+      num(formatPhysicalLength(s.maxLengthM))
+    )
+    if (orders >= 1)
+      t.push(', spanning ', num(`${Number(orders.toFixed(1))}`), ' orders of magnitude')
+    else t.push(', a ', num(`${formatRatio(s.maxLengthM / s.minLengthM)}-fold`), ' range')
+    if (s.medianLengthM) t.push(' (median ', num(formatPhysicalLength(s.medianLengthM)), ')')
+    t.push('.')
+  } else if (s.medianLengthM) {
+    t.push(' Median length ', num(formatPhysicalLength(s.medianLengthM)), '.')
+  }
+  if (s.medianVolumeM3) {
+    t.push(
+      ' Median ',
+      term('biovolume', 'body-size'),
+      ' ',
+      num(formatPhysicalVolume(s.medianVolumeM3)),
       '.'
     )
   }

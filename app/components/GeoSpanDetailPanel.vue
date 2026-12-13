@@ -153,7 +153,7 @@ const stats = computed(() => [
 
       <!-- Chapter: Timeline -->
       <section aria-label="Timeline">
-        <StoryChapter numeral="I" title="Timeline" />
+        <StoryChapter title="Timeline" />
         <StoryProse size="lead" :tokens="story" />
 
         <dl class="mt-4 grid grid-cols-3 gap-x-3 border-y border-theme-border py-3">
@@ -184,7 +184,7 @@ const stats = computed(() => [
 
       <!-- Chapter: Subdivisions -->
       <section v-if="subdivisions.length" :aria-label="subKindLabel">
-        <StoryChapter numeral="II" :title="subKindLabel" :meta="`${subdivisions.length}`" />
+        <StoryChapter :title="subKindLabel" :meta="`${subdivisions.length}`" />
         <ul class="divide-y divide-theme-border/70">
           <li v-for="sub in subdivisions" :key="sub.label">
             <button

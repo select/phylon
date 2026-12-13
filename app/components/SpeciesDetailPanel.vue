@@ -418,9 +418,9 @@ function getLineageTaxid(label: string, value: string | null): number | null {
         </figure>
       </section>
 
-      <!-- Chapter: Individual Size & Volume -->
-      <section v-if="hasPhysicalSize" aria-label="Individual Size & Volume">
-        <StoryChapter title="Individual Size & Volume" />
+      <!-- Chapter: Size -->
+      <section v-if="hasPhysicalSize" aria-label="Size">
+        <StoryChapter title="Size" />
         <StoryProse
           v-if="sizeStory.length"
           class="mb-4"

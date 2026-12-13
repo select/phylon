@@ -8,6 +8,7 @@ import { useTimelineLevels, type TimelineLevelKey } from '~/composables/useTimel
 import { formatHumanYearsAgo } from '~/utils/format'
 import { GEO_EONS, GEO_ERAS, GEO_PERIODS, type GeoSpan } from '~/utils/geology'
 import { BIOMASS_NODES, BIOMASS_REFERENCES, formatGtC } from '~/utils/biomass'
+import { ORGANISM_SIZE_REFERENCES } from '~/utils/organismSizeSources'
 import { GLOSSARY_TERMS, type GlossaryTermId } from '~/utils/glossary'
 
 const props = defineProps<{
@@ -324,6 +325,48 @@ const activeTerm = computed(() =>
           </ol>
         </div>
       </template>
+
+      <!-- Individual Body Size & Mass References (for 'body-size' glossary entry) -->
+      <div
+        v-if="activeTerm.id === 'body-size'"
+        class="rounded-lg border border-theme-border bg-theme-surface/40 p-3.5"
+      >
+        <div class="mb-2 text-xs font-medium text-theme-textmuted">
+          Data Sources &amp; References ({{ ORGANISM_SIZE_REFERENCES.length }})
+        </div>
+        <p class="mb-3 text-xs leading-relaxed text-theme-textmuted">
+          Individual length, width, mass, and biovolume values are aggregated from peer-reviewed
+          trait syntheses across all domains (prioritizing direct species measurements over genus or
+          family medians).
+        </p>
+        <ol class="space-y-2.5 text-xs">
+          <li
+            v-for="(refItem, idx) in ORGANISM_SIZE_REFERENCES"
+            :key="refItem.id"
+            class="border-t border-theme-border/50 pt-2 first:border-t-0 first:pt-0"
+          >
+            <div class="font-medium text-theme-text">
+              {{ idx + 1 }}. {{ refItem.authors }} ({{ refItem.year }})
+            </div>
+            <div class="mt-0.5 text-theme-textmuted">
+              <em>{{ refItem.title }}</em> · {{ refItem.journal }}
+            </div>
+            <div class="mt-0.5 text-[11px] text-theme-textmuted">
+              <span class="font-medium text-theme-text/80">{{ refItem.coverage }}</span> —
+              {{ refItem.note }}
+            </div>
+            <a
+              :href="refItem.url"
+              target="_blank"
+              rel="noopener noreferrer"
+              class="mt-1 inline-flex items-center gap-1 text-[11px] font-medium text-[#2383e2] hover:underline dark:text-[#4ea1f3]"
+            >
+              <span class="i-mdi-open-in-new size-3" aria-hidden="true" />
+              {{ refItem.doi ? `doi:${refItem.doi}` : refItem.shortLabel }}
+            </a>
+          </li>
+        </ol>
+      </div>
 
       <!-- Benchmark examples -->
       <div

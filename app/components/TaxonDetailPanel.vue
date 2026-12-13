@@ -20,6 +20,7 @@ import {
 } from '~/utils/format'
 import {
   buildCladeGenomeStory,
+  buildCladeSizeStory,
   buildCladeTimeStory,
   formatPct,
   type StoryToken,
@@ -134,6 +135,19 @@ const genomeStory = computed<StoryToken[]>(() => {
   })
 })
 
+const sizeStory = computed<StoryToken[]>(() => {
+  const st = detail.value?.stats
+  if (!st) return []
+  return buildCladeSizeStory({
+    sized: st.sizedSpecies,
+    sequenced: st.sequencedSpecies,
+    minLengthM: st.minBodyLengthM,
+    maxLengthM: st.maxBodyLengthM,
+    medianLengthM: st.medianBodyLengthM,
+    medianVolumeM3: st.medianBodyVolumeM3,
+  })
+})
+
 const coveragePct = computed(() => {
   const d = detail.value
   if (!d || d.node.total_species_count <= 0) return null
@@ -181,22 +195,6 @@ const lifeLead = computed<StoryToken[]>(() => {
     { kind: 'num', text: formatNumber(ls.portals.length) },
     ' specialist genome portals.',
   ]
-})
-
-const ROMAN = ['I', 'II', 'III', 'IV', 'V', 'VI', 'VII']
-const chapterNumeral = computed(() => {
-  const d = detail.value
-  const isLife = d?.node.taxid === 1
-  const order = [
-    hasTimeline.value ? 'evolution' : null,
-    d?.stats.sizedSpecies && d.stats.sizedSpecies > 0 ? 'size' : null,
-    biomassNode.value ? 'biomass' : null,
-    'genomes',
-    d?.children.length ? 'subclades' : null,
-    isLife && lifeSummary.value?.portals.length ? 'portals' : null,
-    isLife ? 'sources' : null,
-  ].filter(Boolean) as string[]
-  return (key: string) => ROMAN[order.indexOf(key)] ?? ''
 })
 </script>
 
@@ -336,7 +334,7 @@ const chapterNumeral = computed(() => {
 
       <!-- Chapter: Evolution -->
       <section v-if="hasTimeline" aria-label="Evolution">
-        <StoryChapter :numeral="chapterNumeral('evolution')" title="Evolution" :meta="timeMeta" />
+        <StoryChapter title="Evolution" :meta="timeMeta" />
         <StoryProse
           v-if="timeStory.length"
           size="lead"
@@ -355,12 +353,18 @@ const chapterNumeral = computed(() => {
         </figure>
       </section>
 
-      <!-- Chapter: Physical Scale -->
-      <section v-if="detail.stats.sizedSpecies > 0" aria-label="Physical Scale">
+      <!-- Chapter: Size -->
+      <section v-if="detail.stats.sizedSpecies > 0" aria-label="Size">
         <StoryChapter
-          :numeral="chapterNumeral('size')"
-          title="Physical Scale"
-          :meta="`${formatNumber(detail.stats.sizedSpecies)} / ${formatNumber(detail.stats.sequencedSpecies)} species`"
+          title="Size"
+          :meta="`${formatNumber(detail.stats.sizedSpecies)} species measured`"
+        />
+        <StoryProse
+          v-if="sizeStory.length"
+          class="mb-4"
+          size="lead"
+          :tokens="sizeStory"
+          @select-glossary="emit('select-glossary', $event)"
         />
         <OrganismSizeCard
           mode="clade"
@@ -377,7 +381,7 @@ const chapterNumeral = computed(() => {
 
       <!-- Chapter: Weight on Earth -->
       <section v-if="biomassNode" aria-label="Weight on Earth">
-        <StoryChapter :numeral="chapterNumeral('biomass')" title="Weight on Earth" />
+        <StoryChapter title="Weight on Earth" />
         <BiomassCard
           variant="bare"
           :taxid="detail.node.taxid"
@@ -388,7 +392,6 @@ const chapterNumeral = computed(() => {
       <!-- Chapter: Genomes -->
       <section aria-label="Genomes">
         <StoryChapter
-          :numeral="chapterNumeral('genomes')"
           title="Genomes"
           :meta="coveragePct != null ? `${formatPct(coveragePct)} sequenced` : null"
         />
@@ -478,11 +481,7 @@ const chapterNumeral = computed(() => {
 
       <!-- Chapter: Sub-clades -->
       <section v-if="detail.children.length" aria-label="Sub-clades">
-        <StoryChapter
-          :numeral="chapterNumeral('subclades')"
-          title="Sub-clades"
-          :meta="`${formatNumber(detail.node.child_count)} total`"
-        />
+        <StoryChapter title="Sub-clades" :meta="`${formatNumber(detail.node.child_count)} total`" />
         <ul class="divide-y divide-theme-border/70">
           <li v-for="child in detail.children" :key="child.taxid">
             <button
@@ -523,11 +522,7 @@ const chapterNumeral = computed(() => {
         v-if="detail.node.taxid === 1 && lifeSummary?.portals.length"
         aria-label="Genome portals"
       >
-        <StoryChapter
-          :numeral="chapterNumeral('portals')"
-          title="Genome portals"
-          :meta="`${lifeSummary.portals.length}`"
-        />
+        <StoryChapter title="Genome portals" :meta="`${lifeSummary.portals.length}`" />
         <ul class="divide-y divide-theme-border/70">
           <li v-for="portal in lifeSummary.portals" :key="portal.id">
             <a
@@ -554,7 +549,7 @@ const chapterNumeral = computed(() => {
 
       <!-- Chapter: Sources (Life) -->
       <section v-if="detail.node.taxid === 1" aria-label="Sources">
-        <StoryChapter :numeral="chapterNumeral('sources')" title="Sources" />
+        <StoryChapter title="Sources" />
         <ol class="space-y-2 text-[11.5px] leading-relaxed text-theme-textmuted">
           <li>
             <a
@@ -629,13 +624,141 @@ const chapterNumeral = computed(() => {
             >
           </li>
           <li>
+            <button
+              type="button"
+              class="cursor-pointer font-medium text-theme-text hover:underline"
+              @click="emit('select-glossary', 'biomass')"
+            >
+              Earth Biomass Distribution</button
+            >. Global carbon biomass across domains and clades.
+            <a
+              href="https://doi.org/10.1073/pnas.1711842115"
+              target="_blank"
+              rel="noopener noreferrer"
+              class="underline decoration-theme-textmuted/30 underline-offset-2 hover:text-theme-text"
+              >Bar-On et al. 2018, PNAS</a
+            >
+            ·
+            <a
+              href="https://doi.org/10.1073/pnas.2204892120"
+              target="_blank"
+              rel="noopener noreferrer"
+              class="underline decoration-theme-textmuted/30 underline-offset-2 hover:text-theme-text"
+              >Greenspoon et al. 2023</a
+            >
+          </li>
+          <li>
+            <button
+              type="button"
+              class="cursor-pointer font-medium text-theme-text hover:underline"
+              @click="emit('select-glossary', 'body-size')"
+            >
+              Individual Organism Size, Mass &amp; Volume</button
+            >. Trait syntheses across prokaryotes, viruses, and eukaryotes:
+            <a
+              href="https://doi.org/10.1038/s41597-020-0497-4"
+              target="_blank"
+              rel="noopener noreferrer"
+              class="underline decoration-theme-textmuted/30 underline-offset-2 hover:text-theme-text"
+              >Madin et al. 2020</a
+            >
+            (Bacteria/Archaea) ·
+            <a
+              href="https://doi.org/10.1093/nar/gkq901"
+              target="_blank"
+              rel="noopener noreferrer"
+              class="underline decoration-theme-textmuted/30 underline-offset-2 hover:text-theme-text"
+              >ViralZone/ICTV</a
+            >
+            (Viruses) ·
+            <a
+              href="https://doi.org/10.1002/ecy.3344"
+              target="_blank"
+              rel="noopener noreferrer"
+              class="underline decoration-theme-textmuted/30 underline-offset-2 hover:text-theme-text"
+              >COMBINE 2021</a
+            >
+            (Mammals) ·
+            <a
+              href="https://doi.org/10.1111/ele.13898"
+              target="_blank"
+              rel="noopener noreferrer"
+              class="underline decoration-theme-textmuted/30 underline-offset-2 hover:text-theme-text"
+              >AVONET 2022</a
+            >
+            (Birds) ·
+            <a
+              href="https://www.fishbase.org"
+              target="_blank"
+              rel="noopener noreferrer"
+              class="underline decoration-theme-textmuted/30 underline-offset-2 hover:text-theme-text"
+              >FishBase</a
+            >
+            ·
+            <a
+              href="https://doi.org/10.1038/s41597-024-03079-5"
+              target="_blank"
+              rel="noopener noreferrer"
+              class="underline decoration-theme-textmuted/30 underline-offset-2 hover:text-theme-text"
+              >ReptTraits 2024</a
+            >
+            ·
+            <a
+              href="https://doi.org/10.1038/sdata.2017.123"
+              target="_blank"
+              rel="noopener noreferrer"
+              class="underline decoration-theme-textmuted/30 underline-offset-2 hover:text-theme-text"
+              >AmphiBIO</a
+            >
+            ·
+            <a
+              href="https://doi.org/10.1111/jbi.13623"
+              target="_blank"
+              rel="noopener noreferrer"
+              class="underline decoration-theme-textmuted/30 underline-offset-2 hover:text-theme-text"
+              >GIFT 2020</a
+            >
+            (Plants) ·
+            <a
+              href="https://doi.org/10.1007/s13225-020-00466-2"
+              target="_blank"
+              rel="noopener noreferrer"
+              class="underline decoration-theme-textmuted/30 underline-offset-2 hover:text-theme-text"
+              >FungalTraits</a
+            >
+            ·
+            <a
+              href="https://doi.org/10.1186/s12862-015-0570-3"
+              target="_blank"
+              rel="noopener noreferrer"
+              class="underline decoration-theme-textmuted/30 underline-offset-2 hover:text-theme-text"
+              >Rainford 2016</a
+            >
+            (Insects) ·
+            <a
+              href="https://doi.org/10.14284/170"
+              target="_blank"
+              rel="noopener noreferrer"
+              class="underline decoration-theme-textmuted/30 underline-offset-2 hover:text-theme-text"
+              >WoRMS</a
+            >
+            ·
+            <a
+              href="https://doi.org/10.1093/nar/gkp889"
+              target="_blank"
+              rel="noopener noreferrer"
+              class="underline decoration-theme-textmuted/30 underline-offset-2 hover:text-theme-text"
+              >BioNumbers</a
+            >.
+          </li>
+          <li>
             <a
               href="https://www.wikidata.org"
               target="_blank"
               rel="noopener noreferrer"
               class="font-medium text-theme-text hover:underline"
               >Wikidata &amp; Wikipedia</a
-            >. Taxon identifiers (P685) and clade summaries.
+            >. Taxon identifiers (P685), physical traits, and clade summaries.
           </li>
         </ol>
       </section>
