@@ -1,6 +1,13 @@
 <script setup lang="ts">
 import { computed, ref } from '#imports'
+import ScaleCube3D from '~/components/ScaleCube3D.vue'
 import StoryProse from '~/components/StoryProse.vue'
+import {
+  BIOMASS_SCALE_REFERENCES,
+  DRY_MASS_PER_CARBON,
+  biomassCubeEdgeM,
+  type BiomassCubeBasis,
+} from '~/utils/scaleReferences'
 import {
   BIOMASS_TOTAL_GTC,
   formatGtC,
@@ -104,6 +111,31 @@ const ruler = computed(() => {
   }
 })
 
+// 3D scale comparison: all of this group's biomass packed into one cube at water density.
+const cubeBasis = ref<BiomassCubeBasis>('dry')
+const biomassCube = computed(() => {
+  const b = biomass.value
+  if (!b || !(b.gtC > 0)) return null
+  const basis = cubeBasis.value
+  const tonnes = b.gtC * 1e9 * (basis === 'dry' ? DRY_MASS_PER_CARBON : 1)
+  const sig = (v: number) => v.toLocaleString('en-US', { maximumSignificantDigits: 2 })
+  const tonnesLabel =
+    tonnes >= 1e9
+      ? `${sig(tonnes / 1e9)} billion t`
+      : tonnes >= 1e6
+        ? `${sig(tonnes / 1e6)} million t`
+        : `${sig(tonnes)} t`
+  const edgeM = biomassCubeEdgeM(b.gtC, basis)
+  return {
+    boxM: [edgeM, edgeM, edgeM] as [number, number, number],
+    name: basis === 'dry' ? 'Dry-biomass cube' : 'Carbon cube',
+    note:
+      basis === 'dry'
+        ? `${tonnesLabel} of dry biomass (about ${DRY_MASS_PER_CARBON}× the carbon, since carbon is roughly half of dry mass), packed at water density (1 t/m³). Living wet mass would be larger still.`
+        : `${tonnesLabel} of carbon alone, packed at water density (1 t/m³).`,
+  }
+})
+
 const refs = computed(() => {
   if (!biomass.value) return []
   return biomass.value.refIds
@@ -177,6 +209,47 @@ const refs = computed(() => {
         <span>All life</span>
       </figcaption>
     </figure>
+
+    <!-- 3D scale comparison -->
+    <div v-if="biomassCube" class="mt-5">
+      <div class="mb-2 flex items-center justify-between gap-2">
+        <span class="text-[10px] font-medium uppercase tracking-[0.08em] text-theme-textmuted">
+          All of it in one cube
+        </span>
+        <div
+          class="inline-flex rounded border border-theme-border bg-theme-surface p-0.5 text-[10px]"
+          role="group"
+          aria-label="Cube mass basis"
+        >
+          <button
+            v-for="opt in [
+              { id: 'dry', label: 'Dry mass' },
+              { id: 'carbon', label: 'Carbon' },
+            ] as const"
+            :key="opt.id"
+            type="button"
+            class="cursor-pointer rounded px-1.5 py-0.5 transition-colors"
+            :class="
+              cubeBasis === opt.id
+                ? 'bg-theme-background font-medium text-theme-text shadow-2xs'
+                : 'text-theme-textmuted hover:text-theme-text'
+            "
+            :aria-pressed="cubeBasis === opt.id"
+            @click="cubeBasis = opt.id"
+          >
+            {{ opt.label }}
+          </button>
+        </div>
+      </div>
+      <ScaleCube3D
+        :box-m="biomassCube.boxM"
+        :cube-name="biomassCube.name"
+        :cube-note="biomassCube.note"
+        :references="BIOMASS_SCALE_REFERENCES"
+        :accent="biomass.color"
+        aria-label="Biomass cube next to a reference landmark"
+      />
+    </div>
 
     <!-- Footnote -->
     <p class="mt-3 text-[11px] leading-relaxed text-theme-textmuted">

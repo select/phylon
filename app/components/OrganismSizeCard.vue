@@ -1,5 +1,7 @@
 <script setup lang="ts">
 import { computed } from '#imports'
+import ScaleCube3D from '~/components/ScaleCube3D.vue'
+import { SIZE_SCALE_REFERENCES } from '~/utils/scaleReferences'
 import { formatPhysicalLength, formatPhysicalMass, formatPhysicalVolume } from '~/utils/format'
 import { getOrganismSizeReference, getOrganismSizeSourceLabel } from '~/utils/organismSizeSources'
 import type { GlossaryTermId } from '~/utils/glossary'
@@ -108,6 +110,49 @@ const stats = computed<Stat[]>(() => {
   return items
 })
 
+// 3D scale comparison: a body-shaped box next to a landmark organism. With length and
+// volume it is a rectangular cuboid (length x cross-section holding the body volume;
+// width is used when measured); otherwise a cube from whichever value is known.
+const sizeCube = computed<{
+  boxM: [number, number, number]
+  name: string
+  note: string
+} | null>(() => {
+  const clade = props.mode === 'clade'
+  const volume = clade ? props.medianBodyVolumeM3 : props.species?.body_volume_m3
+  const length = clade ? props.medianBodyLengthM : props.species?.body_length_m
+  const width = clade ? null : props.species?.body_width_m
+  const subject = clade ? 'the median species in this clade' : 'this organism'
+  const hasLength = length != null && length > 0
+  const hasVolume = volume != null && volume > 0
+  if (hasLength && hasVolume) {
+    const hasWidth = width != null && width > 0 && width <= length * 4
+    const w = hasWidth ? width : Math.sqrt(volume / length)
+    const h = volume / (length * w)
+    return {
+      boxM: [length, h, w],
+      name: clade ? 'Median body cuboid' : 'Body cuboid',
+      note: `Box as long as ${subject} (${formatPhysicalLength(length)})${hasWidth ? ` and as wide (${formatPhysicalLength(width)})` : ''}, with its ${hasWidth ? 'height' : 'square cross-section'} set so it holds the body volume (${formatPhysicalVolume(volume)}).`,
+    }
+  }
+  if (hasLength) {
+    return {
+      boxM: [length, length, length],
+      name: clade ? 'Median length cube' : 'Length cube',
+      note: `No volume estimate; cube edge equals the body length of ${subject} (${formatPhysicalLength(length)}).`,
+    }
+  }
+  if (hasVolume) {
+    const e = Math.cbrt(volume)
+    return {
+      boxM: [e, e, e],
+      name: clade ? 'Median volume cube' : 'Volume cube',
+      note: `No length available; cube holds the same volume as ${subject} (${formatPhysicalVolume(volume)}).`,
+    }
+  }
+  return null
+})
+
 const gridCols = computed(() =>
   stats.value.length >= 4 ? 'grid-cols-4' : stats.value.length === 3 ? 'grid-cols-3' : 'grid-cols-2'
 )
@@ -198,6 +243,17 @@ const gridCols = computed(() =>
         <span>Redwood 100 m</span>
       </figcaption>
     </figure>
+
+    <!-- 3D scale comparison -->
+    <ScaleCube3D
+      v-if="sizeCube"
+      class="mt-5"
+      :box-m="sizeCube.boxM"
+      :cube-name="sizeCube.name"
+      :cube-note="sizeCube.note"
+      :references="SIZE_SCALE_REFERENCES"
+      aria-label="Body size cube next to a reference organism"
+    />
 
     <!-- Footnote: provenance -->
     <p
