@@ -1,5 +1,11 @@
 # Changelog
 
+# [0.5.0](https://github.com/select/tree-of-life/compare/v0.4.0...v0.5.0) (2026-12-13)
+
+### Features
+
+* **ui:** show body length, clade ranges, and evolutionary timeline in unified tooltip ([a67f1bf](https://github.com/select/tree-of-life/commit/a67f1bf3964d83fa9ef6c6ab93e7dd692fddb495))
+
 # [0.4.0](https://github.com/select/tree-of-life/compare/v0.3.0...v0.4.0) (2026-12-13)
 
 ### Features
