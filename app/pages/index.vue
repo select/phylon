@@ -719,11 +719,15 @@ function selectBreadcrumbCrumb(crumb: { taxid: number; name: string } | null) {
   treeNavTick.value++
 }
 
-watch(pendingTreeSpeciesSelect, async taxid => {
-  if (taxid === null) return
-  pendingTreeSpeciesSelect.value = null
-  await handleSelectSpeciesFromTree(taxid)
-})
+watch(
+  pendingTreeSpeciesSelect,
+  async taxid => {
+    if (!import.meta.client || taxid === null) return
+    pendingTreeSpeciesSelect.value = null
+    await handleSelectSpeciesFromTree(taxid)
+  },
+  { immediate: true }
+)
 
 async function handleSelectSpeciesFromTree(taxid: number) {
   // Fetch full row if not cached so sidepanel opens immediately
@@ -744,6 +748,25 @@ async function handleSelectSpeciesFromTree(taxid: number) {
   }
   if (row) {
     selectedSpecies.value = row
+  }
+
+  if (status.value === 'pending' || !data.value) {
+    await new Promise<void>(resolve => {
+      const stop = watch(
+        status,
+        s => {
+          if (s !== 'pending' && data.value) {
+            stop()
+            resolve()
+          }
+        },
+        { immediate: true }
+      )
+      setTimeout(() => {
+        stop()
+        resolve()
+      }, 4000)
+    })
   }
 
   let idx = ids.value.indexOf(taxid)
