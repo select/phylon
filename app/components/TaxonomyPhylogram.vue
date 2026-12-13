@@ -936,6 +936,7 @@ const selectedSpeciesNode = computed(() => {
         class="pointer-events-none fixed left-0 top-0 z-50 will-change-transform"
       >
         <UnifiedPreviewTooltip
+          :taxid="hoveredNode.data.taxid"
           :name="hoveredNode.data.taxid === 1 ? 'Life' : hoveredNode.data.name"
           :rank="hoveredNode.data.rank"
           :icon="TAXON_ICON_BY_TAXID[hoveredNode.data.taxid] ?? 'i-mdi-family-tree'"

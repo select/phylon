@@ -68,7 +68,9 @@ export const SPECIES_SELECT_COLUMNS = `
   body_mass_g,
   body_volume_m3,
   size_basis,
-  size_source
+  size_source,
+  age_mya,
+  branch_length_mya
 `
 
 export function deriveFtpPath(

@@ -1,23 +1,20 @@
 <script setup lang="ts">
-import { computed } from '#imports'
+import { computed, onBeforeUnmount, ref, watch } from '#imports'
 import EvolutionaryTimeline from '~/components/EvolutionaryTimeline.vue'
 import GenomeSizeBar from '~/components/GenomeSizeBar.vue'
+import { useGenomesDb } from '~/composables/useGenomesDb'
 import { useWikipediaSummary } from '~/composables/useWikipediaSummary'
 import { formatGtC } from '~/utils/biomass'
-import {
-  formatGenomeSize,
-  formatNumber,
-  formatPercent,
-  formatPhysicalLength,
-  formatPhysicalMass,
-  formatPhysicalVolume,
-} from '~/utils/format'
+import { formatGenomeSize, formatPhysicalLength } from '~/utils/format'
 import { SPECIES_BIOMASS_MAX_GTC } from '#shared/utils/speciesSql'
-import type { Domain } from '#shared/types/genomes'
+import type { Domain, TaxonDetailResponse } from '#shared/types/genomes'
+
+const taxonStatsCache = new Map<number, TaxonDetailResponse['stats']>()
 
 const props = withDefaults(
   defineProps<{
     name: string
+    taxid?: number | null
     rank?: string | null
     icon?: string
     color?: string | null
@@ -38,6 +35,7 @@ const props = withDefaults(
     sizeBasis?: 'species' | 'genus' | 'family' | null
   }>(),
   {
+    taxid: null,
     rank: null,
     icon: undefined,
     color: null,
@@ -60,27 +58,91 @@ const props = withDefaults(
 )
 
 const { summary: wiki } = useWikipediaSummary(() => props.wikipediaId ?? null, { delayMs: 700 })
+const db = useGenomesDb()
+const taxonStats = ref<TaxonDetailResponse['stats'] | null>(null)
+let statsTimer: ReturnType<typeof setTimeout> | null = null
+let statsSeq = 0
 
-const coveragePct = computed(() => {
-  if (!props.totalSpeciesCount || props.totalSpeciesCount <= 0 || props.speciesCount == null) {
-    return null
+watch(
+  () => [props.taxid, props.bodyLengthM, props.genomeSizeBp] as const,
+  ([taxid, bodyLen, genomeBp]) => {
+    const mySeq = ++statsSeq
+    if (statsTimer) {
+      clearTimeout(statsTimer)
+      statsTimer = null
+    }
+    if (!taxid || taxid <= 0 || bodyLen != null || genomeBp != null) {
+      taxonStats.value = null
+      return
+    }
+    const cached = taxonStatsCache.get(taxid)
+    if (cached) {
+      taxonStats.value = cached
+      return
+    }
+    taxonStats.value = null
+    statsTimer = setTimeout(async () => {
+      try {
+        const res = await db.getTaxonDetail({ taxid })
+        if (res?.stats) {
+          taxonStatsCache.set(taxid, res.stats)
+          if (mySeq === statsSeq) {
+            taxonStats.value = res.stats
+          }
+        }
+      } catch {
+        // Ignore transient worker error on hover
+      }
+    }, 100)
+  },
+  { immediate: true }
+)
+
+onBeforeUnmount(() => {
+  statsSeq++
+  if (statsTimer) {
+    clearTimeout(statsTimer)
+    statsTimer = null
   }
-  return Math.min(100, Math.max(0, (props.speciesCount / props.totalSpeciesCount) * 100))
 })
 
-const sizeParts = computed(() => {
-  const parts: string[] = []
-  if (props.bodyLengthM != null && props.bodyLengthM > 0) {
-    const prefix = props.sizeBasis && props.sizeBasis !== 'species' ? '~' : ''
-    parts.push(`${prefix}${formatPhysicalLength(props.bodyLengthM)}`)
+function lengthLogPct(m: number): number {
+  return Math.min(100, Math.max(0, ((Math.log10(Math.max(1e-8, m)) + 8) / 10) * 100))
+}
+
+function genomeLogPct(bp: number): number {
+  return Math.min(100, Math.max(0, ((Math.log10(Math.max(100, bp)) - 2) / 9) * 100))
+}
+
+const bodyLengthBarPct = computed(() => {
+  if (props.bodyLengthM == null || props.bodyLengthM <= 0) return 0
+  return Math.max(4, lengthLogPct(props.bodyLengthM))
+})
+
+const lenRange = computed(() => {
+  const s = taxonStats.value
+  if (!s || s.minBodyLengthM == null || s.maxBodyLengthM == null) return null
+  const minPct = lengthLogPct(s.minBodyLengthM)
+  const maxPct = lengthLogPct(s.maxBodyLengthM)
+  return {
+    min: s.minBodyLengthM,
+    max: s.maxBodyLengthM,
+    minPct,
+    widthPct: Math.max(6, maxPct - minPct),
   }
-  if (props.bodyMassG != null && props.bodyMassG > 0) {
-    parts.push(formatPhysicalMass(props.bodyMassG))
+})
+
+const genomeRange = computed(() => {
+  const s = taxonStats.value
+  if (!s || s.minGenomeSizeBp == null || s.maxGenomeSizeBp == null) return null
+  const minPct = genomeLogPct(s.minGenomeSizeBp)
+  const maxPct = genomeLogPct(s.maxGenomeSizeBp)
+  return {
+    min: s.minGenomeSizeBp,
+    max: s.maxGenomeSizeBp,
+    minPct,
+    widthPct: Math.max(6, maxPct - minPct),
   }
-  if (props.bodyVolumeM3 != null && props.bodyVolumeM3 > 0) {
-    parts.push(formatPhysicalVolume(props.bodyVolumeM3))
-  }
-  return parts
 })
 
 const biomassBarPct = computed(() => {
@@ -156,41 +218,86 @@ const biomassBarPct = computed(() => {
 
     <!-- Compact 3-column metrics: Row 1 = icon + value, Row 2 = progress bar -->
     <div
-      v-if="coveragePct != null || genomeSizeBp != null || biomassGtC != null"
+      v-if="
+        (bodyLengthM != null && bodyLengthM > 0) ||
+        lenRange != null ||
+        (genomeSizeBp != null && genomeSizeBp > 0) ||
+        genomeRange != null ||
+        (biomassGtC != null && biomassGtC > 0)
+      "
       class="mt-2 grid grid-cols-3 gap-2.5 border-t border-theme-border/60 pt-2 text-[10.5px] tabular-nums"
     >
-      <!-- 1/3: DNA coverage -->
+      <!-- 1/3: Body length -->
       <div
         class="flex min-w-0 flex-col gap-1"
         :title="
-          coveragePct != null
-            ? `${formatNumber(speciesCount)} / ${formatNumber(totalSpeciesCount)} sequenced`
-            : 'No coverage data'
+          bodyLengthM != null && bodyLengthM > 0
+            ? `Body length: ${formatPhysicalLength(bodyLengthM)}`
+            : lenRange
+              ? `Body length range: ${formatPhysicalLength(lenRange.min)} – ${formatPhysicalLength(lenRange.max)}`
+              : 'Unknown body length'
         "
       >
         <div class="flex min-w-0 items-center justify-between gap-1">
-          <span class="i-mdi-dna size-3 shrink-0 text-theme-textmuted" aria-hidden="true" />
+          <span
+            class="i-mdi-arrow-left-right size-3 shrink-0 text-theme-textmuted"
+            aria-hidden="true"
+          />
           <span class="truncate font-mono text-[9.5px] leading-none text-theme-textmuted">
-            {{
-              coveragePct != null ? formatPercent(speciesCount ?? 0, totalSpeciesCount ?? 0) : '—'
-            }}
+            <template v-if="bodyLengthM != null && bodyLengthM > 0">
+              {{
+                `${sizeBasis && sizeBasis !== 'species' ? '~' : ''}${formatPhysicalLength(bodyLengthM)}`
+              }}
+            </template>
+            <template v-else-if="lenRange">
+              {{
+                lenRange.min === lenRange.max
+                  ? formatPhysicalLength(lenRange.min)
+                  : `${formatPhysicalLength(lenRange.min)}–${formatPhysicalLength(lenRange.max)}`
+              }}
+            </template>
+            <template v-else>—</template>
           </span>
         </div>
-        <div class="h-1.5 w-full overflow-hidden rounded-full bg-[#e4e4e7] dark:bg-white/15">
+        <div
+          class="relative h-1.5 w-full overflow-hidden rounded-full bg-[#e4e4e7] dark:bg-white/15"
+        >
           <div
-            v-if="coveragePct != null && speciesCount && speciesCount > 0"
-            class="h-full rounded-full bg-[#6366f1]"
-            :style="{ width: `${Math.max(4, coveragePct)}%` }"
+            v-if="bodyLengthM != null && bodyLengthM > 0"
+            class="h-full rounded-full bg-[#0ea5e9]"
+            :style="{ width: `${bodyLengthBarPct}%` }"
+          />
+          <div
+            v-else-if="lenRange"
+            class="absolute top-0 h-full rounded-full bg-[#0ea5e9]"
+            :style="{ left: `${lenRange.minPct}%`, width: `${lenRange.widthPct}%` }"
           />
         </div>
       </div>
 
       <!-- 2/3: Genome size bar -->
-      <div class="flex min-w-0 flex-col gap-1">
+      <div
+        class="flex min-w-0 flex-col gap-1"
+        :title="
+          genomeRange
+            ? `Genome size range: ${formatGenomeSize(genomeRange.min)} – ${formatGenomeSize(genomeRange.max)}`
+            : undefined
+        "
+      >
         <div class="flex min-w-0 items-center justify-between gap-1">
-          <span class="i-mdi-ruler size-3 shrink-0 text-theme-textmuted" aria-hidden="true" />
+          <span class="i-mdi-dna size-3 shrink-0 text-theme-textmuted" aria-hidden="true" />
           <span class="truncate font-mono text-[9.5px] leading-none text-theme-textmuted">
-            {{ genomeSizeBp != null && genomeSizeBp > 0 ? formatGenomeSize(genomeSizeBp) : '—' }}
+            <template v-if="genomeSizeBp != null && genomeSizeBp > 0">
+              {{ formatGenomeSize(genomeSizeBp) }}
+            </template>
+            <template v-else-if="genomeRange">
+              {{
+                genomeRange.min === genomeRange.max
+                  ? formatGenomeSize(genomeRange.min)
+                  : `${formatGenomeSize(genomeRange.min)}–${formatGenomeSize(genomeRange.max)}`
+              }}
+            </template>
+            <template v-else>—</template>
           </span>
         </div>
         <GenomeSizeBar
@@ -203,6 +310,15 @@ const biomassBarPct = computed(() => {
           :protein-coding-gene-count="proteinCodingGeneCount"
           scale="log"
         />
+        <div
+          v-else-if="genomeRange"
+          class="relative h-1.5 w-full overflow-hidden rounded-full bg-[#e4e4e7] dark:bg-white/15"
+        >
+          <div
+            class="absolute top-0 h-full rounded-full bg-[#6366f1]"
+            :style="{ left: `${genomeRange.minPct}%`, width: `${genomeRange.widthPct}%` }"
+          />
+        </div>
         <div
           v-else
           class="h-1.5 w-full overflow-hidden rounded-full bg-[#e4e4e7] dark:bg-white/15"
@@ -231,15 +347,6 @@ const biomassBarPct = computed(() => {
           />
         </div>
       </div>
-    </div>
-
-    <!-- Physical Size readout -->
-    <div
-      v-if="sizeParts.length > 0"
-      class="mt-2 flex items-center gap-1.5 border-t border-theme-border/60 pt-1.5 font-mono text-[10px] tabular-nums text-theme-textmuted"
-    >
-      <span class="i-mdi-ruler size-3 shrink-0" aria-hidden="true" />
-      <span class="truncate">{{ sizeParts.join(' · ') }}</span>
     </div>
   </div>
 </template>

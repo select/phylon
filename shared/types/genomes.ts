@@ -60,6 +60,8 @@ export interface SpeciesRow {
   body_volume_m3: number | null
   size_basis: 'species' | 'genus' | 'family' | null
   size_source: string | null
+  age_mya?: number | null
+  branch_length_mya?: number | null
 }
 
 export const SPECIES_SORT_KEYS = [

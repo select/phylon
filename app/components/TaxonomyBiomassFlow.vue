@@ -989,6 +989,7 @@ onBeforeUnmount(() => {
         class="pointer-events-none fixed left-0 top-0 z-50 will-change-transform"
       >
         <UnifiedPreviewTooltip
+          :taxid="hoveredFlowNode.data.taxid"
           :name="hoveredFlowNode.data.taxid === 1 ? 'Life' : hoveredFlowNode.data.name"
           :rank="hoveredFlowNode.data.rank"
           :color="hoveredFlowNode.color"
