@@ -157,10 +157,6 @@ const sizeCube = computed<{
   }
   return null
 })
-
-const gridCols = computed(() =>
-  stats.value.length >= 4 ? 'grid-cols-4' : stats.value.length === 3 ? 'grid-cols-3' : 'grid-cols-2'
-)
 </script>
 
 <template>
@@ -168,8 +164,7 @@ const gridCols = computed(() =>
     <!-- Typographic stat strip -->
     <dl
       v-if="stats.length"
-      class="grid gap-x-3 border-y border-theme-border py-3"
-      :class="gridCols"
+      class="flex flex-wrap items-baseline justify-between gap-x-6 gap-y-2 border-y border-theme-border py-3"
     >
       <div v-for="stat in stats" :key="stat.label" class="min-w-0">
         <dt>
