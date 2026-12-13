@@ -1,5 +1,11 @@
 # Changelog
 
+# [0.6.0](https://github.com/select/tree-of-life/compare/v0.5.0...v0.6.0) (2026-12-13)
+
+### Features
+
+* add interactive 3D scale comparisons to size and biomass chapters ([1af00a2](https://github.com/select/tree-of-life/commit/1af00a26d873b344b8e5b01cf52be94294a7f9a3))
+
 # [0.5.0](https://github.com/select/tree-of-life/compare/v0.4.0...v0.5.0) (2026-12-13)
 
 ### Features
