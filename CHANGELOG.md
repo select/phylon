@@ -1,5 +1,11 @@
 # Changelog
 
+# [0.4.0](https://github.com/select/tree-of-life/compare/v0.3.0...v0.4.0) (2026-12-13)
+
+### Features
+
+* **ui:** refine detail panels, organism size sources, and species story copy ([8b70e5b](https://github.com/select/tree-of-life/commit/8b70e5b4fdd0762c9a53cc7d9284fda407eb7369))
+
 # [0.3.0](https://github.com/select/tree-of-life/compare/v0.2.0...v0.3.0) (2026-12-13)
 
 ### Bug Fixes
