@@ -215,8 +215,17 @@ const lifeLead = computed<StoryToken[]>(() => {
       <div class="skeleton h-8 w-56" />
       <div class="skeleton h-3 w-40" />
       <div class="skeleton mt-4 aspect-[16/9] w-full rounded-md" />
-      <div class="skeleton h-3.5 w-full" />
-      <div class="skeleton h-3.5 w-4/5" />
+      <div class="mt-1.5 flex items-center justify-between gap-2">
+        <div class="skeleton h-3 w-36" />
+        <div class="skeleton h-3 w-16" />
+      </div>
+      <div class="mt-3.5 space-y-2">
+        <div class="skeleton h-4 w-2/3" />
+        <div class="skeleton h-3.5 w-full" />
+        <div class="skeleton h-3.5 w-full" />
+        <div class="skeleton h-3.5 w-11/12" />
+        <div class="skeleton h-3.5 w-3/4" />
+      </div>
     </div>
 
     <article v-else-if="detail" class="pb-4">

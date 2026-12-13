@@ -1,5 +1,5 @@
 <script setup lang="ts">
-import { computed } from '#imports'
+import { computed, ref, watch } from '#imports'
 import { useWikipediaSummary } from '~/composables/useWikipediaSummary'
 
 const props = withDefaults(
@@ -15,6 +15,14 @@ const props = withDefaults(
 
 const { summary: wikiSummary, loading: wikiLoading } = useWikipediaSummary(
   () => props.wikipediaId ?? null
+)
+
+const expanded = ref(false)
+watch(
+  () => props.wikipediaId,
+  () => {
+    expanded.value = false
+  }
 )
 
 /** Wikimedia thumbnails are ~330px; request a sharper standard step (960px) for the full-width hero. */
@@ -45,34 +53,57 @@ const articleUrl = computed(
     aria-label="Wikipedia summary"
   >
     <template v-if="wikiLoading">
-      <div class="skeleton aspect-[16/9] w-full rounded-md" />
-      <div class="mt-3 space-y-2">
-        <div class="skeleton h-3 w-40" />
-        <div class="skeleton h-3 w-full" />
-        <div class="skeleton h-3 w-11/12" />
-        <div class="skeleton h-3 w-3/4" />
+      <div class="aspect-[16/9] w-full rounded-md skeleton" />
+      <div class="mt-1.5 flex items-center justify-between gap-2">
+        <div class="skeleton h-3 w-36" />
+        <div class="skeleton h-3 w-16" />
+      </div>
+      <div class="mt-3.5 space-y-2">
+        <div class="skeleton h-4 w-2/3" />
+        <div class="skeleton mt-2 h-3.5 w-full" />
+        <div class="skeleton h-3.5 w-full" />
+        <div class="skeleton h-3.5 w-11/12" />
+        <div class="skeleton h-3.5 w-10/12" />
+        <div class="skeleton h-3.5 w-3/4" />
+        <div class="skeleton mt-1.5 h-3 w-32" />
       </div>
     </template>
 
     <template v-else-if="wikiSummary">
       <figure v-if="heroSrc" class="m-0">
-        <div
-          class="relative overflow-hidden rounded-md bg-theme-surface"
-          :class="heroPortrait ? 'aspect-[4/3]' : 'aspect-[16/9]'"
+        <button
+          type="button"
+          class="group relative block w-full cursor-pointer overflow-hidden rounded-md bg-theme-surface text-left"
+          :class="!expanded && 'aspect-[16/9]'"
+          :title="expanded ? 'Collapse image' : 'Click to show full image'"
+          :aria-expanded="expanded"
+          @click="expanded = !expanded"
         >
           <img
             :src="heroSrc"
             :alt="wikiSummary.title"
-            class="size-full object-cover"
-            :class="heroPortrait ? 'object-[center_25%]' : 'object-center'"
+            class="w-full"
+            :class="
+              expanded
+                ? 'h-auto max-h-[75vh] object-contain'
+                : heroPortrait
+                  ? 'size-full object-cover object-[center_25%]'
+                  : 'size-full object-cover object-center'
+            "
             loading="lazy"
             @error="($event.target as HTMLImageElement).src = wikiSummary.thumbnail!.source"
           />
+          <span
+            class="pointer-events-none absolute right-2 bottom-2 inline-flex size-6 items-center justify-center rounded bg-black/55 text-white opacity-0 transition-opacity group-hover:opacity-100"
+            aria-hidden="true"
+          >
+            <span :class="expanded ? 'i-carbon-minimize' : 'i-carbon-maximize'" class="size-3.5" />
+          </span>
           <div
             class="pointer-events-none absolute inset-0 rounded-md ring-1 ring-inset ring-black/5 dark:ring-white/8"
             aria-hidden="true"
           />
-        </div>
+        </button>
         <figcaption
           class="mt-1.5 flex items-center justify-between gap-2 text-[10.5px] text-theme-textmuted"
         >

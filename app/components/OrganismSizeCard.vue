@@ -95,7 +95,12 @@ const stats = computed<Stat[]>(() => {
       items.push({ label: 'Width', value: formatPhysicalLength(sp.body_width_m) })
     if (sp.body_mass_g != null)
       items.push({ label: 'Mass', value: formatPhysicalMass(sp.body_mass_g) })
-    if (sp.body_volume_m3 != null)
+    const volumeMatchesMass =
+      sp.body_mass_g != null &&
+      sp.body_mass_g > 0 &&
+      sp.body_volume_m3 != null &&
+      Math.abs(sp.body_mass_g - sp.body_volume_m3 * 1e6) / sp.body_mass_g < 0.01
+    if (sp.body_volume_m3 != null && !volumeMatchesMass)
       items.push({ label: 'Volume', value: formatPhysicalVolume(sp.body_volume_m3) })
     return items
   }

@@ -197,20 +197,31 @@ watch(
 // Editorial story: generated, data-driven sentences
 // ---------------------------------------------------------------------------
 
+const effectiveAgeMya = computed(
+  () => speciesTaxonNode.value?.age_mya ?? props.species?.age_mya ?? null
+)
+const effectiveBranchMya = computed(
+  () => speciesTaxonNode.value?.branch_length_mya ?? props.species?.branch_length_mya ?? null
+)
+
 const timeStory = computed(() =>
-  speciesTaxonNode.value
-    ? buildTimeStory(speciesTaxonNode.value.age_mya, speciesTaxonNode.value.branch_length_mya)
+  effectiveAgeMya.value != null || effectiveBranchMya.value != null
+    ? buildTimeStory(effectiveAgeMya.value, effectiveBranchMya.value)
     : null
 )
 
 const hasTimeline = computed(
-  () =>
-    speciesTaxonNode.value != null &&
-    (speciesTaxonNode.value.age_mya != null || speciesTaxonNode.value.branch_length_mya != null)
+  () => effectiveAgeMya.value != null || effectiveBranchMya.value != null
 )
 
-// Taxon detail (age/branch) and gene lengths load together; reserve the chapter meanwhile.
-const timeLoading = computed(() => geneLenLoading.value && speciesTaxonNode.value == null)
+// Only show the Evolution skeleton while loading if the row itself lacked age/branch fields.
+const timeLoading = computed(
+  () =>
+    geneLenLoading.value &&
+    speciesTaxonNode.value == null &&
+    props.species?.age_mya === undefined &&
+    props.species?.branch_length_mya === undefined
+)
 
 const colophonDetails = computed(() => {
   const sp = props.species
@@ -390,12 +401,16 @@ function getLineageTaxid(label: string, value: string | null): number | null {
       <section v-if="timeLoading" aria-label="Evolution" aria-busy="true">
         <StoryChapter title="Evolution" />
         <div class="space-y-2">
-          <div class="skeleton h-3.5 w-full" />
-          <div class="skeleton h-3.5 w-4/5" />
-          <div class="skeleton mt-4 h-10 w-full" />
+          <div class="skeleton h-4 w-full" />
+          <div class="skeleton h-4 w-4/5" />
+        </div>
+        <div class="mt-4 space-y-2.5">
+          <div class="skeleton h-8 w-36" />
+          <div class="skeleton h-12 w-full" />
+          <div class="skeleton h-3.5 w-2/3" />
         </div>
       </section>
-      <section v-else-if="hasTimeline && speciesTaxonNode" aria-label="Evolution">
+      <section v-else-if="hasTimeline" aria-label="Evolution">
         <StoryChapter
           title="Evolution"
           :meta="timeStory ? formatEvolutionaryTime(timeStory.divergenceMya) : null"
@@ -410,8 +425,8 @@ function getLineageTaxid(label: string, value: string | null): number | null {
         <figure class="m-0 mt-4">
           <EvolutionaryTimelineCard
             variant="bare"
-            :age-mya="speciesTaxonNode.age_mya"
-            :branch-length-mya="speciesTaxonNode.branch_length_mya"
+            :age-mya="effectiveAgeMya"
+            :branch-length-mya="effectiveBranchMya"
             @select-geo="emit('select-geo', $event)"
             @select-glossary="emit('select-glossary', $event)"
           />
