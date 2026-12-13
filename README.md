@@ -70,10 +70,13 @@ See the architecture & design docs under [`docs/`](./docs/):
 
 ## Data Sources & Citations
 
-- **Genomes & Taxonomy**: [NCBI RefSeq & Taxonomy](https://www.ncbi.nlm.nih.gov/refseq/) (O'Leary et al. 2016; Schoch et al. 2020)
-- **Phylogeny & Divergence Times**: [Open Tree of Life](https://opentreeoflife.org) (Hinchliff et al. 2015, _PNAS_) & [TimeTree 5](https://timetree.org) (Kumar et al. 2022, _Mol. Biol. Evol._)
-- **Earth Biomass**: Bar-On, Phillips & Milo (2018) _PNAS_ (`doi:10.1073/pnas.1711842115`), Greenspoon et al. (2023) _PNAS_ (`doi:10.1073/pnas.2204892120`), Magnabosco et al. (2018) _Nat. Geosci._, Hatton et al. (2021) _Sci. Adv._, Rosenberg et al. (2023) _Sci. Adv._
-- **Individual Size, Mass & Volume**: Madin et al. (2020) _Sci. Data_ (Bacteria/Archaea), ViralZone/ICTV (Viruses), COMBINE (2021, Mammals), AVONET (2022, Birds), FishBase (Fish), ReptTraits (2024, Reptiles), AmphiBIO (2017, Amphibians), GIFT (2020, Plants), FungalTraits (2020, Fungi), Rainford et al. (2016, Insects), WoRMS (Marine Invertebrates), BioNumbers/BNID (Protists), and Wikidata (`P685`).
+See **[`docs/data-sources.md`](./docs/data-sources.md)** for the complete bibliography with full citations, DOIs, coverage counts, and card-by-card attribution across all 5 categories:
+
+- **Genomes & Taxonomy**: [NCBI RefSeq & Taxonomy](https://www.ncbi.nlm.nih.gov/refseq/) (O'Leary et al. 2016; Schoch et al. 2020), live-streamed RefSeq feature tables, plus 11 linked specialist genome portals (GoaT, GTDB, Ensembl, UCSC, GenomeArk, Darwin Tree of Life, ENA, MycoCosm, Phytozome, BV-BRC, NCBI Datasets).
+- **Phylogeny & Geological Timescale**: [Open Tree of Life](https://opentreeoflife.org) (Hinchliff et al. 2015), [TimeTree 5](https://timetree.org) (Kumar et al. 2022), [ICS International Chronostratigraphic Chart](https://stratigraphy.org/chart), and [iTOL v6](https://itol.embl.de) (Letunic & Bork 2024).
+- **Earth & Species Biomass (9 studies)**: Bar-On et al. (2018), Greenspoon et al. (2023), Magnabosco et al. (2018), Hatton et al. (2021), Rosenberg et al. (2023), van den Hoogen et al. (2019), Schultheiss et al. (2022), Atkinson et al. (2009), and Signore Galilei (2026).
+- **Individual Size, Mass & Volume (13 datasets)**: Madin et al. (2020), ViralZone/ICTV, COMBINE (2021), FungalTraits (2020), FishBase, Rainford et al. (2016), GIFT (2020), AVONET (2022), BioNumbers/BNID, ReptTraits (2024), WoRMS, AmphiBIO (2017), and Wikidata (`P685`).
+- **Encyclopedic Metadata & Imagery**: [Wikipedia REST API](https://en.wikipedia.org) & Wikimedia Commons (CC BY-SA) and [Wikidata](https://www.wikidata.org) (CC0).
 
 ## Tech Stack
 
