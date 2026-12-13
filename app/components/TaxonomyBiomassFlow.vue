@@ -2,6 +2,7 @@
 import { hierarchy, type HierarchyNode } from 'd3-hierarchy'
 import { computed, nextTick, onBeforeUnmount, ref } from '#imports'
 import { useElementSize, useLocalStorage } from '@vueuse/core'
+import UnifiedPreviewTooltip from '~/components/UnifiedPreviewTooltip.vue'
 import { useGlossary } from '~/composables/useGlossary'
 import {
   formatGtC,
@@ -21,6 +22,8 @@ export interface PhyloTreeNodeData {
   child_count: number
   age_mya?: number | null
   branch_length_mya?: number | null
+  biomass_gtc?: number | null
+  wikipedia_id?: string | null
   isMoreNode?: boolean
   parentTaxid?: number
   remainingCount?: number
@@ -210,7 +213,9 @@ const layout = computed(() => {
 
   for (const hNode of allHierarchyNodes) {
     const biomass = hNode.data.isMoreNode ? null : (getBiomassByTaxid(hNode.data.taxid) ?? null)
+    const dataGtC = hNode.data.isMoreNode ? null : (hNode.data.biomass_gtc ?? null)
     const hasBiomass = biomass != null
+    const hasFlow = hasBiomass || (dataGtC != null && dataGtC > 0)
     const parentFlow = hNode.parent ? (flowByHierarchy.get(hNode.parent) ?? null) : null
     const grayed =
       !hNode.data.isMoreNode && hNode.data.species_count === 0 && hNode.data.total_species_count > 0
@@ -223,17 +228,21 @@ const layout = computed(() => {
       children: [],
       biomass,
       hasBiomass,
-      hasFlow: hasBiomass,
-      projectedGtC: biomass?.gtC ?? 0,
+      hasFlow,
+      projectedGtC: biomass?.gtC ?? dataGtC ?? 0,
       color: biomass?.color ?? getDomainColor(hNode),
-      weight: biomass ? getScaledWeight(biomass.gtC, scaleMode.value) : 0,
+      weight: biomass
+        ? getScaledWeight(biomass.gtC, scaleMode.value)
+        : dataGtC && dataGtC > 0
+          ? getScaledWeight(dataGtC, scaleMode.value)
+          : 0,
       x: colX(hNode.depth),
       y: PAD_T,
       w: PILL_W,
-      h: hasBiomass ? minRibbonH : UNKNOWN_PILL_H,
+      h: hasFlow ? minRibbonH : UNKNOWN_PILL_H,
       labelX: 0,
       labelY: 0,
-      labelSide: hNode.depth === 0 || !hasBiomass ? 'right' : 'left',
+      labelSide: hNode.depth === 0 || !hasFlow || !hNode.children?.length ? 'right' : 'left',
       grayed,
     }
 
@@ -260,7 +269,8 @@ const layout = computed(() => {
   for (let d = maxDepth; d >= 0; d--) {
     for (const fNode of nodesByDepth.get(d) ?? []) {
       const flowKids = fNode.children.filter(c => c.hasFlow)
-      if (!fNode.hasBiomass && flowKids.length === 0) {
+      const dataGtC = fNode.data.isMoreNode ? 0 : (fNode.data.biomass_gtc ?? 0)
+      if (!fNode.hasBiomass && dataGtC <= 0 && flowKids.length === 0) {
         fNode.hasFlow = false
         effectiveGtCById.set(fNode.id, 0)
         minKnownH.set(fNode.id, UNKNOWN_PILL_H)
@@ -268,35 +278,28 @@ const layout = computed(() => {
       }
 
       fNode.hasFlow = true
-      if (flowKids.length === 0 && fNode.biomass) {
-        fNode.projectedGtC = fNode.biomass.gtC
-        effectiveGtCById.set(fNode.id, fNode.biomass.gtC)
+      if (flowKids.length === 0) {
+        const leafGtC = fNode.biomass?.gtC ?? dataGtC
+        fNode.projectedGtC = leafGtC
+        effectiveGtCById.set(fNode.id, leafGtC)
         minKnownH.set(fNode.id, minRibbonH)
       } else {
         const sumKidGtC = flowKids.reduce((s, k) => s + (effectiveGtCById.get(k.id) ?? 0), 0)
-        const ownGtC = fNode.biomass?.gtC ?? 0
+        const ownGtC = fNode.biomass?.gtC ?? dataGtC
         const isInclusiveRemainder = fNode.hasBiomass && fNode.data.taxid === 2157
-        const effGtC = fNode.hasBiomass
-          ? isInclusiveRemainder
-            ? ownGtC + sumKidGtC
-            : Math.max(ownGtC, sumKidGtC)
-          : sumKidGtC
-        const restGtC = fNode.hasBiomass
-          ? isInclusiveRemainder
-            ? ownGtC
-            : Math.max(0, effGtC - sumKidGtC)
-          : 0
+        const effGtC = isInclusiveRemainder ? ownGtC + sumKidGtC : Math.max(ownGtC, sumKidGtC)
+        const restGtC = isInclusiveRemainder ? ownGtC : Math.max(0, effGtC - sumKidGtC)
 
         fNode.projectedGtC = effGtC
         if (!fNode.hasBiomass && flowKids.length === 1) {
           fNode.color = flowKids[0]!.color
         }
         effectiveGtCById.set(fNode.id, effGtC)
-        if (restGtC > 0.5) {
+        if (restGtC > 0.0001) {
           restGtCById.set(fNode.id, restGtC)
         }
         const sumMin = flowKids.reduce((s, k) => s + (minKnownH.get(k.id) ?? minRibbonH), 0)
-        minKnownH.set(fNode.id, sumMin + (restGtC > 0.5 ? minRibbonH : 0))
+        minKnownH.set(fNode.id, sumMin + (restGtC > 0.0001 ? minRibbonH : 0))
       }
     }
   }
@@ -326,7 +329,7 @@ const layout = computed(() => {
       if (knownKids.length === 0) continue
 
       const restGtC = restGtCById.get(parent.id) ?? 0
-      const hasRest = restGtC > 0.5
+      const hasRest = restGtC > 0.0001
       if (hasRest) {
         const restDummy: FlowNode = {
           ...parent,
@@ -366,8 +369,8 @@ const layout = computed(() => {
     if (kids.length === 0) {
       const top = cursorY
       fNode.y = top + (ownSlotH - fNode.h) / 2
-      fNode.labelSide = fNode.depth === 0 || !fNode.hasFlow ? 'right' : 'left'
-      fNode.labelX = fNode.labelSide === 'right' ? fNode.x + fNode.w + 6 : fNode.x + fNode.w
+      fNode.labelSide = 'right'
+      fNode.labelX = fNode.x + fNode.w + 6
       fNode.labelY = fNode.y + fNode.h / 2
       cursorY = Math.max(cursorY + ownSlotH, fNode.y + fNode.h + NODE_GAP)
       return { minY: top, maxY: cursorY }
@@ -622,29 +625,6 @@ const highlightedIds = computed(() => {
 const hoveredFlowNode = computed(() => {
   if (!hoveredNodeId.value || !layout.value) return null
   return layout.value.flowById.get(hoveredNodeId.value) ?? null
-})
-
-function parseUncertaintyFold(foldStr: string): number {
-  const m = foldStr.match(/([\d.]+)/)
-  const val = m ? Number(m[1]) : 1
-  return Number.isFinite(val) && val > 1 ? val : 1
-}
-
-const hoveredProgress = computed(() => {
-  const b = hoveredFlowNode.value?.biomass
-  if (!b) return null
-  const fold = parseUncertaintyFold(b.uncertaintyFold)
-  const pct = Math.min(100, Math.max(0, b.sharePct))
-  const lowPct = Math.min(100, Math.max(0, pct / fold))
-  const highPct = Math.min(100, Math.max(pct, pct * fold))
-  return {
-    pct,
-    lowPct,
-    highPct,
-    fold,
-    lowGtC: b.gtC / fold,
-    highGtC: Math.min(550, b.gtC * fold),
-  }
 })
 
 function applyTooltipTransform() {
@@ -1001,71 +981,29 @@ onBeforeUnmount(() => {
       </div>
     </div>
 
-    <!-- Floating tooltip (only for known-biomass nodes, matching Phylogram tooltip style) -->
+    <!-- Floating tooltip (matching Phylogram & table tooltip style) -->
     <Teleport to="body">
       <div
-        v-if="hoveredFlowNode?.hasBiomass && hoveredFlowNode.biomass && hoveredProgress"
+        v-if="hoveredFlowNode && !hoveredFlowNode.data.isMoreNode"
         ref="tooltipEl"
-        role="tooltip"
-        class="pointer-events-none fixed left-0 top-0 z-50 w-72 rounded-lg border border-theme-border bg-theme-background/95 p-2.5 text-xs shadow-lg backdrop-blur-sm will-change-transform"
+        class="pointer-events-none fixed left-0 top-0 z-50 will-change-transform"
       >
-        <div class="flex items-center gap-1.5">
-          <span
-            class="inline-block size-2.5 shrink-0 rounded-full"
-            :style="{ backgroundColor: hoveredFlowNode.color }"
-            aria-hidden="true"
-          />
-          <span class="truncate font-semibold text-theme-text">
-            {{ hoveredFlowNode.data.name }}
-          </span>
-          <span
-            v-if="hoveredFlowNode.data.rank && hoveredFlowNode.data.rank !== 'no rank'"
-            class="ml-auto shrink-0 rounded bg-theme-surface px-1.5 py-0.5 text-[10px] capitalize text-theme-textmuted"
-          >
-            {{ hoveredFlowNode.data.rank }}
-          </span>
-        </div>
-
-        <div class="mt-2 border-t border-theme-border/60 pt-2 text-[11px] tabular-nums">
-          <div class="flex items-center justify-between gap-2">
-            <span class="text-theme-textmuted">Earth biomass</span>
-            <span class="font-mono font-medium tabular-nums text-theme-text">
-              {{ formatGtC(hoveredFlowNode.biomass.gtC) }} / 550 Gt C
-              <span class="text-theme-textmuted">({{ hoveredFlowNode.biomass.sharePct }}%)</span>
-            </span>
-          </div>
-
-          <!-- Global vs node progress bar with uncertainty error bar -->
-          <div class="relative mt-1.5 h-1.5 w-full rounded-full bg-[#e4e4e7] dark:bg-white/15">
-            <div
-              class="h-full rounded-full"
-              :style="{
-                width: `${Math.max(2, hoveredProgress.pct)}%`,
-                backgroundColor: hoveredFlowNode.color,
-              }"
-            />
-            <div
-              v-if="hoveredProgress.fold > 1"
-              class="absolute top-1/2 -translate-y-1/2"
-              :style="{
-                left: `${hoveredProgress.lowPct}%`,
-                width: `${Math.max(1, hoveredProgress.highPct - hoveredProgress.lowPct)}%`,
-              }"
-            >
-              <div class="relative h-px w-full bg-theme-text/80">
-                <span class="absolute left-0 top-1/2 h-2 w-px -translate-y-1/2 bg-theme-text/80" />
-                <span class="absolute right-0 top-1/2 h-2 w-px -translate-y-1/2 bg-theme-text/80" />
-              </div>
-            </div>
-          </div>
-
-          <div class="mt-1 flex items-center justify-between text-[10px] text-theme-textmuted">
-            <span>{{ hoveredFlowNode.biomass.uncertaintyFold }} uncertainty</span>
-            <span class="font-mono tabular-nums">
-              {{ formatGtC(hoveredProgress.lowGtC) }} – {{ formatGtC(hoveredProgress.highGtC) }}
-            </span>
-          </div>
-        </div>
+        <UnifiedPreviewTooltip
+          :name="hoveredFlowNode.data.taxid === 1 ? 'Life' : hoveredFlowNode.data.name"
+          :rank="hoveredFlowNode.data.rank"
+          :color="hoveredFlowNode.color"
+          :wikipedia-id="hoveredFlowNode.data.wikipedia_id"
+          :age-mya="hoveredFlowNode.data.age_mya ?? null"
+          :branch-length-mya="hoveredFlowNode.data.branch_length_mya ?? null"
+          :species-count="hoveredFlowNode.data.species_count"
+          :total-species-count="hoveredFlowNode.data.total_species_count"
+          :biomass-gt-c="
+            hoveredFlowNode.biomass?.gtC ??
+            hoveredFlowNode.projectedGtC ??
+            hoveredFlowNode.data.biomass_gtc ??
+            null
+          "
+        />
       </div>
     </Teleport>
   </div>

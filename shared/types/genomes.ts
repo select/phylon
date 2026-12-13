@@ -54,6 +54,12 @@ export interface SpeciesRow {
   biomass_high_gtc: number | null
   biomass_wet_mt: number | null
   biomass_kind: string | null
+  body_length_m: number | null
+  body_width_m: number | null
+  body_mass_g: number | null
+  body_volume_m3: number | null
+  size_basis: 'species' | 'genus' | 'family' | null
+  size_source: string | null
 }
 
 export const SPECIES_SORT_KEYS = [
@@ -74,6 +80,8 @@ export const SPECIES_SORT_KEYS = [
   'noncoding_bp',
   'coding_pct',
   'biomass',
+  'body_length',
+  'body_volume',
   'accession',
 ] as const
 
@@ -121,6 +129,8 @@ export interface TaxonNode {
   child_count: number
   age_mya?: number | null
   branch_length_mya?: number | null
+  biomass_gtc?: number | null
+  wikipedia_id?: string | null
 }
 
 export interface TaxaResponse {
@@ -140,6 +150,13 @@ export interface TaxonDetailResponse {
     medianGcPercent: number | null
     medianGeneCount: number | null
     assemblyLevels: { level: string; count: number }[]
+    sizedSpecies: number
+    minBodyLengthM: number | null
+    maxBodyLengthM: number | null
+    medianBodyLengthM: number | null
+    minBodyVolumeM3: number | null
+    maxBodyVolumeM3: number | null
+    medianBodyVolumeM3: number | null
   }
 }
 
@@ -181,6 +198,8 @@ export interface HistogramsResponse {
   geneDensity: HistogramData
   geneFootprint: HistogramData
   gcContent: HistogramData
+  biomass: HistogramData
+  bodyLength: HistogramData
 }
 
 export interface SpeciesCompareRow {

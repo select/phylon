@@ -1,5 +1,6 @@
 <script setup lang="ts">
 import { computed, ref } from '#imports'
+import StoryProse from '~/components/StoryProse.vue'
 import {
   BIOMASS_TOTAL_GTC,
   formatGtC,
@@ -7,13 +8,19 @@ import {
   getBiomassNode,
   getBiomassReference,
 } from '~/utils/biomass'
+import { buildBiomassStory, formatPct } from '~/utils/speciesStory'
 import type { SpeciesRow } from '#shared/types/genomes'
 import type { GlossaryTermId } from '~/utils/glossary'
 
-const props = defineProps<{
-  taxid: number | null | undefined
-  species?: SpeciesRow | null
-}>()
+const props = withDefaults(
+  defineProps<{
+    taxid: number | null | undefined
+    species?: SpeciesRow | null
+    /** `bare` = editorial pull-stat + generated sentence + log ruler, no box. */
+    variant?: 'card' | 'bare'
+  }>(),
+  { species: null, variant: 'card' }
+)
 
 const emit = defineEmits<{
   'select-glossary': [termId: GlossaryTermId]
@@ -63,6 +70,40 @@ const progress = computed(() => {
   }
 })
 
+const story = computed(() =>
+  biomass.value ? buildBiomassStory(biomass.value, parentNode.value, props.species) : []
+)
+
+// Log-scale ruler from 1 kt C to all life (550 Gt C): a linear bar hides almost every species.
+const RULER_MIN = 1e-6
+const RULER_MAX = BIOMASS_TOTAL_GTC
+function rulerPct(gtC: number): number {
+  const v = Math.min(RULER_MAX, Math.max(RULER_MIN, gtC))
+  return (
+    ((Math.log10(v) - Math.log10(RULER_MIN)) / (Math.log10(RULER_MAX) - Math.log10(RULER_MIN))) *
+    100
+  )
+}
+const RULER_TICKS = [
+  { label: 'Humans', gtC: 0.06 },
+  { label: 'All animals', gtC: 2 },
+  { label: 'All bacteria', gtC: 70 },
+]
+const ruler = computed(() => {
+  const b = biomass.value
+  const p = progress.value
+  if (!b || !p) return null
+  return {
+    at: rulerPct(b.gtC),
+    lo: rulerPct(p.lowGtC),
+    hi: rulerPct(b.gtC * p.fold),
+    ticks: RULER_TICKS.filter(t => t.label !== 'Humans' || b.taxid !== 9606).map(t => ({
+      ...t,
+      at: rulerPct(t.gtC),
+    })),
+  }
+})
+
 const refs = computed(() => {
   if (!biomass.value) return []
   return biomass.value.refIds
@@ -72,8 +113,92 @@ const refs = computed(() => {
 </script>
 
 <template>
+  <div v-if="variant === 'bare' && biomass && progress && ruler">
+    <!-- Pull-stat -->
+    <div class="flex items-end justify-between gap-3">
+      <div class="flex items-baseline gap-2">
+        <span
+          class="text-[30px] font-light leading-none tracking-tight tabular-nums text-theme-text"
+        >
+          {{ formatGtC(biomass.gtC) }}
+        </span>
+      </div>
+      <div class="text-right text-[11px] leading-tight text-theme-textmuted">
+        <div class="font-semibold tabular-nums text-theme-text">
+          {{ formatPct(biomass.sharePct) }}
+        </div>
+        <button
+          type="button"
+          class="cursor-pointer hover:text-theme-text hover:underline"
+          title="About Earth biomass"
+          @click="emit('select-glossary', 'biomass')"
+        >
+          of living carbon
+        </button>
+      </div>
+    </div>
+
+    <StoryProse class="mt-2.5" :tokens="story" @select-glossary="emit('select-glossary', $event)" />
+
+    <!-- Log ruler: where this species sits among Earth's living carbon -->
+    <figure class="m-0 mt-5" aria-label="Biomass on a logarithmic scale">
+      <div class="relative h-9">
+        <div
+          v-for="tick in ruler.ticks"
+          :key="tick.label"
+          class="absolute top-0 flex -translate-x-1/2 flex-col items-center"
+          :style="{ left: `${tick.at}%` }"
+        >
+          <span class="whitespace-nowrap text-[9.5px] text-theme-textmuted">{{ tick.label }}</span>
+          <span class="mt-0.5 h-3 w-px bg-theme-textmuted/40" />
+        </div>
+      </div>
+      <div class="relative h-1.5 w-full rounded-full bg-[#e4e4e7] dark:bg-white/12">
+        <div
+          v-if="progress.fold > 1"
+          class="absolute inset-y-0 rounded-full opacity-35"
+          :style="{
+            left: `${ruler.lo}%`,
+            width: `${Math.max(1, ruler.hi - ruler.lo)}%`,
+            backgroundColor: biomass.color,
+          }"
+        />
+        <span
+          class="absolute top-1/2 size-3 -translate-x-1/2 -translate-y-1/2 rounded-full ring-2 ring-theme-background"
+          :style="{ left: `${ruler.at}%`, backgroundColor: biomass.color }"
+          :title="`${formatGtC(biomass.gtC)} (range ${formatGtC(progress.lowGtC)} – ${formatGtC(progress.highGtC)})`"
+        />
+      </div>
+      <figcaption class="mt-1 flex justify-between text-[9.5px] tabular-nums text-theme-textmuted">
+        <span>1 kt C</span>
+        <span>
+          range {{ formatGtC(progress.lowGtC) }} – {{ formatGtC(progress.highGtC) }} · log scale
+        </span>
+        <span>All life</span>
+      </figcaption>
+    </figure>
+
+    <!-- Footnote -->
+    <p class="mt-3 text-[11px] leading-relaxed text-theme-textmuted">
+      {{ biomass.uncertaintyNote }}
+      <template v-if="refs.length">
+        <span class="text-theme-textmuted/60"> Sources: </span>
+        <template v-for="(refItem, idx) in refs" :key="refItem.id">
+          <span v-if="idx > 0" class="text-theme-textmuted/60"> · </span>
+          <a
+            :href="refItem.url"
+            target="_blank"
+            rel="noopener noreferrer"
+            class="underline decoration-theme-textmuted/30 underline-offset-2 hover:text-theme-text hover:decoration-theme-text"
+            >{{ refItem.shortLabel }}</a
+          >
+        </template>
+      </template>
+    </p>
+  </div>
+
   <div
-    v-if="biomass && progress"
+    v-else-if="variant === 'card' && biomass && progress"
     class="mt-4 rounded-lg border border-theme-border bg-theme-surface/40 p-3.5"
   >
     <div class="flex items-center justify-between gap-2">
@@ -85,9 +210,8 @@ const refs = computed(() => {
       >
         Earth Biomass
       </button>
-      <div class="flex items-center gap-1.5">
+      <div v-if="parentNode" class="flex items-center gap-1.5">
         <div
-          v-if="parentNode"
           class="inline-flex rounded border border-theme-border bg-theme-surface p-0.5 text-[10px]"
           role="group"
           aria-label="Biomass scale reference"
@@ -117,11 +241,6 @@ const refs = computed(() => {
             {{ parentNode.shortLabel ?? parentNode.label }}
           </button>
         </div>
-        <span
-          class="rounded bg-theme-surface px-1.5 py-0.5 font-mono text-[10px] text-theme-textmuted"
-        >
-          {{ biomass.uncertaintyFold }}
-        </span>
       </div>
     </div>
 

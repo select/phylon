@@ -171,6 +171,8 @@ function hasRangeFilters(
     | 'bpPerGeneRanges'
     | 'genePctRanges'
     | 'gcRanges'
+    | 'biomassRanges'
+    | 'bodyLengthRanges'
   >
 ): boolean {
   return Boolean(
@@ -179,7 +181,9 @@ function hasRangeFilters(
     params.geneDensityRanges ||
     params.bpPerGeneRanges ||
     params.genePctRanges ||
-    params.gcRanges
+    params.gcRanges ||
+    params.biomassRanges ||
+    params.bodyLengthRanges
   )
 }
 
@@ -188,6 +192,7 @@ function isDefaultLifeFilter(params: HistogramsQueryParams): boolean {
     (!params.q || params.q.trim() === '') &&
     (!params.domain || params.domain === 'all') &&
     (params.clade == null || params.clade <= 1) &&
+    !params.notNull &&
     !hasRangeFilters(params)
   )
 }

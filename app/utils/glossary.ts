@@ -9,6 +9,7 @@ export type GlossaryTermId =
   | 'evolutionary-timeline'
   | 'geologic-timescale'
   | 'biomass'
+  | 'body-size'
 
 export interface GlossaryTerm {
   id: GlossaryTermId
@@ -263,6 +264,26 @@ export const GLOSSARY_TERMS: GlossaryTerm[] = [
       { label: 'Bacteria', value: '~70 Gt C', note: '~13% (mostly deep subsurface)' },
       { label: 'Animals (Metazoa)', value: '~2 Gt C', note: '~0.36% of Earth biomass' },
       { label: 'Homo sapiens', value: '~0.06 Gt C', note: 'vs ~0.007 Gt C wild mammals' },
+    ],
+  },
+  {
+    id: 'body-size',
+    title: 'Individual Body Size & Volume',
+    category: 'Organismal Biology',
+    shortSummary:
+      'Linear body length (m), mass (g), and biovolume (m³) across 10 orders of magnitude.',
+    summary:
+      'Physical dimensions of an individual organism—characteristic length (m), width or diameter (m), body mass (g), and biovolume (m³)—spanning from 20 nm viruses to 100 m redwoods.',
+    details: [
+      'When only body mass is reported (e.g. mammals, birds, reptiles, or fish), biovolume is estimated assuming living-tissue density ≈ 1 g/cm³ (1 kg ≈ 1 L = 10⁻³ m³). When only cell dimensions are reported (e.g. bacteria, archaea, or protists), biovolume is derived from standard geometric approximations (rods, spheres, or ellipsoids).',
+      'Badges indicate whether a value comes from a direct species-level measurement or a genus/family-level median estimate when species-specific measurements are unavailable.',
+    ],
+    examples: [
+      { label: 'Typical virus', value: '20 – 300 nm', note: '~10⁻²³ – 10⁻²⁰ m³' },
+      { label: 'Escherichia coli', value: '~2 µm', note: '~1 µm³ (~1 pg)' },
+      { label: 'Drosophila melanogaster', value: '~2.5 mm', note: '~1 mg (~1 mm³)' },
+      { label: 'Homo sapiens', value: '~1.7 m', note: '~62–70 kg (~65 L)' },
+      { label: 'Sequoia sempervirens', value: '~100 m', note: 'Tallest living trees' },
     ],
   },
 ]

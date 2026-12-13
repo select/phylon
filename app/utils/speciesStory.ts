@@ -1,0 +1,478 @@
+// Pure, data-driven sentence builders for the editorial species profile.
+// Sentences are returned as token arrays so the template can render inline
+// highlights (numbers), glossary links and clickable geologic spans.
+import { formatGtC, formatWetMt, type BiomassNode } from './biomass'
+import {
+  formatGenomeSize,
+  formatHumanYears,
+  formatNumber,
+  formatPhysicalLength,
+  formatPhysicalMass,
+  formatPhysicalVolume,
+} from './format'
+import { GEO_ERAS, GEO_PERIODS, findGeoSpanSelection } from './geology'
+import type { GlossaryTermId } from './glossary'
+import type { GeoSpanSelection, SpeciesRow } from '#shared/types/genomes'
+
+export const LIFE_AGE_MYA = 4200
+const HUMAN_BIOMASS_GTC = 0.06
+const HUMAN_GENOME_BP = 3.1e9
+
+export type StoryToken =
+  | string
+  | { kind: 'num'; text: string }
+  | { kind: 'term'; text: string; glossary: GlossaryTermId }
+  | { kind: 'geo'; text: string; span: GeoSpanSelection }
+
+const num = (text: string): StoryToken => ({ kind: 'num', text })
+const term = (text: string, glossary: GlossaryTermId): StoryToken => ({
+  kind: 'term',
+  text,
+  glossary,
+})
+
+function geoToken(kind: 'Period' | 'Era', label: string): StoryToken {
+  const span = findGeoSpanSelection(kind, label)
+  return span ? { kind: 'geo', text: label, span } : label
+}
+
+/** Trim trailing zeros, keep sensible precision for small percentages. */
+export function formatPct(pct: number): string {
+  if (pct >= 10) return `${Math.round(pct)}%`
+  if (pct >= 1) return `${Number(pct.toFixed(1))}%`
+  return `${Number(pct.toPrecision(2))}%`
+}
+
+function formatRatio(ratio: number): string {
+  if (ratio >= 100) return formatNumber(Number(ratio.toPrecision(2)))
+  if (ratio >= 10) return String(Math.round(ratio))
+  return String(Number(ratio.toFixed(1)))
+}
+
+function geoAt(mya: number) {
+  const inSpan = (s: { startMya: number; endMya: number }) => mya <= s.startMya && mya > s.endMya
+  const period = GEO_PERIODS.find(inSpan) ?? GEO_PERIODS[GEO_PERIODS.length - 1]!
+  const era = GEO_ERAS.find(inSpan) ?? GEO_ERAS[GEO_ERAS.length - 1]!
+  return { period: period.label, era: era.label }
+}
+
+// ---------------------------------------------------------------------------
+// Act I - Evolution
+// ---------------------------------------------------------------------------
+
+export interface TimeStory {
+  divergenceMya: number
+  tokens: StoryToken[]
+}
+
+/**
+ * The lineage diverged from its sister group at the parent node:
+ * node age (often 0 for a leaf species) plus the branch length.
+ */
+export function buildTimeStory(
+  ageMya: number | null | undefined,
+  branchLengthMya: number | null | undefined
+): TimeStory | null {
+  if (ageMya == null && branchLengthMya == null) return null
+  const divergence = Math.max(0, (ageMya ?? 0) + (branchLengthMya ?? 0))
+  if (divergence <= 0) return null
+
+  const { period, era } = geoAt(divergence)
+  const lifePct = (divergence / LIFE_AGE_MYA) * 100
+  const t: StoryToken[] = [
+    'Diverged from its sister lineage ',
+    num(`~${formatHumanYears(divergence)}`),
+    ' ago, in the ',
+    geoToken('Period', period),
+  ]
+  if (era !== period) t.push(' (', geoToken('Era', era), ')')
+  t.push(
+    '; its branch spans ',
+    num(formatPct(lifePct)),
+    ' of the ~4.2-billion-year history of life.'
+  )
+  return { divergenceMya: divergence, tokens: t }
+}
+
+// ---------------------------------------------------------------------------
+// Act II - Physical Size
+// ---------------------------------------------------------------------------
+
+const SIZE_BENCHMARKS = [
+  { label: 'a typical virus', lengthM: 1e-7, skipTaxids: new Set<number>() },
+  { label: 'an E. coli cell', lengthM: 2e-6, skipTaxids: new Set([562]) },
+  { label: 'a grain of sand', lengthM: 1e-3, skipTaxids: new Set<number>() },
+  { label: 'a human', lengthM: 1.7, skipTaxids: new Set([9606]) },
+  { label: 'a blue whale', lengthM: 25, skipTaxids: new Set([9771]) },
+] as const
+
+export function buildSizeStory(sp: SpeciesRow): StoryToken[] {
+  const len = sp.body_length_m
+  const mass = sp.body_mass_g
+  const vol = sp.body_volume_m3
+  if (len == null && mass == null && vol == null) return []
+
+  const t: StoryToken[] = []
+  const isEstimate = sp.size_basis === 'genus' || sp.size_basis === 'family'
+
+  if (len != null && len > 0) {
+    t.push(
+      isEstimate ? 'Estimated at ' : 'Measures roughly ',
+      num(formatPhysicalLength(len)),
+      ' in ',
+      term('length', 'body-size')
+    )
+    if (mass != null && mass > 0) {
+      t.push(' with a body mass of ', num(formatPhysicalMass(mass)))
+    } else if (vol != null && vol > 0) {
+      t.push(' with a biovolume of ', num(formatPhysicalVolume(vol)))
+    }
+
+    // Pick closest benchmark by log10 distance
+    const logLen = Math.log10(len)
+    let best = SIZE_BENCHMARKS[0] as (typeof SIZE_BENCHMARKS)[number]
+    let bestDist = Infinity
+    for (const b of SIZE_BENCHMARKS) {
+      if (b.skipTaxids.has(sp.species_taxid)) continue
+      const d = Math.abs(logLen - Math.log10(b.lengthM))
+      if (d < bestDist) {
+        bestDist = d
+        best = b
+      }
+    }
+    const ratio = len / best.lengthM
+    if (ratio >= 0.75 && ratio <= 1.35) {
+      t.push(' — comparable in scale to ', best.label, '.')
+    } else if (ratio > 1.35) {
+      t.push(' — roughly ', num(`${formatRatio(ratio)}×`), ' the length of ', best.label, '.')
+    } else {
+      t.push(' — roughly ', num(`1/${formatRatio(1 / ratio)}`), ' the length of ', best.label, '.')
+    }
+    return t
+  }
+
+  if (mass != null && mass > 0) {
+    t.push(
+      isEstimate ? 'Estimated body mass of ' : 'Typical body mass of ',
+      num(formatPhysicalMass(mass))
+    )
+    if (vol != null && vol > 0) {
+      t.push(' (', num(formatPhysicalVolume(vol)), ' ', term('biovolume', 'body-size'), ')')
+    }
+    t.push('.')
+    return t
+  }
+
+  if (vol != null && vol > 0) {
+    t.push(
+      isEstimate ? 'Estimated ' : 'Typical ',
+      term('biovolume', 'body-size'),
+      ' of ',
+      num(formatPhysicalVolume(vol)),
+      '.'
+    )
+  }
+  return t
+}
+
+// ---------------------------------------------------------------------------
+// Act III - Weight on Earth
+// ---------------------------------------------------------------------------
+
+function certaintyPhrase(fold: string): string {
+  const m = fold.match(/([\d.]+)/)
+  const f = m ? Number(m[1]) : 2
+  if (f <= 1.5) return `Well constrained (${fold} uncertainty).`
+  if (f <= 3) return `Uncertain within ${fold}.`
+  return `Poorly constrained (${fold} uncertainty).`
+}
+
+export function buildBiomassStory(
+  node: BiomassNode,
+  parent: BiomassNode | null,
+  species: SpeciesRow | null | undefined
+): StoryToken[] {
+  const t: StoryToken[] = []
+  if (node.parentId == null) {
+    t.push(
+      'Total carbon bound in living organisms, ',
+      num(formatGtC(node.gtC)),
+      ', dominated by land plants. '
+    )
+    t.push(certaintyPhrase(node.uncertaintyFold))
+    return t
+  }
+  const wet = species?.biomass_wet_mt
+  t.push('Holds ', num(formatGtC(node.gtC)))
+  if (wet != null) t.push(' (', num(`~${formatWetMt(wet)}`), ' wet mass)')
+  t.push(', ', num(formatPct(node.sharePct)), " of Earth's living carbon")
+
+  if (parent && parent.id !== 'life' && node.parentSharePct > 0 && node.parentSharePct < 100) {
+    const label = (parent.shortLabel ?? parent.label).toLowerCase()
+    t.push(', or ', num(`~${formatPct(node.parentSharePct)}`), ` of all ${label}`)
+  }
+  t.push('. ')
+
+  if (node.taxid !== 9606) {
+    const r = node.gtC / HUMAN_BIOMASS_GTC
+    if (r >= 1.15) t.push('Equivalent to ', num(`~${formatRatio(r)}x`), ' total human biomass. ')
+    else if (r <= 0.5)
+      t.push('Equivalent to ', num(`~1/${formatRatio(1 / r)}`), ' of total human biomass. ')
+    else if (r <= 0.87)
+      t.push('Equivalent to ', num(`~${Math.round(r * 100)}%`), ' of total human biomass. ')
+    else t.push('Comparable to total human biomass. ')
+  }
+  t.push(certaintyPhrase(node.uncertaintyFold))
+  return t
+}
+
+// ---------------------------------------------------------------------------
+// Act III - Genome
+// ---------------------------------------------------------------------------
+
+export interface GenomeStoryInput {
+  species: SpeciesRow
+  codingPct: number | null
+  bpPerGene: number | null
+}
+
+function gcClause(gc: number | null): StoryToken[] {
+  if (gc == null) return []
+  if (gc >= 60)
+    return [
+      ' Its DNA is unusually ',
+      term('GC-rich', 'gc-content'),
+      ' (',
+      num(`${gc.toFixed(1)}%`),
+      ').',
+    ]
+  if (gc <= 35)
+    return [
+      ' Its DNA is strongly ',
+      term('AT-rich', 'gc-content'),
+      ' (GC ',
+      num(`${gc.toFixed(1)}%`),
+      ').',
+    ]
+  return []
+}
+
+function humanYardstick(sp: SpeciesRow): StoryToken[] {
+  const size = sp.genome_size_bp
+  if (!size || sp.species_taxid === 9606) return []
+  const r = size / HUMAN_GENOME_BP
+  if (r >= 1.2) return [' That is ', num(`~${formatRatio(r)}x`), ' the size of the human genome.']
+  if (r <= 0.5)
+    return [' Roughly ', num(`1/${formatRatio(1 / r)}`), ' the size of the human genome.']
+  if (r <= 0.8) return [' About ', num(`${Math.round(r * 100)}%`), ' the size of the human genome.']
+  return [' About the size of the human genome.']
+}
+
+export function buildGenomeStory({
+  species: sp,
+  codingPct,
+  bpPerGene,
+}: GenomeStoryInput): StoryToken[] {
+  const size = sp.genome_size_bp
+  if (!size) {
+    return ['A RefSeq assembly exists, but its size has not been indexed yet.']
+  }
+  const sizeText = formatGenomeSize(size)
+  const prot = sp.protein_coding_gene_count ?? 0
+  const t: StoryToken[] = []
+
+  if (!prot || codingPct == null) {
+    t.push(
+      'A ',
+      num(sizeText),
+      ' ',
+      term('genome', 'genome-size'),
+      ' has been sequenced, but not yet gene-annotated in RefSeq.'
+    )
+    return [...t, ...gcClause(sp.gc_percent), ...humanYardstick(sp)]
+  }
+
+  const perGene = bpPerGene != null ? formatGenomeSize(Math.round(bpPerGene)) : null
+  const genes = formatNumber(prot)
+
+  if (sp.domain === 'Viruses') {
+    t.push(
+      'A compact ',
+      num(sizeText),
+      ' genome encoding ',
+      num(genes),
+      ' ',
+      term('protein-coding genes', 'protein-coding'),
+      '.'
+    )
+  } else if (codingPct >= 50) {
+    t.push(
+      'A tightly packed ',
+      num(sizeText),
+      ' genome: roughly ',
+      num(formatPct(codingPct)),
+      ' of its DNA encodes ',
+      num(genes),
+      ' ',
+      term('proteins', 'protein-coding')
+    )
+    if (perGene) t.push(', just ', num(perGene), ' per gene')
+    t.push('.')
+  } else if (codingPct >= 5) {
+    t.push(
+      'A mid-sized ',
+      num(sizeText),
+      ' genome where roughly ',
+      num(formatPct(codingPct)),
+      ' codes for ',
+      num(genes),
+      ' ',
+      term('proteins', 'protein-coding')
+    )
+    if (perGene) t.push(', about one gene every ', num(perGene))
+    t.push('.')
+  } else {
+    t.push(
+      'Only about ',
+      num(formatPct(codingPct)),
+      ' of this ',
+      num(sizeText),
+      ' genome directly ',
+      term('codes for proteins', 'protein-coding'),
+      '; the rest is introns, repeats, transposons and regulatory DNA'
+    )
+    if (perGene) t.push(', leaving ', num(perGene), ' of DNA per protein-coding gene')
+    t.push('.')
+  }
+  return [...t, ...gcClause(sp.gc_percent), ...humanYardstick(sp)]
+}
+
+// ---------------------------------------------------------------------------
+// Clade (taxon node) stories
+// ---------------------------------------------------------------------------
+
+function whenAndWhere(mya: number): StoryToken[] {
+  const { period, era } = geoAt(mya)
+  const t: StoryToken[] = [
+    num(`~${formatHumanYears(mya)}`),
+    ' ago, in the ',
+    geoToken('Period', period),
+  ]
+  if (era !== period) t.push(' (', geoToken('Era', era), ')')
+  return t
+}
+
+/**
+ * For a clade, `age_mya` is the crown age (most recent common ancestor of living members)
+ * and `branch_length_mya` the stem: the split from the sister lineage is at age + branch.
+ */
+export function buildCladeTimeStory(
+  ageMya: number | null | undefined,
+  branchLengthMya: number | null | undefined
+): StoryToken[] {
+  const crown = ageMya != null && ageMya > 0 ? ageMya : null
+  const branch = branchLengthMya != null && branchLengthMya > 0 ? branchLengthMya : null
+  const t: StoryToken[] = []
+  if (crown != null && branch != null) {
+    t.push('Split from its sister lineage ', ...whenAndWhere(crown + branch), '. ')
+    t.push('Its living members share a common ancestor ', ...whenAndWhere(crown), '.')
+  } else if (crown != null) {
+    t.push('Its living members share a common ancestor ', ...whenAndWhere(crown), '.')
+  } else if (branch != null) {
+    t.push('Split from its sister lineage ', ...whenAndWhere(branch), '.')
+  }
+  return t
+}
+
+export interface CladeGenomeInput {
+  sequenced: number
+  described: number
+  minBp: number | null
+  maxBp: number | null
+  medianBp: number | null
+  medianGc: number | null
+  medianGenes: number | null
+}
+
+export function buildCladeGenomeStory(s: CladeGenomeInput): StoryToken[] {
+  const t: StoryToken[] = []
+  if (s.sequenced <= 0) {
+    if (s.described > 0) {
+      t.push(
+        'None of its ',
+        num(formatNumber(s.described)),
+        ' described species has a RefSeq reference genome yet.'
+      )
+    } else {
+      t.push('No RefSeq reference genomes have been deposited for this clade yet.')
+    }
+    return t
+  }
+
+  if (s.described > 0) {
+    t.push(
+      num(formatNumber(s.sequenced)),
+      ' of ',
+      num(formatNumber(s.described)),
+      ' described species (',
+      num(formatPct((s.sequenced / s.described) * 100)),
+      ') have a RefSeq reference genome.'
+    )
+  } else {
+    t.push(num(formatNumber(s.sequenced)), ' species have a RefSeq reference genome.')
+  }
+
+  if (s.minBp && s.maxBp && s.sequenced > 1) {
+    const fold = s.maxBp / s.minBp
+    t.push(
+      ' ',
+      term('Genome sizes', 'genome-size'),
+      ' range from ',
+      num(formatGenomeSize(s.minBp)),
+      ' to ',
+      num(formatGenomeSize(s.maxBp))
+    )
+    if (fold >= 2) t.push(', a ', num(`${formatRatio(fold)}-fold`), ' spread')
+    if (s.medianBp) t.push(' (median ', num(formatGenomeSize(s.medianBp)), ')')
+    t.push('.')
+  } else if (s.medianBp) {
+    t.push(' Genome size ', num(formatGenomeSize(s.medianBp)), '.')
+  }
+
+  const tail: StoryToken[] = []
+  if (s.medianGc != null)
+    tail.push('median ', term('GC content', 'gc-content'), ' ', num(`${s.medianGc}%`))
+  if (s.medianGenes != null) {
+    tail.push(
+      tail.length ? ', ' : 'median ',
+      num(`~${formatNumber(s.medianGenes)}`),
+      ' genes per genome'
+    )
+  }
+  if (tail.length) {
+    const first = tail[0]
+    if (typeof first === 'string') tail[0] = first.charAt(0).toUpperCase() + first.slice(1)
+    t.push(' ', ...tail, '.')
+  }
+  return t
+}
+
+// ---------------------------------------------------------------------------
+// Geologic span stories
+// ---------------------------------------------------------------------------
+
+export function buildGeoSpanStory(span: { startMya: number; endMya: number }): StoryToken[] {
+  const duration = span.startMya - span.endMya
+  const pct = (duration / LIFE_AGE_MYA) * 100
+  const t: StoryToken[] = [
+    'Spanned ',
+    num(formatHumanYears(duration)),
+    ', from ',
+    num(`~${formatHumanYears(span.startMya)}`),
+    ' ago ',
+  ]
+  if (span.endMya <= 0) t.push('to the present')
+  else t.push('to ', num(`~${formatHumanYears(span.endMya)}`), ' ago')
+  t.push('; ', num(formatPct(pct)), ' of the ~4.2-billion-year timeline shown here.')
+  return t
+}

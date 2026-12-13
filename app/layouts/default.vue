@@ -311,11 +311,11 @@ function navigateFromRightPanel(payload: { taxid: number; name: string; speciesC
         <div class="pointer-events-none absolute inset-0 flex items-center justify-center">
           <button
             type="button"
-            class="pointer-events-auto flex cursor-pointer items-center gap-1.5 rounded px-2 py-1 text-sm font-medium text-theme-text transition-colors hover:bg-theme-hover"
+            class="pointer-events-auto flex cursor-pointer items-center gap-2 rounded px-2.5 py-1 text-base font-semibold tracking-tight text-theme-text transition-colors hover:bg-theme-hover"
             title="Show Tree of Life overview"
             @click="onTitleClick"
           >
-            <span class="i-mdi-dna text-base text-theme-textmuted" aria-hidden="true" />
+            <span class="i-mdi-dna text-lg text-theme-textmuted" aria-hidden="true" />
             <span>Tree of Life</span>
           </button>
         </div>

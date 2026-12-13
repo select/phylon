@@ -4,9 +4,10 @@ import { computed, nextTick, onBeforeUnmount, ref } from '#imports'
 import { NuxtLink } from '#components'
 import { useElementSize } from '@vueuse/core'
 import EvolutionaryTimeline from '~/components/EvolutionaryTimeline.vue'
+import UnifiedPreviewTooltip from '~/components/UnifiedPreviewTooltip.vue'
 import { useGlossary } from '~/composables/useGlossary'
 import { useTimelineLevels, type TimelineLevelKey } from '~/composables/useTimelineLevels'
-import { TAXON_ICON_BY_TAXID, formatNumber, formatPercent } from '~/utils/format'
+import { TAXON_ICON_BY_TAXID } from '~/utils/format'
 import { GEO_EONS, GEO_ERAS, GEO_PERIODS, type GeoSpan } from '~/utils/geology'
 import type { GeoSpanSelection } from '#shared/types/genomes'
 
@@ -20,6 +21,8 @@ export interface PhyloTreeNodeData {
   child_count: number
   age_mya?: number | null
   branch_length_mya?: number | null
+  biomass_gtc?: number | null
+  wikipedia_id?: string | null
   isMoreNode?: boolean
   parentTaxid?: number
   remainingCount?: number
@@ -930,67 +933,19 @@ const selectedSpeciesNode = computed(() => {
       <div
         v-if="hoveredNode && !hoveredNode.data.isMoreNode"
         ref="nodePopupEl"
-        class="pointer-events-none fixed left-0 top-0 z-50 w-72 rounded-lg border border-theme-border bg-theme-background/95 p-2.5 text-xs shadow-lg backdrop-blur-sm will-change-transform"
-        role="tooltip"
+        class="pointer-events-none fixed left-0 top-0 z-50 will-change-transform"
       >
-        <div class="flex items-center gap-1.5">
-          <span
-            class="inline-block size-3.5 shrink-0 text-theme-textmuted"
-            :class="TAXON_ICON_BY_TAXID[hoveredNode.data.taxid] ?? 'i-mdi-family-tree'"
-            aria-hidden="true"
-          />
-          <span class="truncate font-semibold text-theme-text">
-            {{ hoveredNode.data.taxid === 1 ? 'Life' : hoveredNode.data.name }}
-          </span>
-          <span
-            v-if="hoveredNode.data.rank && hoveredNode.data.rank !== 'no rank'"
-            class="ml-auto shrink-0 rounded bg-theme-surface px-1.5 py-0.5 text-[10px] capitalize text-theme-textmuted"
-          >
-            {{ hoveredNode.data.rank }}
-          </span>
-        </div>
-
-        <div class="mt-2 space-y-2 border-t border-theme-border/60 pt-2 text-[11px] tabular-nums">
-          <EvolutionaryTimeline
-            :age-mya="hoveredNode.ageMya"
-            :branch-length-mya="hoveredNode.branchLengthMya"
-          />
-
-          <div
-            v-if="hoveredNode.data.total_species_count > 0"
-            class="border-t border-theme-border/50 pt-1.5"
-          >
-            <div class="flex items-center justify-between text-[11px]">
-              <span class="text-theme-textmuted">Genome coverage</span>
-              <span class="font-mono font-medium tabular-nums text-theme-text">
-                {{ formatNumber(hoveredNode.data.species_count) }} /
-                {{ formatNumber(hoveredNode.data.total_species_count) }}
-                <span class="text-theme-textmuted">
-                  ({{
-                    formatPercent(
-                      hoveredNode.data.species_count,
-                      hoveredNode.data.total_species_count
-                    )
-                  }})
-                </span>
-              </span>
-            </div>
-            <div
-              class="mt-1 h-1.5 w-full overflow-hidden rounded-full bg-[#e4e4e7] dark:bg-white/15"
-            >
-              <div
-                v-if="hoveredNode.data.species_count > 0"
-                class="h-full rounded-full bg-[#6366f1]"
-                :style="{
-                  width: `${Math.max(
-                    2,
-                    (hoveredNode.data.species_count / hoveredNode.data.total_species_count) * 100
-                  )}%`,
-                }"
-              />
-            </div>
-          </div>
-        </div>
+        <UnifiedPreviewTooltip
+          :name="hoveredNode.data.taxid === 1 ? 'Life' : hoveredNode.data.name"
+          :rank="hoveredNode.data.rank"
+          :icon="TAXON_ICON_BY_TAXID[hoveredNode.data.taxid] ?? 'i-mdi-family-tree'"
+          :wikipedia-id="hoveredNode.data.wikipedia_id"
+          :age-mya="hoveredNode.ageMya"
+          :branch-length-mya="hoveredNode.branchLengthMya"
+          :species-count="hoveredNode.data.species_count"
+          :total-species-count="hoveredNode.data.total_species_count"
+          :biomass-gt-c="hoveredNode.data.biomass_gtc ?? null"
+        />
       </div>
     </Teleport>
   </div>

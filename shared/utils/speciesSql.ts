@@ -62,7 +62,13 @@ export const SPECIES_SELECT_COLUMNS = `
   biomass_low_gtc,
   biomass_high_gtc,
   biomass_wet_mt,
-  biomass_kind
+  biomass_kind,
+  body_length_m,
+  body_width_m,
+  body_mass_g,
+  body_volume_m3,
+  size_basis,
+  size_source
 `
 
 export function deriveFtpPath(
@@ -127,6 +133,8 @@ export interface HistogramFilterParams {
   bpPerGeneRanges?: NumericRange[]
   genePctRanges?: NumericRange[]
   gcRanges?: NumericRange[]
+  biomassRanges?: NumericRange[]
+  bodyLengthRanges?: NumericRange[]
 }
 
 function appendRangeClause(
@@ -177,6 +185,8 @@ export const SORT_EXPRESSIONS: Record<SpeciesSortKey, string> = {
   coding_pct:
     'CASE WHEN genome_size_bp > 0 AND total_gene_count IS NOT NULL THEN MIN(100.0, total_gene_count * 100000.0 / genome_size_bp) ELSE NULL END',
   biomass: BIOMASS_SQL,
+  body_length: 'body_length_m',
+  body_volume: 'body_volume_m3',
   accession: 'best_accession',
 }
 
@@ -196,6 +206,25 @@ export function parseDir(raw: unknown, sort: SpeciesSortKey): SortDir {
     : 'desc'
 }
 
+const NOT_NULL_COLUMN_SQL: Record<string, string> = {
+  phylum: "phylum IS NOT NULL AND phylum != ''",
+  family: "family IS NOT NULL AND family != ''",
+  assembly: "assembly_level IS NOT NULL AND assembly_level != ''",
+  size: 'genome_size_bp IS NOT NULL',
+  gc: 'gc_percent IS NOT NULL',
+  biomass: 'biomass_gtc IS NOT NULL',
+  body_length: 'body_length_m IS NOT NULL',
+  body_volume: 'body_volume_m3 IS NOT NULL',
+}
+
+export function parseNotNullColumns(raw: unknown): string[] {
+  if (typeof raw !== 'string' || !raw.trim()) return []
+  return raw
+    .split(',')
+    .map(s => s.trim())
+    .filter(s => s in NOT_NULL_COLUMN_SQL)
+}
+
 export function buildSpeciesWhere(
   q: string,
   domainRaw: unknown,
@@ -203,6 +232,7 @@ export function buildSpeciesWhere(
     includeDomain?: boolean
     cladeTaxid?: number | null
     histogramFilters?: HistogramFilterParams
+    notNullColumns?: string[]
     /** When true, species rows store parent_taxid directly and taxa_nodes holds higher nodes. */
     shardedSchema?: boolean
   }
@@ -276,6 +306,15 @@ export function buildSpeciesWhere(
       params
     )
     appendRangeClause('gc_percent', hf.gcRanges, where, params)
+    appendRangeClause('biomass_gtc', hf.biomassRanges, where, params)
+    appendRangeClause('body_length_m', hf.bodyLengthRanges, where, params)
+  }
+
+  if (options?.notNullColumns?.length) {
+    for (const col of options.notNullColumns) {
+      const clause = NOT_NULL_COLUMN_SQL[col]
+      if (clause) where.push(`(${clause})`)
+    }
   }
 
   return {
@@ -289,6 +328,8 @@ export interface SpeciesMetricRow {
   gc_percent: number | null
   total_gene_count: number | null
   protein_coding_gene_count: number | null
+  biomass_gtc?: number | null
+  body_length_m?: number | null
 }
 
 function computeStats(values: number[]): HistogramStats {
@@ -335,6 +376,39 @@ function formatDensityCompact(val: number): string {
   }
   if (val >= 10) return String(Math.round(val))
   return Math.abs(val - Math.round(val)) < 0.05 ? String(Math.round(val)) : val.toFixed(1)
+}
+
+function formatGtCCompact(gtC: number): string {
+  if (gtC >= 1) return `${Number(gtC.toFixed(1))} Gt`
+  const mtC = gtC * 1000
+  if (mtC >= 1) return `${Math.round(mtC)} Mt`
+  const ktC = gtC * 1e6
+  if (ktC >= 1) return `${Math.round(ktC)} kt`
+  const tC = gtC * 1e9
+  if (tC >= 1) return `${Math.round(tC)} t`
+  const kgC = gtC * 1e12
+  return `${Math.round(kgC)} kg`
+}
+
+function formatPhysicalLengthCompact(meters: number): string {
+  if (meters >= 1) {
+    const v = meters
+    return `${v >= 10 || Math.abs(v - Math.round(v)) < 0.05 ? Math.round(v) : v.toFixed(1)} m`
+  }
+  if (meters >= 1e-2) {
+    const v = meters * 1e2
+    return `${v >= 10 || Math.abs(v - Math.round(v)) < 0.05 ? Math.round(v) : v.toFixed(1)} cm`
+  }
+  if (meters >= 1e-3) {
+    const v = meters * 1e3
+    return `${v >= 10 || Math.abs(v - Math.round(v)) < 0.05 ? Math.round(v) : v.toFixed(1)} mm`
+  }
+  if (meters >= 1e-6) {
+    const v = meters * 1e6
+    return `${v >= 10 || Math.abs(v - Math.round(v)) < 0.05 ? Math.round(v) : v.toFixed(1)} µm`
+  }
+  const v = meters * 1e9
+  return `${v >= 10 || Math.abs(v - Math.round(v)) < 0.05 ? Math.round(v) : v.toFixed(1)} nm`
 }
 
 interface Sample {
@@ -448,6 +522,8 @@ export function computeHistogramsFromRows(
   const bpPerGeneRanges = filters.bpPerGeneRanges ?? []
   const genePctRanges = filters.genePctRanges ?? []
   const gcRanges = filters.gcRanges ?? []
+  const biomassRanges = filters.biomassRanges ?? []
+  const bodyLengthRanges = filters.bodyLengthRanges ?? []
 
   const hasSelection =
     sizeRanges.length > 0 ||
@@ -455,7 +531,9 @@ export function computeHistogramsFromRows(
     geneDensityRanges.length > 0 ||
     bpPerGeneRanges.length > 0 ||
     genePctRanges.length > 0 ||
-    gcRanges.length > 0
+    gcRanges.length > 0 ||
+    biomassRanges.length > 0 ||
+    bodyLengthRanges.length > 0
 
   function inAnyRange(val: number | null, ranges: NumericRange[]): boolean {
     if (!ranges.length) return true
@@ -469,10 +547,14 @@ export function computeHistogramsFromRows(
   const geneDensities: Sample[] = []
   const geneFootprints: Sample[] = []
   const gcValues: Sample[] = []
+  const biomassValues: Sample[] = []
+  const bodyLengthValues: Sample[] = []
 
   for (const row of rows) {
     const size = row.genome_size_bp != null && row.genome_size_bp > 0 ? row.genome_size_bp : null
     const gc = row.gc_percent != null ? row.gc_percent : null
+    const biomass = row.biomass_gtc != null && row.biomass_gtc > 0 ? row.biomass_gtc : null
+    const bodyLength = row.body_length_m != null && row.body_length_m > 0 ? row.body_length_m : null
     const codingPct =
       row.total_gene_count != null &&
       row.total_gene_count > 0 &&
@@ -499,7 +581,9 @@ export function computeHistogramsFromRows(
         inAnyRange(density, geneDensityRanges) &&
         inAnyRange(footprint, bpPerGeneRanges) &&
         inAnyRange(estPct, genePctRanges) &&
-        inAnyRange(gc, gcRanges))
+        inAnyRange(gc, gcRanges) &&
+        inAnyRange(biomass, biomassRanges) &&
+        inAnyRange(bodyLength, bodyLengthRanges))
 
     if (size != null) genomeSizes.push({ value: size, selected })
     if (gc != null) gcValues.push({ value: gc, selected })
@@ -507,6 +591,8 @@ export function computeHistogramsFromRows(
     if (density != null) geneDensities.push({ value: density, selected })
     if (footprint != null) geneFootprints.push({ value: footprint, selected })
     if (estPct != null) estimatedGenomeGenePcts.push({ value: estPct, selected })
+    if (biomass != null) biomassValues.push({ value: biomass, selected })
+    if (bodyLength != null) bodyLengthValues.push({ value: bodyLength, selected })
   }
 
   return {
@@ -542,6 +628,15 @@ export function computeHistogramsFromRows(
       '/gene'
     ),
     gcContent: buildLinearHistogram(gcValues, 0, 100, 25, 20, '%', hasSelection),
+    biomass: buildLogHistogram(biomassValues, -10, 1, 2, formatGtCCompact, hasSelection, ' C'),
+    bodyLength: buildLogHistogram(
+      bodyLengthValues,
+      -8,
+      2,
+      3,
+      formatPhysicalLengthCompact,
+      hasSelection
+    ),
   }
 }
 

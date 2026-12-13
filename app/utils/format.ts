@@ -21,6 +21,43 @@ export function formatGenomeSize(bp: number | null | undefined): string {
   return `${bp} bp`
 }
 
+function formatScaledValue(val: number): string {
+  if (val >= 100) return numberFormat.format(Math.round(val))
+  if (val >= 10) return val.toFixed(1).replace(/\.0$/, '')
+  return val.toFixed(2).replace(/\.?0+$/, '')
+}
+
+export function formatPhysicalLength(meters: number | null | undefined): string {
+  if (meters == null || !Number.isFinite(meters) || meters <= 0) return '—'
+  if (meters >= 1) return `${formatScaledValue(meters)} m`
+  if (meters >= 1e-2) return `${formatScaledValue(meters * 1e2)} cm`
+  if (meters >= 1e-3) return `${formatScaledValue(meters * 1e3)} mm`
+  if (meters >= 1e-6) return `${formatScaledValue(meters * 1e6)} µm`
+  return `${formatScaledValue(meters * 1e9)} nm`
+}
+
+export function formatPhysicalMass(grams: number | null | undefined): string {
+  if (grams == null || !Number.isFinite(grams) || grams <= 0) return '—'
+  if (grams >= 1e6) return `${formatScaledValue(grams / 1e6)} t`
+  if (grams >= 1e3) return `${formatScaledValue(grams / 1e3)} kg`
+  if (grams >= 1) return `${formatScaledValue(grams)} g`
+  if (grams >= 1e-3) return `${formatScaledValue(grams * 1e3)} mg`
+  if (grams >= 1e-6) return `${formatScaledValue(grams * 1e6)} µg`
+  if (grams >= 1e-9) return `${formatScaledValue(grams * 1e9)} ng`
+  if (grams >= 1e-12) return `${formatScaledValue(grams * 1e12)} pg`
+  return `${formatScaledValue(grams * 1e15)} fg`
+}
+
+export function formatPhysicalVolume(m3: number | null | undefined): string {
+  if (m3 == null || !Number.isFinite(m3) || m3 <= 0) return '—'
+  if (m3 >= 1) return `${formatScaledValue(m3)} m³`
+  if (m3 >= 1e-3) return `${formatScaledValue(m3 * 1e3)} L`
+  if (m3 >= 1e-6) return `${formatScaledValue(m3 * 1e6)} cm³`
+  if (m3 >= 1e-9) return `${formatScaledValue(m3 * 1e9)} mm³`
+  if (m3 >= 1e-18) return `${formatScaledValue(m3 * 1e18)} µm³`
+  return `${formatScaledValue(m3 * 1e27)} nm³`
+}
+
 export function formatEvolutionaryTime(mya: number | null | undefined): string {
   if (mya == null) return '—'
   if (mya >= 1000) return `${(mya / 1000).toFixed(2)} Ga`

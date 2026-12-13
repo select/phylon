@@ -83,6 +83,9 @@ export interface SpeciesIdsQueryParams {
   bpPerGeneRanges?: string
   genePctRanges?: string
   gcRanges?: string
+  biomassRanges?: string
+  bodyLengthRanges?: string
+  notNull?: string
 }
 
 export interface HistogramsQueryParams {
@@ -96,6 +99,9 @@ export interface HistogramsQueryParams {
   bpPerGeneRanges?: string
   genePctRanges?: string
   gcRanges?: string
+  biomassRanges?: string
+  bodyLengthRanges?: string
+  notNull?: string
 }
 
 export interface SpeciesSearchQueryParams {

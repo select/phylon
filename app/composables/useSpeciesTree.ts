@@ -28,3 +28,9 @@ export function useSpeciesSearch() {
 export function useTreeNavTick() {
   return useState<number>('species-tree-nav-tick', () => 0)
 }
+
+export type TreeViewMode = 'tree' | 'phylo' | 'biomass'
+
+export function useTreeViewMode() {
+  return useState<TreeViewMode>('species-tree-view-mode', () => 'phylo')
+}

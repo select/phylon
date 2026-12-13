@@ -48,6 +48,7 @@ import {
   parseDir,
   parseDomainParam,
   parseExcludeOutliers,
+  parseNotNullColumns,
   parseNumericRanges,
   parseSort,
 } from '#shared/utils/speciesSql'
@@ -751,6 +752,7 @@ async function handleSpeciesIds(params: SpeciesIdsQueryParams): Promise<SpeciesI
   const base = buildSpeciesWhere(q, params.domain, {
     cladeTaxid,
     shardedSchema: true,
+    notNullColumns: parseNotNullColumns(params.notNull),
     histogramFilters: {
       sizeRanges: parseNumericRanges(params.sizeRanges),
       codingShareRanges: parseNumericRanges(params.codingShareRanges),
@@ -758,6 +760,8 @@ async function handleSpeciesIds(params: SpeciesIdsQueryParams): Promise<SpeciesI
       bpPerGeneRanges: parseNumericRanges(params.bpPerGeneRanges),
       genePctRanges: parseNumericRanges(params.genePctRanges),
       gcRanges: parseNumericRanges(params.gcRanges),
+      biomassRanges: parseNumericRanges(params.biomassRanges),
+      bodyLengthRanges: parseNumericRanges(params.bodyLengthRanges),
     },
   })
 
@@ -986,6 +990,8 @@ async function handleHistograms(params: HistogramsQueryParams): Promise<Histogra
     bpPerGeneRanges: parseNumericRanges(params.bpPerGeneRanges),
     genePctRanges: parseNumericRanges(params.genePctRanges),
     gcRanges: parseNumericRanges(params.gcRanges),
+    biomassRanges: parseNumericRanges(params.biomassRanges),
+    bodyLengthRanges: parseNumericRanges(params.bodyLengthRanges),
   }
 
   const mask = resolveDomainMask(domain === 'all' ? undefined : domain, cladeTaxid)
@@ -998,6 +1004,7 @@ async function handleHistograms(params: HistogramsQueryParams): Promise<Histogra
   const base = buildSpeciesWhere(q, domain === 'all' ? undefined : domain, {
     cladeTaxid,
     shardedSchema: true,
+    notNullColumns: parseNotNullColumns(params.notNull),
   })
   const { whereSql, params: whereParams } = excludeOutliers
     ? applyOutlierCutoff(db, base.whereSql, base.params)
@@ -1005,7 +1012,7 @@ async function handleHistograms(params: HistogramsQueryParams): Promise<Histogra
 
   const rows = execAll<SpeciesMetricRow>(
     db,
-    `SELECT genome_size_bp, gc_percent, total_gene_count, protein_coding_gene_count
+    `SELECT genome_size_bp, gc_percent, total_gene_count, protein_coding_gene_count, biomass_gtc, body_length_m
      FROM species ${whereSql}`,
     whereParams
   )
@@ -1018,26 +1025,26 @@ async function handleHistograms(params: HistogramsQueryParams): Promise<Histogra
 // ---------------------------------------------------------------------------
 
 const CORE_NODE_SQL = `SELECT t.taxid, t.parent_taxid, t.rank, t.name, t.species_count, t.total_species_count,
-  t.child_count, t.age_mya, t.branch_length_mya
+  t.child_count, t.age_mya, t.branch_length_mya, t.biomass_gtc, t.wikipedia_id
   FROM taxa_nodes t`
 
 const CORE_SIMPLIFIED_CHILDREN_SQL = `
-WITH RECURSIVE walk(taxid, parent_taxid, rank, name, species_count, total_species_count, child_count, age_mya, branch_length_mya, is_major) AS (
+WITH RECURSIVE walk(taxid, parent_taxid, rank, name, species_count, total_species_count, child_count, age_mya, branch_length_mya, biomass_gtc, wikipedia_id, is_major) AS (
   SELECT t.taxid, t.parent_taxid, t.rank, t.name, t.species_count, t.total_species_count,
-         t.child_count, t.age_mya, t.branch_length_mya,
+         t.child_count, t.age_mya, t.branch_length_mya, t.biomass_gtc, t.wikipedia_id,
          t.rank IN ('domain','acellular root','superkingdom','kingdom','phylum','class','order','family','genus','species')
   FROM taxa_nodes t
   WHERE t.parent_taxid = ? AND t.taxid != ?
   UNION ALL
   SELECT c.taxid, c.parent_taxid, c.rank, c.name, c.species_count, c.total_species_count,
-         c.child_count, c.age_mya, c.branch_length_mya,
+         c.child_count, c.age_mya, c.branch_length_mya, c.biomass_gtc, c.wikipedia_id,
          c.rank IN ('domain','acellular root','superkingdom','kingdom','phylum','class','order','family','genus','species')
   FROM taxa_nodes c
   JOIN walk w ON c.parent_taxid = w.taxid
   WHERE w.is_major = 0 AND c.taxid != c.parent_taxid
 )
 SELECT w.taxid, w.parent_taxid, w.rank, w.name, w.species_count, w.total_species_count,
-  w.child_count, w.age_mya, w.branch_length_mya
+  w.child_count, w.age_mya, w.branch_length_mya, w.biomass_gtc, w.wikipedia_id
 FROM walk w
 WHERE w.is_major = 1
 ORDER BY w.species_count DESC, w.total_species_count DESC, w.name`
@@ -1063,26 +1070,29 @@ WHERE w.is_major = 0
   AND w.child_count > (SELECT COUNT(*) FROM taxa_nodes c WHERE c.parent_taxid = w.taxid AND c.taxid != w.taxid)`
 
 const PHYLO_NODE_SQL = `SELECT p.taxid, p.parent_id AS parent_taxid, p.rank, p.name, p.species_count, p.total_species_count,
-  p.child_count, p.age_mya, p.branch_length_mya
+  p.child_count, p.age_mya, p.branch_length_mya, p.biomass_gtc,
+  (SELECT t.wikipedia_id FROM taxa_nodes t WHERE t.taxid = p.taxid) AS wikipedia_id
   FROM phylo_nodes p`
 
 const SIMPLIFIED_PHYLO_CHILDREN_SQL = `
-WITH RECURSIVE walk(taxid, parent_taxid, rank, name, species_count, total_species_count, child_count, age_mya, branch_length_mya, is_major) AS (
+WITH RECURSIVE walk(taxid, parent_taxid, rank, name, species_count, total_species_count, child_count, age_mya, branch_length_mya, biomass_gtc, wikipedia_id, is_major) AS (
   SELECT p.taxid, p.parent_id, p.rank, p.name, p.species_count, p.total_species_count,
-         p.child_count, p.age_mya, p.branch_length_mya,
+         p.child_count, p.age_mya, p.branch_length_mya, p.biomass_gtc,
+         (SELECT t.wikipedia_id FROM taxa_nodes t WHERE t.taxid = p.taxid),
          p.taxid > 0 AND p.rank IN ('domain','acellular root','superkingdom','kingdom','phylum','class','order','family','genus','species')
   FROM phylo_nodes p
   WHERE p.parent_id = ? AND p.taxid != ?
   UNION ALL
   SELECT c.taxid, c.parent_id, c.rank, c.name, c.species_count, c.total_species_count,
-         c.child_count, c.age_mya, c.branch_length_mya,
+         c.child_count, c.age_mya, c.branch_length_mya, c.biomass_gtc,
+         (SELECT t.wikipedia_id FROM taxa_nodes t WHERE t.taxid = c.taxid),
          c.taxid > 0 AND c.rank IN ('domain','acellular root','superkingdom','kingdom','phylum','class','order','family','genus','species')
   FROM phylo_nodes c
   JOIN walk w ON c.parent_id = w.taxid
   WHERE w.is_major = 0 AND c.taxid != c.parent_id
 )
 SELECT w.taxid, w.parent_taxid, w.rank, w.name, w.species_count, w.total_species_count,
-  w.child_count, w.age_mya, w.branch_length_mya
+  w.child_count, w.age_mya, w.branch_length_mya, w.biomass_gtc, w.wikipedia_id
 FROM walk w
 WHERE w.is_major = 1
 ORDER BY w.species_count DESC, w.total_species_count DESC, w.name`
@@ -1107,7 +1117,9 @@ async function fetchLeafSpeciesChildren(
        1 AS total_species_count,
        0 AS child_count,
        age_mya,
-       branch_length_mya
+       branch_length_mya,
+       biomass_gtc,
+       wikipedia_id
      FROM species
      WHERE parent_taxid IN (${placeholders})`,
     parentTaxids
@@ -1421,6 +1433,13 @@ async function handleTaxaDetail(params: TaxaDetailQueryParams): Promise<TaxonDet
         medianGcPercent: null,
         medianGeneCount: null,
         assemblyLevels: [],
+        sizedSpecies: 0,
+        minBodyLengthM: null,
+        maxBodyLengthM: null,
+        medianBodyLengthM: null,
+        minBodyVolumeM3: null,
+        maxBodyVolumeM3: null,
+        medianBodyVolumeM3: null,
       },
     }
   }
@@ -1432,17 +1451,19 @@ async function handleTaxaDetail(params: TaxaDetailQueryParams): Promise<TaxonDet
     gc_percent: number | null
     total_gene_count: number | null
     assembly_level: string | null
+    body_length_m: number | null
+    body_volume_m3: number | null
   }[]
 
   if (taxid === 1) {
     rows = execAll(
       db,
-      'SELECT genome_size_bp, gc_percent, total_gene_count, assembly_level FROM species'
+      'SELECT genome_size_bp, gc_percent, total_gene_count, assembly_level, body_length_m, body_volume_m3 FROM species'
     )
   } else if (leafSpeciesDomainMask !== null) {
     rows = execAll(
       db,
-      'SELECT genome_size_bp, gc_percent, total_gene_count, assembly_level FROM species WHERE species_taxid = ?',
+      'SELECT genome_size_bp, gc_percent, total_gene_count, assembly_level, body_length_m, body_volume_m3 FROM species WHERE species_taxid = ?',
       [taxid]
     )
   } else if (taxid < 0) {
@@ -1458,7 +1479,7 @@ async function handleTaxaDetail(params: TaxaDetailQueryParams): Promise<TaxonDet
          UNION ALL
          SELECT t.taxid FROM taxa_nodes t JOIN clade c ON t.parent_taxid = c.tid WHERE t.taxid != c.tid
        )
-       SELECT genome_size_bp, gc_percent, total_gene_count, assembly_level
+       SELECT genome_size_bp, gc_percent, total_gene_count, assembly_level, body_length_m, body_volume_m3
        FROM species
        WHERE species_taxid IN (SELECT tid FROM clade)
           OR parent_taxid IN (SELECT tid FROM clade)`,
@@ -1472,7 +1493,7 @@ async function handleTaxaDetail(params: TaxaDetailQueryParams): Promise<TaxonDet
          UNION ALL
          SELECT t.taxid FROM taxa_nodes t JOIN clade c ON t.parent_taxid = c.tid WHERE t.taxid != c.tid
        )
-       SELECT genome_size_bp, gc_percent, total_gene_count, assembly_level
+       SELECT genome_size_bp, gc_percent, total_gene_count, assembly_level, body_length_m, body_volume_m3
        FROM species
        WHERE species_taxid = ? OR parent_taxid IN (SELECT tid FROM clade)`,
       [taxid, taxid]
@@ -1489,12 +1510,20 @@ async function handleTaxaDetail(params: TaxaDetailQueryParams): Promise<TaxonDet
   const sizes: number[] = []
   const gcs: number[] = []
   const genes: number[] = []
+  const bodyLengths: number[] = []
+  const bodyVolumes: number[] = []
+  let sizedSpecies = 0
   const levelMap = new Map<string, number>()
 
   for (const r of rows) {
     if (r.genome_size_bp != null && r.genome_size_bp > 0) sizes.push(r.genome_size_bp)
     if (r.gc_percent != null) gcs.push(r.gc_percent)
     if (r.total_gene_count != null && r.total_gene_count > 0) genes.push(r.total_gene_count)
+    const hasLen = r.body_length_m != null && r.body_length_m > 0
+    const hasVol = r.body_volume_m3 != null && r.body_volume_m3 > 0
+    if (hasLen) bodyLengths.push(r.body_length_m!)
+    if (hasVol) bodyVolumes.push(r.body_volume_m3!)
+    if (hasLen || hasVol) sizedSpecies++
     const lvl = r.assembly_level ?? 'Unknown'
     levelMap.set(lvl, (levelMap.get(lvl) ?? 0) + 1)
   }
@@ -1506,9 +1535,25 @@ async function handleTaxaDetail(params: TaxaDetailQueryParams): Promise<TaxonDet
     if (maxGenomeSizeBp === null || s > maxGenomeSizeBp) maxGenomeSizeBp = s
   }
 
+  let minBodyLengthM: number | null = null
+  let maxBodyLengthM: number | null = null
+  for (const l of bodyLengths) {
+    if (minBodyLengthM === null || l < minBodyLengthM) minBodyLengthM = l
+    if (maxBodyLengthM === null || l > maxBodyLengthM) maxBodyLengthM = l
+  }
+
+  let minBodyVolumeM3: number | null = null
+  let maxBodyVolumeM3: number | null = null
+  for (const v of bodyVolumes) {
+    if (minBodyVolumeM3 === null || v < minBodyVolumeM3) minBodyVolumeM3 = v
+    if (maxBodyVolumeM3 === null || v > maxBodyVolumeM3) maxBodyVolumeM3 = v
+  }
+
   const medSize = medianOf(sizes)
   const medGc = medianOf(gcs)
   const medGenes = medianOf(genes)
+  const medBodyLengthM = medianOf(bodyLengths)
+  const medBodyVolumeM3 = medianOf(bodyVolumes)
 
   const assemblyLevels: AssemblyLevelCount[] = Array.from(levelMap.entries())
     .map(([level, count]) => ({ level, count }))
@@ -1526,6 +1571,13 @@ async function handleTaxaDetail(params: TaxaDetailQueryParams): Promise<TaxonDet
       medianGcPercent: medGc != null ? Math.round(medGc * 10) / 10 : null,
       medianGeneCount: medGenes != null ? Math.round(medGenes) : null,
       assemblyLevels,
+      sizedSpecies,
+      minBodyLengthM,
+      maxBodyLengthM,
+      medianBodyLengthM: medBodyLengthM,
+      minBodyVolumeM3,
+      maxBodyVolumeM3,
+      medianBodyVolumeM3: medBodyVolumeM3,
     },
   }
 }

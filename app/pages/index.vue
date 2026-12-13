@@ -10,11 +10,11 @@ import {
   useRouter,
   watch,
 } from '#imports'
-import { refDebounced, useDebounceFn } from '@vueuse/core'
+import { onClickOutside, refDebounced, useDebounceFn, useLocalStorage } from '@vueuse/core'
 import AssemblyGauge from '~/components/AssemblyGauge.vue'
 import GenomeSizeBar from '~/components/GenomeSizeBar.vue'
 import HistogramChart from '~/components/HistogramChart.vue'
-import PageHeader from '~/components/PageHeader.vue'
+import UnifiedPreviewTooltip from '~/components/UnifiedPreviewTooltip.vue'
 import { useGenomesDb } from '~/composables/useGenomesDb'
 import { useSelectedSpecies } from '~/composables/useSelectedSpecies'
 import {
@@ -23,10 +23,18 @@ import {
   useSpeciesClade,
   useSpeciesSearch,
   useTreeNavTick,
+  useTreeViewMode,
 } from '~/composables/useSpeciesTree'
 import { formatGtC } from '~/utils/biomass'
-import { TAXON_ICON_BY_TAXID, formatGenomeSize, formatNumber } from '~/utils/format'
-import { SPECIES_BIOMASS_MAX_GTC } from '#shared/utils/speciesSql'
+import {
+  TAXON_ICON_BY_TAXID,
+  formatGenomeSize,
+  formatNumber,
+  formatPhysicalLength,
+  formatPhysicalMass,
+  formatPhysicalVolume,
+} from '~/utils/format'
+import { SPECIES_BIOMASS_MAX_GTC, parseNumericRanges } from '#shared/utils/speciesSql'
 import { SPECIES_SORT_KEYS } from '#shared/types/genomes'
 import type {
   HistogramRange,
@@ -157,10 +165,26 @@ function onSelectSort(event: Event) {
   dir.value = defaultDirFor(key)
 }
 
-watch([q, sort, dir, excludeOutliers, cladeTaxid], () => {
+const sizeRanges = ref<HistogramRange[]>([])
+const codingShareRanges = ref<HistogramRange[]>([])
+const geneDensityRanges = ref<HistogramRange[]>([])
+const bpPerGeneRanges = ref<HistogramRange[]>([])
+const genePctRanges = ref<HistogramRange[]>([])
+const gcRanges = ref<HistogramRange[]>([])
+const biomassRanges = ref<HistogramRange[]>([])
+const bodyLengthRanges = ref<HistogramRange[]>(parseNumericRanges(route.query.bodyLengthRanges))
+
+watch([q, sort, dir, excludeOutliers, cladeTaxid, bodyLengthRanges], () => {
   const nextQuery: Record<string, string> = {}
   for (const [k, v] of Object.entries(route.query)) {
-    if (k === 'q' || k === 'sort' || k === 'dir' || k === 'excludeOutliers' || k === 'clade') {
+    if (
+      k === 'q' ||
+      k === 'sort' ||
+      k === 'dir' ||
+      k === 'excludeOutliers' ||
+      k === 'clade' ||
+      k === 'bodyLengthRanges'
+    ) {
       continue
     }
     const str = firstString(v)
@@ -171,15 +195,116 @@ watch([q, sort, dir, excludeOutliers, cladeTaxid], () => {
   if (sort.value !== 'name' || dir.value !== 'asc') nextQuery.dir = dir.value
   if (excludeOutliers.value) nextQuery.excludeOutliers = '1'
   if (cladeTaxid.value !== null) nextQuery.clade = String(cladeTaxid.value)
+  const serializedBodyLen = serializeRanges(bodyLengthRanges.value)
+  if (serializedBodyLen) nextQuery.bodyLengthRanges = serializedBodyLen
   router.replace({ query: nextQuery })
 })
 
-const sizeRanges = ref<HistogramRange[]>([])
-const codingShareRanges = ref<HistogramRange[]>([])
-const geneDensityRanges = ref<HistogramRange[]>([])
-const bpPerGeneRanges = ref<HistogramRange[]>([])
-const genePctRanges = ref<HistogramRange[]>([])
-const gcRanges = ref<HistogramRange[]>([])
+const hoveredTableSpecies = ref<SpeciesRow | null>(null)
+const tableTooltipPos = ref({ x: 0, y: 0 })
+
+type TableColumnKey =
+  | 'name'
+  | 'domain'
+  | 'phylum'
+  | 'family'
+  | 'assembly'
+  | 'size'
+  | 'gc'
+  | 'biomass'
+  | 'body_length'
+  | 'body_volume'
+
+const TABLE_COLUMNS: Array<{
+  key: TableColumnKey
+  label: string
+  icon: string
+  lockedVisible?: boolean
+}> = [
+  { key: 'name', label: 'Name', icon: 'i-carbon-text-font', lockedVisible: true },
+  { key: 'domain', label: 'Domain', icon: 'i-carbon-tag' },
+  { key: 'phylum', label: 'Phylum', icon: 'i-carbon-tree-view' },
+  { key: 'family', label: 'Family', icon: 'i-carbon-tree-view' },
+  { key: 'assembly', label: 'Assembly', icon: 'i-carbon-layers' },
+  { key: 'size', label: 'Genome size', icon: 'i-carbon-ruler' },
+  { key: 'gc', label: 'GC %', icon: 'i-carbon-hashtag' },
+  { key: 'biomass', label: 'Biomass', icon: 'i-mdi-sprout-outline' },
+  { key: 'body_length', label: 'Body Length', icon: 'i-mdi-ruler' },
+  { key: 'body_volume', label: 'Volume', icon: 'i-mdi-cube-outline' },
+]
+
+const hiddenColumns = useLocalStorage<TableColumnKey[]>('tol-hidden-columns-v2', ['assembly', 'gc'])
+const notNullColumns = ref<TableColumnKey[]>([])
+const treeViewMode = useTreeViewMode()
+
+watch(
+  treeViewMode,
+  (mode, prevMode) => {
+    const manual = notNullColumns.value.filter(k => k !== 'size' && k !== 'biomass')
+    if (mode === 'biomass') {
+      notNullColumns.value = [...manual, 'biomass']
+      if (prevMode !== undefined || !firstString(route.query.sort)) {
+        sort.value = 'biomass'
+        dir.value = 'desc'
+      }
+    } else if (mode === 'phylo') {
+      notNullColumns.value = [...manual, 'size']
+      if (prevMode !== undefined || !firstString(route.query.sort)) {
+        sort.value = 'size'
+        dir.value = 'desc'
+      }
+    } else {
+      notNullColumns.value = manual
+    }
+  },
+  { immediate: true }
+)
+const columnsMenuOpen = ref(false)
+const columnsMenuEl = ref<HTMLElement | null>(null)
+
+onClickOutside(columnsMenuEl, () => {
+  columnsMenuOpen.value = false
+})
+
+function isColumnVisible(key: TableColumnKey): boolean {
+  if (key === 'name') return true
+  return !hiddenColumns.value.includes(key)
+}
+
+function toggleColumnVisibility(key: TableColumnKey) {
+  if (key === 'name') return
+  const idx = hiddenColumns.value.indexOf(key)
+  if (idx >= 0) {
+    hiddenColumns.value = hiddenColumns.value.filter(k => k !== key)
+  } else {
+    hiddenColumns.value = [...hiddenColumns.value, key]
+  }
+}
+
+function resetColumnsMenu() {
+  hiddenColumns.value = []
+}
+
+const visibleColumnCount = computed(() => TABLE_COLUMNS.filter(c => isColumnVisible(c.key)).length)
+
+const notNullParam = computed(() =>
+  notNullColumns.value.length > 0 ? notNullColumns.value.join(',') : undefined
+)
+
+function onTableRowHover(row: SpeciesRow, event: MouseEvent) {
+  hoveredTableSpecies.value = row
+  tableTooltipPos.value = { x: event.clientX, y: event.clientY }
+}
+
+function onTableRowMove(event: MouseEvent) {
+  if (hoveredTableSpecies.value) {
+    tableTooltipPos.value = { x: event.clientX, y: event.clientY }
+  }
+}
+
+function onTableRowLeave() {
+  hoveredTableSpecies.value = null
+}
 
 function serializeRanges(ranges: HistogramRange[]): string | undefined {
   if (!ranges.length) return undefined
@@ -198,6 +323,9 @@ const speciesIdsParams = computed<SpeciesIdsQueryParams>(() => ({
   bpPerGeneRanges: serializeRanges(bpPerGeneRanges.value),
   genePctRanges: serializeRanges(genePctRanges.value),
   gcRanges: serializeRanges(gcRanges.value),
+  biomassRanges: serializeRanges(biomassRanges.value),
+  bodyLengthRanges: serializeRanges(bodyLengthRanges.value),
+  notNull: notNullParam.value,
 }))
 
 const data = ref<SpeciesIdsResponse | null>(null)
@@ -237,6 +365,9 @@ const histogramsParams = computed<HistogramsQueryParams>(() => ({
   bpPerGeneRanges: serializeRanges(bpPerGeneRanges.value),
   genePctRanges: serializeRanges(genePctRanges.value),
   gcRanges: serializeRanges(gcRanges.value),
+  biomassRanges: serializeRanges(biomassRanges.value),
+  bodyLengthRanges: serializeRanges(bodyLengthRanges.value),
+  notNull: notNullParam.value,
 }))
 
 const histData = ref<HistogramsResponse | null>(null)
@@ -689,6 +820,8 @@ const SORT_OPTIONS: { value: SpeciesSortKey; label: string }[] = [
   { value: 'genes', label: 'Total genes' },
   { value: 'coding_pct', label: 'Coding % of genome' },
   { value: 'biomass', label: 'Biomass' },
+  { value: 'body_length', label: 'Body length' },
+  { value: 'body_volume', label: 'Body volume' },
   { value: 'assembly', label: 'Assembly level' },
   { value: 'domain', label: 'Domain' },
   { value: 'phylum', label: 'Phylum' },
@@ -713,59 +846,46 @@ const COMPOSITION_LEGEND: {
 
 <template>
   <article class="@container flex h-full min-w-0 flex-col overflow-hidden">
-    <PageHeader fluid compact title="Sequenced Genomes" class="shrink-0" />
-
     <div
-      class="mx-auto mt-1 flex min-h-0 w-full max-w-[1280px] min-w-0 flex-1 flex-col px-2 pb-2 sm:px-3 sm:pb-3 md:px-4"
+      class="mx-auto mt-1 flex min-h-0 w-full max-w-[1280px] min-w-0 flex-1 flex-col gap-3 px-2 pb-2 sm:px-3 sm:pb-3 md:px-4"
     >
-      <div
-        class="flex flex-wrap items-center justify-between gap-2 py-2 text-xs text-theme-textmuted"
-      >
-        <div class="flex flex-wrap items-center gap-2 tabular-nums">
-          <template v-if="data">
-            <span>
-              {{ formatNumber(total) }} species
-              <span v-if="status === 'pending' || fetchingWindow" class="ml-1">· loading…</span>
-            </span>
-            <nav
-              v-if="cladeTaxid !== null"
-              aria-label="Taxonomy filter breadcrumb"
-              class="flex flex-wrap items-center gap-0.5 text-xs"
+      <div class="flex flex-wrap items-center justify-between gap-2 pt-2">
+        <nav
+          aria-label="Taxonomy filter breadcrumb"
+          class="flex flex-wrap items-center gap-1 text-base"
+        >
+          <button
+            type="button"
+            class="inline-flex cursor-pointer items-center gap-1.5 rounded px-1.5 py-0.5 transition-colors hover:bg-theme-hover hover:text-theme-text"
+            :class="cladeTaxid === null ? 'font-semibold text-theme-text' : 'text-theme-textmuted'"
+            @click="selectBreadcrumbCrumb(null)"
+          >
+            <span class="i-mdi-earth text-lg" aria-hidden="true" />
+            <span>All</span>
+          </button>
+          <template v-for="(crumb, idx) in cladeBreadcrumbs" :key="crumb.taxid">
+            <span class="text-theme-textmuted/50">/</span>
+            <button
+              type="button"
+              class="inline-flex cursor-pointer items-center gap-1.5 rounded px-1.5 py-0.5 transition-colors hover:bg-theme-hover hover:text-theme-text"
+              :class="
+                idx === cladeBreadcrumbs.length - 1
+                  ? 'font-semibold text-theme-text'
+                  : 'text-theme-textmuted'
+              "
+              @click="selectBreadcrumbCrumb(crumb)"
             >
-              <button
-                type="button"
-                class="inline-flex cursor-pointer items-center gap-1 rounded px-1 py-0.5 text-theme-textmuted transition-colors hover:bg-theme-hover hover:text-theme-text"
-                @click="selectBreadcrumbCrumb(null)"
-              >
-                <span class="i-mdi-earth text-xs" aria-hidden="true" />
-                <span>All</span>
-              </button>
-              <template v-for="(crumb, idx) in cladeBreadcrumbs" :key="crumb.taxid">
-                <span class="text-theme-textmuted/50">/</span>
-                <button
-                  type="button"
-                  class="inline-flex cursor-pointer items-center gap-1 rounded px-1 py-0.5 transition-colors hover:bg-theme-hover hover:text-theme-text"
-                  :class="
-                    idx === cladeBreadcrumbs.length - 1
-                      ? 'font-medium text-theme-text'
-                      : 'text-theme-textmuted'
-                  "
-                  @click="selectBreadcrumbCrumb(crumb)"
-                >
-                  <span
-                    v-if="TAXON_ICON_BY_TAXID[crumb.taxid]"
-                    :class="TAXON_ICON_BY_TAXID[crumb.taxid]"
-                    class="text-xs opacity-80"
-                    aria-hidden="true"
-                  />
-                  <span>{{ crumb.name }}</span>
-                </button>
-              </template>
-            </nav>
+              <span
+                v-if="TAXON_ICON_BY_TAXID[crumb.taxid]"
+                :class="TAXON_ICON_BY_TAXID[crumb.taxid]"
+                class="text-lg opacity-80"
+                aria-hidden="true"
+              />
+              <span>{{ crumb.name }}</span>
+            </button>
           </template>
-          <template v-else-if="error">Could not load species.</template>
-          <template v-else>Loading…</template>
-        </div>
+        </nav>
+
         <span
           v-if="loadingShards.length > 0"
           class="inline-flex items-center gap-1 rounded-full border border-theme-border bg-theme-surface px-2 py-0.5 text-[11px] text-theme-textmuted"
@@ -895,475 +1015,732 @@ const COMPOSITION_LEGEND: {
           :loading="histLoading"
           @update:selected-ranges="gcRanges = $event"
         />
+        <HistogramChart
+          class="w-[215px] shrink-0 @[720px]:w-auto"
+          compact
+          selectable
+          :selected-ranges="biomassRanges"
+          title="Species Biomass"
+          glossary-term="biomass"
+          description="Log₁₀-spaced global species biomass (Gt C)"
+          :data="histData?.biomass"
+          :format-stat="v => (v != null ? formatGtC(v) : '—')"
+          :bar-class="HIST_BAR_CLASS"
+          end-tick-label="10 Gt C"
+          :loading="histLoading"
+          @update:selected-ranges="biomassRanges = $event"
+        />
+        <HistogramChart
+          class="w-[215px] shrink-0 @[720px]:w-auto"
+          compact
+          selectable
+          :selected-ranges="bodyLengthRanges"
+          title="Body Length"
+          glossary-term="body-size"
+          description="Log₁₀-spaced individual length (m)"
+          :data="histData?.bodyLength"
+          :format-stat="v => formatPhysicalLength(v)"
+          :bar-class="HIST_BAR_CLASS"
+          end-tick-label="100 m"
+          :loading="histLoading"
+          @update:selected-ranges="bodyLengthRanges = $event"
+        />
       </div>
 
-      <div
-        class="flex min-w-0 flex-nowrap items-center justify-start gap-2 overflow-x-auto py-1.5 text-xs text-theme-textmuted scrollbar-none @[640px]:flex-wrap @[640px]:justify-end @[640px]:overflow-visible @[640px]:py-2"
-      >
+      <div class="flex min-h-0 flex-1 flex-col">
         <div
-          class="flex shrink-0 flex-nowrap items-center gap-3 @[640px]:shrink @[640px]:flex-wrap"
+          class="flex min-w-0 flex-nowrap items-center justify-between gap-2 overflow-x-auto pb-1.5 text-xs text-theme-textmuted scrollbar-none @[640px]:flex-wrap @[640px]:overflow-visible @[640px]:pb-2"
         >
-          <div class="flex flex-nowrap items-center gap-1 @[640px]:flex-wrap">
-            <button
-              v-for="item in COMPOSITION_LEGEND"
-              :key="item.key"
-              type="button"
-              class="inline-flex shrink-0 cursor-pointer items-center gap-1 whitespace-nowrap rounded px-1.5 py-0.5 transition-colors hover:bg-theme-hover hover:text-theme-text"
-              :class="sort === item.key ? 'bg-theme-hover font-medium text-theme-text' : ''"
-              :title="`Sort by ${item.label}`"
-              @click="toggleColumnSort(item.key)"
-            >
-              <span class="inline-block size-2" :class="item.dotClass" />
-              <span>{{ item.label }}</span>
-              <span
-                v-if="sort === item.key"
-                :class="dir === 'asc' ? 'i-carbon-arrow-up' : 'i-carbon-arrow-down'"
-                class="text-[10px]"
-              />
-            </button>
+          <div class="flex shrink-0 items-center gap-2 tabular-nums">
+            <template v-if="data">
+              <span>
+                {{ formatNumber(total) }} species
+                <span v-if="status === 'pending' || fetchingWindow" class="ml-1">· loading…</span>
+              </span>
+            </template>
+            <template v-else-if="error">Could not load species.</template>
+            <template v-else>Loading…</template>
           </div>
 
-          <!-- Sort controls -->
-          <div class="inline-flex shrink-0 items-center gap-1">
-            <label for="species-sort" class="sr-only">Sort by</label>
-            <select
-              id="species-sort"
-              :value="sort"
-              class="cursor-pointer rounded-md border border-theme-border bg-theme-surface px-2 py-0.5 text-[11px] text-theme-text outline-none hover:bg-theme-hover"
-              @change="onSelectSort"
-            >
-              <option v-for="opt in SORT_OPTIONS" :key="opt.value" :value="opt.value">
-                Sort: {{ opt.label }}
-              </option>
-            </select>
-            <button
-              type="button"
-              class="inline-flex cursor-pointer items-center justify-center rounded-md border border-theme-border bg-theme-surface px-1.5 py-0.5 text-[11px] text-theme-text hover:bg-theme-hover"
-              :title="
-                dir === 'asc' ? 'Ascending (click to reverse)' : 'Descending (click to reverse)'
-              "
-              :aria-label="dir === 'asc' ? 'Sort ascending' : 'Sort descending'"
-              @click="dir = dir === 'asc' ? 'desc' : 'asc'"
-            >
-              <span
-                :class="dir === 'asc' ? 'i-carbon-arrow-up' : 'i-carbon-arrow-down'"
-                class="text-xs"
-              />
-            </button>
-          </div>
-
-          <button
-            type="button"
-            class="shrink-0 cursor-pointer whitespace-nowrap rounded-md border border-theme-border px-2 py-0.5 text-[11px] transition-colors"
-            :class="
-              excludeOutliers
-                ? 'bg-[#2383e2]/15 border-[#2383e2]/40 font-medium text-[#2383e2] dark:text-[#4ea1f3]'
-                : 'bg-theme-surface text-theme-textmuted hover:text-theme-text'
-            "
-            title="Filter out the largest genome-size outliers (≤ P95 per domain)"
-            :aria-pressed="excludeOutliers"
-            @click="excludeOutliers = !excludeOutliers"
+          <div
+            class="flex shrink-0 flex-nowrap items-center gap-3 @[640px]:shrink @[640px]:flex-wrap"
           >
-            Hide outliers
+            <div class="flex flex-nowrap items-center gap-1 @[640px]:flex-wrap">
+              <button
+                v-for="item in COMPOSITION_LEGEND"
+                :key="item.key"
+                type="button"
+                class="inline-flex shrink-0 cursor-pointer items-center gap-1 whitespace-nowrap rounded px-1.5 py-0.5 transition-colors hover:bg-theme-hover hover:text-theme-text"
+                :class="sort === item.key ? 'bg-theme-hover font-medium text-theme-text' : ''"
+                :title="`Sort by ${item.label}`"
+                @click="toggleColumnSort(item.key)"
+              >
+                <span class="inline-block size-2" :class="item.dotClass" />
+                <span>{{ item.label }}</span>
+                <span
+                  v-if="sort === item.key"
+                  :class="dir === 'asc' ? 'i-carbon-arrow-up' : 'i-carbon-arrow-down'"
+                  class="text-[10px]"
+                />
+              </button>
+            </div>
+
+            <!-- Sort controls -->
+            <div class="inline-flex shrink-0 items-center gap-1">
+              <label for="species-sort" class="sr-only">Sort by</label>
+              <select
+                id="species-sort"
+                :value="sort"
+                class="cursor-pointer rounded-md border border-theme-border bg-theme-surface px-2 py-0.5 text-[11px] text-theme-text outline-none hover:bg-theme-hover"
+                @change="onSelectSort"
+              >
+                <option v-for="opt in SORT_OPTIONS" :key="opt.value" :value="opt.value">
+                  Sort: {{ opt.label }}
+                </option>
+              </select>
+              <button
+                type="button"
+                class="inline-flex cursor-pointer items-center justify-center rounded-md border border-theme-border bg-theme-surface px-1.5 py-0.5 text-[11px] text-theme-text hover:bg-theme-hover"
+                :title="
+                  dir === 'asc' ? 'Ascending (click to reverse)' : 'Descending (click to reverse)'
+                "
+                :aria-label="dir === 'asc' ? 'Sort ascending' : 'Sort descending'"
+                @click="dir = dir === 'asc' ? 'desc' : 'asc'"
+              >
+                <span
+                  :class="dir === 'asc' ? 'i-carbon-arrow-up' : 'i-carbon-arrow-down'"
+                  class="text-xs"
+                />
+              </button>
+            </div>
+
+            <button
+              type="button"
+              class="shrink-0 cursor-pointer whitespace-nowrap rounded-md border border-theme-border px-2 py-0.5 text-[11px] transition-colors"
+              :class="
+                excludeOutliers
+                  ? 'bg-[#2383e2]/15 border-[#2383e2]/40 font-medium text-[#2383e2] dark:text-[#4ea1f3]'
+                  : 'bg-theme-surface text-theme-textmuted hover:text-theme-text'
+              "
+              title="Filter out the largest genome-size outliers (≤ P95 per domain)"
+              :aria-pressed="excludeOutliers"
+              @click="excludeOutliers = !excludeOutliers"
+            >
+              Hide outliers
+            </button>
+
+            <div
+              class="inline-flex shrink-0 rounded-md border border-theme-border bg-theme-surface p-0.5 text-[11px]"
+              role="group"
+              aria-label="Size bar scale"
+            >
+              <button
+                type="button"
+                class="cursor-pointer rounded px-1.5 py-0.5 transition-colors"
+                :class="
+                  barScale === 'log'
+                    ? 'bg-theme-background font-medium text-theme-text shadow-xs'
+                    : 'text-theme-textmuted hover:text-theme-text'
+                "
+                @click="barScale = 'log'"
+              >
+                Log₁₀
+              </button>
+              <button
+                type="button"
+                class="cursor-pointer rounded px-1.5 py-0.5 transition-colors"
+                :class="
+                  barScale === 'linear'
+                    ? 'bg-theme-background font-medium text-theme-text shadow-xs'
+                    : 'text-theme-textmuted hover:text-theme-text'
+                "
+                @click="barScale = 'linear'"
+              >
+                Linear
+              </button>
+            </div>
+
+            <!-- Show/hide columns menu -->
+            <div ref="columnsMenuEl" class="relative shrink-0">
+              <button
+                type="button"
+                class="inline-flex cursor-pointer items-center gap-1 rounded-md border px-2 py-0.5 text-[11px] transition-colors"
+                :class="
+                  columnsMenuOpen || hiddenColumns.length > 0
+                    ? 'border-theme-accent bg-theme-surface font-medium text-theme-text'
+                    : 'border-theme-border bg-theme-surface text-theme-textmuted hover:text-theme-text'
+                "
+                @click="columnsMenuOpen = !columnsMenuOpen"
+              >
+                <span class="i-carbon-column size-3" aria-hidden="true" />
+                <span>Columns</span>
+                <span
+                  v-if="hiddenColumns.length > 0"
+                  class="rounded-full bg-theme-accent/15 px-1 text-[10px] font-medium text-theme-accent"
+                >
+                  {{ visibleColumnCount }}/{{ TABLE_COLUMNS.length }}
+                </span>
+              </button>
+
+              <div
+                v-if="columnsMenuOpen"
+                class="absolute right-0 top-full z-40 mt-1 w-48 rounded-lg border border-theme-border bg-theme-background p-1.5 text-xs shadow-lg"
+              >
+                <div class="mb-1 flex items-center justify-between px-1.5 py-0.5 text-[11px]">
+                  <span class="font-semibold text-theme-text">Columns</span>
+                  <button
+                    v-if="hiddenColumns.length > 0"
+                    type="button"
+                    class="cursor-pointer text-theme-accent hover:underline"
+                    @click="resetColumnsMenu"
+                  >
+                    Show all
+                  </button>
+                </div>
+                <div class="space-y-0.5">
+                  <button
+                    v-for="col in TABLE_COLUMNS"
+                    :key="col.key"
+                    type="button"
+                    :disabled="col.lockedVisible"
+                    class="flex w-full items-center justify-between gap-2 rounded-md px-2 py-1 text-left text-[11.5px] transition-colors"
+                    :class="[
+                      col.lockedVisible
+                        ? 'cursor-default text-theme-textmuted'
+                        : isColumnVisible(col.key)
+                          ? 'cursor-pointer text-theme-text hover:bg-theme-hover'
+                          : 'cursor-pointer text-theme-textmuted/70 hover:bg-theme-hover hover:text-theme-text',
+                    ]"
+                    :aria-pressed="isColumnVisible(col.key)"
+                    @click="toggleColumnVisibility(col.key)"
+                  >
+                    <span class="flex min-w-0 items-center gap-2">
+                      <span
+                        class="size-3.5 shrink-0 text-theme-textmuted"
+                        :class="col.icon"
+                        aria-hidden="true"
+                      />
+                      <span class="truncate">{{ col.label }}</span>
+                    </span>
+                    <span
+                      v-if="col.lockedVisible"
+                      class="i-mdi-lock-outline size-3.5 shrink-0 text-theme-textmuted/60"
+                      aria-hidden="true"
+                    />
+                    <span
+                      v-else-if="isColumnVisible(col.key)"
+                      class="i-mdi-eye-outline size-3.5 shrink-0 text-theme-accent"
+                      aria-hidden="true"
+                    />
+                    <span
+                      v-else
+                      class="i-mdi-eye-off-outline size-3.5 shrink-0 text-theme-textmuted/50"
+                      aria-hidden="true"
+                    />
+                  </button>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Virtualized Table (fixed total scrollHeight so scrollbar never jumps) -->
+        <div class="relative min-h-0 flex-1">
+          <!-- 2px colored scrollbar markers for landmark model organisms -->
+          <button
+            v-for="marker in landmarkMarkers"
+            :key="marker.taxid"
+            type="button"
+            class="group absolute right-0 z-30 flex h-3 w-3.5 -translate-y-1/2 cursor-pointer items-center justify-end"
+            :style="{ top: `${marker.topPct}%` }"
+            :aria-label="`Jump to ${marker.sciName} at row ${marker.index + 1}`"
+            @mouseenter="hoveredLandmark = marker"
+            @mouseleave="hoveredLandmark = null"
+            @focus="hoveredLandmark = marker"
+            @blur="hoveredLandmark = null"
+            @click="selectLandmarkMarker(marker.taxid, marker.index)"
+          >
+            <span
+              class="block w-full transition-all"
+              :style="{
+                height: hoveredLandmark?.taxid === marker.taxid ? '3px' : '2px',
+                backgroundColor: marker.color,
+              }"
+            />
           </button>
 
+          <!-- Custom hover popup for landmark marker -->
           <div
-            class="inline-flex shrink-0 rounded-md border border-theme-border bg-theme-surface p-0.5 text-[11px]"
-            role="group"
-            aria-label="Size bar scale"
+            v-if="hoveredLandmark"
+            class="pointer-events-none absolute right-4 z-30 w-64 -translate-y-1/2 rounded-lg border border-theme-border bg-theme-background/95 p-2.5 text-xs shadow-lg backdrop-blur-sm"
+            :style="{ top: `clamp(3.25rem, ${hoveredLandmark.topPct}%, calc(100% - 3.25rem))` }"
+            role="tooltip"
           >
-            <button
-              type="button"
-              class="cursor-pointer rounded px-1.5 py-0.5 transition-colors"
-              :class="
-                barScale === 'log'
-                  ? 'bg-theme-background font-medium text-theme-text shadow-xs'
-                  : 'text-theme-textmuted hover:text-theme-text'
-              "
-              @click="barScale = 'log'"
-            >
-              Log₁₀
-            </button>
-            <button
-              type="button"
-              class="cursor-pointer rounded px-1.5 py-0.5 transition-colors"
-              :class="
-                barScale === 'linear'
-                  ? 'bg-theme-background font-medium text-theme-text shadow-xs'
-                  : 'text-theme-textmuted hover:text-theme-text'
-              "
-              @click="barScale = 'linear'"
-            >
-              Linear
-            </button>
-          </div>
-        </div>
-      </div>
-
-      <!-- Virtualized Table (fixed total scrollHeight so scrollbar never jumps) -->
-      <div class="relative min-h-0 flex-1">
-        <!-- 2px colored scrollbar markers for landmark model organisms -->
-        <button
-          v-for="marker in landmarkMarkers"
-          :key="marker.taxid"
-          type="button"
-          class="group absolute right-0 z-30 flex h-3 w-3.5 -translate-y-1/2 cursor-pointer items-center justify-end"
-          :style="{ top: `${marker.topPct}%` }"
-          :aria-label="`Jump to ${marker.sciName} at row ${marker.index + 1}`"
-          @mouseenter="hoveredLandmark = marker"
-          @mouseleave="hoveredLandmark = null"
-          @focus="hoveredLandmark = marker"
-          @blur="hoveredLandmark = null"
-          @click="selectLandmarkMarker(marker.taxid, marker.index)"
-        >
-          <span
-            class="block w-full transition-all"
-            :style="{
-              height: hoveredLandmark?.taxid === marker.taxid ? '3px' : '2px',
-              backgroundColor: marker.color,
-            }"
-          />
-        </button>
-
-        <!-- Custom hover popup for landmark marker -->
-        <div
-          v-if="hoveredLandmark"
-          class="pointer-events-none absolute right-4 z-30 w-64 -translate-y-1/2 rounded-lg border border-theme-border bg-theme-background/95 p-2.5 text-xs shadow-lg backdrop-blur-sm"
-          :style="{ top: `clamp(3.25rem, ${hoveredLandmark.topPct}%, calc(100% - 3.25rem))` }"
-          role="tooltip"
-        >
-          <div class="flex items-center gap-1.5">
-            <span
-              class="inline-block size-3.5 shrink-0"
-              :class="[
-                TAXON_ICON_BY_TAXID[hoveredLandmark.taxid] ?? 'i-mdi-dna',
-                hoveredLandmark.textClass,
-              ]"
-              aria-hidden="true"
-            />
-            <span class="truncate font-medium italic text-theme-text">
-              {{ hoveredLandmark.sciName }}
-            </span>
-            <span
-              class="ml-auto shrink-0 rounded px-1.5 py-0.5 text-[10px] font-medium"
-              :class="hoveredLandmark.badgeClass"
-            >
-              {{ hoveredLandmark.label }}
-            </span>
-          </div>
-          <div
-            v-if="hoveredLandmarkRow"
-            class="mt-2 grid grid-cols-3 gap-1.5 border-t border-theme-border/60 pt-1.5 text-[11px] tabular-nums"
-          >
-            <div>
-              <div class="text-[10px] text-theme-textmuted">Size</div>
-              <div class="font-medium text-theme-text">
-                {{ formatGenomeSize(hoveredLandmarkRow.genome_size_bp) }}
-              </div>
-            </div>
-            <div>
-              <div class="text-[10px] text-theme-textmuted">Genes</div>
-              <div class="font-medium text-theme-text">
-                {{ formatNumber(hoveredLandmarkRow.total_gene_count) }}
-              </div>
-            </div>
-            <div>
-              <div class="text-[10px] text-theme-textmuted">GC%</div>
-              <div class="font-medium text-theme-text">
-                {{
-                  hoveredLandmarkRow.gc_percent != null
-                    ? `${hoveredLandmarkRow.gc_percent.toFixed(1)}%`
-                    : '—'
-                }}
-              </div>
-            </div>
-          </div>
-          <div
-            class="mt-1.5 flex items-center justify-between text-[10px] tabular-nums text-theme-textmuted"
-          >
-            <span v-if="hoveredLandmarkRow?.assembly_level">
-              {{ hoveredLandmarkRow.assembly_level }}
-            </span>
-            <span class="ml-auto">
-              Row {{ formatNumber(hoveredLandmark.index + 1) }} / {{ formatNumber(total) }}
-            </span>
-          </div>
-        </div>
-
-        <div
-          ref="scrollContainer"
-          class="h-full min-h-48 w-full overflow-auto rounded-md border border-theme-border scrollbar-thin transition-opacity"
-          :class="{ 'opacity-60': status === 'pending' }"
-          @scroll="updateVisibleWindow"
-        >
-          <table class="w-full min-w-full border-collapse">
-            <thead class="sticky top-0 z-10 bg-theme-background">
-              <tr>
-                <th class="n-th w-[26%] px-3">
-                  <button
-                    type="button"
-                    class="inline-flex cursor-pointer items-center gap-1 hover:text-theme-text"
-                    @click="toggleColumnSort('name')"
-                  >
-                    <span class="i-carbon-text-font" />Name
-                    <span
-                      v-if="sort === 'name'"
-                      :class="dir === 'asc' ? 'i-carbon-arrow-up' : 'i-carbon-arrow-down'"
-                      class="text-[10px] text-theme-text"
-                    />
-                  </button>
-                </th>
-                <th class="n-th">
-                  <button
-                    type="button"
-                    class="inline-flex cursor-pointer items-center gap-1 hover:text-theme-text"
-                    @click="toggleColumnSort('domain')"
-                  >
-                    <span class="i-carbon-tag" />Domain
-                    <span
-                      v-if="sort === 'domain'"
-                      :class="dir === 'asc' ? 'i-carbon-arrow-up' : 'i-carbon-arrow-down'"
-                      class="text-[10px] text-theme-text"
-                    />
-                  </button>
-                </th>
-                <th class="n-th hidden @[680px]:table-cell">
-                  <button
-                    type="button"
-                    class="inline-flex cursor-pointer items-center gap-1 hover:text-theme-text"
-                    @click="toggleColumnSort('phylum')"
-                  >
-                    <span class="i-carbon-tree-view" />Phylum
-                    <span
-                      v-if="sort === 'phylum'"
-                      :class="dir === 'asc' ? 'i-carbon-arrow-up' : 'i-carbon-arrow-down'"
-                      class="text-[10px] text-theme-text"
-                    />
-                  </button>
-                </th>
-                <th class="n-th hidden @[840px]:table-cell">
-                  <button
-                    type="button"
-                    class="inline-flex cursor-pointer items-center gap-1 hover:text-theme-text"
-                    @click="toggleColumnSort('family')"
-                  >
-                    <span class="i-carbon-tree-view" />Family
-                    <span
-                      v-if="sort === 'family'"
-                      :class="dir === 'asc' ? 'i-carbon-arrow-up' : 'i-carbon-arrow-down'"
-                      class="text-[10px] text-theme-text"
-                    />
-                  </button>
-                </th>
-                <th class="n-th text-center">
-                  <button
-                    type="button"
-                    class="inline-flex cursor-pointer items-center gap-1 hover:text-theme-text"
-                    @click="toggleColumnSort('assembly')"
-                  >
-                    <span class="i-carbon-layers" />Assembly
-                    <span
-                      v-if="sort === 'assembly'"
-                      :class="dir === 'asc' ? 'i-carbon-arrow-up' : 'i-carbon-arrow-down'"
-                      class="text-[10px] text-theme-text"
-                    />
-                  </button>
-                </th>
-                <th class="n-th w-48">
-                  <button
-                    type="button"
-                    class="inline-flex cursor-pointer items-center gap-1 hover:text-theme-text"
-                    @click="toggleColumnSort('size')"
-                  >
-                    <span class="i-carbon-ruler" />Genome size
-                    <span
-                      v-if="sort === 'size'"
-                      :class="dir === 'asc' ? 'i-carbon-arrow-up' : 'i-carbon-arrow-down'"
-                      class="text-[10px] text-theme-text"
-                    />
-                  </button>
-                </th>
-                <th class="n-th hidden w-24 pr-3 @[560px]:table-cell">
-                  <button
-                    type="button"
-                    class="inline-flex cursor-pointer items-center gap-1 hover:text-theme-text"
-                    @click="toggleColumnSort('gc')"
-                  >
-                    <span class="i-carbon-hashtag" />GC %
-                    <span
-                      v-if="sort === 'gc'"
-                      :class="dir === 'asc' ? 'i-carbon-arrow-up' : 'i-carbon-arrow-down'"
-                      class="text-[10px] text-theme-text"
-                    />
-                  </button>
-                </th>
-                <th class="n-th hidden w-28 pr-3 @[720px]:table-cell">
-                  <button
-                    type="button"
-                    class="inline-flex cursor-pointer items-center gap-1 hover:text-theme-text"
-                    @click="toggleColumnSort('biomass')"
-                  >
-                    <span class="i-mdi-sprout-outline" />Biomass
-                    <span
-                      v-if="sort === 'biomass'"
-                      :class="dir === 'asc' ? 'i-carbon-arrow-up' : 'i-carbon-arrow-down'"
-                      class="text-[10px] text-theme-text"
-                    />
-                  </button>
-                </th>
-              </tr>
-            </thead>
-            <tbody>
-              <tr v-if="topSpacerHeight > 0" aria-hidden="true">
-                <td
-                  :colspan="8"
-                  :style="{ height: `${topSpacerHeight}px`, padding: 0, border: 0 }"
-                />
-              </tr>
-              <tr
-                v-for="slot in visibleSlots"
-                :key="slot.id"
-                class="n-hover"
+            <div class="flex items-center gap-1.5">
+              <span
+                class="inline-block size-3.5 shrink-0"
                 :class="[
-                  slot.row ? 'cursor-pointer' : '',
-                  selectedSpecies?.species_taxid === slot.id
-                    ? 'bg-theme-hover'
-                    : (LANDMARK_BY_TAXID.get(slot.id)?.rowClass ?? ''),
+                  TAXON_ICON_BY_TAXID[hoveredLandmark.taxid] ?? 'i-mdi-dna',
+                  hoveredLandmark.textClass,
                 ]"
-                :style="{ height: `${ROW_HEIGHT}px` }"
-                @click="slot.row && ((selectedTaxon = null), (selectedSpecies = slot.row))"
+                aria-hidden="true"
+              />
+              <span class="truncate font-medium italic text-theme-text">
+                {{ hoveredLandmark.sciName }}
+              </span>
+              <span
+                class="ml-auto shrink-0 rounded px-1.5 py-0.5 text-[10px] font-medium"
+                :class="hoveredLandmark.badgeClass"
               >
-                <template v-if="slot.row">
-                  <td
-                    class="n-td max-w-0 px-3"
-                    :class="LANDMARK_BY_TAXID.get(slot.id)?.borderClass ?? ''"
-                  >
-                    <div class="flex min-w-0 items-center gap-1.5">
-                      <span
-                        class="truncate font-medium italic"
-                        :class="LANDMARK_BY_TAXID.get(slot.id)?.textClass ?? ''"
-                        :title="slot.row.scientific_name"
-                      >
-                        {{ slot.row.scientific_name }}
-                      </span>
-                      <span
-                        v-if="LANDMARK_BY_TAXID.get(slot.id)"
-                        class="shrink-0 rounded px-1.5 py-0.5 text-[10px] font-medium leading-none"
-                        :class="LANDMARK_BY_TAXID.get(slot.id)!.badgeClass"
-                      >
-                        {{ LANDMARK_BY_TAXID.get(slot.id)!.label }}
-                      </span>
-                    </div>
-                  </td>
-                  <td class="n-td text-theme-textmuted">
-                    {{ slot.row.domain }}
-                  </td>
-                  <td
-                    class="n-td hidden max-w-36 truncate text-theme-textmuted @[680px]:table-cell"
-                    :title="slot.row.phylum ?? ''"
-                  >
-                    {{ slot.row.phylum ?? '—' }}
-                  </td>
-                  <td
-                    class="n-td hidden max-w-36 truncate text-theme-textmuted @[840px]:table-cell"
-                    :title="slot.row.family ?? ''"
-                  >
-                    {{ slot.row.family ?? '—' }}
-                  </td>
-                  <td class="n-td text-center">
-                    <AssemblyGauge :level="slot.row.assembly_level" />
-                  </td>
-                  <td class="n-td">
-                    <GenomeSizeBar
-                      :domain="slot.row.domain"
-                      :genome-size-bp="slot.row.genome_size_bp"
-                      :max-genome-size-bp="maxGenomeSize"
-                      :total-gene-count="slot.row.total_gene_count"
-                      :protein-coding-gene-count="slot.row.protein_coding_gene_count"
-                      :scale="barScale"
-                    />
-                  </td>
-                  <td class="n-td hidden pr-3 @[560px]:table-cell">
-                    <div
-                      v-if="slot.row.gc_percent != null"
-                      class="flex w-20 items-center gap-1.5"
-                      :title="`${slot.row.gc_percent.toFixed(1)}% GC`"
+                {{ hoveredLandmark.label }}
+              </span>
+            </div>
+            <div
+              v-if="hoveredLandmarkRow"
+              class="mt-2 grid grid-cols-3 gap-1.5 border-t border-theme-border/60 pt-1.5 text-[11px] tabular-nums"
+            >
+              <div>
+                <div class="text-[10px] text-theme-textmuted">Size</div>
+                <div class="font-medium text-theme-text">
+                  {{ formatGenomeSize(hoveredLandmarkRow.genome_size_bp) }}
+                </div>
+              </div>
+              <div>
+                <div class="text-[10px] text-theme-textmuted">Genes</div>
+                <div class="font-medium text-theme-text">
+                  {{ formatNumber(hoveredLandmarkRow.total_gene_count) }}
+                </div>
+              </div>
+              <div>
+                <div class="text-[10px] text-theme-textmuted">GC%</div>
+                <div class="font-medium text-theme-text">
+                  {{
+                    hoveredLandmarkRow.gc_percent != null
+                      ? `${hoveredLandmarkRow.gc_percent.toFixed(1)}%`
+                      : '—'
+                  }}
+                </div>
+              </div>
+            </div>
+            <div
+              class="mt-1.5 flex items-center justify-between text-[10px] tabular-nums text-theme-textmuted"
+            >
+              <span v-if="hoveredLandmarkRow?.assembly_level">
+                {{ hoveredLandmarkRow.assembly_level }}
+              </span>
+              <span class="ml-auto">
+                Row {{ formatNumber(hoveredLandmark.index + 1) }} / {{ formatNumber(total) }}
+              </span>
+            </div>
+          </div>
+
+          <div
+            ref="scrollContainer"
+            class="h-full min-h-48 w-full overflow-auto rounded-md border border-theme-border scrollbar-thin transition-opacity"
+            :class="{ 'opacity-60': status === 'pending' }"
+            @scroll="updateVisibleWindow"
+          >
+            <table class="w-full min-w-full border-collapse">
+              <thead class="sticky top-0 z-10 bg-theme-background">
+                <tr>
+                  <th class="n-th w-[26%] px-3">
+                    <button
+                      type="button"
+                      class="inline-flex cursor-pointer items-center gap-1 hover:text-theme-text"
+                      @click="toggleColumnSort('name')"
                     >
-                      <div class="h-1.5 flex-1 overflow-hidden rounded-full bg-theme-hover">
-                        <div
-                          class="h-full rounded-full bg-[#6366f1]"
-                          :style="{
-                            width: `${Math.min(100, Math.max(0, slot.row.gc_percent))}%`,
-                          }"
-                        />
-                      </div>
+                      <span class="i-carbon-text-font" />Name
                       <span
-                        class="w-9 shrink-0 text-right font-mono text-[11px] tabular-nums text-theme-textmuted"
-                      >
-                        {{ slot.row.gc_percent.toFixed(1) }}
-                      </span>
-                    </div>
-                    <span v-else class="text-xs text-theme-textmuted">—</span>
-                  </td>
-                  <td class="n-td hidden pr-3 @[720px]:table-cell">
-                    <div
-                      v-if="slot.row.biomass_gtc != null"
-                      class="flex w-32 items-center gap-1.5"
-                      :title="`${formatGtC(slot.row.biomass_gtc)} global biomass`"
+                        v-if="sort === 'name'"
+                        :class="dir === 'asc' ? 'i-carbon-arrow-up' : 'i-carbon-arrow-down'"
+                        class="text-[10px] text-theme-text"
+                      />
+                    </button>
+                  </th>
+                  <th v-if="isColumnVisible('domain')" class="n-th">
+                    <button
+                      type="button"
+                      class="inline-flex cursor-pointer items-center gap-1 hover:text-theme-text"
+                      @click="toggleColumnSort('domain')"
                     >
-                      <div class="h-1.5 flex-1 overflow-hidden rounded-full bg-theme-hover">
-                        <div
-                          class="h-full rounded-full bg-[#10b981]"
-                          :style="{
-                            width: `${Math.min(
-                              100,
-                              Math.max(
-                                4,
-                                ((Math.log10(Math.max(1e-7, slot.row.biomass_gtc)) + 7) /
-                                  (Math.log10(SPECIES_BIOMASS_MAX_GTC) + 7)) *
-                                  100
-                              )
-                            )}%`,
-                          }"
-                        />
-                      </div>
+                      <span class="i-carbon-tag" />Domain
                       <span
-                        class="shrink-0 whitespace-nowrap font-mono text-[11px] tabular-nums text-theme-textmuted"
+                        v-if="sort === 'domain'"
+                        :class="dir === 'asc' ? 'i-carbon-arrow-up' : 'i-carbon-arrow-down'"
+                        class="text-[10px] text-theme-text"
+                      />
+                    </button>
+                  </th>
+                  <th v-if="isColumnVisible('phylum')" class="n-th">
+                    <button
+                      type="button"
+                      class="inline-flex cursor-pointer items-center gap-1 hover:text-theme-text"
+                      @click="toggleColumnSort('phylum')"
+                    >
+                      <span class="i-carbon-tree-view" />Phylum
+                      <span
+                        v-if="sort === 'phylum'"
+                        :class="dir === 'asc' ? 'i-carbon-arrow-up' : 'i-carbon-arrow-down'"
+                        class="text-[10px] text-theme-text"
+                      />
+                    </button>
+                  </th>
+                  <th v-if="isColumnVisible('family')" class="n-th">
+                    <button
+                      type="button"
+                      class="inline-flex cursor-pointer items-center gap-1 hover:text-theme-text"
+                      @click="toggleColumnSort('family')"
+                    >
+                      <span class="i-carbon-tree-view" />Family
+                      <span
+                        v-if="sort === 'family'"
+                        :class="dir === 'asc' ? 'i-carbon-arrow-up' : 'i-carbon-arrow-down'"
+                        class="text-[10px] text-theme-text"
+                      />
+                    </button>
+                  </th>
+                  <th v-if="isColumnVisible('assembly')" class="n-th text-center">
+                    <button
+                      type="button"
+                      class="inline-flex cursor-pointer items-center gap-1 hover:text-theme-text"
+                      @click="toggleColumnSort('assembly')"
+                    >
+                      <span class="i-carbon-layers" />Assembly
+                      <span
+                        v-if="sort === 'assembly'"
+                        :class="dir === 'asc' ? 'i-carbon-arrow-up' : 'i-carbon-arrow-down'"
+                        class="text-[10px] text-theme-text"
+                      />
+                    </button>
+                  </th>
+                  <th v-if="isColumnVisible('size')" class="n-th w-48">
+                    <button
+                      type="button"
+                      class="inline-flex cursor-pointer items-center gap-1 hover:text-theme-text"
+                      @click="toggleColumnSort('size')"
+                    >
+                      <span class="i-carbon-ruler" />Genome size
+                      <span
+                        v-if="sort === 'size'"
+                        :class="dir === 'asc' ? 'i-carbon-arrow-up' : 'i-carbon-arrow-down'"
+                        class="text-[10px] text-theme-text"
+                      />
+                    </button>
+                  </th>
+                  <th v-if="isColumnVisible('gc')" class="n-th w-24 pr-3">
+                    <button
+                      type="button"
+                      class="inline-flex cursor-pointer items-center gap-1 hover:text-theme-text"
+                      @click="toggleColumnSort('gc')"
+                    >
+                      <span class="i-carbon-hashtag" />GC %
+                      <span
+                        v-if="sort === 'gc'"
+                        :class="dir === 'asc' ? 'i-carbon-arrow-up' : 'i-carbon-arrow-down'"
+                        class="text-[10px] text-theme-text"
+                      />
+                    </button>
+                  </th>
+                  <th v-if="isColumnVisible('biomass')" class="n-th w-28 pr-3">
+                    <button
+                      type="button"
+                      class="inline-flex cursor-pointer items-center gap-1 hover:text-theme-text"
+                      @click="toggleColumnSort('biomass')"
+                    >
+                      <span class="i-mdi-sprout-outline" />Biomass
+                      <span
+                        v-if="sort === 'biomass'"
+                        :class="dir === 'asc' ? 'i-carbon-arrow-up' : 'i-carbon-arrow-down'"
+                        class="text-[10px] text-theme-text"
+                      />
+                    </button>
+                  </th>
+                  <th v-if="isColumnVisible('body_length')" class="n-th w-28 pr-3">
+                    <button
+                      type="button"
+                      class="inline-flex cursor-pointer items-center gap-1 hover:text-theme-text"
+                      @click="toggleColumnSort('body_length')"
+                    >
+                      <span class="i-mdi-ruler" />Body Length
+                      <span
+                        v-if="sort === 'body_length'"
+                        :class="dir === 'asc' ? 'i-carbon-arrow-up' : 'i-carbon-arrow-down'"
+                        class="text-[10px] text-theme-text"
+                      />
+                    </button>
+                  </th>
+                  <th v-if="isColumnVisible('body_volume')" class="n-th w-24 pr-3">
+                    <button
+                      type="button"
+                      class="inline-flex cursor-pointer items-center gap-1 hover:text-theme-text"
+                      @click="toggleColumnSort('body_volume')"
+                    >
+                      <span class="i-mdi-cube-outline" />Volume
+                      <span
+                        v-if="sort === 'body_volume'"
+                        :class="dir === 'asc' ? 'i-carbon-arrow-up' : 'i-carbon-arrow-down'"
+                        class="text-[10px] text-theme-text"
+                      />
+                    </button>
+                  </th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr v-if="topSpacerHeight > 0" aria-hidden="true">
+                  <td
+                    :colspan="visibleColumnCount"
+                    :style="{ height: `${topSpacerHeight}px`, padding: 0, border: 0 }"
+                  />
+                </tr>
+                <tr
+                  v-for="slot in visibleSlots"
+                  :key="slot.id"
+                  class="n-hover"
+                  :class="[
+                    slot.row ? 'cursor-pointer' : '',
+                    selectedSpecies?.species_taxid === slot.id
+                      ? 'bg-theme-hover'
+                      : (LANDMARK_BY_TAXID.get(slot.id)?.rowClass ?? ''),
+                  ]"
+                  :style="{ height: `${ROW_HEIGHT}px` }"
+                  @click="slot.row && ((selectedTaxon = null), (selectedSpecies = slot.row))"
+                >
+                  <template v-if="slot.row">
+                    <td
+                      class="n-td max-w-0 px-3"
+                      :class="LANDMARK_BY_TAXID.get(slot.id)?.borderClass ?? ''"
+                      @mouseenter="onTableRowHover(slot.row, $event)"
+                      @mousemove="onTableRowMove"
+                      @mouseleave="onTableRowLeave"
+                    >
+                      <div class="flex min-w-0 items-center gap-1.5">
+                        <span
+                          class="truncate font-medium italic"
+                          :class="LANDMARK_BY_TAXID.get(slot.id)?.textClass ?? ''"
+                          :title="slot.row.scientific_name"
+                        >
+                          {{ slot.row.scientific_name }}
+                        </span>
+                        <span
+                          v-if="LANDMARK_BY_TAXID.get(slot.id)"
+                          class="shrink-0 rounded px-1.5 py-0.5 text-[10px] font-medium leading-none"
+                          :class="LANDMARK_BY_TAXID.get(slot.id)!.badgeClass"
+                        >
+                          {{ LANDMARK_BY_TAXID.get(slot.id)!.label }}
+                        </span>
+                      </div>
+                    </td>
+                    <td v-if="isColumnVisible('domain')" class="n-td text-theme-textmuted">
+                      {{ slot.row.domain }}
+                    </td>
+                    <td
+                      v-if="isColumnVisible('phylum')"
+                      class="n-td max-w-36 truncate text-theme-textmuted"
+                      :title="slot.row.phylum ?? ''"
+                    >
+                      {{ slot.row.phylum ?? '—' }}
+                    </td>
+                    <td
+                      v-if="isColumnVisible('family')"
+                      class="n-td max-w-36 truncate text-theme-textmuted"
+                      :title="slot.row.family ?? ''"
+                    >
+                      {{ slot.row.family ?? '—' }}
+                    </td>
+                    <td v-if="isColumnVisible('assembly')" class="n-td text-center">
+                      <AssemblyGauge :level="slot.row.assembly_level" />
+                    </td>
+                    <td v-if="isColumnVisible('size')" class="n-td">
+                      <GenomeSizeBar
+                        :domain="slot.row.domain"
+                        :genome-size-bp="slot.row.genome_size_bp"
+                        :max-genome-size-bp="maxGenomeSize"
+                        :total-gene-count="slot.row.total_gene_count"
+                        :protein-coding-gene-count="slot.row.protein_coding_gene_count"
+                        :scale="barScale"
+                      />
+                    </td>
+                    <td v-if="isColumnVisible('gc')" class="n-td pr-3">
+                      <div
+                        v-if="slot.row.gc_percent != null"
+                        class="flex w-20 flex-col gap-0.5"
+                        :title="`${slot.row.gc_percent.toFixed(1)}% GC`"
                       >
-                        {{ formatGtC(slot.row.biomass_gtc) }}
+                        <span
+                          class="text-right font-mono text-[10px] leading-none tabular-nums text-theme-textmuted"
+                        >
+                          {{ slot.row.gc_percent.toFixed(1) }}
+                        </span>
+                        <div class="h-1.5 w-full overflow-hidden rounded-full bg-theme-hover">
+                          <div
+                            class="h-full rounded-full bg-[#6366f1]"
+                            :style="{
+                              width: `${Math.min(100, Math.max(0, slot.row.gc_percent))}%`,
+                            }"
+                          />
+                        </div>
+                      </div>
+                      <span v-else class="text-xs text-theme-textmuted">—</span>
+                    </td>
+                    <td v-if="isColumnVisible('biomass')" class="n-td pr-3">
+                      <div
+                        v-if="slot.row.biomass_gtc != null"
+                        class="flex w-28 flex-col gap-0.5"
+                        :title="`${formatGtC(slot.row.biomass_gtc)} global biomass`"
+                      >
+                        <span
+                          class="whitespace-nowrap text-right font-mono text-[10px] leading-none tabular-nums text-theme-textmuted"
+                        >
+                          {{ formatGtC(slot.row.biomass_gtc) }}
+                        </span>
+                        <div class="h-1.5 w-full overflow-hidden rounded-full bg-theme-hover">
+                          <div
+                            class="h-full rounded-full bg-[#10b981]"
+                            :style="{
+                              width: `${Math.min(
+                                100,
+                                Math.max(
+                                  4,
+                                  ((Math.log10(Math.max(1e-7, slot.row.biomass_gtc)) + 7) /
+                                    (Math.log10(SPECIES_BIOMASS_MAX_GTC) + 7)) *
+                                    100
+                                )
+                              )}%`,
+                            }"
+                          />
+                        </div>
+                      </div>
+                      <span v-else class="text-xs text-theme-textmuted">—</span>
+                    </td>
+                    <td v-if="isColumnVisible('body_length')" class="n-td pr-3">
+                      <div
+                        v-if="slot.row.body_length_m != null && slot.row.body_length_m > 0"
+                        class="flex w-28 flex-col gap-0.5"
+                        :title="`${formatPhysicalLength(slot.row.body_length_m)}${
+                          slot.row.size_basis ? ` (${slot.row.size_basis} level` : ''
+                        }${
+                          slot.row.size_source ? ` · ${slot.row.size_source}` : ''
+                        }${slot.row.size_basis ? ')' : ''}`"
+                      >
+                        <span
+                          class="whitespace-nowrap text-right font-mono text-[10px] leading-none tabular-nums text-theme-textmuted"
+                        >
+                          <span
+                            v-if="slot.row.size_basis && slot.row.size_basis !== 'species'"
+                            class="opacity-70"
+                            >~</span
+                          >{{ formatPhysicalLength(slot.row.body_length_m) }}
+                        </span>
+                        <div class="h-1.5 w-full overflow-hidden rounded-full bg-theme-hover">
+                          <div
+                            class="h-full rounded-full bg-[#2383e2] dark:bg-[#4ea1f3]"
+                            :style="{
+                              width: `${Math.min(
+                                100,
+                                Math.max(4, ((Math.log10(slot.row.body_length_m) + 8) / 10) * 100)
+                              )}%`,
+                            }"
+                          />
+                        </div>
+                      </div>
+                      <span v-else class="text-xs text-theme-textmuted">—</span>
+                    </td>
+                    <td v-if="isColumnVisible('body_volume')" class="n-td pr-3">
+                      <span
+                        v-if="slot.row.body_volume_m3 != null && slot.row.body_volume_m3 > 0"
+                        class="whitespace-nowrap font-mono text-xs tabular-nums text-theme-textmuted"
+                        :title="
+                          slot.row.body_mass_g != null
+                            ? `Mass: ${formatPhysicalMass(slot.row.body_mass_g)}`
+                            : undefined
+                        "
+                      >
+                        {{ formatPhysicalVolume(slot.row.body_volume_m3) }}
                       </span>
-                    </div>
-                    <span v-else class="text-xs text-theme-textmuted">—</span>
+                      <span v-else class="text-xs text-theme-textmuted">—</span>
+                    </td>
+                  </template>
+                  <template v-else>
+                    <td class="n-td px-3"><span class="skeleton block h-3.5 w-40" /></td>
+                    <td v-if="isColumnVisible('domain')" class="n-td">
+                      <span class="skeleton block h-4 w-16" />
+                    </td>
+                    <td v-if="isColumnVisible('phylum')" class="n-td">
+                      <span class="skeleton block h-3.5 w-24" />
+                    </td>
+                    <td v-if="isColumnVisible('family')" class="n-td">
+                      <span class="skeleton block h-3.5 w-24" />
+                    </td>
+                    <td v-if="isColumnVisible('assembly')" class="n-td text-center">
+                      <span class="skeleton mx-auto block size-4 rounded-full" />
+                    </td>
+                    <td v-if="isColumnVisible('size')" class="n-td">
+                      <span class="skeleton block h-3 w-40" />
+                    </td>
+                    <td v-if="isColumnVisible('gc')" class="n-td pr-3">
+                      <span class="skeleton block h-2 w-16" />
+                    </td>
+                    <td v-if="isColumnVisible('biomass')" class="n-td pr-3">
+                      <span class="skeleton block h-2 w-20" />
+                    </td>
+                    <td v-if="isColumnVisible('body_length')" class="n-td pr-3">
+                      <span class="skeleton block h-2 w-20" />
+                    </td>
+                    <td v-if="isColumnVisible('body_volume')" class="n-td pr-3">
+                      <span class="skeleton block h-3 w-16" />
+                    </td>
+                  </template>
+                </tr>
+                <tr v-if="bottomSpacerHeight > 0" aria-hidden="true">
+                  <td
+                    :colspan="visibleColumnCount"
+                    :style="{ height: `${bottomSpacerHeight}px`, padding: 0, border: 0 }"
+                  />
+                </tr>
+                <tr v-if="data && total === 0">
+                  <td
+                    :colspan="visibleColumnCount"
+                    class="n-td py-10 text-center text-theme-textmuted"
+                  >
+                    No species match your filters.
                   </td>
-                </template>
-                <template v-else>
-                  <td class="n-td px-3"><span class="skeleton block h-3.5 w-40" /></td>
-                  <td class="n-td"><span class="skeleton block h-4 w-16" /></td>
-                  <td class="n-td"><span class="skeleton block h-3.5 w-24" /></td>
-                  <td class="n-td"><span class="skeleton block h-3.5 w-24" /></td>
-                  <td class="n-td text-center">
-                    <span class="skeleton mx-auto block size-4 rounded-full" />
-                  </td>
-                  <td class="n-td"><span class="skeleton block h-3 w-40" /></td>
-                  <td class="n-td pr-3"><span class="skeleton block h-2 w-16" /></td>
-                  <td class="n-td pr-3"><span class="skeleton block h-2 w-20" /></td>
-                </template>
-              </tr>
-              <tr v-if="bottomSpacerHeight > 0" aria-hidden="true">
-                <td
-                  :colspan="8"
-                  :style="{ height: `${bottomSpacerHeight}px`, padding: 0, border: 0 }"
-                />
-              </tr>
-              <tr v-if="data && total === 0">
-                <td colspan="8" class="n-td py-10 text-center text-theme-textmuted">
-                  No species match your filters.
-                </td>
-              </tr>
-            </tbody>
-          </table>
+                </tr>
+              </tbody>
+            </table>
+          </div>
         </div>
       </div>
     </div>
+
+    <Teleport to="body">
+      <div
+        v-if="hoveredTableSpecies"
+        class="pointer-events-none fixed left-0 top-0 z-50 will-change-transform"
+        :style="{
+          transform: `translate3d(${Math.min(tableTooltipPos.x + 16, 1200)}px, ${Math.max(12, tableTooltipPos.y - 24)}px, 0)`,
+        }"
+      >
+        <UnifiedPreviewTooltip
+          :name="hoveredTableSpecies.scientific_name"
+          :rank="hoveredTableSpecies.domain"
+          :icon="TAXON_ICON_BY_TAXID[hoveredTableSpecies.species_taxid] ?? 'i-mdi-dna'"
+          :wikipedia-id="hoveredTableSpecies.wikipedia_id"
+          :age-mya="null"
+          :branch-length-mya="null"
+          :species-count="hoveredTableSpecies.genome_size_bp ? 1 : 0"
+          :total-species-count="1"
+          :domain="hoveredTableSpecies.domain"
+          :genome-size-bp="hoveredTableSpecies.genome_size_bp"
+          :max-genome-size-bp="maxGenomeSize"
+          :total-gene-count="hoveredTableSpecies.total_gene_count"
+          :protein-coding-gene-count="hoveredTableSpecies.protein_coding_gene_count"
+          :biomass-gt-c="hoveredTableSpecies.biomass_gtc"
+          :body-length-m="hoveredTableSpecies.body_length_m"
+          :body-mass-g="hoveredTableSpecies.body_mass_g"
+          :body-volume-m3="hoveredTableSpecies.body_volume_m3"
+          :size-basis="hoveredTableSpecies.size_basis"
+        />
+      </div>
+    </Teleport>
   </article>
 </template>

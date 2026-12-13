@@ -11,10 +11,12 @@ const props = withDefaults(
     totalGeneCount: number | null
     proteinCodingGeneCount: number | null
     scale?: 'log' | 'linear'
+    hideLabel?: boolean
   }>(),
   {
     domain: 'Bacteria',
     scale: 'log',
+    hideLabel: false,
   }
 )
 
@@ -91,11 +93,25 @@ const tooltipText = computed(() => {
 </script>
 
 <template>
-  <div class="flex min-w-40 items-center gap-2" :title="tooltipText">
-    <div class="h-2.5 flex-1 overflow-hidden rounded-sm bg-theme-hover/60">
+  <div
+    class="flex flex-col gap-0.5"
+    :class="hideLabel ? 'w-full' : 'min-w-32'"
+    :title="tooltipText"
+  >
+    <span
+      v-if="!hideLabel"
+      class="whitespace-nowrap text-right font-mono text-[10px] leading-none tabular-nums text-theme-textmuted"
+    >
+      {{ formatGenomeSize(genomeSizeBp) }}
+    </span>
+    <div
+      class="w-full overflow-hidden rounded-sm bg-theme-hover/60"
+      :class="hideLabel ? 'h-1.5 rounded-full' : 'h-2'"
+    >
       <div
         v-if="outerWidthPct > 0"
-        class="flex h-full overflow-hidden rounded-sm"
+        class="flex h-full overflow-hidden"
+        :class="hideLabel ? 'rounded-full' : 'rounded-sm'"
         :style="{ width: `${outerWidthPct}%` }"
       >
         <div
@@ -130,10 +146,5 @@ const tooltipText = computed(() => {
         />
       </div>
     </div>
-    <span
-      class="w-20 shrink-0 whitespace-nowrap text-right font-mono text-xs tabular-nums text-theme-text"
-    >
-      {{ formatGenomeSize(genomeSizeBp) }}
-    </span>
   </div>
 </template>

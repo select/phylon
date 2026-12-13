@@ -73,6 +73,12 @@ interface SourceSpeciesRow {
   biomass_high_gtc: number | null
   biomass_wet_mt: number | null
   biomass_kind: string | null
+  body_length_m: number | null
+  body_width_m: number | null
+  body_mass_g: number | null
+  body_volume_m3: number | null
+  size_basis: string | null
+  size_source: string | null
 }
 
 interface SourceTaxaRow {
@@ -86,6 +92,7 @@ interface SourceTaxaRow {
   age_mya: number | null
   branch_length_mya: number | null
   age_source: string | null
+  biomass_gtc: number | null
 }
 
 interface SourcePhyloRow {
@@ -99,6 +106,7 @@ interface SourcePhyloRow {
   age_mya: number | null
   branch_length_mya: number | null
   source: string | null
+  biomass_gtc: number | null
 }
 
 interface RawCompareRow {
@@ -332,7 +340,8 @@ function main() {
           best_accession, assembly_name, assembly_level, refseq_category, assembly_count,
           genome_size_bp, gc_percent, total_gene_count, protein_coding_gene_count,
           release_date, ncbi_url, ftp_path, wikipedia_id, wikipedia_source,
-          biomass_gtc, biomass_low_gtc, biomass_high_gtc, biomass_wet_mt, biomass_kind
+          biomass_gtc, biomass_low_gtc, biomass_high_gtc, biomass_wet_mt, biomass_kind,
+          body_length_m, body_width_m, body_mass_g, body_volume_m3, size_basis, size_source
         FROM species`
       )
       .all() as SourceSpeciesRow[]
@@ -341,7 +350,7 @@ function main() {
       .prepare(
         `SELECT
           taxid, parent_taxid, rank, name, species_count, wikipedia_id,
-          total_species_count, age_mya, branch_length_mya, age_source
+          total_species_count, age_mya, branch_length_mya, age_source, biomass_gtc
         FROM taxa_nodes`
       )
       .all() as SourceTaxaRow[]
@@ -350,7 +359,7 @@ function main() {
       .prepare(
         `SELECT
           id, taxid, parent_id, name, rank, species_count, total_species_count,
-          age_mya, branch_length_mya, source
+          age_mya, branch_length_mya, source, biomass_gtc
         FROM phylo_nodes`
       )
       .all() as SourcePhyloRow[]
@@ -458,6 +467,7 @@ function main() {
         age_mya REAL,
         branch_length_mya REAL,
         age_source TEXT,
+        biomass_gtc REAL,
         child_count INTEGER NOT NULL,
         domain_mask INTEGER NOT NULL
       );
@@ -472,6 +482,7 @@ function main() {
         age_mya REAL,
         branch_length_mya REAL,
         source TEXT,
+        biomass_gtc REAL,
         child_count INTEGER NOT NULL,
         domain_mask INTEGER NOT NULL
       );
@@ -496,14 +507,14 @@ function main() {
     const insertTaxa = coreDb.prepare(`
       INSERT INTO taxa_nodes (
         taxid, parent_taxid, rank, name, species_count, wikipedia_id,
-        total_species_count, age_mya, branch_length_mya, age_source, child_count, domain_mask
-      ) VALUES (?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?)
+        total_species_count, age_mya, branch_length_mya, age_source, biomass_gtc, child_count, domain_mask
+      ) VALUES (?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?)
     `)
     const insertPhylo = coreDb.prepare(`
       INSERT INTO phylo_nodes (
         id, taxid, parent_id, name, rank, species_count, total_species_count,
-        age_mya, branch_length_mya, source, child_count, domain_mask
-      ) VALUES (?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?)
+        age_mya, branch_length_mya, source, biomass_gtc, child_count, domain_mask
+      ) VALUES (?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?)
     `)
     const insertPortal = coreDb.prepare(
       'INSERT INTO portals (id, name, category, url, coverage, description) VALUES (?, ?, ?, ?, ?, ?)'
@@ -526,6 +537,7 @@ function main() {
           t.age_mya,
           t.branch_length_mya,
           t.age_source,
+          t.biomass_gtc,
           taxaChildCount.get(t.taxid) ?? 0,
           taxaDomainMask.get(t.taxid) ?? 0
         )
@@ -549,6 +561,7 @@ function main() {
           p.age_mya,
           p.branch_length_mya,
           p.source,
+          p.biomass_gtc,
           childCount,
           phyloDomainMask.get(p.taxid) ?? 0
         )
@@ -629,6 +642,12 @@ function main() {
           biomass_high_gtc REAL,
           biomass_wet_mt REAL,
           biomass_kind TEXT,
+          body_length_m REAL,
+          body_width_m REAL,
+          body_mass_g REAL,
+          body_volume_m3 REAL,
+          size_basis TEXT,
+          size_source TEXT,
           parent_taxid INTEGER,
           age_mya REAL,
           branch_length_mya REAL
@@ -642,8 +661,9 @@ function main() {
           genome_size_bp, gc_percent, total_gene_count, protein_coding_gene_count,
           release_date, wikipedia_id, wikipedia_source,
           biomass_gtc, biomass_low_gtc, biomass_high_gtc, biomass_wet_mt, biomass_kind,
+          body_length_m, body_width_m, body_mass_g, body_volume_m3, size_basis, size_source,
           parent_taxid, age_mya, branch_length_mya
-        ) VALUES (?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?)
+        ) VALUES (?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?)
       `)
 
       shardDb.transaction(() => {
@@ -674,6 +694,12 @@ function main() {
             sp.biomass_high_gtc,
             sp.biomass_wet_mt,
             sp.biomass_kind,
+            sp.body_length_m,
+            sp.body_width_m,
+            sp.body_mass_g,
+            sp.body_volume_m3,
+            sp.size_basis,
+            sp.size_source,
             tn?.parent_taxid ?? null,
             tn?.age_mya ?? null,
             tn?.branch_length_mya ?? null
@@ -720,14 +746,14 @@ function main() {
     const cutoffBp = computeGlobalOutlierCutoffBp(src)
     const allMetricRows = src
       .prepare(
-        'SELECT genome_size_bp, gc_percent, total_gene_count, protein_coding_gene_count FROM species'
+        'SELECT genome_size_bp, gc_percent, total_gene_count, protein_coding_gene_count, biomass_gtc FROM species'
       )
       .all() as SpeciesMetricRow[]
     const noOutlierMetricRows = (
       cutoffBp != null
         ? src
             .prepare(
-              'SELECT genome_size_bp, gc_percent, total_gene_count, protein_coding_gene_count FROM species WHERE genome_size_bp <= ?'
+              'SELECT genome_size_bp, gc_percent, total_gene_count, protein_coding_gene_count, biomass_gtc FROM species WHERE genome_size_bp IS NULL OR genome_size_bp <= ?'
             )
             .all(cutoffBp)
         : allMetricRows

@@ -6,7 +6,12 @@ import TaxonomyBiomassFlow from '~/components/TaxonomyBiomassFlow.vue'
 import TaxonomyPhylogram from '~/components/TaxonomyPhylogram.vue'
 import { useGenomesDb } from '~/composables/useGenomesDb'
 import { useSelectedSpecies } from '~/composables/useSelectedSpecies'
-import { useSpeciesSearch, useTreeNavTick } from '~/composables/useSpeciesTree'
+import {
+  useSpeciesSearch,
+  useTreeNavTick,
+  useTreeViewMode,
+  type TreeViewMode,
+} from '~/composables/useSpeciesTree'
 import { TAXON_ICON_BY_TAXID as DOMAIN_ICON_BY_TAXID } from '~/utils/format'
 import type { GeoSpanSelection, TaxonNode } from '#shared/types/genomes'
 
@@ -76,6 +81,8 @@ interface TreeNodeData {
   child_count: number
   age_mya?: number | null
   branch_length_mya?: number | null
+  biomass_gtc?: number | null
+  wikipedia_id?: string | null
   isMoreNode?: boolean
   parentTaxid?: number
   remainingCount?: number
@@ -96,12 +103,16 @@ const MAJOR_RANKS = new Set([
   'species',
 ])
 const simplified = useLocalStorage('tree-of-life-tree-simplified', true, { initOnMounted: true })
-const viewMode = useLocalStorage<'tree' | 'phylo' | 'biomass'>(
-  'tree-of-life-tree-view-mode',
-  'phylo',
-  {
-    initOnMounted: true,
-  }
+const viewMode = useLocalStorage<TreeViewMode>('tree-of-life-tree-view-mode', 'phylo', {
+  initOnMounted: true,
+})
+const sharedViewMode = useTreeViewMode()
+watch(
+  viewMode,
+  mode => {
+    sharedViewMode.value = mode
+  },
+  { immediate: true }
 )
 const isPhyloLike = computed(() => viewMode.value === 'phylo' || viewMode.value === 'biomass')
 const panelWidth = useLocalStorage<number | null>('tree-of-life-tree-panel-width', null, {
@@ -395,6 +406,8 @@ function buildTreeData(taxid: number, ancestorGray = false): TreeNodeData {
     child_count: childCount,
     age_mya: meta?.age_mya ?? null,
     branch_length_mya: meta?.branch_length_mya ?? null,
+    biomass_gtc: meta?.biomass_gtc ?? null,
+    wikipedia_id: meta?.wikipedia_id ?? null,
   }
 
   const selfGray = isBranchMissingGenomes(node, ancestorGray)
@@ -686,83 +699,89 @@ function isNodeGrayed(d: {
     :style="panelWidth != null ? { width: `${panelWidth}px` } : undefined"
     aria-label="Taxonomy tree"
   >
-    <div class="flex h-11 shrink-0 items-center justify-between gap-2 px-3 text-xs">
-      <div class="flex w-full items-center gap-1.5 text-[11px] text-theme-textmuted">
-        <div
-          class="inline-flex rounded-md border border-theme-border bg-theme-surface p-0.5 text-[10px]"
-          role="group"
-          aria-label="Tree visualization mode"
+    <div class="flex shrink-0 flex-col gap-2 px-3 pt-2.5 pb-2 text-xs">
+      <div
+        class="grid w-full grid-cols-2 rounded-lg border border-theme-border bg-theme-surface p-1 text-sm"
+        role="group"
+        aria-label="Tree visualization mode"
+      >
+        <button
+          type="button"
+          class="inline-flex cursor-pointer items-center justify-center gap-1.5 rounded-md px-3 py-1.5 transition-colors"
+          :class="
+            viewMode === 'phylo'
+              ? 'bg-theme-background font-semibold text-theme-text shadow-xs'
+              : 'text-theme-textmuted hover:text-theme-text'
+          "
+          title="Time-scaled rectangular phylogram (branch lengths in years/Ma)"
+          @click="viewMode = 'phylo'"
         >
-          <button
-            type="button"
-            class="cursor-pointer rounded px-1.5 py-0.5 transition-colors"
-            :class="
-              viewMode === 'phylo'
-                ? 'bg-theme-background font-medium text-theme-text shadow-xs'
-                : 'text-theme-textmuted hover:text-theme-text'
-            "
-            title="Time-scaled rectangular phylogram (branch lengths in years/Ma)"
-            @click="viewMode = 'phylo'"
+          <span class="i-mdi-family-tree size-4" aria-hidden="true" />
+          Evolution
+        </button>
+        <button
+          type="button"
+          class="inline-flex cursor-pointer items-center justify-center gap-1.5 rounded-md px-3 py-1.5 transition-colors"
+          :class="
+            viewMode === 'biomass'
+              ? 'bg-theme-background font-semibold text-theme-text shadow-xs'
+              : 'text-theme-textmuted hover:text-theme-text'
+          "
+          title="Earth biomass flow view (edge width by Gt C; dashed for unknown biomass)"
+          @click="viewMode = 'biomass'"
+        >
+          <span class="i-mdi-sprout-outline size-4" aria-hidden="true" />
+          Biomass
+        </button>
+      </div>
+
+      <div class="flex items-center justify-between gap-2 text-[11px] text-theme-textmuted">
+        <div class="flex items-center gap-1.5">
+          <div
+            class="inline-flex rounded-md border border-theme-border bg-theme-surface p-0.5 text-[11px]"
+            role="group"
+            aria-label="Tree depth mode"
           >
-            Phylo
-          </button>
+            <button
+              type="button"
+              class="cursor-pointer rounded px-2 py-0.5 transition-colors"
+              :class="
+                simplified
+                  ? 'bg-theme-background font-medium text-theme-text shadow-xs'
+                  : 'text-theme-textmuted hover:text-theme-text'
+              "
+              title="Show major ranks only (Domain → Kingdom → Phylum → Class → Order → Family → Genus → Species)"
+              @click="simplified = true"
+            >
+              Simple
+            </button>
+            <button
+              type="button"
+              class="cursor-pointer rounded px-2 py-0.5 transition-colors"
+              :class="
+                !simplified
+                  ? 'bg-theme-background font-medium text-theme-text shadow-xs'
+                  : 'text-theme-textmuted hover:text-theme-text'
+              "
+              title="Show full NCBI taxonomy including intermediate clades"
+              @click="simplified = false"
+            >
+              Full
+            </button>
+          </div>
           <button
             type="button"
-            class="cursor-pointer rounded px-1.5 py-0.5 transition-colors"
+            class="inline-flex cursor-pointer items-center gap-1 rounded-md border px-2 py-0.5 text-[11px] transition-colors"
             :class="
               viewMode === 'tree'
-                ? 'bg-theme-background font-medium text-theme-text shadow-xs'
-                : 'text-theme-textmuted hover:text-theme-text'
+                ? 'border-theme-border bg-theme-background font-medium text-theme-text shadow-xs'
+                : 'border-transparent text-theme-textmuted hover:border-theme-border hover:bg-theme-surface hover:text-theme-text'
             "
             title="Indented file-tree view"
             @click="viewMode = 'tree'"
           >
+            <span class="i-mdi-file-tree-outline size-3" aria-hidden="true" />
             Tree
-          </button>
-          <button
-            type="button"
-            class="cursor-pointer rounded px-1.5 py-0.5 transition-colors"
-            :class="
-              viewMode === 'biomass'
-                ? 'bg-theme-background font-medium text-theme-text shadow-xs'
-                : 'text-theme-textmuted hover:text-theme-text'
-            "
-            title="Earth biomass flow view (edge width by Gt C; dashed for unknown biomass)"
-            @click="viewMode = 'biomass'"
-          >
-            Biomass
-          </button>
-        </div>
-        <div
-          class="inline-flex rounded-md border border-theme-border bg-theme-surface p-0.5 text-[10px]"
-          role="group"
-          aria-label="Tree depth mode"
-        >
-          <button
-            type="button"
-            class="cursor-pointer rounded px-1.5 py-0.5 transition-colors"
-            :class="
-              simplified
-                ? 'bg-theme-background font-medium text-theme-text shadow-xs'
-                : 'text-theme-textmuted hover:text-theme-text'
-            "
-            title="Show major ranks only (Domain → Kingdom → Phylum → Class → Order → Family → Genus → Species)"
-            @click="simplified = true"
-          >
-            Simple
-          </button>
-          <button
-            type="button"
-            class="cursor-pointer rounded px-1.5 py-0.5 transition-colors"
-            :class="
-              !simplified
-                ? 'bg-theme-background font-medium text-theme-text shadow-xs'
-                : 'text-theme-textmuted hover:text-theme-text'
-            "
-            title="Show full NCBI taxonomy including intermediate clades"
-            @click="simplified = false"
-          >
-            Full
           </button>
         </div>
         <button

@@ -23,6 +23,8 @@ const props = withDefaults(
     selectable?: boolean
     selectedRanges?: HistogramRange[]
     glossaryTerm?: GlossaryTermId
+    /** Drop the card frame (border, padding) for use inside editorial flow. */
+    bare?: boolean
   }>(),
   {
     emoji: undefined,
@@ -37,6 +39,7 @@ const props = withDefaults(
     selectable: false,
     selectedRanges: () => [],
     glossaryTerm: undefined,
+    bare: false,
   }
 )
 
@@ -262,8 +265,11 @@ const hasActions = computed(() => Boolean(slots['header-actions']))
 
 <template>
   <section
-    class="n-card group/hist relative flex flex-col transition-shadow hover:shadow-sm"
-    :class="compact ? 'px-2.5 pb-1.5 pt-2' : 'p-4'"
+    class="group/hist relative flex flex-col"
+    :class="[
+      bare ? '' : 'n-card transition-shadow hover:shadow-sm',
+      bare ? '' : compact ? 'px-2.5 pb-1.5 pt-2' : 'p-4',
+    ]"
   >
     <!-- Floating tooltip -->
     <div
