@@ -24,11 +24,13 @@ import UnifiedPreviewTooltip from '~/components/UnifiedPreviewTooltip.vue'
 import { useGenomesDb } from '~/composables/useGenomesDb'
 import { useSelectedSpecies } from '~/composables/useSelectedSpecies'
 import {
+  MAJOR_TAXON_RANKS,
   usePendingTreeSpeciesSelect,
   useSelectedTaxon,
   useSpeciesClade,
   useSpeciesSearch,
   useTreeNavTick,
+  useTreeSimplified,
   useTreeViewMode,
 } from '~/composables/useSpeciesTree'
 import { formatGtC } from '~/utils/biomass'
@@ -115,25 +117,36 @@ const pendingTreeSpeciesSelect = usePendingTreeSpeciesSelect()
 const selectedTaxon = useSelectedTaxon()
 const selectedSpecies = useSelectedSpecies()
 const treeNavTick = useTreeNavTick()
+const treeSimplified = useTreeSimplified()
+const treeViewMode = useTreeViewMode()
 
-const cladeBreadcrumbs = ref<{ taxid: number; name: string }[]>([])
+const cladeTrailRaw = ref<{ taxid: number; name: string; rank: string; isSelf?: boolean }[]>([])
+
+const cladeBreadcrumbs = computed(() => {
+  const onlyMajor = treeViewMode.value === 'tree' && treeSimplified.value
+  return cladeTrailRaw.value.filter(c => c.isSelf || !onlyMajor || MAJOR_TAXON_RANKS.has(c.rank))
+})
 
 watch(
-  cladeTaxid,
-  async id => {
+  [cladeTaxid, treeViewMode],
+  async ([id, mode]) => {
     if (!id) {
-      cladeBreadcrumbs.value = []
+      cladeTrailRaw.value = []
       return
     }
     if (!import.meta.client) return
     try {
-      const res = await db.getTaxonDetail({ taxid: id })
-      const trail = [
+      const res = await db.getTaxonDetail({
+        taxid: id,
+        mode: mode === 'tree' ? 'taxonomy' : 'phylo',
+      })
+      cladeTrailRaw.value = [
         ...res.ancestors
           .filter(a => a.taxid !== 1)
           .map(a => ({
             taxid: a.taxid,
             name: a.taxid === 131567 ? 'Cellular organisms' : (a.name ?? `Taxon ${a.taxid}`),
+            rank: a.rank ?? '',
           })),
         {
           taxid: res.node.taxid,
@@ -141,12 +154,20 @@ watch(
             res.node.taxid === 131567
               ? 'Cellular organisms'
               : (res.node.name ?? `Taxon ${res.node.taxid}`),
+          rank: res.node.rank ?? '',
+          isSelf: true,
         },
       ]
-      cladeBreadcrumbs.value = trail
     } catch {
-      cladeBreadcrumbs.value = speciesClade.value
-        ? [{ taxid: speciesClade.value.taxid, name: speciesClade.value.name }]
+      cladeTrailRaw.value = speciesClade.value
+        ? [
+            {
+              taxid: speciesClade.value.taxid,
+              name: speciesClade.value.name,
+              rank: '',
+              isSelf: true,
+            },
+          ]
         : []
     }
   },
@@ -241,7 +262,6 @@ const TABLE_COLUMNS: Array<{
 
 const hiddenColumns = useLocalStorage<TableColumnKey[]>('tol-hidden-columns-v2', ['assembly', 'gc'])
 const notNullColumns = ref<TableColumnKey[]>([])
-const treeViewMode = useTreeViewMode()
 
 watch(
   treeViewMode,

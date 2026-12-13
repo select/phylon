@@ -34,3 +34,20 @@ export type TreeViewMode = 'tree' | 'phylo' | 'biomass'
 export function useTreeViewMode() {
   return useState<TreeViewMode>('species-tree-view-mode', () => 'phylo')
 }
+
+export const MAJOR_TAXON_RANKS = new Set([
+  'domain',
+  'acellular root',
+  'superkingdom',
+  'kingdom',
+  'phylum',
+  'class',
+  'order',
+  'family',
+  'genus',
+  'species',
+])
+
+export function useTreeSimplified() {
+  return useState<boolean>('species-tree-simplified', () => true)
+}

@@ -7,8 +7,10 @@ import TaxonomyPhylogram from '~/components/TaxonomyPhylogram.vue'
 import { useGenomesDb } from '~/composables/useGenomesDb'
 import { useSelectedSpecies } from '~/composables/useSelectedSpecies'
 import {
+  MAJOR_TAXON_RANKS,
   useSpeciesSearch,
   useTreeNavTick,
+  useTreeSimplified,
   useTreeViewMode,
   type TreeViewMode,
 } from '~/composables/useSpeciesTree'
@@ -90,19 +92,16 @@ interface TreeNodeData {
 }
 
 const INITIAL_LIMIT = 35
-const MAJOR_RANKS = new Set([
-  'domain',
-  'acellular root',
-  'superkingdom',
-  'kingdom',
-  'phylum',
-  'class',
-  'order',
-  'family',
-  'genus',
-  'species',
-])
+const MAJOR_RANKS = MAJOR_TAXON_RANKS
 const simplified = useLocalStorage('tree-of-life-tree-simplified', true, { initOnMounted: true })
+const sharedSimplified = useTreeSimplified()
+watch(
+  simplified,
+  val => {
+    sharedSimplified.value = val
+  },
+  { immediate: true }
+)
 const viewMode = useLocalStorage<TreeViewMode>('tree-of-life-tree-view-mode', 'phylo', {
   initOnMounted: true,
 })
