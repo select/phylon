@@ -1,5 +1,11 @@
 # Changelog
 
+## [0.6.1](https://github.com/select/tree-of-life/compare/v0.6.0...v0.6.1) (2026-12-13)
+
+### Bug Fixes
+
+* **ui:** deduplicate water-density volume, reduce detail panel shifts, and expand hero images on click ([ad9b6df](https://github.com/select/tree-of-life/commit/ad9b6dfdb2bf50d98992ad1aadcdc85ead4d86db))
+
 # [0.6.0](https://github.com/select/tree-of-life/compare/v0.5.0...v0.6.0) (2026-12-13)
 
 ### Features
