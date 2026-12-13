@@ -1,5 +1,11 @@
 # Changelog
 
+## [0.6.2](https://github.com/select/tree-of-life/compare/v0.6.1...v0.6.2) (2026-12-13)
+
+### Bug Fixes
+
+* **ui:** distribute size stat strip across full width ([3acaf89](https://github.com/select/tree-of-life/commit/3acaf89a149e0a53342afca215bcc46d8c1c3596))
+
 ## [0.6.1](https://github.com/select/tree-of-life/compare/v0.6.0...v0.6.1) (2026-12-13)
 
 ### Bug Fixes
