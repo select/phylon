@@ -1,5 +1,12 @@
 # Changelog
 
+## [0.6.3](https://github.com/select/tree-of-life/compare/v0.6.2...v0.6.3) (2026-12-13)
+
+### Bug Fixes
+
+* **ui:** open species detail panel immediately on deep-link load ([0a12c44](https://github.com/select/tree-of-life/commit/0a12c443d9062b25eaebc0784929dc8aee860a5b))
+* **ui:** sync taxonomy breadcrumbs with simple/full and phylo tree modes ([2acb43a](https://github.com/select/tree-of-life/commit/2acb43a5ae6faf4812fdb253323ec51abae0f515))
+
 ## [0.6.2](https://github.com/select/tree-of-life/compare/v0.6.1...v0.6.2) (2026-12-13)
 
 ### Bug Fixes
