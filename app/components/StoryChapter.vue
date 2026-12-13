@@ -7,7 +7,7 @@ defineProps<{
 
 <template>
   <header class="mt-8 mb-3 flex items-center gap-2.5">
-    <h3 class="shrink-0 text-[11px] font-semibold uppercase tracking-[0.14em] text-theme-text">
+    <h3 class="shrink-0 text-sm font-semibold uppercase tracking-[0.12em] text-theme-text">
       {{ title }}
     </h3>
     <span class="h-px flex-1 bg-theme-border" aria-hidden="true" />
