@@ -1,5 +1,22 @@
 # Changelog
 
+# [0.3.0](https://github.com/select/tree-of-life/compare/v0.2.0...v0.3.0) (2026-12-13)
+
+### Bug Fixes
+
+* **biomass:** enforce exact flow conservation to eliminate ribbon jumps ([ba2b5a4](https://github.com/select/tree-of-life/commit/ba2b5a47caa6a8b5c69a67cfb1c4af425b7cc42d))
+* **biomass:** use post-order subtree row spans to prevent label overlap ([880647a](https://github.com/select/tree-of-life/commit/880647ae9b1a4ceb0fada7b0741576a63c727f92))
+* **ui:** align landmark scrollbar markers, remove chapter numerals, and keep single histogram row ([c25ada3](https://github.com/select/tree-of-life/commit/c25ada34e45e6aec9a11ab51d1e72858835c40bd))
+* **ui:** label Size column header as Genome size ([cac02a0](https://github.com/select/tree-of-life/commit/cac02a0f730d5e625971d9167ce0af878800cc9a))
+
+### Features
+
+* **biomass:** add 4,702 species biomass estimates, table column, and shared detail cards ([b1e2d10](https://github.com/select/tree-of-life/commit/b1e2d103e092f67f5b8a5469627417cc766336af))
+* **biomass:** add Earth biomass flow diagram, data, and reference links ([4a4752b](https://github.com/select/tree-of-life/commit/4a4752bef1b11aa06398609c40a164854eafce0f))
+* **biomass:** add phylogram-style selection boxes, straight main trunk, elbow unknown edges, and no hover dim ([f0923b4](https://github.com/select/tree-of-life/commit/f0923b4b3acd5406dcf77589134d380f036ba0f7))
+* **biomass:** integrate biomass flow as tree view mode with taxon & glossary panels ([30d3777](https://github.com/select/tree-of-life/commit/30d3777981ef5063f507f927807840dd52345408))
+* **ui:** add unified hover previews, column controls, and story-first species panel ([1086362](https://github.com/select/tree-of-life/commit/10863627e57a1a7464f03c63e4c38434b26e8abb))
+
 # 0.2.0 (2026-12-12)
 
 ### Bug Fixes
