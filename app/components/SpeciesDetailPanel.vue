@@ -256,17 +256,6 @@ const genomeStory = computed(() => {
   return buildGenomeStory({ species: sp, codingPct: codingPct.value, bpPerGene: bpPerGene.value })
 })
 
-const ROMAN = ['I', 'II', 'III', 'IV']
-const chapterNumeral = computed(() => {
-  const order = [
-    hasTimeline.value || timeLoading.value ? 'time' : null,
-    hasPhysicalSize.value ? 'size' : null,
-    biomassNode.value ? 'biomass' : null,
-    hasGenome.value ? 'genome' : null,
-  ].filter(Boolean) as string[]
-  return (key: string) => ROMAN[order.indexOf(key)] ?? ''
-})
-
 const genomeStats = computed(() => {
   const sp = props.species
   if (!sp) return []
@@ -399,7 +388,7 @@ function getLineageTaxid(label: string, value: string | null): number | null {
 
       <!-- Chapter: Evolution -->
       <section v-if="timeLoading" aria-label="Evolution" aria-busy="true">
-        <StoryChapter :numeral="chapterNumeral('time')" title="Evolution" />
+        <StoryChapter title="Evolution" />
         <div class="space-y-2">
           <div class="skeleton h-3.5 w-full" />
           <div class="skeleton h-3.5 w-4/5" />
@@ -408,7 +397,6 @@ function getLineageTaxid(label: string, value: string | null): number | null {
       </section>
       <section v-else-if="hasTimeline && speciesTaxonNode" aria-label="Evolution">
         <StoryChapter
-          :numeral="chapterNumeral('time')"
           title="Evolution"
           :meta="timeStory ? formatEvolutionaryTime(timeStory.divergenceMya) : null"
         />
@@ -432,7 +420,7 @@ function getLineageTaxid(label: string, value: string | null): number | null {
 
       <!-- Chapter: Individual Size & Volume -->
       <section v-if="hasPhysicalSize" aria-label="Individual Size & Volume">
-        <StoryChapter :numeral="chapterNumeral('size')" title="Individual Size & Volume" />
+        <StoryChapter title="Individual Size & Volume" />
         <StoryProse
           v-if="sizeStory.length"
           class="mb-4"
@@ -449,7 +437,7 @@ function getLineageTaxid(label: string, value: string | null): number | null {
 
       <!-- Chapter: Weight on Earth -->
       <section v-if="biomassNode" aria-label="Weight on Earth">
-        <StoryChapter :numeral="chapterNumeral('biomass')" title="Weight on Earth" />
+        <StoryChapter title="Weight on Earth" />
         <BiomassCard
           variant="bare"
           :taxid="species.species_taxid"
@@ -460,7 +448,7 @@ function getLineageTaxid(label: string, value: string | null): number | null {
 
       <!-- Chapter: The genome -->
       <section v-if="hasGenome" aria-label="The genome">
-        <StoryChapter :numeral="chapterNumeral('genome')" title="The genome">
+        <StoryChapter title="The genome">
           <template v-if="hasGenome && species.assembly_name" #meta>
             <span class="font-mono">{{ species.assembly_name }}</span>
           </template>

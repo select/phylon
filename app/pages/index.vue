@@ -10,7 +10,13 @@ import {
   useRouter,
   watch,
 } from '#imports'
-import { onClickOutside, refDebounced, useDebounceFn, useLocalStorage } from '@vueuse/core'
+import {
+  onClickOutside,
+  refDebounced,
+  useDebounceFn,
+  useElementSize,
+  useLocalStorage,
+} from '@vueuse/core'
 import AssemblyGauge from '~/components/AssemblyGauge.vue'
 import GenomeSizeBar from '~/components/GenomeSizeBar.vue'
 import HistogramChart from '~/components/HistogramChart.vue'
@@ -266,9 +272,55 @@ onClickOutside(columnsMenuEl, () => {
   columnsMenuOpen.value = false
 })
 
-function isColumnVisible(key: TableColumnKey): boolean {
+const scrollContainer = ref<HTMLElement | null>(null)
+const { width: tableWidth } = useElementSize(scrollContainer)
+
+const COLUMN_MIN_WIDTH: Record<TableColumnKey, number> = {
+  name: 220,
+  domain: 96,
+  phylum: 112,
+  family: 124,
+  assembly: 84,
+  size: 196,
+  gc: 96,
+  biomass: 128,
+  body_length: 128,
+  body_volume: 128,
+}
+
+const AUTO_HIDE_ORDER: readonly TableColumnKey[] = ['family', 'phylum', 'domain']
+
+const autoHiddenColumns = computed<Set<TableColumnKey>>(() => {
+  const hidden = new Set<TableColumnKey>()
+  const available = tableWidth.value
+  if (available <= 0) return hidden
+
+  let required = 0
+  for (const col of TABLE_COLUMNS) {
+    if (col.key === 'name' || !hiddenColumns.value.includes(col.key)) {
+      required += COLUMN_MIN_WIDTH[col.key]
+    }
+  }
+
+  for (const key of AUTO_HIDE_ORDER) {
+    if (required <= available) break
+    if (!hiddenColumns.value.includes(key)) {
+      hidden.add(key)
+      required -= COLUMN_MIN_WIDTH[key]
+    }
+  }
+
+  return hidden
+})
+
+function isUserColumnVisible(key: TableColumnKey): boolean {
   if (key === 'name') return true
   return !hiddenColumns.value.includes(key)
+}
+
+function isColumnVisible(key: TableColumnKey): boolean {
+  if (!isUserColumnVisible(key)) return false
+  return !autoHiddenColumns.value.has(key)
 }
 
 function toggleColumnVisibility(key: TableColumnKey) {
@@ -539,14 +591,34 @@ const LANDMARK_BY_TAXID = new Map<number, LandmarkSpecies>(
   LANDMARK_SPECIES.map(sp => [sp.taxid, sp])
 )
 
+const scrollViewportH = ref(0)
+const scrollbarArrowH = ref(0)
+
 const landmarkMarkers = computed(() => {
   const list = ids.value
   const len = total.value
   if (len <= 0) return []
+  const H = scrollViewportH.value
+  const arrowH = scrollbarArrowH.value
+  const S = len * ROW_HEIGHT + 34
+  const useTrackGeometry = H > 2 * arrowH + 24 && S > H
+  const trackH = H - 2 * arrowH
+  const thumbH = useTrackGeometry ? Math.max(24, (H / S) * trackH) : 0
+  const maxScroll = Math.max(1, S - H)
+
   return LANDMARK_SPECIES.flatMap(sp => {
     const index = list.indexOf(sp.taxid)
     if (index < 0) return []
-    return [{ ...sp, index, topPct: ((index + 0.5) / len) * 100 }]
+    let topPct = ((index + 0.5) / len) * 100
+    if (useTrackGeometry) {
+      const targetScroll = Math.min(
+        maxScroll,
+        Math.max(0, index * ROW_HEIGHT - H / 2 + ROW_HEIGHT / 2)
+      )
+      const centerPx = arrowH + thumbH / 2 + (targetScroll / maxScroll) * (trackH - thumbH)
+      topPct = (centerPx / H) * 100
+    }
+    return [{ ...sp, index, topPct }]
   })
 })
 
@@ -688,7 +760,6 @@ const maxGenomeSize = computed(() => data.value?.maxGenomeSize ?? null)
 const fetchingWindow = ref(false)
 const inflightIds = new Set<number>()
 
-const scrollContainer = ref<HTMLElement | null>(null)
 const visibleStart = ref(0)
 const visibleEnd = ref(Math.min(total.value, DEFAULT_VISIBLE_ROWS))
 
@@ -741,6 +812,11 @@ const debouncedFetchBatch = useDebounceFn((start: number, end: number) => {
 function updateVisibleWindow() {
   const el = scrollContainer.value
   const count = total.value
+  if (el) {
+    scrollViewportH.value = el.clientHeight
+    const sbWidth = Math.max(0, el.offsetWidth - el.clientWidth)
+    scrollbarArrowH.value = sbWidth > 0 ? sbWidth : 0
+  }
   if (count === 0) {
     visibleStart.value = 0
     visibleEnd.value = 0
@@ -895,12 +971,10 @@ const COMPOSITION_LEGEND: {
         </span>
       </div>
 
-      <!-- Live distributions for the current filtered list (1 scrollable row on narrow panes, 3-col grid on wider panes) -->
-      <div
-        class="flex shrink-0 flex-nowrap gap-2 overflow-x-auto pb-1 scrollbar-thin @[720px]:grid @[720px]:grid-cols-3 @[720px]:overflow-visible"
-      >
+      <!-- Live distributions for the current filtered list (always a single scrollable row, evenly distributed on ultra-wide panes) -->
+      <div class="flex shrink-0 flex-nowrap gap-2 overflow-x-auto pb-1 scrollbar-thin">
         <HistogramChart
-          class="w-[215px] shrink-0 @[720px]:w-auto"
+          class="w-[195px] shrink-0 @[1400px]:w-auto @[1400px]:min-w-0 @[1400px]:flex-1"
           compact
           selectable
           :selected-ranges="sizeRanges"
@@ -915,7 +989,7 @@ const COMPOSITION_LEGEND: {
           @update:selected-ranges="sizeRanges = $event"
         />
         <HistogramChart
-          class="w-[215px] shrink-0 @[720px]:w-auto"
+          class="w-[195px] shrink-0 @[1400px]:w-auto @[1400px]:min-w-0 @[1400px]:flex-1"
           compact
           selectable
           :selected-ranges="codingShareRanges"
@@ -930,7 +1004,7 @@ const COMPOSITION_LEGEND: {
           @update:selected-ranges="codingShareRanges = $event"
         />
         <HistogramChart
-          class="w-[215px] shrink-0 @[720px]:w-auto"
+          class="w-[195px] shrink-0 @[1400px]:w-auto @[1400px]:min-w-0 @[1400px]:flex-1"
           compact
           selectable
           :selected-ranges="geneMetric === 'density' ? geneDensityRanges : bpPerGeneRanges"
@@ -986,7 +1060,7 @@ const COMPOSITION_LEGEND: {
           </template>
         </HistogramChart>
         <HistogramChart
-          class="w-[215px] shrink-0 @[720px]:w-auto"
+          class="w-[195px] shrink-0 @[1400px]:w-auto @[1400px]:min-w-0 @[1400px]:flex-1"
           compact
           selectable
           :selected-ranges="genePctRanges"
@@ -1001,7 +1075,7 @@ const COMPOSITION_LEGEND: {
           @update:selected-ranges="genePctRanges = $event"
         />
         <HistogramChart
-          class="w-[215px] shrink-0 @[720px]:w-auto"
+          class="w-[195px] shrink-0 @[1400px]:w-auto @[1400px]:min-w-0 @[1400px]:flex-1"
           compact
           selectable
           :selected-ranges="gcRanges"
@@ -1016,7 +1090,7 @@ const COMPOSITION_LEGEND: {
           @update:selected-ranges="gcRanges = $event"
         />
         <HistogramChart
-          class="w-[215px] shrink-0 @[720px]:w-auto"
+          class="w-[195px] shrink-0 @[1400px]:w-auto @[1400px]:min-w-0 @[1400px]:flex-1"
           compact
           selectable
           :selected-ranges="biomassRanges"
@@ -1031,7 +1105,7 @@ const COMPOSITION_LEGEND: {
           @update:selected-ranges="biomassRanges = $event"
         />
         <HistogramChart
-          class="w-[215px] shrink-0 @[720px]:w-auto"
+          class="w-[195px] shrink-0 @[1400px]:w-auto @[1400px]:min-w-0 @[1400px]:flex-1"
           compact
           selectable
           :selected-ranges="bodyLengthRanges"
@@ -1049,7 +1123,7 @@ const COMPOSITION_LEGEND: {
 
       <div class="flex min-h-0 flex-1 flex-col">
         <div
-          class="flex min-w-0 flex-nowrap items-center justify-between gap-2 overflow-x-auto pb-1.5 text-xs text-theme-textmuted scrollbar-none @[640px]:flex-wrap @[640px]:overflow-visible @[640px]:pb-2"
+          class="flex min-w-0 flex-nowrap items-center justify-between gap-2 overflow-x-auto pb-1.5 text-xs text-theme-textmuted scrollbar-none @[1040px]:flex-wrap @[1040px]:overflow-visible @[1040px]:pb-2"
         >
           <div class="flex shrink-0 items-center gap-2 tabular-nums">
             <template v-if="data">
@@ -1063,9 +1137,9 @@ const COMPOSITION_LEGEND: {
           </div>
 
           <div
-            class="flex shrink-0 flex-nowrap items-center gap-3 @[640px]:shrink @[640px]:flex-wrap"
+            class="flex shrink-0 flex-nowrap items-center gap-3 @[1040px]:shrink @[1040px]:flex-wrap"
           >
-            <div class="flex flex-nowrap items-center gap-1 @[640px]:flex-wrap">
+            <div class="hidden flex-wrap items-center gap-1 @[1040px]:flex">
               <button
                 v-for="item in COMPOSITION_LEGEND"
                 :key="item.key"
@@ -1207,11 +1281,11 @@ const COMPOSITION_LEGEND: {
                     :class="[
                       col.lockedVisible
                         ? 'cursor-default text-theme-textmuted'
-                        : isColumnVisible(col.key)
+                        : isUserColumnVisible(col.key)
                           ? 'cursor-pointer text-theme-text hover:bg-theme-hover'
                           : 'cursor-pointer text-theme-textmuted/70 hover:bg-theme-hover hover:text-theme-text',
                     ]"
-                    :aria-pressed="isColumnVisible(col.key)"
+                    :aria-pressed="isUserColumnVisible(col.key)"
                     @click="toggleColumnVisibility(col.key)"
                   >
                     <span class="flex min-w-0 items-center gap-2">
@@ -1221,6 +1295,13 @@ const COMPOSITION_LEGEND: {
                         aria-hidden="true"
                       />
                       <span class="truncate">{{ col.label }}</span>
+                      <span
+                        v-if="autoHiddenColumns.has(col.key)"
+                        class="shrink-0 rounded bg-theme-hover px-1 py-px text-[9px] text-theme-textmuted"
+                        title="Hidden automatically because the table is narrow"
+                      >
+                        auto
+                      </span>
                     </span>
                     <span
                       v-if="col.lockedVisible"
@@ -1228,7 +1309,7 @@ const COMPOSITION_LEGEND: {
                       aria-hidden="true"
                     />
                     <span
-                      v-else-if="isColumnVisible(col.key)"
+                      v-else-if="isUserColumnVisible(col.key)"
                       class="i-mdi-eye-outline size-3.5 shrink-0 text-theme-accent"
                       aria-hidden="true"
                     />
@@ -1646,17 +1727,42 @@ const COMPOSITION_LEGEND: {
                       <span v-else class="text-xs text-theme-textmuted">—</span>
                     </td>
                     <td v-if="isColumnVisible('body_volume')" class="n-td pr-3">
-                      <span
+                      <div
                         v-if="slot.row.body_volume_m3 != null && slot.row.body_volume_m3 > 0"
-                        class="whitespace-nowrap font-mono text-xs tabular-nums text-theme-textmuted"
-                        :title="
+                        class="flex w-28 flex-col gap-0.5"
+                        :title="`${formatPhysicalVolume(slot.row.body_volume_m3)}${
                           slot.row.body_mass_g != null
-                            ? `Mass: ${formatPhysicalMass(slot.row.body_mass_g)}`
-                            : undefined
-                        "
+                            ? ` · Mass: ${formatPhysicalMass(slot.row.body_mass_g)}`
+                            : ''
+                        }${
+                          slot.row.size_basis
+                            ? ` (${slot.row.size_basis} level${
+                                slot.row.size_source ? ` · ${slot.row.size_source}` : ''
+                              })`
+                            : ''
+                        }`"
                       >
-                        {{ formatPhysicalVolume(slot.row.body_volume_m3) }}
-                      </span>
+                        <span
+                          class="whitespace-nowrap text-right font-mono text-[10px] leading-none tabular-nums text-theme-textmuted"
+                        >
+                          <span
+                            v-if="slot.row.size_basis && slot.row.size_basis !== 'species'"
+                            class="opacity-70"
+                            >~</span
+                          >{{ formatPhysicalVolume(slot.row.body_volume_m3) }}
+                        </span>
+                        <div class="h-1.5 w-full overflow-hidden rounded-full bg-theme-hover">
+                          <div
+                            class="h-full rounded-full bg-[#06b6d4] dark:bg-[#22d3ee]"
+                            :style="{
+                              width: `${Math.min(
+                                100,
+                                Math.max(4, ((Math.log10(slot.row.body_volume_m3) + 24) / 27) * 100)
+                              )}%`,
+                            }"
+                          />
+                        </div>
+                      </div>
                       <span v-else class="text-xs text-theme-textmuted">—</span>
                     </td>
                   </template>
@@ -1687,7 +1793,7 @@ const COMPOSITION_LEGEND: {
                       <span class="skeleton block h-2 w-20" />
                     </td>
                     <td v-if="isColumnVisible('body_volume')" class="n-td pr-3">
-                      <span class="skeleton block h-3 w-16" />
+                      <span class="skeleton block h-2 w-20" />
                     </td>
                   </template>
                 </tr>
