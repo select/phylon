@@ -5,12 +5,12 @@ An interactive explorer for **103,642 species** across all four domains of life�
 **Live Demo:** [select.github.io/tree-of-life](https://select.github.io/tree-of-life/)
 
 <p align="center">
-  <img src="https://github.com/select/tree-of-life/blob/main/docs/screenshots/tree-of-life-overview.png?raw=true" alt="Evolutionary Phylogram, Histograms & Genome Explorer" width="100%" />
+  <img src="./docs/screenshots/tree-of-life-overview.png" alt="Evolutionary Phylogram, Histograms & Genome Explorer" width="100%" />
 </p>
 
 <p align="center">
-  <img src="https://github.com/select/tree-of-life/blob/main/docs/screenshots/tree-of-life-dark.png?raw=true" alt="Dark Mode — Mammalia Biomass Flow & Clade Detail Panel" width="49%" />
-  <img src="https://github.com/select/tree-of-life/blob/main/docs/screenshots/tree-of-life-biomass.png?raw=true" alt="Earth Biomass Flow & Landmark Species" width="49%" />
+  <img src="./docs/screenshots/tree-of-life-dark.png" alt="Dark Mode — Mammalia Biomass Flow & Clade Detail Panel" width="49%" />
+  <img src="./docs/screenshots/tree-of-life-biomass.png" alt="Earth Biomass Flow & Landmark Species" width="49%" />
 </p>
 
 ## Features
