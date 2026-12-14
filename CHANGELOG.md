@@ -1,5 +1,7 @@
 # Changelog
 
+## [0.8.2](https://github.com/select/tree-of-life/compare/v0.8.1...v0.8.2) (2026-12-14)
+
 ## [0.8.1](https://github.com/select/tree-of-life/compare/v0.8.0...v0.8.1) (2026-12-14)
 
 ### Bug Fixes
