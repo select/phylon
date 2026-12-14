@@ -1,5 +1,7 @@
 # Changelog
 
+## [0.8.4](https://github.com/select/phylon/compare/v0.8.3...v0.8.4) (2026-12-14)
+
 ## [0.8.3](https://github.com/select/tree-of-life/compare/v0.8.2...v0.8.3) (2026-12-14)
 
 ## [0.8.2](https://github.com/select/tree-of-life/compare/v0.8.1...v0.8.2) (2026-12-14)
