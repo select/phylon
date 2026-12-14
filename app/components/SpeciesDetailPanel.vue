@@ -11,6 +11,7 @@ import StoryChapter from '~/components/StoryChapter.vue'
 import StoryProse from '~/components/StoryProse.vue'
 import WikipediaCard from '~/components/WikipediaCard.vue'
 import { useGenomesDb } from '~/composables/useGenomesDb'
+import { useRightPanelChapters } from '~/composables/useRightPanelChapters'
 import { useSpeciesHabitat } from '~/composables/useSpeciesHabitat'
 import { formatGtC, getBiomassByTaxid } from '~/utils/biomass'
 import {
@@ -40,6 +41,7 @@ import type {
 } from '#shared/types/genomes'
 
 const { getTaxonDetail, getGeneLengths } = useGenomesDb()
+const { isFolded } = useRightPanelChapters()
 
 const props = defineProps<{
   species: SpeciesRow | null
@@ -166,9 +168,12 @@ const lineage = computed(() => {
 const ancestorByRankAndName = ref(new Map<string, number>())
 const speciesAncestorTaxids = ref<number[]>([])
 const speciesTaxonNode = ref<TaxonDetailResponse['node'] | null>(null)
+const taxonDetailLoading = ref(false)
 const geneLenHistogram = ref<HistogramData | null>(null)
 const geneLenLoading = ref(false)
 let lineageSeq = 0
+let geneLenSeq = 0
+let geneLenLoadedTaxid: number | null = null
 
 watch(
   () => props.species?.species_taxid ?? null,
@@ -178,16 +183,15 @@ watch(
     speciesAncestorTaxids.value = []
     speciesTaxonNode.value = null
     geneLenHistogram.value = null
+    geneLenLoadedTaxid = null
+    geneLenLoading.value = false
     if (!taxid) {
-      geneLenLoading.value = false
+      taxonDetailLoading.value = false
       return
     }
-    geneLenLoading.value = true
+    taxonDetailLoading.value = true
     try {
-      const [res, geneRes] = await Promise.all([
-        getTaxonDetail({ taxid }),
-        getGeneLengths(taxid).catch(() => ({ available: false, histogram: null })),
-      ])
+      const res = await getTaxonDetail({ taxid })
       if (seq !== lineageSeq) return
       const map = new Map<string, number>()
       for (const anc of res.ancestors) {
@@ -196,11 +200,33 @@ watch(
       ancestorByRankAndName.value = map
       speciesAncestorTaxids.value = res.ancestors.map(a => a.taxid)
       speciesTaxonNode.value = res.node
-      geneLenHistogram.value = geneRes.histogram
     } catch {
       // Ignore transient error
     } finally {
       if (seq === lineageSeq) {
+        taxonDetailLoading.value = false
+      }
+    }
+  },
+  { immediate: true }
+)
+
+watch(
+  [() => props.species?.species_taxid ?? null, () => isFolded('the-genome'), hasGenome],
+  async ([taxid, genomeFolded, genomeAvailable]) => {
+    if (!taxid || !genomeAvailable || genomeFolded || geneLenLoadedTaxid === taxid) return
+    const seq = ++geneLenSeq
+    geneLenLoading.value = true
+    try {
+      const geneRes = await getGeneLengths(taxid).catch(() => ({
+        available: false,
+        histogram: null,
+      }))
+      if (seq !== geneLenSeq || props.species?.species_taxid !== taxid) return
+      geneLenLoadedTaxid = taxid
+      geneLenHistogram.value = geneRes.histogram
+    } finally {
+      if (seq === geneLenSeq) {
         geneLenLoading.value = false
       }
     }
@@ -232,7 +258,7 @@ const hasTimeline = computed(
 // Only show the Evolution skeleton while loading if the row itself lacked age/branch fields.
 const timeLoading = computed(
   () =>
-    geneLenLoading.value &&
+    taxonDetailLoading.value &&
     speciesTaxonNode.value == null &&
     props.species?.age_mya === undefined &&
     props.species?.branch_length_mya === undefined
@@ -281,9 +307,20 @@ const sizeMeta = computed<string | null>(() => {
 })
 
 const habitatEligible = computed(() => props.species?.domain === 'Eukaryota')
-const habitat = useSpeciesHabitat(() =>
-  habitatEligible.value ? (props.species?.species_taxid ?? null) : null
+const habitatRequestedTaxid = ref<number | null>(null)
+watch(
+  [() => props.species?.species_taxid ?? null, habitatEligible, () => isFolded('habitat')],
+  ([taxid, eligible, habitatFolded], [prevTaxid]) => {
+    if (taxid !== prevTaxid) {
+      habitatRequestedTaxid.value = null
+    }
+    if (taxid && eligible && !habitatFolded) {
+      habitatRequestedTaxid.value = taxid
+    }
+  },
+  { immediate: true }
 )
+const habitat = useSpeciesHabitat(habitatRequestedTaxid)
 const habitatCardRef = ref<InstanceType<typeof HabitatCard> | null>(null)
 
 const habitatMeta = computed<string | null>(() => {

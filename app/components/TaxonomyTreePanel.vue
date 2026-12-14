@@ -345,6 +345,18 @@ watch(
 
 let skipNextCladeWatch = false
 
+function findTreeParent(node: TreeNodeData | null, targetTaxid: number): TreeNodeData | null {
+  if (!node?.children) return null
+  for (const child of node.children) {
+    if (child.taxid === targetTaxid) return node
+    const found = findTreeParent(child, targetTaxid)
+    if (found) {
+      return found.taxid < 0 && node.taxid > 0 ? node : found
+    }
+  }
+  return null
+}
+
 function collapseSubtree(taxid: number) {
   expanded.delete(taxid)
   const kids = childrenCache.get(taxid) ?? []
@@ -379,9 +391,9 @@ watch([() => props.activeCladeTaxid, treeNavTick], ([taxid, tick], [, prevTick])
   void expandToTaxon(taxid, true)
 })
 
-// If a domain filter is active, check whether a top-level domain branch is inactive
+// If a domain filter is active, check whether a top-level domain branch is active
 function isDomainRootActive(taxid: number): boolean {
-  return taxid === props.activeCladeTaxid || taxid === selectedSpecies.value?.species_taxid
+  return taxid === props.activeCladeTaxid
 }
 
 function isBranchMissingGenomes(node: TreeNodeData, ancestorGray = false): boolean {
@@ -639,7 +651,25 @@ async function handleNodeClick(data: TreeNodeData, ancestorGray = false) {
   }
 
   if (expanded.has(data.taxid)) {
+    const parentNode = findTreeParent(rootTreeData.value, data.taxid)
     collapseSubtree(data.taxid)
+    if (parentNode) {
+      if (parentNode.taxid !== 1 && !isBranchMissingGenomes(parentNode)) {
+        skipNextCladeWatch = true
+        emit('filter-clade', { taxid: parentNode.taxid, name: parentNode.name })
+        await nextTick()
+      } else if (props.activeCladeTaxid !== null) {
+        skipNextCladeWatch = true
+        emit('filter-clade', null)
+        await nextTick()
+      }
+      emit('select-taxon', parentNode.taxid)
+    } else if (props.activeCladeTaxid !== null) {
+      skipNextCladeWatch = true
+      emit('filter-clade', null)
+      await nextTick()
+    }
+    return
   } else {
     if (isPhyloLike.value && data.taxid === 2759 && !expanded.has(2157)) {
       await ensureChildren(2157)
@@ -661,11 +691,7 @@ async function handleNodeClick(data: TreeNodeData, ancestorGray = false) {
   // Filter table if node has genomes and isn't grayed out
   if (!grayed && data.taxid !== 1) {
     skipNextCladeWatch = true
-    if (isDomainRootActive(data.taxid)) {
-      emit('filter-clade', null)
-    } else {
-      emit('filter-clade', { taxid: data.taxid, name: data.name })
-    }
+    emit('filter-clade', { taxid: data.taxid, name: data.name })
     await nextTick()
   } else if (data.taxid === 1 && props.activeCladeTaxid !== null) {
     skipNextCladeWatch = true
@@ -840,7 +866,7 @@ function isNodeGrayed(d: {
       v-if="viewMode === 'phylo'"
       :tree-data="rootTreeData"
       :active-clade-taxid="activeCladeTaxid"
-      :selected-species-taxid="selectedSpecies?.species_taxid ?? null"
+      :selected-species-taxid="null"
       :search-match-taxids="searchMatchTaxids"
       :loading-nodes="loadingNodes"
       :expanded="expanded"
@@ -853,7 +879,7 @@ function isNodeGrayed(d: {
       v-else-if="viewMode === 'biomass'"
       :tree-data="rootTreeData"
       :active-clade-taxid="activeCladeTaxid"
-      :selected-species-taxid="selectedSpecies?.species_taxid ?? null"
+      :selected-species-taxid="null"
       :search-match-taxids="searchMatchTaxids"
       :loading-nodes="loadingNodes"
       :expanded="expanded"

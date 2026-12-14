@@ -2,7 +2,14 @@
  * Pure d3-geo Equal Earth Canvas2D renderer for species habitat maps.
  * No Vue dependencies so it can be unit-tested directly.
  */
-import { geoContains, geoDistance, geoEqualEarth, geoPath, type GeoProjection } from 'd3-geo'
+import {
+  geoContains,
+  geoDistance,
+  geoPath,
+  geoProjection,
+  type GeoProjection,
+  type GeoRawProjection,
+} from 'd3-geo'
 import type { HabitatPresence, HabitatHoverInfo, HabitatSourceId } from '#shared/types/habitats'
 import type { HabitatComponent, HabitatRender } from '~/utils/habitat'
 import { HABITAT_PALETTE } from '~/utils/habitatStyle'
@@ -13,6 +20,8 @@ export interface MapRenderState {
   dpr: number
   dark: boolean
   rotateLon: number
+  /** Southern latitude edge of the world view; defaults to {@link DEFAULT_MAP_SOUTH_LAT}. */
+  southLat?: number
   k: number
   tx: number
   ty: number
@@ -73,25 +82,60 @@ function clamp(v: number, lo: number, hi: number): number {
   return v < lo ? lo : v > hi ? hi : v
 }
 
-function createBaseProjection(width: number, height: number, rotateLon: number): GeoProjection {
+/** Default latitude band of the world view: crops mostly empty Antarctica, keeps the far north. */
+export const DEFAULT_MAP_SOUTH_LAT = -60
+export const MAP_NORTH_LAT = 84
+
+/**
+ * Miller cylindrical: rectangular like Mercator (no tapering edges, so high-latitude ranges in
+ * Canada, Europe and Siberia stay readable) but with finite, much milder polar stretch.
+ */
+const millerRaw: GeoRawProjection = (lambda, phi) => [
+  lambda,
+  1.25 * Math.log(Math.tan(Math.PI / 4 + 0.4 * phi)),
+]
+millerRaw.invert = (x, y) => [x, 2.5 * Math.atan(Math.exp(0.8 * y)) - 0.625 * Math.PI]
+
+/** Choose the southern edge so ranges reaching far south (e.g. Antarctica) stay in view. */
+export function computeMapSouthLat(habitat: HabitatRender | null): number {
+  if (!habitat) return DEFAULT_MAP_SOUTH_LAT
+  const south = habitat.bounds[0][1]
+  return south < DEFAULT_MAP_SOUTH_LAT + 4 ? Math.max(-90, south - 4) : DEFAULT_MAP_SOUTH_LAT
+}
+
+function createBaseProjection(
+  width: number,
+  height: number,
+  rotateLon: number,
+  southLat = DEFAULT_MAP_SOUTH_LAT
+): GeoProjection {
   const pad = 8
   const w = Math.max(pad * 2 + 1, width)
   const h = Math.max(pad * 2 + 1, height)
-  return geoEqualEarth()
+  const edge = 179.999
+  return geoProjection(millerRaw)
     .rotate([-rotateLon, 0])
     .fitExtent(
       [
         [pad, pad],
         [w - pad, h - pad],
       ],
-      { type: 'Sphere' }
+      {
+        type: 'MultiPoint',
+        coordinates: [
+          [rotateLon - edge, southLat],
+          [rotateLon + edge, southLat],
+          [rotateLon - edge, MAP_NORTH_LAT],
+          [rotateLon + edge, MAP_NORTH_LAT],
+        ],
+      }
     )
 }
 
 export function createMapProjection(
-  s: Pick<MapRenderState, 'width' | 'height' | 'rotateLon' | 'k' | 'tx' | 'ty'>
+  s: Pick<MapRenderState, 'width' | 'height' | 'rotateLon' | 'southLat' | 'k' | 'tx' | 'ty'>
 ): GeoProjection {
-  const base = createBaseProjection(s.width, s.height, s.rotateLon)
+  const base = createBaseProjection(s.width, s.height, s.rotateLon, s.southLat)
   const baseScale = base.scale()
   const [btx, bty] = base.translate()
   return base.scale(baseScale * s.k).translate([btx + s.tx, bty + s.ty])
@@ -116,13 +160,13 @@ export function computeDefaultRotateLon(habitat: HabitatRender | null): number {
  */
 export function clampMapTransform(
   t: { k: number; tx: number; ty: number },
-  s: { width: number; height: number; rotateLon: number }
+  s: { width: number; height: number; rotateLon: number; southLat?: number }
 ): { k: number; tx: number; ty: number } {
   const k = clamp(t.k, 1, 24)
   if (k <= 1.001) {
     return { k: 1, tx: 0, ty: 0 }
   }
-  const base = createBaseProjection(s.width, s.height, s.rotateLon)
+  const base = createBaseProjection(s.width, s.height, s.rotateLon, s.southLat)
   const [btx, bty] = base.translate()
   const [[sx0, sy0], [sx1, sy1]] = geoPath(base).bounds({ type: 'Sphere' })
   // Projected sphere bounds at scale k, translate [btx + tx, bty + ty]
@@ -145,15 +189,15 @@ export function clampMapTransform(
 
 export function fitTransformToBounds(
   bounds: [[number, number], [number, number]],
-  s: { width: number; height: number; rotateLon: number },
+  s: { width: number; height: number; rotateLon: number; southLat?: number },
   fill = 0.64,
   maxK = 16
 ): { k: number; tx: number; ty: number } {
-  const base = createBaseProjection(s.width, s.height, s.rotateLon)
+  const base = createBaseProjection(s.width, s.height, s.rotateLon, s.southLat)
   const [btx, bty] = base.translate()
   const [[west, south], [east, north]] = bounds
 
-  // Sample edges of the geographic bbox because Equal Earth parallels curve.
+  // Sample edges of the geographic bbox (robust for any projection).
   const lonSpan = east >= west ? east - west : 360 - west + east
   const latSpan = Math.max(0.01, north - south)
   const steps = 8
@@ -200,11 +244,11 @@ export function fitTransformToBounds(
 export function centerTransformOnLonLat(
   lonLat: [number, number],
   zoom: number,
-  s: { width: number; height: number; rotateLon: number }
+  s: { width: number; height: number; rotateLon: number; southLat?: number }
 ): { k: number; tx: number; ty: number } {
   const k = clamp(zoom, 1, 24)
   if (k <= 1.001) return { k: 1, tx: 0, ty: 0 }
-  const base = createBaseProjection(s.width, s.height, s.rotateLon)
+  const base = createBaseProjection(s.width, s.height, s.rotateLon, s.southLat)
   const [btx, bty] = base.translate()
   const pt = base(lonLat)
   if (!pt) return { k, tx: 0, ty: 0 }
@@ -495,7 +539,7 @@ export function drawHabitatMap(ctx: CanvasRenderingContext2D, s: MapRenderState)
     if (s.habitat.points.length > 0 && !hidden.has('native')) {
       const pointR = clamp(1.75, 1.5 + s.k * 0.15, 3)
       if (s.habitat.points.length > 2000 && typeof document !== 'undefined') {
-        const key = `${width}x${height}@${dpr}:${s.dark ? 1 : 0}:${s.rotateLon.toFixed(2)}:${s.k.toFixed(3)}:${s.tx.toFixed(1)}:${s.ty.toFixed(1)}:${s.highlightSourceId ?? ''}:${s.habitat.points.length}:${s.habitat.centroid[0].toFixed(2)},${s.habitat.centroid[1].toFixed(2)}`
+        const key = `${width}x${height}@${dpr}:${s.dark ? 1 : 0}:${s.rotateLon.toFixed(2)}:${s.southLat ?? DEFAULT_MAP_SOUTH_LAT}:${s.k.toFixed(3)}:${s.tx.toFixed(1)}:${s.ty.toFixed(1)}:${s.highlightSourceId ?? ''}:${s.habitat.points.length}:${s.habitat.centroid[0].toFixed(2)},${s.habitat.centroid[1].toFixed(2)}`
         if (!pointCacheCanvas) {
           pointCacheCanvas = document.createElement('canvas')
         }

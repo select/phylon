@@ -545,7 +545,7 @@ const accessibleSummary = computed(() => {
           :habitat="state.render"
           :hidden-presence="hiddenPresence"
           :highlight-source-id="highlightSourceId"
-          :aria-label="`Interactive equal-area map showing the range of ${scientificName}`"
+          :aria-label="`Interactive world map showing the range of ${scientificName}`"
           @hover="hover = $event"
           @detail-loading="mapDetailLoading = $event"
         />

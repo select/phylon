@@ -15,6 +15,7 @@ import {
   centerTransformOnLonLat,
   clampMapTransform,
   computeDefaultRotateLon,
+  computeMapSouthLat,
   createMapProjection,
   drawHabitatMap,
   fitTransformToBounds,
@@ -56,6 +57,7 @@ const height = ref(0)
 const dpr = ref(1)
 
 const rotateLon = ref(0)
+const southLat = computed(() => computeMapSouthLat(props.habitat))
 const k = ref(1)
 const tx = ref(0)
 const ty = ref(0)
@@ -152,6 +154,7 @@ function renderNow() {
     dpr: dpr.value,
     dark: dark.value,
     rotateLon: rotateLon.value,
+    southLat: southLat.value,
     k: k.value,
     tx: tx.value,
     ty: ty.value,
@@ -173,6 +176,7 @@ function applyTransform(next: { k: number; tx: number; ty: number }, fitted?: bo
     width: width.value || 360,
     height: height.value || 202,
     rotateLon: rotateLon.value,
+    southLat: southLat.value,
   })
   k.value = clamped.k
   tx.value = clamped.tx
@@ -196,6 +200,7 @@ function animateToTransform(
     width: width.value || 360,
     height: height.value || 202,
     rotateLon: rotateLon.value,
+    southLat: southLat.value,
   })
   if (reducedMotion || durationMs <= 0) {
     applyTransform(clamped, fitted)
@@ -234,7 +239,7 @@ function computeFitTransform(): { k: number; tx: number; ty: number } {
   }
   return fitTransformToBounds(
     props.habitat.bounds,
-    { width: w, height: h, rotateLon: rotateLon.value },
+    { width: w, height: h, rotateLon: rotateLon.value, southLat: southLat.value },
     0.64,
     16
   )
@@ -279,6 +284,7 @@ function zoomBy(factor: number) {
     width: w,
     height: h,
     rotateLon: rotateLon.value,
+    southLat: southLat.value,
     k: 1,
     tx: 0,
     ty: 0,
@@ -296,6 +302,7 @@ function focusPlace(lonLat: LonLat, zoom = 6) {
     width: w,
     height: h,
     rotateLon: rotateLon.value,
+    southLat: southLat.value,
   })
   animateToTransform(target, false, 350)
 }
@@ -307,6 +314,7 @@ function getViewCenter(): { lon: number; lat: number; zoom: number } {
     width: w,
     height: h,
     rotateLon: rotateLon.value,
+    southLat: southLat.value,
     k: k.value,
     tx: tx.value,
     ty: ty.value,
@@ -326,6 +334,7 @@ function setViewCenter(v: { lon: number; lat: number; zoom: number }) {
     width: w,
     height: h,
     rotateLon: rotateLon.value,
+    southLat: southLat.value,
   })
   applyTransform(target, false)
 }
@@ -368,6 +377,7 @@ function zoomAroundPoint(nextK: number, px: number, py: number) {
     width: width.value || 360,
     height: height.value || 202,
     rotateLon: rotateLon.value,
+    southLat: southLat.value,
     k: 1,
     tx: 0,
     ty: 0,
@@ -393,6 +403,7 @@ function updateHoverAt(x: number, y: number) {
     width: width.value,
     height: height.value,
     rotateLon: rotateLon.value,
+    southLat: southLat.value,
     k: k.value,
     tx: tx.value,
     ty: ty.value,

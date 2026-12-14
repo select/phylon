@@ -10,6 +10,7 @@ import {
   useRouter,
   watch,
 } from '#imports'
+import type { Ref } from 'vue'
 import {
   onClickOutside,
   refDebounced,
@@ -44,7 +45,13 @@ import {
   formatPhysicalMass,
   formatPhysicalVolume,
 } from '~/utils/format'
-import { SPECIES_BIOMASS_MAX_GTC, parseNumericRanges } from '#shared/utils/speciesSql'
+import TableColumnHeader from '~/components/TableColumnHeader.vue'
+import type { BarScale } from '~/components/TableColumnHeader.vue'
+import {
+  NULLABLE_COLUMN_KEYS,
+  SPECIES_BIOMASS_MAX_GTC,
+  parseNumericRanges,
+} from '#shared/utils/speciesSql'
 import { SPECIES_SORT_KEYS } from '#shared/types/genomes'
 import type {
   HistogramRange,
@@ -98,7 +105,64 @@ const dir = ref<SortDir>(
     ? (firstString(route.query.dir) as SortDir)
     : defaultDirFor(sort.value)
 )
-const barScale = ref<'log' | 'linear'>('log')
+const SCALE_STORAGE_OPTIONS = { initOnMounted: true } as const
+const barScale = useLocalStorage<BarScale>(
+  'tree-of-life-species-genome-scale',
+  'log',
+  SCALE_STORAGE_OPTIONS
+)
+const biomassScale = useLocalStorage<BarScale>(
+  'tree-of-life-species-biomass-scale',
+  'log',
+  SCALE_STORAGE_OPTIONS
+)
+const bodyLengthScale = useLocalStorage<BarScale>(
+  'tree-of-life-species-body-length-scale',
+  'log',
+  SCALE_STORAGE_OPTIONS
+)
+const bodyVolumeScale = useLocalStorage<BarScale>(
+  'tree-of-life-species-body-volume-scale',
+  'log',
+  SCALE_STORAGE_OPTIONS
+)
+
+/** Bar width (%) for a positive value within [10^minExp, 10^maxExp] on a log or linear scale. */
+function scaledBarPct(value: number, scale: BarScale, minExp: number, maxExp: number): number {
+  const pct =
+    scale === 'log'
+      ? ((Math.log10(Math.max(10 ** minExp, value)) - minExp) / (maxExp - minExp)) * 100
+      : (value / 10 ** maxExp) * 100
+  return Math.min(100, Math.max(scale === 'log' ? 4 : 1, pct))
+}
+
+function biomassBarPct(value: number): number {
+  return scaledBarPct(value, biomassScale.value, -7, Math.log10(SPECIES_BIOMASS_MAX_GTC))
+}
+
+function bodyLengthBarPct(value: number): number {
+  return scaledBarPct(value, bodyLengthScale.value, -8, 2)
+}
+
+function bodyVolumeBarPct(value: number): number {
+  return scaledBarPct(value, bodyVolumeScale.value, -24, 3)
+}
+
+const COLUMN_SCALES: Partial<Record<TableColumnKey, Ref<BarScale>>> = {
+  size: barScale,
+  biomass: biomassScale,
+  body_length: bodyLengthScale,
+  body_volume: bodyVolumeScale,
+}
+
+function columnScale(key: TableColumnKey): BarScale | undefined {
+  return COLUMN_SCALES[key]?.value
+}
+
+function setColumnScale(key: TableColumnKey, value: BarScale) {
+  const scaleRef = COLUMN_SCALES[key]
+  if (scaleRef) scaleRef.value = value
+}
 const excludeOutliers = ref(firstString(route.query.excludeOutliers) === '1')
 const initialClade = Number(firstString(route.query.clade))
 const speciesClade = useSpeciesClade()
@@ -188,10 +252,9 @@ function toggleColumnSort(key: SpeciesSortKey) {
   }
 }
 
-function onSelectSort(event: Event) {
-  const key = parseSortKey((event.target as HTMLSelectElement).value)
+function setColumnSort(key: SpeciesSortKey, nextDir: SortDir) {
   sort.value = key
-  dir.value = defaultDirFor(key)
+  dir.value = nextDir
 }
 
 const sizeRanges = ref<HistogramRange[]>([])
@@ -250,21 +313,52 @@ const TABLE_COLUMNS: Array<{
   key: TableColumnKey
   label: string
   icon: string
+  /** Classes applied to the header cell. */
+  thClass: string
+  align?: 'start' | 'center'
   lockedVisible?: boolean
 }> = [
-  { key: 'name', label: 'Name', icon: 'i-carbon-text-font', lockedVisible: true },
-  { key: 'domain', label: 'Domain', icon: 'i-carbon-tag' },
-  { key: 'phylum', label: 'Phylum', icon: 'i-carbon-tree-view' },
-  { key: 'family', label: 'Family', icon: 'i-carbon-tree-view' },
-  { key: 'assembly', label: 'Assembly', icon: 'i-carbon-layers' },
-  { key: 'size', label: 'Genome size', icon: 'i-carbon-ruler' },
-  { key: 'gc', label: 'GC %', icon: 'i-carbon-hashtag' },
-  { key: 'biomass', label: 'Biomass', icon: 'i-mdi-sprout-outline' },
-  { key: 'body_length', label: 'Body Length', icon: 'i-mdi-ruler' },
-  { key: 'body_volume', label: 'Volume', icon: 'i-mdi-cube-outline' },
-  { key: 'model3d', label: '3D', icon: 'i-carbon-cube' },
-  { key: 'geo', label: 'Geo', icon: 'i-carbon-earth' },
+  {
+    key: 'name',
+    label: 'Name',
+    icon: 'i-carbon-text-font',
+    thClass: 'w-[26%] px-3',
+    lockedVisible: true,
+  },
+  { key: 'domain', label: 'Domain', icon: 'i-carbon-tag', thClass: '' },
+  { key: 'phylum', label: 'Phylum', icon: 'i-carbon-tree-view', thClass: '' },
+  { key: 'family', label: 'Family', icon: 'i-carbon-tree-view', thClass: '' },
+  {
+    key: 'assembly',
+    label: 'Assembly',
+    icon: 'i-carbon-layers',
+    thClass: 'text-center',
+    align: 'center',
+  },
+  { key: 'size', label: 'Genome', icon: 'i-carbon-ruler', thClass: 'w-48' },
+  { key: 'gc', label: 'GC %', icon: 'i-carbon-hashtag', thClass: 'w-24 pr-3' },
+  { key: 'biomass', label: 'Biomass', icon: 'i-mdi-sprout-outline', thClass: 'w-28 pr-3' },
+  { key: 'body_length', label: 'Body Length', icon: 'i-mdi-ruler', thClass: 'w-28 pr-3' },
+  { key: 'body_volume', label: 'Volume', icon: 'i-mdi-cube-outline', thClass: 'w-24 pr-3' },
+  {
+    key: 'model3d',
+    label: '3D',
+    icon: 'i-carbon-cube',
+    thClass: 'w-16 pr-3 text-center',
+    align: 'center',
+  },
+  {
+    key: 'geo',
+    label: 'Geo',
+    icon: 'i-carbon-earth',
+    thClass: 'w-16 pr-3 text-center',
+    align: 'center',
+  },
 ]
+
+function isNullableColumn(key: TableColumnKey): boolean {
+  return NULLABLE_COLUMN_KEYS.includes(key)
+}
 
 function getRow3dModel(row: SpeciesRow) {
   return TAXA_MODELS[row.species_taxid] ?? null
@@ -281,30 +375,81 @@ function getRowHabitatSource(row: SpeciesRow): string | null {
 }
 
 const hiddenColumns = useLocalStorage<TableColumnKey[]>('tol-hidden-columns-v2', ['assembly', 'gc'])
-const notNullColumns = ref<TableColumnKey[]>([])
+/** Columns the user chose to filter to non-empty values via the header dropdown. */
+const userNotNullColumns = useLocalStorage<TableColumnKey[]>('tree-of-life-species-not-null', [], {
+  initOnMounted: true,
+})
+
+/** Columns forced non-empty by the current tree view (phylogram only has species with genomes). */
+const viewNotNullColumns = computed<TableColumnKey[]>(() =>
+  treeViewMode.value === 'phylo' ? ['size'] : []
+)
+
+const notNullColumns = computed<TableColumnKey[]>(() => [
+  ...new Set([...viewNotNullColumns.value, ...userNotNullColumns.value]),
+])
+
+function isUserNotNull(key: TableColumnKey): boolean {
+  return userNotNullColumns.value.includes(key)
+}
+
+function isViewNotNull(key: TableColumnKey): boolean {
+  return viewNotNullColumns.value.includes(key)
+}
+
+function setUserNotNull(key: TableColumnKey, value: boolean) {
+  const rest = userNotNullColumns.value.filter(k => k !== key)
+  userNotNullColumns.value = value ? [...rest, key] : rest
+}
+
+/** Last sort chosen per tree view mode, persisted so each view restores its own sort. */
+const storedSortByMode = useLocalStorage<Partial<Record<string, { sort: string; dir: string }>>>(
+  'tree-of-life-species-sort',
+  {},
+  { initOnMounted: true }
+)
+const sortStorageReady = ref(false)
+const urlSortOnLoad = Boolean(firstString(route.query.sort))
+
+function applySortForMode(mode: string) {
+  const saved = storedSortByMode.value[mode]
+  if (sortStorageReady.value && saved && parseSortKey(saved.sort) === saved.sort) {
+    sort.value = saved.sort as SpeciesSortKey
+    dir.value = saved.dir === 'asc' ? 'asc' : 'desc'
+    return
+  }
+  // View defaults. Biomass view sorts by biomass but keeps species without biomass (nulls sort last).
+  const viewSort: SpeciesSortKey | null =
+    mode === 'biomass' ? 'biomass' : mode === 'phylo' ? 'size' : null
+  if (viewSort) {
+    sort.value = viewSort
+    dir.value = 'desc'
+  }
+}
 
 watch(
   treeViewMode,
   (mode, prevMode) => {
-    const manual = notNullColumns.value.filter(k => k !== 'size' && k !== 'biomass')
-    if (mode === 'biomass') {
-      notNullColumns.value = [...manual, 'biomass']
-      if (prevMode !== undefined || !firstString(route.query.sort)) {
-        sort.value = 'biomass'
-        dir.value = 'desc'
-      }
-    } else if (mode === 'phylo') {
-      notNullColumns.value = [...manual, 'size']
-      if (prevMode !== undefined || !firstString(route.query.sort)) {
-        sort.value = 'size'
-        dir.value = 'desc'
-      }
-    } else {
-      notNullColumns.value = manual
-    }
+    // An explicit ?sort= in the URL wins over defaults and stored choices on initial load.
+    if (prevMode === undefined && urlSortOnLoad) return
+    applySortForMode(mode)
   },
   { immediate: true }
 )
+
+onMounted(() => {
+  // useLocalStorage (initOnMounted) has read storage by now; restore unless the URL set a sort.
+  sortStorageReady.value = true
+  if (!urlSortOnLoad) applySortForMode(treeViewMode.value)
+})
+
+watch([sort, dir], ([nextSort, nextDir]) => {
+  if (!sortStorageReady.value) return
+  storedSortByMode.value = {
+    ...storedSortByMode.value,
+    [treeViewMode.value]: { sort: nextSort, dir: nextDir },
+  }
+})
 const columnsMenuOpen = ref(false)
 const columnsMenuEl = ref<HTMLElement | null>(null)
 
@@ -948,28 +1093,6 @@ const bottomSpacerHeight = computed(() =>
   Math.max(0, (total.value - visibleEnd.value) * ROW_HEIGHT)
 )
 
-const SORT_OPTIONS: { value: SpeciesSortKey; label: string }[] = [
-  { value: 'name', label: 'Name' },
-  { value: 'size', label: 'Genome size' },
-  { value: 'gc', label: 'GC %' },
-  { value: 'coding', label: 'Coding exons (%)' },
-  { value: 'introns_bp', label: 'Introns & UTRs (%)' },
-  { value: 'noncoding', label: 'ncRNA & pseudogenes (%)' },
-  { value: 'transposons_bp', label: 'Transposons & ERVs (%)' },
-  { value: 'repeats_bp', label: 'Repeats (%)' },
-  { value: 'intergenic_bp', label: 'Regulatory & intergenic (%)' },
-  { value: 'genes', label: 'Total genes' },
-  { value: 'coding_pct', label: 'Coding % of genome' },
-  { value: 'biomass', label: 'Biomass' },
-  { value: 'body_length', label: 'Body length' },
-  { value: 'body_volume', label: 'Body volume' },
-  { value: 'assembly', label: 'Assembly level' },
-  { value: 'domain', label: 'Domain' },
-  { value: 'phylum', label: 'Phylum' },
-  { value: 'family', label: 'Family' },
-  { value: 'accession', label: 'Accession' },
-]
-
 const COMPOSITION_LEGEND: {
   key: SpeciesSortKey
   label: string
@@ -982,6 +1105,13 @@ const COMPOSITION_LEGEND: {
   { key: 'repeats_bp', label: 'Repeats', dotClass: 'rounded-xs bg-[#06b6d4]' },
   { key: 'intergenic_bp', label: 'Regulatory & intergenic', dotClass: 'rounded-xs bg-[#9b9b9b]' },
   { key: 'gc', label: 'GC %', dotClass: 'rounded-full bg-[#6366f1]' },
+]
+
+/** Sort options offered in the Genome column header menu. */
+const GENOME_EXTRA_SORTS: { key: SpeciesSortKey; label: string; dotClass?: string }[] = [
+  ...COMPOSITION_LEGEND,
+  { key: 'genes', label: 'Total genes' },
+  { key: 'coding_pct', label: 'Coding % of genome' },
 ]
 </script>
 
@@ -1204,55 +1334,6 @@ const COMPOSITION_LEGEND: {
           <div
             class="flex shrink-0 flex-nowrap items-center gap-3 @[1040px]:shrink @[1040px]:flex-wrap"
           >
-            <div class="hidden flex-wrap items-center gap-1 @[1040px]:flex">
-              <button
-                v-for="item in COMPOSITION_LEGEND"
-                :key="item.key"
-                type="button"
-                class="inline-flex shrink-0 cursor-pointer items-center gap-1 whitespace-nowrap rounded px-1.5 py-0.5 transition-colors hover:bg-theme-hover hover:text-theme-text"
-                :class="sort === item.key ? 'bg-theme-hover font-medium text-theme-text' : ''"
-                :title="`Sort by ${item.label}`"
-                @click="toggleColumnSort(item.key)"
-              >
-                <span class="inline-block size-2" :class="item.dotClass" />
-                <span>{{ item.label }}</span>
-                <span
-                  v-if="sort === item.key"
-                  :class="dir === 'asc' ? 'i-carbon-arrow-up' : 'i-carbon-arrow-down'"
-                  class="text-[10px]"
-                />
-              </button>
-            </div>
-
-            <!-- Sort controls -->
-            <div class="inline-flex shrink-0 items-center gap-1">
-              <label for="species-sort" class="sr-only">Sort by</label>
-              <select
-                id="species-sort"
-                :value="sort"
-                class="cursor-pointer rounded-md border border-theme-border bg-theme-surface px-2 py-0.5 text-[11px] text-theme-text outline-none hover:bg-theme-hover"
-                @change="onSelectSort"
-              >
-                <option v-for="opt in SORT_OPTIONS" :key="opt.value" :value="opt.value">
-                  Sort: {{ opt.label }}
-                </option>
-              </select>
-              <button
-                type="button"
-                class="inline-flex cursor-pointer items-center justify-center rounded-md border border-theme-border bg-theme-surface px-1.5 py-0.5 text-[11px] text-theme-text hover:bg-theme-hover"
-                :title="
-                  dir === 'asc' ? 'Ascending (click to reverse)' : 'Descending (click to reverse)'
-                "
-                :aria-label="dir === 'asc' ? 'Sort ascending' : 'Sort descending'"
-                @click="dir = dir === 'asc' ? 'desc' : 'asc'"
-              >
-                <span
-                  :class="dir === 'asc' ? 'i-carbon-arrow-up' : 'i-carbon-arrow-down'"
-                  class="text-xs"
-                />
-              </button>
-            </div>
-
             <button
               type="button"
               class="shrink-0 cursor-pointer whitespace-nowrap rounded-md border border-theme-border px-2 py-0.5 text-[11px] transition-colors"
@@ -1267,37 +1348,6 @@ const COMPOSITION_LEGEND: {
             >
               Hide outliers
             </button>
-
-            <div
-              class="inline-flex shrink-0 rounded-md border border-theme-border bg-theme-surface p-0.5 text-[11px]"
-              role="group"
-              aria-label="Size bar scale"
-            >
-              <button
-                type="button"
-                class="cursor-pointer rounded px-1.5 py-0.5 transition-colors"
-                :class="
-                  barScale === 'log'
-                    ? 'bg-theme-background font-medium text-theme-text shadow-xs'
-                    : 'text-theme-textmuted hover:text-theme-text'
-                "
-                @click="barScale = 'log'"
-              >
-                Log₁₀
-              </button>
-              <button
-                type="button"
-                class="cursor-pointer rounded px-1.5 py-0.5 transition-colors"
-                :class="
-                  barScale === 'linear'
-                    ? 'bg-theme-background font-medium text-theme-text shadow-xs'
-                    : 'text-theme-textmuted hover:text-theme-text'
-                "
-                @click="barScale = 'linear'"
-              >
-                Linear
-              </button>
-            </div>
 
             <!-- Show/hide columns menu -->
             <div ref="columnsMenuEl" class="relative shrink-0">
@@ -1489,174 +1539,29 @@ const COMPOSITION_LEGEND: {
             <table class="w-full min-w-full border-collapse">
               <thead class="sticky top-0 z-10 bg-theme-background">
                 <tr>
-                  <th class="n-th w-[26%] px-3">
-                    <button
-                      type="button"
-                      class="inline-flex cursor-pointer items-center gap-1 hover:text-theme-text"
-                      @click="toggleColumnSort('name')"
-                    >
-                      <span class="i-carbon-text-font" />Name
-                      <span
-                        v-if="sort === 'name'"
-                        :class="dir === 'asc' ? 'i-carbon-arrow-up' : 'i-carbon-arrow-down'"
-                        class="text-[10px] text-theme-text"
+                  <template v-for="col in TABLE_COLUMNS" :key="col.key">
+                    <th v-if="isColumnVisible(col.key)" class="n-th" :class="col.thClass">
+                      <TableColumnHeader
+                        :label="col.label"
+                        :icon="col.icon"
+                        :align="col.align"
+                        :sorted="sort === col.key"
+                        :dir="dir"
+                        :nullable="isNullableColumn(col.key)"
+                        :not-null="isUserNotNull(col.key)"
+                        :not-null-locked="isViewNotNull(col.key)"
+                        not-null-locked-reason="Required by the phylogram view"
+                        :extra-sorts="col.key === 'size' ? GENOME_EXTRA_SORTS : undefined"
+                        :active-sort-key="sort"
+                        :scale="columnScale(col.key)"
+                        @sort="toggleColumnSort(col.key)"
+                        @sort-dir="setColumnSort(col.key, $event)"
+                        @update:not-null="setUserNotNull(col.key, $event)"
+                        @sort-by="toggleColumnSort(parseSortKey($event))"
+                        @update:scale="setColumnScale(col.key, $event)"
                       />
-                    </button>
-                  </th>
-                  <th v-if="isColumnVisible('domain')" class="n-th">
-                    <button
-                      type="button"
-                      class="inline-flex cursor-pointer items-center gap-1 hover:text-theme-text"
-                      @click="toggleColumnSort('domain')"
-                    >
-                      <span class="i-carbon-tag" />Domain
-                      <span
-                        v-if="sort === 'domain'"
-                        :class="dir === 'asc' ? 'i-carbon-arrow-up' : 'i-carbon-arrow-down'"
-                        class="text-[10px] text-theme-text"
-                      />
-                    </button>
-                  </th>
-                  <th v-if="isColumnVisible('phylum')" class="n-th">
-                    <button
-                      type="button"
-                      class="inline-flex cursor-pointer items-center gap-1 hover:text-theme-text"
-                      @click="toggleColumnSort('phylum')"
-                    >
-                      <span class="i-carbon-tree-view" />Phylum
-                      <span
-                        v-if="sort === 'phylum'"
-                        :class="dir === 'asc' ? 'i-carbon-arrow-up' : 'i-carbon-arrow-down'"
-                        class="text-[10px] text-theme-text"
-                      />
-                    </button>
-                  </th>
-                  <th v-if="isColumnVisible('family')" class="n-th">
-                    <button
-                      type="button"
-                      class="inline-flex cursor-pointer items-center gap-1 hover:text-theme-text"
-                      @click="toggleColumnSort('family')"
-                    >
-                      <span class="i-carbon-tree-view" />Family
-                      <span
-                        v-if="sort === 'family'"
-                        :class="dir === 'asc' ? 'i-carbon-arrow-up' : 'i-carbon-arrow-down'"
-                        class="text-[10px] text-theme-text"
-                      />
-                    </button>
-                  </th>
-                  <th v-if="isColumnVisible('assembly')" class="n-th text-center">
-                    <button
-                      type="button"
-                      class="inline-flex cursor-pointer items-center gap-1 hover:text-theme-text"
-                      @click="toggleColumnSort('assembly')"
-                    >
-                      <span class="i-carbon-layers" />Assembly
-                      <span
-                        v-if="sort === 'assembly'"
-                        :class="dir === 'asc' ? 'i-carbon-arrow-up' : 'i-carbon-arrow-down'"
-                        class="text-[10px] text-theme-text"
-                      />
-                    </button>
-                  </th>
-                  <th v-if="isColumnVisible('size')" class="n-th w-48">
-                    <button
-                      type="button"
-                      class="inline-flex cursor-pointer items-center gap-1 hover:text-theme-text"
-                      @click="toggleColumnSort('size')"
-                    >
-                      <span class="i-carbon-ruler" />Genome size
-                      <span
-                        v-if="sort === 'size'"
-                        :class="dir === 'asc' ? 'i-carbon-arrow-up' : 'i-carbon-arrow-down'"
-                        class="text-[10px] text-theme-text"
-                      />
-                    </button>
-                  </th>
-                  <th v-if="isColumnVisible('gc')" class="n-th w-24 pr-3">
-                    <button
-                      type="button"
-                      class="inline-flex cursor-pointer items-center gap-1 hover:text-theme-text"
-                      @click="toggleColumnSort('gc')"
-                    >
-                      <span class="i-carbon-hashtag" />GC %
-                      <span
-                        v-if="sort === 'gc'"
-                        :class="dir === 'asc' ? 'i-carbon-arrow-up' : 'i-carbon-arrow-down'"
-                        class="text-[10px] text-theme-text"
-                      />
-                    </button>
-                  </th>
-                  <th v-if="isColumnVisible('biomass')" class="n-th w-28 pr-3">
-                    <button
-                      type="button"
-                      class="inline-flex cursor-pointer items-center gap-1 hover:text-theme-text"
-                      @click="toggleColumnSort('biomass')"
-                    >
-                      <span class="i-mdi-sprout-outline" />Biomass
-                      <span
-                        v-if="sort === 'biomass'"
-                        :class="dir === 'asc' ? 'i-carbon-arrow-up' : 'i-carbon-arrow-down'"
-                        class="text-[10px] text-theme-text"
-                      />
-                    </button>
-                  </th>
-                  <th v-if="isColumnVisible('body_length')" class="n-th w-28 pr-3">
-                    <button
-                      type="button"
-                      class="inline-flex cursor-pointer items-center gap-1 hover:text-theme-text"
-                      @click="toggleColumnSort('body_length')"
-                    >
-                      <span class="i-mdi-ruler" />Body Length
-                      <span
-                        v-if="sort === 'body_length'"
-                        :class="dir === 'asc' ? 'i-carbon-arrow-up' : 'i-carbon-arrow-down'"
-                        class="text-[10px] text-theme-text"
-                      />
-                    </button>
-                  </th>
-                  <th v-if="isColumnVisible('body_volume')" class="n-th w-24 pr-3">
-                    <button
-                      type="button"
-                      class="inline-flex cursor-pointer items-center gap-1 hover:text-theme-text"
-                      @click="toggleColumnSort('body_volume')"
-                    >
-                      <span class="i-mdi-cube-outline" />Volume
-                      <span
-                        v-if="sort === 'body_volume'"
-                        :class="dir === 'asc' ? 'i-carbon-arrow-up' : 'i-carbon-arrow-down'"
-                        class="text-[10px] text-theme-text"
-                      />
-                    </button>
-                  </th>
-                  <th v-if="isColumnVisible('model3d')" class="n-th w-16 pr-3 text-center">
-                    <button
-                      type="button"
-                      class="inline-flex cursor-pointer items-center gap-1 hover:text-theme-text"
-                      @click="toggleColumnSort('model3d')"
-                    >
-                      <span class="i-carbon-cube" />3D
-                      <span
-                        v-if="sort === 'model3d'"
-                        :class="dir === 'asc' ? 'i-carbon-arrow-up' : 'i-carbon-arrow-down'"
-                        class="text-[10px] text-theme-text"
-                      />
-                    </button>
-                  </th>
-                  <th v-if="isColumnVisible('geo')" class="n-th w-16 pr-3 text-center">
-                    <button
-                      type="button"
-                      class="inline-flex cursor-pointer items-center gap-1 hover:text-theme-text"
-                      @click="toggleColumnSort('geo')"
-                    >
-                      <span class="i-carbon-earth" />Geo
-                      <span
-                        v-if="sort === 'geo'"
-                        :class="dir === 'asc' ? 'i-carbon-arrow-up' : 'i-carbon-arrow-down'"
-                        class="text-[10px] text-theme-text"
-                      />
-                    </button>
-                  </th>
+                    </th>
+                  </template>
                 </tr>
               </thead>
               <tbody>
@@ -1770,17 +1675,7 @@ const COMPOSITION_LEGEND: {
                         <div class="h-1.5 w-full overflow-hidden rounded-full bg-theme-hover">
                           <div
                             class="h-full rounded-full bg-[#10b981]"
-                            :style="{
-                              width: `${Math.min(
-                                100,
-                                Math.max(
-                                  4,
-                                  ((Math.log10(Math.max(1e-7, slot.row.biomass_gtc)) + 7) /
-                                    (Math.log10(SPECIES_BIOMASS_MAX_GTC) + 7)) *
-                                    100
-                                )
-                              )}%`,
-                            }"
+                            :style="{ width: `${biomassBarPct(slot.row.biomass_gtc)}%` }"
                           />
                         </div>
                       </div>
@@ -1808,12 +1703,7 @@ const COMPOSITION_LEGEND: {
                         <div class="h-1.5 w-full overflow-hidden rounded-full bg-theme-hover">
                           <div
                             class="h-full rounded-full bg-[#2383e2] dark:bg-[#4ea1f3]"
-                            :style="{
-                              width: `${Math.min(
-                                100,
-                                Math.max(4, ((Math.log10(slot.row.body_length_m) + 8) / 10) * 100)
-                              )}%`,
-                            }"
+                            :style="{ width: `${bodyLengthBarPct(slot.row.body_length_m)}%` }"
                           />
                         </div>
                       </div>
@@ -1847,12 +1737,7 @@ const COMPOSITION_LEGEND: {
                         <div class="h-1.5 w-full overflow-hidden rounded-full bg-theme-hover">
                           <div
                             class="h-full rounded-full bg-[#06b6d4] dark:bg-[#22d3ee]"
-                            :style="{
-                              width: `${Math.min(
-                                100,
-                                Math.max(4, ((Math.log10(slot.row.body_volume_m3) + 24) / 27) * 100)
-                              )}%`,
-                            }"
+                            :style="{ width: `${bodyVolumeBarPct(slot.row.body_volume_m3)}%` }"
                           />
                         </div>
                       </div>
