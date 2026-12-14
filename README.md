@@ -2,7 +2,7 @@
 
 An interactive explorer for **103,642 species** across all four domains of life—combining **99,168 sequenced genomes**, **103,526 individual organism size & volume records (99.9%)**, **26,204 maximum lifespan estimates**, **4,702 species-level biomass estimates**, **4,690 species habitat range maps**, **95 curated exact-species 3D models**, an evolutionary phylogram, and Earth's carbon biomass flow—running **100% in your browser** with sharded SQLite WebAssembly.
 
-**Live Demo:** [select.github.io/tree-of-life](https://select.github.io/tree-of-life/) · **[Interactive Data Sources & Citations](https://select.github.io/tree-of-life/?glossary=data-sources)**
+**Live Demo:** [phylon.life](https://phylon.life/) · **[Interactive Data Sources & Citations](https://phylon.life/?glossary=data-sources)**
 
 <p align="center">
   <img src="./docs/screenshots/tree-of-life-overview.png" alt="Evolutionary Phylogram, Histograms & Genome Explorer" width="100%" />
@@ -73,15 +73,15 @@ See the architecture & design docs under [`docs/`](./docs/):
 
 ## Data Sources & Citations
 
-Explore all primary archives, trait syntheses, and exact imported datapoint counts directly in the app's **[Data Sources & References](https://select.github.io/tree-of-life/?glossary=data-sources)** page, or read the full bibliography in **[`docs/data-sources.md`](./docs/data-sources.md)**:
+Explore all primary archives, trait syntheses, and exact imported datapoint counts directly in the app's **[Data Sources & References](https://phylon.life/?glossary=data-sources)** page, or read the full bibliography in **[`docs/data-sources.md`](./docs/data-sources.md)**:
 
-- **[Genomes & Taxonomy](https://select.github.io/tree-of-life/?glossary=genome-size)**: [NCBI RefSeq & Taxonomy](https://www.ncbi.nlm.nih.gov/refseq/) (O'Leary et al. 2016; Schoch et al. 2020), live-streamed RefSeq feature tables, plus 11 linked specialist genome portals (GoaT, GTDB, Ensembl, UCSC, GenomeArk, Darwin Tree of Life, ENA, MycoCosm, Phytozome, BV-BRC, NCBI Datasets).
-- **[Phylogeny & Geological Timescale](https://select.github.io/tree-of-life/?glossary=evolutionary-timeline)**: [Open Tree of Life](https://opentreeoflife.org) (Hinchliff et al. 2015), [TimeTree 5](https://timetree.org) (Kumar et al. 2022), [ICS International Chronostratigraphic Chart](https://stratigraphy.org/chart), and [iTOL v6](https://itol.embl.de) (Letunic & Bork 2024).
-- **[Earth & Species Biomass (9 studies)](https://select.github.io/tree-of-life/?glossary=biomass)**: Bar-On et al. (2018), Greenspoon et al. (2023), Magnabosco et al. (2018), Hatton et al. (2021), Rosenberg et al. (2023), van den Hoogen et al. (2019), Schultheiss et al. (2022), Atkinson et al. (2009), and Signore Galilei (2026).
-- **[Individual Size, Mass & Volume (103,526 species)](https://select.github.io/tree-of-life/?glossary=body-size)**: Madin et al. (2020), ViralZone/ICTV, COMBINE (2021), FungalTraits (2020), FishBase, Rainford et al. (2016), GIFT (2020), AVONET (2022), BioNumbers/BNID, ReptTraits (2024), WoRMS, AmphiBIO (2017), Wikipedia, AnAge 14, and Wikidata.
-- **[Longevity & Maximum Lifespan (26,204 species)](https://select.github.io/tree-of-life/?glossary=lifespan)**: AnAge (Build 14; Tacutu et al. 2018), Wikidata (`P2250`), and English Wikipedia.
-- **[Species Ranges & Habitats (4,690 species)](https://select.github.io/tree-of-life/?glossary=species-range)**: PHYLACINE 1.2 (Faurby et al. 2018), Kew WCVP / TDWG (Govaerts et al. 2021), GBIF & OBIS, and Natural Earth 110m basemap.
-- **[3D Organism & Scale Models (95 species + 14 refs)](https://select.github.io/tree-of-life/?glossary=3d-models)**: Curated `.glb` models from Sketchfab (`33`), Poly Pizza (`27` + `10` scale refs), Creazilla (`24`), Quaternius Showcase (`9`), and Smithsonian 3D (`2`).
+- **[Genomes & Taxonomy](https://phylon.life/?glossary=genome-size)**: [NCBI RefSeq & Taxonomy](https://www.ncbi.nlm.nih.gov/refseq/) (O'Leary et al. 2016; Schoch et al. 2020), live-streamed RefSeq feature tables, plus 11 linked specialist genome portals (GoaT, GTDB, Ensembl, UCSC, GenomeArk, Darwin Tree of Life, ENA, MycoCosm, Phytozome, BV-BRC, NCBI Datasets).
+- **[Phylogeny & Geological Timescale](https://phylon.life/?glossary=evolutionary-timeline)**: [Open Tree of Life](https://opentreeoflife.org) (Hinchliff et al. 2015), [TimeTree 5](https://timetree.org) (Kumar et al. 2022), [ICS International Chronostratigraphic Chart](https://stratigraphy.org/chart), and [iTOL v6](https://itol.embl.de) (Letunic & Bork 2024).
+- **[Earth & Species Biomass (9 studies)](https://phylon.life/?glossary=biomass)**: Bar-On et al. (2018), Greenspoon et al. (2023), Magnabosco et al. (2018), Hatton et al. (2021), Rosenberg et al. (2023), van den Hoogen et al. (2019), Schultheiss et al. (2022), Atkinson et al. (2009), and Signore Galilei (2026).
+- **[Individual Size, Mass & Volume (103,526 species)](https://phylon.life/?glossary=body-size)**: Madin et al. (2020), ViralZone/ICTV, COMBINE (2021), FungalTraits (2020), FishBase, Rainford et al. (2016), GIFT (2020), AVONET (2022), BioNumbers/BNID, ReptTraits (2024), WoRMS, AmphiBIO (2017), Wikipedia, AnAge 14, and Wikidata.
+- **[Longevity & Maximum Lifespan (26,204 species)](https://phylon.life/?glossary=lifespan)**: AnAge (Build 14; Tacutu et al. 2018), Wikidata (`P2250`), and English Wikipedia.
+- **[Species Ranges & Habitats (4,690 species)](https://phylon.life/?glossary=species-range)**: PHYLACINE 1.2 (Faurby et al. 2018), Kew WCVP / TDWG (Govaerts et al. 2021), GBIF & OBIS, and Natural Earth 110m basemap.
+- **[3D Organism & Scale Models (95 species + 14 refs)](https://phylon.life/?glossary=3d-models)**: Curated `.glb` models from Sketchfab (`33`), Poly Pizza (`27` + `10` scale refs), Creazilla (`24`), Quaternius Showcase (`9`), and Smithsonian 3D (`2`).
 - **Encyclopedic Metadata & Imagery (103,588 links)**: [Wikipedia REST API](https://en.wikipedia.org) & Wikimedia Commons (CC BY-SA) and [Wikidata](https://www.wikidata.org) (CC0).
 
 ## Tech Stack

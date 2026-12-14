@@ -2,20 +2,20 @@
 
 Complete bibliography of every peer-reviewed paper, trait database, genomic archive, geological standard, 3D model portal, and encyclopedic API used across **Tree of Life** (including all side-panel cards, histograms, phylogram timelines, habitat maps, 3D scale scenes, and glossary entries).
 
-> **Interactive view:** Browse these sources with live topic links inside the app at **[select.github.io/tree-of-life/?glossary=data-sources](https://select.github.io/tree-of-life/?glossary=data-sources)** (powered by [`app/utils/dataSources.ts`](../app/utils/dataSources.ts)).
+> **Interactive view:** Browse these sources with live topic links inside the app at **[phylon.life/?glossary=data-sources](https://phylon.life/?glossary=data-sources)** (powered by [`app/utils/dataSources.ts`](../app/utils/dataSources.ts)).
 
 ---
 
 ## 1. Genomes, Assemblies & Taxonomy
 
-Used in the **Species Table**, **Genomic Histograms**, **Species Detail Panel** (genome composition & live-streamed RefSeq gene-length histograms), and **Taxon Detail Panel**. Interactive page: [`?glossary=genome-size`](https://select.github.io/tree-of-life/?glossary=genome-size).
+Used in the **Species Table**, **Genomic Histograms**, **Species Detail Panel** (genome composition & live-streamed RefSeq gene-length histograms), and **Taxon Detail Panel**. Interactive page: [`?glossary=genome-size`](https://phylon.life/?glossary=genome-size).
 
 | Source            | Citation                                                                                                                                                                                                                 | Coverage & Usage                                                                                                                                                                                                                     | Link / DOI                                                                                                                       |
 | ----------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------ | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------ | -------------------------------------------------------------------------------------------------------------------------------- |
 | **NCBI RefSeq**   | O'Leary, N. A., Wright, M. W., Brister, J. R., et al. (2016). _Reference sequence (RefSeq) database at NCBI: current status, taxonomic expansion, and functional annotation_. Nucleic Acids Research, 44(D1), D733–D745. | **99,168 sequenced reference genomes** (`80,466` Bacteria, `14,845` Viruses, `2,442` Eukaryota, `1,415` Archaea): genome size, GC %, assembly level, gene counts, and live-streamed `*_feature_table.txt.gz` gene-length histograms. | [doi:10.1093/nar/gkv1189](https://doi.org/10.1093/nar/gkv1189) · [ncbi.nlm.nih.gov/refseq](https://www.ncbi.nlm.nih.gov/refseq/) |
 | **NCBI Taxonomy** | Schoch, C. L., Ciufo, S., Domrachev, M., et al. (2020). _NCBI Taxonomy: a comprehensive update on curation, resources and tools_. Database, 2020, baaa062.                                                               | Taxonomic hierarchy, ranks, and `taxid` backbone across **103,642 species** and **26,716 higher clades** (`130,273` total taxon nodes).                                                                                              | [doi:10.1093/database/baaa062](https://doi.org/10.1093/database/baaa062)                                                         |
 
-### Specialist Genome Portals (Linked in [`?glossary=genome-size`](https://select.github.io/tree-of-life/?glossary=genome-size) & Species Cards)
+### Specialist Genome Portals (Linked in [`?glossary=genome-size`](https://phylon.life/?glossary=genome-size) & Species Cards)
 
 | Portal                                | Category              | Coverage                                                                             | URL                                                                               |
 | ------------------------------------- | --------------------- | ------------------------------------------------------------------------------------ | --------------------------------------------------------------------------------- |
@@ -35,7 +35,7 @@ Used in the **Species Table**, **Genomic Histograms**, **Species Detail Panel** 
 
 ## 2. Phylogeny, Divergence Times & Geological Timescale
 
-Used in **`TaxonomyPhylogram.vue`**, **`EvolutionaryTimelineCard.vue`**, **`GeoSpanDetailPanel.vue`**, and **`TaxonDetailPanel.vue`**. Interactive pages: [`?glossary=evolutionary-timeline`](https://select.github.io/tree-of-life/?glossary=evolutionary-timeline) · [`?glossary=geologic-timescale`](https://select.github.io/tree-of-life/?glossary=geologic-timescale).
+Used in **`TaxonomyPhylogram.vue`**, **`EvolutionaryTimelineCard.vue`**, **`GeoSpanDetailPanel.vue`**, and **`TaxonDetailPanel.vue`**. Interactive pages: [`?glossary=evolutionary-timeline`](https://phylon.life/?glossary=evolutionary-timeline) · [`?glossary=geologic-timescale`](https://phylon.life/?glossary=geologic-timescale).
 
 | Source                                          | Citation                                                                                                                                                                            | Usage                                                                                                                                 | Link / DOI                                                                                                                |
 | ----------------------------------------------- | ----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | ------------------------------------------------------------------------------------------------------------------------------------- | ------------------------------------------------------------------------------------------------------------------------- |
@@ -48,7 +48,7 @@ Used in **`TaxonomyPhylogram.vue`**, **`EvolutionaryTimelineCard.vue`**, **`GeoS
 
 ## 3. Earth Carbon Biomass & Dominant Species Biomass
 
-Used in **`TaxonomyBiomassFlow.vue`**, **`BiomassCard.vue`**, **Species Table (`Biomass` column & histogram)**, and **`GlossaryDetailPanel.vue`**. Interactive page: [`?glossary=biomass`](https://select.github.io/tree-of-life/?glossary=biomass). Covers **4,702 species-level estimates** plus all major domains and clades (~550 Gt C total).
+Used in **`TaxonomyBiomassFlow.vue`**, **`BiomassCard.vue`**, **Species Table (`Biomass` column & histogram)**, and **`GlossaryDetailPanel.vue`**. Interactive page: [`?glossary=biomass`](https://phylon.life/?glossary=biomass). Covers **4,702 species-level estimates** plus all major domains and clades (~550 Gt C total).
 
 | #   | Source                         | Full Citation                                                                                                                                                                                           | Key Contribution                                                                                                                                                           | Link / DOI                                                                                         |
 | --- | ------------------------------ | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | -------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | -------------------------------------------------------------------------------------------------- |
@@ -66,7 +66,7 @@ Used in **`TaxonomyBiomassFlow.vue`**, **`BiomassCard.vue`**, **Species Table (`
 
 ## 4. Individual Organism Size, Mass & Biovolume
 
-Used in **`OrganismSizeCard.vue`**, **`SpeciesDetailPanel.vue`**, **`TaxonDetailPanel.vue`**, **`UnifiedPreviewTooltip.vue`**, and **Species Table (`Body Length` & `Volume` columns + `Body Length` histogram)**. Interactive page: [`?glossary=body-size`](https://select.github.io/tree-of-life/?glossary=body-size). Covers **103,526 / 103,642 species (99.9%)**, combining direct species measurements with hierarchical taxonomic medians (`genus → family → order → class → phylum → domain`) tracked via `size_basis` & `size_source`.
+Used in **`OrganismSizeCard.vue`**, **`SpeciesDetailPanel.vue`**, **`TaxonDetailPanel.vue`**, **`UnifiedPreviewTooltip.vue`**, and **Species Table (`Body Length` & `Volume` columns + `Body Length` histogram)**. Interactive page: [`?glossary=body-size`](https://phylon.life/?glossary=body-size). Covers **103,526 / 103,642 species (99.9%)**, combining direct species measurements with hierarchical taxonomic medians (`genus → family → order → class → phylum → domain`) tracked via `size_basis` & `size_source`.
 
 | #   | Source                                   | Full Citation                                                                                                                                                                                        | Coverage in `genomes.db`                                                                         | Link / DOI                                                                   |
 | --- | ---------------------------------------- | ---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | ------------------------------------------------------------------------------------------------ | ---------------------------------------------------------------------------- |
@@ -88,7 +88,7 @@ Used in **`OrganismSizeCard.vue`**, **`SpeciesDetailPanel.vue`**, **`TaxonDetail
 
 ## 5. Longevity & Maximum Lifespan
 
-Used in **`OrganismLifespanCard.vue`**, **`SpeciesDetailPanel.vue`**, **`TaxonDetailPanel.vue`** (_Longevity_ chapter), and **Species Table (`Lifespan` column & histogram)**. Interactive page: [`?glossary=lifespan`](https://select.github.io/tree-of-life/?glossary=lifespan). Covers **26,204 species** with `lifespan_basis` and `lifespan_source` provenance.
+Used in **`OrganismLifespanCard.vue`**, **`SpeciesDetailPanel.vue`**, **`TaxonDetailPanel.vue`** (_Longevity_ chapter), and **Species Table (`Lifespan` column & histogram)**. Interactive page: [`?glossary=lifespan`](https://phylon.life/?glossary=lifespan). Covers **26,204 species** with `lifespan_basis` and `lifespan_source` provenance.
 
 | #   | Source                   | Citation                                                                                                                                                        | Coverage in `genomes.db`                                                                    | Link / DOI                                                                                                                             |
 | --- | ------------------------ | --------------------------------------------------------------------------------------------------------------------------------------------------------------- | ------------------------------------------------------------------------------------------- | -------------------------------------------------------------------------------------------------------------------------------------- |
@@ -99,7 +99,7 @@ Used in **`OrganismLifespanCard.vue`**, **`SpeciesDetailPanel.vue`**, **`TaxonDe
 
 ## 6. Species Ranges & Habitats
 
-Used in **`HabitatCard.vue`** (2D equal-area map + interactive 3D globe), **`SpeciesDetailPanel.vue`**, and **Species Table (`Geo` column)**. Interactive page: [`?glossary=species-range`](https://select.github.io/tree-of-life/?glossary=species-range). Covers **4,690 species**.
+Used in **`HabitatCard.vue`** (2D equal-area map + interactive 3D globe), **`SpeciesDetailPanel.vue`**, and **Species Table (`Geo` column)**. Interactive page: [`?glossary=species-range`](https://phylon.life/?glossary=species-range). Covers **4,690 species**.
 
 | #   | Source                          | Citation                                                                                                                                                                                                            | Coverage & Usage                                                                            | Link / DOI                                                                   |
 | --- | ------------------------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | ------------------------------------------------------------------------------------------- | ---------------------------------------------------------------------------- |
@@ -112,7 +112,7 @@ Used in **`HabitatCard.vue`** (2D equal-area map + interactive 3D globe), **`Spe
 
 ## 7. 3D Organism & Scale Models
 
-Used in **`ScaleComparisonModal.vue`**, **`OrganismSizeCard.vue`**, **`BiomassCard.vue`**, and **Species Table (`3D` column)**. Interactive page: [`?glossary=3d-models`](https://select.github.io/tree-of-life/?glossary=3d-models). Covers **95 exact-species `.glb` models** (matched strictly by `species_taxid`) + **9 organism scale references** + **5 Earth biomass references**.
+Used in **`ScaleComparisonModal.vue`**, **`OrganismSizeCard.vue`**, **`BiomassCard.vue`**, and **Species Table (`3D` column)**. Interactive page: [`?glossary=3d-models`](https://phylon.life/?glossary=3d-models). Covers **95 exact-species `.glb` models** (matched strictly by `species_taxid`) + **9 organism scale references** + **5 Earth biomass references**.
 
 | #   | Portal                  | Coverage & Attribution                                                                                                                     | URL                                       |
 | --- | ----------------------- | ------------------------------------------------------------------------------------------------------------------------------------------ | ----------------------------------------- |

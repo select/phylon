@@ -38,11 +38,13 @@ jobs:
 
       - name: Generate static site
         env:
-          NUXT_APP_BASE_URL: /tree-of-life/
+          NUXT_APP_BASE_URL: /
         run: pnpm generate
 
-      - name: Add .nojekyll for GitHub Pages
-        run: touch .output/public/.nojekyll
+      - name: Add .nojekyll and CNAME for GitHub Pages
+        run: |
+          touch .output/public/.nojekyll
+          echo "phylon.life" > .output/public/CNAME
 
       - name: Upload Pages artifact
         uses: actions/upload-pages-artifact@v3
