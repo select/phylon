@@ -1,5 +1,11 @@
 # Changelog
 
+# [0.7.0](https://github.com/select/tree-of-life/compare/v0.6.3...v0.7.0) (2026-12-14)
+
+### Features
+
+* add curated 3D taxon models and species habitat maps ([300ac2d](https://github.com/select/tree-of-life/commit/300ac2d165bc6259d4a9cd0683ec016ac664be7f))
+
 ## [0.6.3](https://github.com/select/tree-of-life/compare/v0.6.2...v0.6.3) (2026-12-13)
 
 ### Bug Fixes
