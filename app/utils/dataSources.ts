@@ -286,6 +286,16 @@ export const DATA_SOURCE_GROUPS: readonly ImportedReferenceGroup[] = [
         notes:
           'Combined with Bar-On et al. (2018) to populate species and clade biomass distributions.',
       },
+      {
+        id: 'signore-galilei-2026',
+        name: "What's Earth's dominant species by mass?",
+        citation: 'Signore Galilei (2026), Blog essay (citing FAO, Canada NFI, Rosleshoz, USFS)',
+        url: 'https://signoregalilei.com/2026/09/27/whats-earths-dominant-species-by-mass/',
+        importedCount: 'Dominant species benchmarks',
+        scope: 'Single-species global mass comparisons (spruce, larch, crops, livestock, krill)',
+        notes:
+          'The essay that inspired Phylon’s biomass explorer, comparing Earth’s heaviest species.',
+      },
     ],
   },
   {
