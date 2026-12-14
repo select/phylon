@@ -1,5 +1,12 @@
 # Changelog
 
+# [0.8.0](https://github.com/select/tree-of-life/compare/v0.7.0...v0.8.0) (2026-12-14)
+
+### Features
+
+* add lifespan enrichment, cards, table column, and data sources ([4050501](https://github.com/select/tree-of-life/commit/4050501089268fd745082f527472502fbedf45cb))
+* **models:** add curated Mollusca and Insecta 3D models ([b3173ca](https://github.com/select/tree-of-life/commit/b3173ca2ae0c261dd5acbce007c980f25ab3cfb1))
+
 # [0.7.0](https://github.com/select/tree-of-life/compare/v0.6.3...v0.7.0) (2026-12-14)
 
 ### Features
