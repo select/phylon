@@ -1,5 +1,11 @@
 # Changelog
 
+## [0.8.1](https://github.com/select/tree-of-life/compare/v0.8.0...v0.8.1) (2026-12-14)
+
+### Bug Fixes
+
+* **ui:** improve mobile phylogram tap handling and add GitHub link ([37c19e4](https://github.com/select/tree-of-life/commit/37c19e4355df20c8a3093aab4fd26c90651672db))
+
 # [0.8.0](https://github.com/select/tree-of-life/compare/v0.7.0...v0.8.0) (2026-12-14)
 
 ### Features
