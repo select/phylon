@@ -1,6 +1,6 @@
 # Data Sources & Scientific Citations
 
-Complete bibliography of every peer-reviewed paper, trait database, genomic archive, geological standard, 3D model portal, and encyclopedic API used across **Tree of Life** (including all side-panel cards, histograms, phylogram timelines, habitat maps, 3D scale scenes, and glossary entries).
+Complete bibliography of every peer-reviewed paper, trait database, genomic archive, geological standard, 3D model portal, and encyclopedic API used across **Phylon** (including all side-panel cards, histograms, phylogram timelines, habitat maps, 3D scale scenes, and glossary entries).
 
 > **Interactive view:** Browse these sources with live topic links inside the app at **[phylon.life/?glossary=data-sources](https://phylon.life/?glossary=data-sources)** (powered by [`app/utils/dataSources.ts`](../app/utils/dataSources.ts)).
 

@@ -455,7 +455,7 @@ function navigateFromRightPanel(payload: { taxid: number; name: string; speciesC
 
                 <div class="my-1 border-t border-theme-border" />
                 <a
-                  href="https://github.com/select/tree-of-life"
+                  href="https://github.com/select/phylon"
                   target="_blank"
                   rel="noopener noreferrer"
                   role="menuitem"
@@ -478,17 +478,17 @@ function navigateFromRightPanel(payload: { taxid: number; name: string; speciesC
           <button
             type="button"
             class="pointer-events-auto flex cursor-pointer items-center gap-2 rounded px-2.5 py-1 text-base font-semibold tracking-tight text-theme-text transition-colors hover:bg-theme-hover"
-            title="Show Tree of Life overview"
+            title="Show Phylon overview"
             @click="onTitleClick"
           >
             <span class="i-mdi-dna text-lg text-theme-textmuted" aria-hidden="true" />
-            <span>Tree of Life</span>
+            <span>Phylon</span>
           </button>
         </div>
 
         <div v-if="!isMobile" class="relative z-10 flex items-center gap-1">
           <a
-            href="https://github.com/select/tree-of-life"
+            href="https://github.com/select/phylon"
             target="_blank"
             rel="noopener noreferrer"
             class="n-btn px-1.5"

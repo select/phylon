@@ -1,4 +1,4 @@
-# Tree of Life
+# Phylon
 
 An interactive explorer for **103,642 species** across all four domains of life—combining **99,168 sequenced genomes**, **103,526 individual organism size & volume records (99.9%)**, **26,204 maximum lifespan estimates**, **4,702 species-level biomass estimates**, **4,690 species habitat range maps**, **95 curated exact-species 3D models**, an evolutionary phylogram, and Earth's carbon biomass flow—running **100% in your browser** with sharded SQLite WebAssembly.
 
@@ -27,7 +27,7 @@ An interactive explorer for **103,642 species** across all four domains of life�
 
 ## Architecture
 
-Tree of Life ships as a **pure static site** on GitHub Pages (`nuxt generate`) with zero backend servers. The source SQLite database is losslessly trimmed, pre-aggregated, and split into a lightweight `bootstrap.json` + 5 gzipped SQLite shards (`9.85 MB` gzipped total) that load lazily inside a dedicated Web Worker using `@sqlite.org/sqlite-wasm` (`:memory:` + `sqlite3_deserialize`) and the browser **Cache API**—no `COOP`/`COEP` headers required.
+Phylon ships as a **pure static site** on GitHub Pages (`nuxt generate`) with zero backend servers. The source SQLite database is losslessly trimmed, pre-aggregated, and split into a lightweight `bootstrap.json` + 5 gzipped SQLite shards (`9.85 MB` gzipped total) that load lazily inside a dedicated Web Worker using `@sqlite.org/sqlite-wasm` (`:memory:` + `sqlite3_deserialize`) and the browser **Cache API**—no `COOP`/`COEP` headers required.
 
 ```mermaid
 flowchart TB
@@ -108,8 +108,8 @@ pnpm check
 # Production build check (outputs to /tmp/tree-of-life-build and cleans up)
 pnpm build:check
 
-# Build static site for GitHub Pages
-NUXT_APP_BASE_URL=/tree-of-life/ pnpm generate
+# Build static site for GitHub Pages (phylon.life)
+NUXT_APP_BASE_URL=/ pnpm generate
 ```
 
 ### Rebuilding Data Shards (Local)
@@ -127,7 +127,7 @@ pnpm db:shards
 ## Project Structure
 
 ```
-tree-of-life/
+phylon/
 ├── app/
 │   ├── components/         # Phylogram, BiomassFlow, Histograms, Size/Lifespan/Habitat Cards, 3D Viewer, Detail Panels
 │   ├── composables/        # useGenomesDb, useSpeciesHabitat, useWikipediaSummary, useGlossary, ...

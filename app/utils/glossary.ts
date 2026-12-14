@@ -359,7 +359,7 @@ export const GLOSSARY_TERMS: GlossaryTerm[] = [
     shortSummary:
       'All primary databases, trait syntheses, genome portals, and imported datapoint counts.',
     summary:
-      'Complete provenance for the 103,642 sequenced species in Tree of Life—linking each topic reference page and reporting how many datapoints were imported from every database and trait synthesis.',
+      'Complete provenance for the 103,642 sequenced species in Phylon—linking each topic reference page and reporting how many datapoints were imported from every database and trait synthesis.',
     details: [
       'Each domain combines authoritative primary archives (NCBI RefSeq & Taxonomy, TimeTree 5, Open Tree of Life) with peer-reviewed trait, biomass, and biogeography syntheses.',
       'Select any topic page below to inspect domain-specific methodology, or browse the per-reference import counts.',
