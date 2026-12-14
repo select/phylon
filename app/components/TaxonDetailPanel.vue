@@ -2,6 +2,7 @@
 import { computed, ref, watch } from '#imports'
 import BiomassCard from '~/components/BiomassCard.vue'
 import EvolutionaryTimelineCard from '~/components/EvolutionaryTimelineCard.vue'
+import OrganismLifespanCard from '~/components/OrganismLifespanCard.vue'
 import OrganismSizeCard from '~/components/OrganismSizeCard.vue'
 import RightDetailDrawer from '~/components/RightDetailDrawer.vue'
 import StoryChapter from '~/components/StoryChapter.vue'
@@ -20,6 +21,7 @@ import {
 } from '~/utils/format'
 import {
   buildCladeGenomeStory,
+  buildCladeLifespanStory,
   buildCladeSizeStory,
   buildCladeTimeStory,
   formatPct,
@@ -392,6 +394,36 @@ const lifeLead = computed<StoryToken[]>(() => {
         </StoryChapter>
       </section>
 
+      <!-- Chapter: Longevity -->
+      <section v-if="detail.stats.medianLifespanYears != null" aria-label="Longevity">
+        <StoryChapter
+          title="Longevity"
+          :meta="
+            detail.stats.medianLifespanYears >= 10
+              ? `${Math.round(detail.stats.medianLifespanYears)} yr`
+              : detail.stats.medianLifespanYears >= 1
+                ? `${detail.stats.medianLifespanYears.toFixed(1).replace(/\.0$/, '')} yr`
+                : `${Math.max(1, Math.round(detail.stats.medianLifespanYears * 365))} d`
+          "
+        >
+          <StoryProse
+            v-if="buildCladeLifespanStory(detail.stats).length"
+            class="mb-4"
+            size="lead"
+            :tokens="buildCladeLifespanStory(detail.stats)"
+            @select-glossary="emit('select-glossary', $event)"
+          />
+          <OrganismLifespanCard
+            mode="clade"
+            :lifespan-species="detail.stats.lifespanSpecies"
+            :min-lifespan-years="detail.stats.minLifespanYears"
+            :max-lifespan-years="detail.stats.maxLifespanYears"
+            :median-lifespan-years="detail.stats.medianLifespanYears"
+            @select-glossary="emit('select-glossary', $event)"
+          />
+        </StoryChapter>
+      </section>
+
       <!-- Chapter: Weight on Earth -->
       <section v-if="biomassNode" aria-label="Weight on Earth">
         <StoryChapter title="Weight on Earth" :meta="formatGtC(biomassNode.gtC)">
@@ -537,255 +569,32 @@ const lifeLead = computed<StoryToken[]>(() => {
         </StoryChapter>
       </section>
 
-      <!-- Chapter: Genome portals (Life) -->
-      <section
-        v-if="detail.node.taxid === 1 && lifeSummary?.portals.length"
-        aria-label="Genome portals"
-      >
-        <StoryChapter title="Genome portals" :meta="`${lifeSummary.portals.length}`">
-          <ul class="divide-y divide-theme-border/70">
-            <li v-for="portal in lifeSummary.portals" :key="portal.id">
-              <a
-                :href="portal.url"
-                target="_blank"
-                rel="noopener noreferrer"
-                class="group/portal block py-2.5"
-              >
-                <div class="flex items-baseline justify-between gap-2">
-                  <span
-                    class="text-[13px] font-medium text-theme-text group-hover/portal:underline"
-                  >
-                    {{ portal.name }}
-                  </span>
-                  <span
-                    class="shrink-0 text-[10px] uppercase tracking-[0.08em] text-theme-textmuted"
-                  >
-                    {{ portal.category }}
-                  </span>
-                </div>
-                <p class="mt-0.5 text-[11.5px] leading-relaxed text-theme-textmuted">
-                  {{ portal.coverage }} · {{ portal.description }}
-                </p>
-              </a>
-            </li>
-          </ul>
-        </StoryChapter>
-      </section>
-
-      <!-- Chapter: Sources (Life) -->
-      <section v-if="detail.node.taxid === 1" aria-label="Sources">
-        <StoryChapter title="Sources" meta="7">
-          <ol class="space-y-2 text-[11.5px] leading-relaxed text-theme-textmuted">
-            <li>
-              <a
-                href="https://timetree.org"
-                target="_blank"
-                rel="noopener noreferrer"
-                class="font-medium text-theme-text hover:underline"
-                >TimeTree 5</a
-              >. Divergence times and branch lengths.
-              <a
-                href="https://doi.org/10.1093/molbev/msac174"
-                target="_blank"
-                rel="noopener noreferrer"
-                class="underline decoration-theme-textmuted/30 underline-offset-2 hover:text-theme-text"
-                >Kumar et al. 2022, Mol. Biol. Evol.</a
-              >
-            </li>
-            <li>
-              <a
-                href="https://www.ncbi.nlm.nih.gov/refseq/"
-                target="_blank"
-                rel="noopener noreferrer"
-                class="font-medium text-theme-text hover:underline"
-                >NCBI RefSeq &amp; Taxonomy</a
-              >. Reference assemblies, annotations and taxonomic hierarchy.
-              <a
-                href="https://doi.org/10.1093/nar/gkv1189"
-                target="_blank"
-                rel="noopener noreferrer"
-                class="underline decoration-theme-textmuted/30 underline-offset-2 hover:text-theme-text"
-                >O'Leary et al. 2016</a
-              >
-              ·
-              <a
-                href="https://doi.org/10.1093/database/baaa062"
-                target="_blank"
-                rel="noopener noreferrer"
-                class="underline decoration-theme-textmuted/30 underline-offset-2 hover:text-theme-text"
-                >Schoch et al. 2020</a
-              >
-            </li>
-            <li>
-              <a
-                href="https://opentreeoflife.org"
-                target="_blank"
-                rel="noopener noreferrer"
-                class="font-medium text-theme-text hover:underline"
-                >Open Tree of Life</a
-              >. Synthetic phylogenetic topology across domains and major clades (CC0).
-              <a
-                href="https://doi.org/10.1073/pnas.1423041112"
-                target="_blank"
-                rel="noopener noreferrer"
-                class="underline decoration-theme-textmuted/30 underline-offset-2 hover:text-theme-text"
-                >Hinchliff et al. 2015, PNAS</a
-              >
-            </li>
-            <li>
-              <a
-                href="https://itol.embl.de"
-                target="_blank"
-                rel="noopener noreferrer"
-                class="font-medium text-theme-text hover:underline"
-                >iTOL v6</a
-              >. Rectangular phylogram and clade-hover visualization design.
-              <a
-                href="https://doi.org/10.1093/nar/gkae268"
-                target="_blank"
-                rel="noopener noreferrer"
-                class="underline decoration-theme-textmuted/30 underline-offset-2 hover:text-theme-text"
-                >Letunic &amp; Bork 2024</a
-              >
-            </li>
-            <li>
-              <button
-                type="button"
-                class="cursor-pointer font-medium text-theme-text hover:underline"
-                @click="emit('select-glossary', 'biomass')"
-              >
-                Earth Biomass Distribution</button
-              >. Global carbon biomass across domains and clades.
-              <a
-                href="https://doi.org/10.1073/pnas.1711842115"
-                target="_blank"
-                rel="noopener noreferrer"
-                class="underline decoration-theme-textmuted/30 underline-offset-2 hover:text-theme-text"
-                >Bar-On et al. 2018, PNAS</a
-              >
-              ·
-              <a
-                href="https://doi.org/10.1073/pnas.2204892120"
-                target="_blank"
-                rel="noopener noreferrer"
-                class="underline decoration-theme-textmuted/30 underline-offset-2 hover:text-theme-text"
-                >Greenspoon et al. 2023</a
-              >
-            </li>
-            <li>
-              <button
-                type="button"
-                class="cursor-pointer font-medium text-theme-text hover:underline"
-                @click="emit('select-glossary', 'body-size')"
-              >
-                Individual Organism Size, Mass &amp; Volume</button
-              >. Trait syntheses across prokaryotes, viruses, and eukaryotes:
-              <a
-                href="https://doi.org/10.1038/s41597-020-0497-4"
-                target="_blank"
-                rel="noopener noreferrer"
-                class="underline decoration-theme-textmuted/30 underline-offset-2 hover:text-theme-text"
-                >Madin et al. 2020</a
-              >
-              (Bacteria/Archaea) ·
-              <a
-                href="https://doi.org/10.1093/nar/gkq901"
-                target="_blank"
-                rel="noopener noreferrer"
-                class="underline decoration-theme-textmuted/30 underline-offset-2 hover:text-theme-text"
-                >ViralZone/ICTV</a
-              >
-              (Viruses) ·
-              <a
-                href="https://doi.org/10.1002/ecy.3344"
-                target="_blank"
-                rel="noopener noreferrer"
-                class="underline decoration-theme-textmuted/30 underline-offset-2 hover:text-theme-text"
-                >COMBINE 2021</a
-              >
-              (Mammals) ·
-              <a
-                href="https://doi.org/10.1111/ele.13898"
-                target="_blank"
-                rel="noopener noreferrer"
-                class="underline decoration-theme-textmuted/30 underline-offset-2 hover:text-theme-text"
-                >AVONET 2022</a
-              >
-              (Birds) ·
-              <a
-                href="https://www.fishbase.org"
-                target="_blank"
-                rel="noopener noreferrer"
-                class="underline decoration-theme-textmuted/30 underline-offset-2 hover:text-theme-text"
-                >FishBase</a
-              >
-              ·
-              <a
-                href="https://doi.org/10.1038/s41597-024-03079-5"
-                target="_blank"
-                rel="noopener noreferrer"
-                class="underline decoration-theme-textmuted/30 underline-offset-2 hover:text-theme-text"
-                >ReptTraits 2024</a
-              >
-              ·
-              <a
-                href="https://doi.org/10.1038/sdata.2017.123"
-                target="_blank"
-                rel="noopener noreferrer"
-                class="underline decoration-theme-textmuted/30 underline-offset-2 hover:text-theme-text"
-                >AmphiBIO</a
-              >
-              ·
-              <a
-                href="https://doi.org/10.1111/jbi.13623"
-                target="_blank"
-                rel="noopener noreferrer"
-                class="underline decoration-theme-textmuted/30 underline-offset-2 hover:text-theme-text"
-                >GIFT 2020</a
-              >
-              (Plants) ·
-              <a
-                href="https://doi.org/10.1007/s13225-020-00466-2"
-                target="_blank"
-                rel="noopener noreferrer"
-                class="underline decoration-theme-textmuted/30 underline-offset-2 hover:text-theme-text"
-                >FungalTraits</a
-              >
-              ·
-              <a
-                href="https://doi.org/10.1186/s12862-015-0570-3"
-                target="_blank"
-                rel="noopener noreferrer"
-                class="underline decoration-theme-textmuted/30 underline-offset-2 hover:text-theme-text"
-                >Rainford 2016</a
-              >
-              (Insects) ·
-              <a
-                href="https://doi.org/10.14284/170"
-                target="_blank"
-                rel="noopener noreferrer"
-                class="underline decoration-theme-textmuted/30 underline-offset-2 hover:text-theme-text"
-                >WoRMS</a
-              >
-              ·
-              <a
-                href="https://doi.org/10.1093/nar/gkp889"
-                target="_blank"
-                rel="noopener noreferrer"
-                class="underline decoration-theme-textmuted/30 underline-offset-2 hover:text-theme-text"
-                >BioNumbers</a
-              >.
-            </li>
-            <li>
-              <a
-                href="https://www.wikidata.org"
-                target="_blank"
-                rel="noopener noreferrer"
-                class="font-medium text-theme-text hover:underline"
-                >Wikidata &amp; Wikipedia</a
-              >. Taxon identifiers (P685), physical traits, and clade summaries.
-            </li>
-          </ol>
+      <!-- Chapter: Sources & portals (Life) -->
+      <section v-if="detail.node.taxid === 1" aria-label="Sources and portals">
+        <StoryChapter title="Sources &amp; portals" meta="Glossary">
+          <p class="text-[12.5px] leading-relaxed text-theme-textmuted">
+            All genome assemblies, phylogenetic divergence times, biomass budgets, body-size trait
+            syntheses, habitat ranges, and 3D models are documented with per-reference datapoint
+            counts in the glossary.
+          </p>
+          <div class="mt-3 flex flex-wrap gap-2">
+            <button
+              type="button"
+              class="n-btn cursor-pointer px-2.5 py-1.5 text-xs font-medium text-theme-text"
+              @click="emit('select-glossary', 'data-sources')"
+            >
+              <span class="i-mdi-book-open-variant-outline size-3.5" aria-hidden="true" />
+              <span>Data Sources &amp; Imported Counts</span>
+            </button>
+            <button
+              type="button"
+              class="n-btn cursor-pointer px-2.5 py-1.5 text-xs font-medium text-theme-text"
+              @click="emit('select-glossary', 'genome-size')"
+            >
+              <span class="i-mdi-dna size-3.5" aria-hidden="true" />
+              <span>Genome Size &amp; Portals ({{ lifeSummary?.portals.length ?? 11 }})</span>
+            </button>
+          </div>
         </StoryChapter>
       </section>
 

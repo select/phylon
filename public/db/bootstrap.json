@@ -1,37 +1,37 @@
 {
   "manifest": {
-    "version": "v1-1139ca5d",
-    "generatedAt": "2026-12-13T01:10:19.589Z",
+    "version": "v1-a3617bcb",
+    "generatedAt": "2026-12-14T13:48:54.401Z",
     "shards": {
       "core": {
         "file": "core.db.gz",
         "rawBytes": 3588096,
         "gzBytes": 1423787,
-        "sha256": "f0f37b19aaa85656a69584a94be5d08a9e4c9aac758b0831f04051d32194e793"
+        "sha256": "21a06a2792e2ac98d386f591d0528a6ba8b0fd624970e2bf65afbc911aa20ec9"
       },
       "eukaryota": {
         "file": "species-eukaryota.db.gz",
-        "rawBytes": 2211840,
-        "gzBytes": 843916,
-        "sha256": "12b43392f0d066112f47a0c1876cb8821b5a33403c5bb36e3bf2ea128b5a7794"
+        "rawBytes": 2396160,
+        "gzBytes": 878713,
+        "sha256": "b306b29c0628d3d725e378c91cdaa17adf0e007c6a6d675de1547693dc72e480"
       },
       "archaea": {
         "file": "species-archaea.db.gz",
-        "rawBytes": 524288,
-        "gzBytes": 137632,
-        "sha256": "dc4dd7f7698bf55c59c56d381b8d448555ff88803298968f1f156732eddba72a"
+        "rawBytes": 548864,
+        "gzBytes": 139103,
+        "sha256": "2c9bcf95efa8828a492ad1fcce0b6f2f1f282b918c73a7569affc58a1b2b6670"
       },
       "viruses": {
         "file": "species-viruses.db.gz",
-        "rawBytes": 4878336,
-        "gzBytes": 1034793,
-        "sha256": "b256117483073e915f2857b44dd0132926bd6078bdb911a3888b6c6cf4fdc058"
+        "rawBytes": 5107712,
+        "gzBytes": 1043894,
+        "sha256": "4efd7fe348b300f61804f6bb00651c2ab6bacbe8aa7a2d4ccf1b34b279748080"
       },
       "bacteria": {
         "file": "species-bacteria.db.gz",
-        "rawBytes": 27922432,
-        "gzBytes": 6669215,
-        "sha256": "551e9bd92b8998268a0c4ec6b3a14761590af0b4b02ee672a0993b322eb3b603"
+        "rawBytes": 29384704,
+        "gzBytes": 6843830,
+        "sha256": "8700400333f9b31b8970bc7b7bf9d2bf9cc54bcde3f7c49a11d180298ab86034"
       }
     }
   },
@@ -11744,7 +11744,7 @@
       ],
       "total": 103642,
       "maxGenomeSize": 40054324612,
-      "generatedAt": "2026-12-13T01:10:19.589Z"
+      "generatedAt": "2026-12-14T13:48:54.401Z"
     },
     "noOutliers": {
       "ids": [
@@ -21475,7 +21475,7 @@
       ],
       "total": 99045,
       "maxGenomeSize": 3177739762,
-      "generatedAt": "2026-12-13T01:10:19.589Z"
+      "generatedAt": "2026-12-14T13:48:54.401Z"
     }
   },
   "defaultFirstPage": [
@@ -21505,12 +21505,17 @@
       "biomass_high_gtc": null,
       "biomass_wet_mt": null,
       "biomass_kind": null,
-      "body_length_m": null,
-      "body_width_m": null,
-      "body_mass_g": null,
-      "body_volume_m3": null,
-      "size_basis": null,
-      "size_source": null
+      "body_length_m": 5e-7,
+      "body_width_m": 3.2499999999999996e-7,
+      "body_mass_g": 2.7248407531370206e-14,
+      "body_volume_m3": 2.5950864315590674e-20,
+      "size_basis": "class",
+      "size_source": "madin-2020",
+      "lifespan_years": null,
+      "lifespan_basis": null,
+      "lifespan_source": null,
+      "age_mya": 0,
+      "branch_length_mya": 157.9011
     },
     {
       "species_taxid": 1193712,
@@ -21538,12 +21543,17 @@
       "biomass_high_gtc": null,
       "biomass_wet_mt": null,
       "biomass_kind": null,
-      "body_length_m": null,
-      "body_width_m": null,
-      "body_mass_g": null,
-      "body_volume_m3": null,
-      "size_basis": null,
-      "size_source": null
+      "body_length_m": 5e-7,
+      "body_width_m": 3.2499999999999996e-7,
+      "body_mass_g": 2.7248407531370206e-14,
+      "body_volume_m3": 2.5950864315590674e-20,
+      "size_basis": "class",
+      "size_source": "madin-2020",
+      "lifespan_years": null,
+      "lifespan_basis": null,
+      "lifespan_source": null,
+      "age_mya": 0,
+      "branch_length_mya": 157.9011
     },
     {
       "species_taxid": 1520703,
@@ -21571,12 +21581,17 @@
       "biomass_high_gtc": null,
       "biomass_wet_mt": null,
       "biomass_kind": null,
-      "body_length_m": null,
-      "body_width_m": null,
-      "body_mass_g": null,
-      "body_volume_m3": null,
-      "size_basis": null,
-      "size_source": null
+      "body_length_m": 5e-7,
+      "body_width_m": 3.2499999999999996e-7,
+      "body_mass_g": 2.7248407531370206e-14,
+      "body_volume_m3": 2.5950864315590674e-20,
+      "size_basis": "class",
+      "size_source": "madin-2020",
+      "lifespan_years": null,
+      "lifespan_basis": null,
+      "lifespan_source": null,
+      "age_mya": 0,
+      "branch_length_mya": 157.9011
     },
     {
       "species_taxid": 295320,
@@ -21604,12 +21619,17 @@
       "biomass_high_gtc": null,
       "biomass_wet_mt": null,
       "biomass_kind": null,
-      "body_length_m": null,
-      "body_width_m": null,
-      "body_mass_g": null,
-      "body_volume_m3": null,
-      "size_basis": null,
-      "size_source": null
+      "body_length_m": 5e-7,
+      "body_width_m": 3.2499999999999996e-7,
+      "body_mass_g": 2.7248407531370206e-14,
+      "body_volume_m3": 2.5950864315590674e-20,
+      "size_basis": "class",
+      "size_source": "madin-2020",
+      "lifespan_years": null,
+      "lifespan_basis": null,
+      "lifespan_source": null,
+      "age_mya": 0,
+      "branch_length_mya": 157.9011
     },
     {
       "species_taxid": 2358428,
@@ -21637,12 +21657,17 @@
       "biomass_high_gtc": null,
       "biomass_wet_mt": null,
       "biomass_kind": null,
-      "body_length_m": null,
-      "body_width_m": null,
-      "body_mass_g": null,
-      "body_volume_m3": null,
-      "size_basis": null,
-      "size_source": null
+      "body_length_m": 5e-7,
+      "body_width_m": 3.2499999999999996e-7,
+      "body_mass_g": 2.7248407531370206e-14,
+      "body_volume_m3": 2.5950864315590674e-20,
+      "size_basis": "class",
+      "size_source": "madin-2020",
+      "lifespan_years": null,
+      "lifespan_basis": null,
+      "lifespan_source": null,
+      "age_mya": 0,
+      "branch_length_mya": 157.9011
     },
     {
       "species_taxid": 2056121,
@@ -21670,12 +21695,17 @@
       "biomass_high_gtc": null,
       "biomass_wet_mt": null,
       "biomass_kind": null,
-      "body_length_m": null,
-      "body_width_m": null,
-      "body_mass_g": null,
-      "body_volume_m3": null,
-      "size_basis": null,
-      "size_source": null
+      "body_length_m": 5e-7,
+      "body_width_m": 3.2499999999999996e-7,
+      "body_mass_g": 2.7248407531370206e-14,
+      "body_volume_m3": 2.5950864315590674e-20,
+      "size_basis": "class",
+      "size_source": "madin-2020",
+      "lifespan_years": null,
+      "lifespan_basis": null,
+      "lifespan_source": null,
+      "age_mya": 0,
+      "branch_length_mya": 157.9011
     },
     {
       "species_taxid": 2831467,
@@ -21703,12 +21733,17 @@
       "biomass_high_gtc": null,
       "biomass_wet_mt": null,
       "biomass_kind": null,
-      "body_length_m": null,
-      "body_width_m": null,
-      "body_mass_g": null,
-      "body_volume_m3": null,
-      "size_basis": null,
-      "size_source": null
+      "body_length_m": 5e-7,
+      "body_width_m": 3.2499999999999996e-7,
+      "body_mass_g": 2.7248407531370206e-14,
+      "body_volume_m3": 2.5950864315590674e-20,
+      "size_basis": "class",
+      "size_source": "madin-2020",
+      "lifespan_years": null,
+      "lifespan_basis": null,
+      "lifespan_source": null,
+      "age_mya": 0,
+      "branch_length_mya": 157.9011
     },
     {
       "species_taxid": 1177238,
@@ -21736,12 +21771,17 @@
       "biomass_high_gtc": null,
       "biomass_wet_mt": null,
       "biomass_kind": null,
-      "body_length_m": null,
-      "body_width_m": null,
-      "body_mass_g": null,
-      "body_volume_m3": null,
-      "size_basis": null,
-      "size_source": null
+      "body_length_m": 5e-7,
+      "body_width_m": 3.2499999999999996e-7,
+      "body_mass_g": 2.7248407531370206e-14,
+      "body_volume_m3": 2.5950864315590674e-20,
+      "size_basis": "class",
+      "size_source": "madin-2020",
+      "lifespan_years": null,
+      "lifespan_basis": null,
+      "lifespan_source": null,
+      "age_mya": 0,
+      "branch_length_mya": 157.9011
     },
     {
       "species_taxid": 2169685,
@@ -21774,7 +21814,12 @@
       "body_mass_g": 1.4844025288211778e-17,
       "body_volume_m3": 1.4137166941154074e-23,
       "size_basis": "family",
-      "size_source": "viralzone-ictv"
+      "size_source": "viralzone-ictv",
+      "lifespan_years": null,
+      "lifespan_basis": null,
+      "lifespan_source": null,
+      "age_mya": 0,
+      "branch_length_mya": 583.3333
     },
     {
       "species_taxid": 1450171,
@@ -21807,7 +21852,12 @@
       "body_mass_g": 1.7180584824319183e-10,
       "body_volume_m3": 1.636246173744684e-16,
       "size_basis": "genus",
-      "size_source": "fungaltraits-2020"
+      "size_source": "fungaltraits-2020",
+      "lifespan_years": null,
+      "lifespan_basis": null,
+      "lifespan_source": null,
+      "age_mya": 0,
+      "branch_length_mya": 23.3333
     },
     {
       "species_taxid": 2732762,
@@ -21840,7 +21890,12 @@
       "body_mass_g": 1.7812830345854132e-16,
       "body_volume_m3": 1.6964600329384887e-22,
       "size_basis": "family",
-      "size_source": "viralzone-ictv"
+      "size_source": "viralzone-ictv",
+      "lifespan_years": null,
+      "lifespan_basis": null,
+      "lifespan_source": null,
+      "age_mya": 0,
+      "branch_length_mya": 525
     },
     {
       "species_taxid": 2732763,
@@ -21873,7 +21928,12 @@
       "body_mass_g": 1.7812830345854132e-16,
       "body_volume_m3": 1.6964600329384887e-22,
       "size_basis": "family",
-      "size_source": "viralzone-ictv"
+      "size_source": "viralzone-ictv",
+      "lifespan_years": null,
+      "lifespan_basis": null,
+      "lifespan_source": null,
+      "age_mya": 0,
+      "branch_length_mya": 525
     },
     {
       "species_taxid": 2732764,
@@ -21906,7 +21966,12 @@
       "body_mass_g": 1.7812830345854132e-16,
       "body_volume_m3": 1.6964600329384887e-22,
       "size_basis": "family",
-      "size_source": "viralzone-ictv"
+      "size_source": "viralzone-ictv",
+      "lifespan_years": null,
+      "lifespan_basis": null,
+      "lifespan_source": null,
+      "age_mya": 0,
+      "branch_length_mya": 525
     },
     {
       "species_taxid": 2732765,
@@ -21939,7 +22004,12 @@
       "body_mass_g": 1.7812830345854132e-16,
       "body_volume_m3": 1.6964600329384887e-22,
       "size_basis": "family",
-      "size_source": "viralzone-ictv"
+      "size_source": "viralzone-ictv",
+      "lifespan_years": null,
+      "lifespan_basis": null,
+      "lifespan_source": null,
+      "age_mya": 0,
+      "branch_length_mya": 525
     },
     {
       "species_taxid": 3059692,
@@ -21972,7 +22042,12 @@
       "body_mass_g": 5.34384910375624e-16,
       "body_volume_m3": 5.089380098815467e-22,
       "size_basis": "family",
-      "size_source": "viralzone-ictv"
+      "size_source": "viralzone-ictv",
+      "lifespan_years": null,
+      "lifespan_basis": null,
+      "lifespan_source": null,
+      "age_mya": 0,
+      "branch_length_mya": 1050
     },
     {
       "species_taxid": 491893,
@@ -22005,7 +22080,12 @@
       "body_mass_g": 5.34384910375624e-16,
       "body_volume_m3": 5.089380098815467e-22,
       "size_basis": "family",
-      "size_source": "viralzone-ictv"
+      "size_source": "viralzone-ictv",
+      "lifespan_years": null,
+      "lifespan_basis": null,
+      "lifespan_source": null,
+      "age_mya": 0,
+      "branch_length_mya": 1050
     },
     {
       "species_taxid": 2734213,
@@ -22038,7 +22118,12 @@
       "body_mass_g": 5.34384910375624e-16,
       "body_volume_m3": 5.089380098815467e-22,
       "size_basis": "family",
-      "size_source": "viralzone-ictv"
+      "size_source": "viralzone-ictv",
+      "lifespan_years": null,
+      "lifespan_basis": null,
+      "lifespan_source": null,
+      "age_mya": 0,
+      "branch_length_mya": 1050
     },
     {
       "species_taxid": 1960156,
@@ -22066,12 +22151,17 @@
       "biomass_high_gtc": null,
       "biomass_wet_mt": null,
       "biomass_kind": null,
-      "body_length_m": null,
-      "body_width_m": null,
-      "body_mass_g": null,
-      "body_volume_m3": null,
-      "size_basis": null,
-      "size_source": null
+      "body_length_m": 0.00000175,
+      "body_width_m": 6.624999999999999e-7,
+      "body_mass_g": 5.497787143782137e-13,
+      "body_volume_m3": 5.235987755982988e-19,
+      "size_basis": "domain",
+      "size_source": "madin-2020",
+      "lifespan_years": null,
+      "lifespan_basis": null,
+      "lifespan_source": null,
+      "age_mya": 0,
+      "branch_length_mya": 318.0854
     },
     {
       "species_taxid": 3370979,
@@ -22104,7 +22194,12 @@
       "body_mass_g": 268.09,
       "body_volume_m3": 0.00026808999999999996,
       "size_basis": "species",
-      "size_source": "combine-2021"
+      "size_source": "combine-2021",
+      "lifespan_years": 5,
+      "lifespan_basis": "family",
+      "lifespan_source": "anage-14",
+      "age_mya": 0,
+      "branch_length_mya": 12.1202
     },
     {
       "species_taxid": 11788,
@@ -22137,7 +22232,12 @@
       "body_mass_g": 5.497787143782139e-16,
       "body_volume_m3": 5.23598775598299e-22,
       "size_basis": "family",
-      "size_source": "viralzone-ictv"
+      "size_source": "viralzone-ictv",
+      "lifespan_years": null,
+      "lifespan_basis": null,
+      "lifespan_source": null,
+      "age_mya": 0,
+      "branch_length_mya": 356.4815
     },
     {
       "species_taxid": 491870,
@@ -22170,7 +22270,12 @@
       "body_mass_g": 57.89,
       "body_volume_m3": 0.000057889999999999996,
       "size_basis": "species",
-      "size_source": "combine-2021"
+      "size_source": "combine-2021",
+      "lifespan_years": 5,
+      "lifespan_basis": "family",
+      "lifespan_source": "anage-14",
+      "age_mya": 0,
+      "branch_length_mya": 5.44
     },
     {
       "species_taxid": 3059693,
@@ -22198,12 +22303,17 @@
       "biomass_high_gtc": null,
       "biomass_wet_mt": null,
       "biomass_kind": null,
-      "body_length_m": null,
-      "body_width_m": null,
-      "body_mass_g": null,
-      "body_volume_m3": null,
-      "size_basis": null,
-      "size_source": null
+      "body_length_m": 1.7e-8,
+      "body_width_m": 1.7e-8,
+      "body_mass_g": 2.7010628237401643e-18,
+      "body_volume_m3": 2.5724407845144423e-24,
+      "size_basis": "class",
+      "size_source": "viralzone-ictv",
+      "lifespan_years": null,
+      "lifespan_basis": null,
+      "lifespan_source": null,
+      "age_mya": 0,
+      "branch_length_mya": 511.3636
     },
     {
       "species_taxid": 3425956,
@@ -22236,7 +22346,12 @@
       "body_mass_g": 5.34384910375624e-16,
       "body_volume_m3": 5.089380098815467e-22,
       "size_basis": "family",
-      "size_source": "viralzone-ictv"
+      "size_source": "viralzone-ictv",
+      "lifespan_years": null,
+      "lifespan_basis": null,
+      "lifespan_source": null,
+      "age_mya": 0,
+      "branch_length_mya": 525
     },
     {
       "species_taxid": 3425957,
@@ -22269,7 +22384,12 @@
       "body_mass_g": 5.34384910375624e-16,
       "body_volume_m3": 5.089380098815467e-22,
       "size_basis": "family",
-      "size_source": "viralzone-ictv"
+      "size_source": "viralzone-ictv",
+      "lifespan_years": null,
+      "lifespan_basis": null,
+      "lifespan_source": null,
+      "age_mya": 0,
+      "branch_length_mya": 525
     },
     {
       "species_taxid": 3425958,
@@ -22302,7 +22422,12 @@
       "body_mass_g": 5.34384910375624e-16,
       "body_volume_m3": 5.089380098815467e-22,
       "size_basis": "family",
-      "size_source": "viralzone-ictv"
+      "size_source": "viralzone-ictv",
+      "lifespan_years": null,
+      "lifespan_basis": null,
+      "lifespan_source": null,
+      "age_mya": 0,
+      "branch_length_mya": 525
     },
     {
       "species_taxid": 2955228,
@@ -22335,7 +22460,12 @@
       "body_mass_g": 5.34384910375624e-16,
       "body_volume_m3": 5.089380098815467e-22,
       "size_basis": "family",
-      "size_source": "viralzone-ictv"
+      "size_source": "viralzone-ictv",
+      "lifespan_years": null,
+      "lifespan_basis": null,
+      "lifespan_source": null,
+      "age_mya": 0,
+      "branch_length_mya": 525
     },
     {
       "species_taxid": 46125,
@@ -22363,12 +22493,17 @@
       "biomass_high_gtc": null,
       "biomass_wet_mt": null,
       "biomass_kind": null,
-      "body_length_m": null,
-      "body_width_m": null,
-      "body_mass_g": null,
-      "body_volume_m3": null,
-      "size_basis": null,
-      "size_source": null
+      "body_length_m": 0.0000010749999999999999,
+      "body_width_m": 8.75e-7,
+      "body_mass_g": 6.929617083040896e-13,
+      "body_volume_m3": 6.599635317181806e-19,
+      "size_basis": "order",
+      "size_source": "madin-2020",
+      "lifespan_years": null,
+      "lifespan_basis": null,
+      "lifespan_source": null,
+      "age_mya": 0,
+      "branch_length_mya": 204.1885
     },
     {
       "species_taxid": 76631,
@@ -22396,12 +22531,17 @@
       "biomass_high_gtc": null,
       "biomass_wet_mt": null,
       "biomass_kind": null,
-      "body_length_m": null,
-      "body_width_m": null,
-      "body_mass_g": null,
-      "body_volume_m3": null,
-      "size_basis": null,
-      "size_source": null
+      "body_length_m": 0.0000010749999999999999,
+      "body_width_m": 8.75e-7,
+      "body_mass_g": 6.929617083040896e-13,
+      "body_volume_m3": 6.599635317181806e-19,
+      "size_basis": "order",
+      "size_source": "madin-2020",
+      "lifespan_years": null,
+      "lifespan_basis": null,
+      "lifespan_source": null,
+      "age_mya": 0,
+      "branch_length_mya": 102.0942
     },
     {
       "species_taxid": 1581061,
@@ -22429,12 +22569,17 @@
       "biomass_high_gtc": null,
       "biomass_wet_mt": null,
       "biomass_kind": null,
-      "body_length_m": null,
-      "body_width_m": null,
-      "body_mass_g": null,
-      "body_volume_m3": null,
-      "size_basis": null,
-      "size_source": null
+      "body_length_m": 0.0000010749999999999999,
+      "body_width_m": 8.75e-7,
+      "body_mass_g": 6.929617083040896e-13,
+      "body_volume_m3": 6.599635317181806e-19,
+      "size_basis": "order",
+      "size_source": "madin-2020",
+      "lifespan_years": null,
+      "lifespan_basis": null,
+      "lifespan_source": null,
+      "age_mya": 0,
+      "branch_length_mya": 102.0942
     },
     {
       "species_taxid": 2025595,
@@ -22462,12 +22607,17 @@
       "biomass_high_gtc": null,
       "biomass_wet_mt": null,
       "biomass_kind": null,
-      "body_length_m": null,
-      "body_width_m": null,
-      "body_mass_g": null,
-      "body_volume_m3": null,
-      "size_basis": null,
-      "size_source": null
+      "body_length_m": 4.2000000000000006e-8,
+      "body_width_m": 3.0000000000000004e-8,
+      "body_mass_g": 4.073200539085312e-17,
+      "body_volume_m3": 3.879238608652678e-23,
+      "size_basis": "domain",
+      "size_source": "viralzone-ictv",
+      "lifespan_years": null,
+      "lifespan_basis": null,
+      "lifespan_source": null,
+      "age_mya": 0,
+      "branch_length_mya": 2566.6667
     },
     {
       "species_taxid": 1984774,
@@ -22500,7 +22650,12 @@
       "body_mass_g": 5.34384910375624e-16,
       "body_volume_m3": 5.089380098815467e-22,
       "size_basis": "family",
-      "size_source": "viralzone-ictv"
+      "size_source": "viralzone-ictv",
+      "lifespan_years": null,
+      "lifespan_basis": null,
+      "lifespan_source": null,
+      "age_mya": 0,
+      "branch_length_mya": 1050
     },
     {
       "species_taxid": 1984775,
@@ -22533,7 +22688,12 @@
       "body_mass_g": 5.34384910375624e-16,
       "body_volume_m3": 5.089380098815467e-22,
       "size_basis": "family",
-      "size_source": "viralzone-ictv"
+      "size_source": "viralzone-ictv",
+      "lifespan_years": null,
+      "lifespan_basis": null,
+      "lifespan_source": null,
+      "age_mya": 0,
+      "branch_length_mya": 1050
     },
     {
       "species_taxid": 38527,
@@ -22555,7 +22715,7 @@
       "release_date": "2024-03-16",
       "ncbi_url": "https://www.ncbi.nlm.nih.gov/datasets/genome/GCF_963993115.1/",
       "wikipedia_id": "Common_bream",
-      "wikipedia_source": null,
+      "wikipedia_source": "species",
       "biomass_gtc": null,
       "biomass_low_gtc": null,
       "biomass_high_gtc": null,
@@ -22566,7 +22726,12 @@
       "body_mass_g": 6010,
       "body_volume_m3": 0.00601,
       "size_basis": "species",
-      "size_source": "fishbase"
+      "size_source": "fishbase",
+      "lifespan_years": 23,
+      "lifespan_basis": "species",
+      "lifespan_source": "anage-14",
+      "age_mya": 0,
+      "branch_length_mya": 10.3588
     },
     {
       "species_taxid": 1258732,
@@ -22599,7 +22764,12 @@
       "body_mass_g": 62.99,
       "body_volume_m3": 0.00006299,
       "size_basis": "species",
-      "size_source": "combine-2021"
+      "size_source": "combine-2021",
+      "lifespan_years": 5.2,
+      "lifespan_basis": "family",
+      "lifespan_source": "anage-14",
+      "age_mya": 0,
+      "branch_length_mya": 6.67
     },
     {
       "species_taxid": 108855,
@@ -22632,7 +22802,12 @@
       "body_mass_g": 265.5,
       "body_volume_m3": 0.0002655,
       "size_basis": "species",
-      "size_source": "combine-2021"
+      "size_source": "combine-2021",
+      "lifespan_years": 2.3,
+      "lifespan_basis": "species",
+      "lifespan_source": "anage-14",
+      "age_mya": 0,
+      "branch_length_mya": 6.89
     },
     {
       "species_taxid": 1568925,
@@ -22665,7 +22840,12 @@
       "body_mass_g": 158,
       "body_volume_m3": 0.000158,
       "size_basis": "species",
-      "size_source": "combine-2021"
+      "size_source": "combine-2021",
+      "lifespan_years": 2.3,
+      "lifespan_basis": "genus",
+      "lifespan_source": "anage-14",
+      "age_mya": 0,
+      "branch_length_mya": 8.27
     },
     {
       "species_taxid": 3369684,
@@ -22698,7 +22878,12 @@
       "body_mass_g": 221.82,
       "body_volume_m3": 0.00022182,
       "size_basis": "species",
-      "size_source": "combine-2021"
+      "size_source": "combine-2021",
+      "lifespan_years": 2.3,
+      "lifespan_basis": "genus",
+      "lifespan_source": "anage-14",
+      "age_mya": 0,
+      "branch_length_mya": 0
     },
     {
       "species_taxid": 126064,
@@ -22731,7 +22916,12 @@
       "body_mass_g": 221.82,
       "body_volume_m3": 0.00022182,
       "size_basis": "species",
-      "size_source": "combine-2021"
+      "size_source": "combine-2021",
+      "lifespan_years": 2.3,
+      "lifespan_basis": "genus",
+      "lifespan_source": "anage-14",
+      "age_mya": 0,
+      "branch_length_mya": 0.1
     },
     {
       "species_taxid": 3138031,
@@ -22764,7 +22954,12 @@
       "body_mass_g": 221.82,
       "body_volume_m3": 0.00022182,
       "size_basis": "species",
-      "size_source": "combine-2021"
+      "size_source": "combine-2021",
+      "lifespan_years": 2.3,
+      "lifespan_basis": "genus",
+      "lifespan_source": "anage-14",
+      "age_mya": 0,
+      "branch_length_mya": 0.1
     },
     {
       "species_taxid": 3138033,
@@ -22797,7 +22992,12 @@
       "body_mass_g": 164.279,
       "body_volume_m3": 0.00016427899999999998,
       "size_basis": "species",
-      "size_source": "combine-2021"
+      "size_source": "combine-2021",
+      "lifespan_years": 2.3,
+      "lifespan_basis": "genus",
+      "lifespan_source": "anage-14",
+      "age_mya": 0,
+      "branch_length_mya": 0.48
     },
     {
       "species_taxid": 3369685,
@@ -22830,7 +23030,12 @@
       "body_mass_g": 221.82,
       "body_volume_m3": 0.00022182,
       "size_basis": "species",
-      "size_source": "combine-2021"
+      "size_source": "combine-2021",
+      "lifespan_years": 2.3,
+      "lifespan_basis": "genus",
+      "lifespan_source": "anage-14",
+      "age_mya": 0,
+      "branch_length_mya": 0
     },
     {
       "species_taxid": 241142,
@@ -22863,7 +23068,12 @@
       "body_mass_g": 34.5,
       "body_volume_m3": 0.0000345,
       "size_basis": "species",
-      "size_source": "combine-2021"
+      "size_source": "combine-2021",
+      "lifespan_years": 5.2,
+      "lifespan_basis": "family",
+      "lifespan_source": "anage-14",
+      "age_mya": 0,
+      "branch_length_mya": 1.96
     },
     {
       "species_taxid": 553233,
@@ -22896,7 +23106,12 @@
       "body_mass_g": 25.915,
       "body_volume_m3": 0.000025915,
       "size_basis": "species",
-      "size_source": "combine-2021"
+      "size_source": "combine-2021",
+      "lifespan_years": 5.2,
+      "lifespan_basis": "family",
+      "lifespan_source": "anage-14",
+      "age_mya": 0,
+      "branch_length_mya": 0.76
     },
     {
       "species_taxid": 29094,
@@ -22929,7 +23144,12 @@
       "body_mass_g": 185,
       "body_volume_m3": 0.000185,
       "size_basis": "species",
-      "size_source": "combine-2021"
+      "size_source": "combine-2021",
+      "lifespan_years": 5.2,
+      "lifespan_basis": "family",
+      "lifespan_source": "anage-14",
+      "age_mya": 0,
+      "branch_length_mya": 1.61
     },
     {
       "species_taxid": 29098,
@@ -22957,12 +23177,17 @@
       "biomass_high_gtc": 1.722e-8,
       "biomass_wet_mt": 0.00007919,
       "biomass_kind": "wild-land",
-      "body_length_m": null,
+      "body_length_m": 0.14750000000000002,
       "body_width_m": null,
-      "body_mass_g": null,
-      "body_volume_m3": null,
-      "size_basis": null,
-      "size_source": null
+      "body_mass_g": 30.2075,
+      "body_volume_m3": 0.0000302075,
+      "size_basis": "genus",
+      "size_source": "combine-2021",
+      "lifespan_years": 5.2,
+      "lifespan_basis": "family",
+      "lifespan_source": "anage-14",
+      "age_mya": 0,
+      "branch_length_mya": 0.34
     },
     {
       "species_taxid": 682468,
@@ -22995,7 +23220,12 @@
       "body_mass_g": 24.7,
       "body_volume_m3": 0.000024699999999999997,
       "size_basis": "species",
-      "size_source": "combine-2021"
+      "size_source": "combine-2021",
+      "lifespan_years": 5.2,
+      "lifespan_basis": "family",
+      "lifespan_source": "anage-14",
+      "age_mya": 0,
+      "branch_length_mya": 0.76
     },
     {
       "species_taxid": 3816,
@@ -23017,7 +23247,7 @@
       "release_date": "2018-12-11",
       "ncbi_url": "https://www.ncbi.nlm.nih.gov/datasets/genome/GCF_003935025.1/",
       "wikipedia_id": "Abrus_precatorius",
-      "wikipedia_source": null,
+      "wikipedia_source": "species",
       "biomass_gtc": null,
       "biomass_low_gtc": null,
       "biomass_high_gtc": null,
@@ -23028,7 +23258,12 @@
       "body_mass_g": null,
       "body_volume_m3": null,
       "size_basis": "species",
-      "size_source": "gift-2020"
+      "size_source": "gift-2020",
+      "lifespan_years": 30.35,
+      "lifespan_basis": "class",
+      "lifespan_source": "anage-14",
+      "age_mya": 0,
+      "branch_length_mya": 11.5451
     },
     {
       "species_taxid": 2926319,
@@ -23056,12 +23291,17 @@
       "biomass_high_gtc": null,
       "biomass_wet_mt": null,
       "biomass_kind": null,
-      "body_length_m": null,
-      "body_width_m": null,
-      "body_mass_g": null,
-      "body_volume_m3": null,
-      "size_basis": null,
-      "size_source": null
+      "body_length_m": 0.00000175,
+      "body_width_m": 5e-7,
+      "body_mass_g": 7.437088607289224e-13,
+      "body_volume_m3": 7.082941530751642e-19,
+      "size_basis": "family",
+      "size_source": "madin-2020",
+      "lifespan_years": null,
+      "lifespan_basis": null,
+      "lifespan_source": null,
+      "age_mya": 0,
+      "branch_length_mya": 754.9703
     },
     {
       "species_taxid": 2486576,
@@ -23089,12 +23329,17 @@
       "biomass_high_gtc": null,
       "biomass_wet_mt": null,
       "biomass_kind": null,
-      "body_length_m": null,
-      "body_width_m": null,
-      "body_mass_g": null,
-      "body_volume_m3": null,
-      "size_basis": null,
-      "size_source": null
+      "body_length_m": 0.00000175,
+      "body_width_m": 5e-7,
+      "body_mass_g": 7.437088607289224e-13,
+      "body_volume_m3": 7.082941530751642e-19,
+      "size_basis": "family",
+      "size_source": "madin-2020",
+      "lifespan_years": null,
+      "lifespan_basis": null,
+      "lifespan_source": null,
+      "age_mya": 0,
+      "branch_length_mya": 754.9703
     },
     {
       "species_taxid": 2718527,
@@ -23122,12 +23367,17 @@
       "biomass_high_gtc": null,
       "biomass_wet_mt": null,
       "biomass_kind": null,
-      "body_length_m": null,
-      "body_width_m": null,
-      "body_mass_g": null,
-      "body_volume_m3": null,
-      "size_basis": null,
-      "size_source": null
+      "body_length_m": 0.00000175,
+      "body_width_m": 5e-7,
+      "body_mass_g": 7.437088607289224e-13,
+      "body_volume_m3": 7.082941530751642e-19,
+      "size_basis": "family",
+      "size_source": "madin-2020",
+      "lifespan_years": null,
+      "lifespan_basis": null,
+      "lifespan_source": null,
+      "age_mya": 0,
+      "branch_length_mya": 377.4852
     },
     {
       "species_taxid": 2291993,
@@ -23155,12 +23405,17 @@
       "biomass_high_gtc": null,
       "biomass_wet_mt": null,
       "biomass_kind": null,
-      "body_length_m": null,
-      "body_width_m": null,
-      "body_mass_g": null,
-      "body_volume_m3": null,
-      "size_basis": null,
-      "size_source": null
+      "body_length_m": 0.00000175,
+      "body_width_m": 5e-7,
+      "body_mass_g": 7.437088607289224e-13,
+      "body_volume_m3": 7.082941530751642e-19,
+      "size_basis": "family",
+      "size_source": "madin-2020",
+      "lifespan_years": null,
+      "lifespan_basis": null,
+      "lifespan_source": null,
+      "age_mya": 0,
+      "branch_length_mya": 377.4852
     },
     {
       "species_taxid": 2291994,
@@ -23188,12 +23443,17 @@
       "biomass_high_gtc": null,
       "biomass_wet_mt": null,
       "biomass_kind": null,
-      "body_length_m": null,
-      "body_width_m": null,
-      "body_mass_g": null,
-      "body_volume_m3": null,
-      "size_basis": null,
-      "size_source": null
+      "body_length_m": 0.00000175,
+      "body_width_m": 5e-7,
+      "body_mass_g": 7.437088607289224e-13,
+      "body_volume_m3": 7.082941530751642e-19,
+      "size_basis": "family",
+      "size_source": "madin-2020",
+      "lifespan_years": null,
+      "lifespan_basis": null,
+      "lifespan_source": null,
+      "age_mya": 0,
+      "branch_length_mya": 377.4852
     },
     {
       "species_taxid": 2291995,
@@ -23221,12 +23481,17 @@
       "biomass_high_gtc": null,
       "biomass_wet_mt": null,
       "biomass_kind": null,
-      "body_length_m": null,
-      "body_width_m": null,
-      "body_mass_g": null,
-      "body_volume_m3": null,
-      "size_basis": null,
-      "size_source": null
+      "body_length_m": 0.00000175,
+      "body_width_m": 5e-7,
+      "body_mass_g": 7.437088607289224e-13,
+      "body_volume_m3": 7.082941530751642e-19,
+      "size_basis": "family",
+      "size_source": "madin-2020",
+      "lifespan_years": null,
+      "lifespan_basis": null,
+      "lifespan_source": null,
+      "age_mya": 0,
+      "branch_length_mya": 377.4852
     },
     {
       "species_taxid": 2291996,
@@ -23254,12 +23519,17 @@
       "biomass_high_gtc": null,
       "biomass_wet_mt": null,
       "biomass_kind": null,
-      "body_length_m": null,
-      "body_width_m": null,
-      "body_mass_g": null,
-      "body_volume_m3": null,
-      "size_basis": null,
-      "size_source": null
+      "body_length_m": 0.00000175,
+      "body_width_m": 5e-7,
+      "body_mass_g": 7.437088607289224e-13,
+      "body_volume_m3": 7.082941530751642e-19,
+      "size_basis": "family",
+      "size_source": "madin-2020",
+      "lifespan_years": null,
+      "lifespan_basis": null,
+      "lifespan_source": null,
+      "age_mya": 0,
+      "branch_length_mya": 377.4852
     },
     {
       "species_taxid": 2292277,
@@ -23287,12 +23557,17 @@
       "biomass_high_gtc": null,
       "biomass_wet_mt": null,
       "biomass_kind": null,
-      "body_length_m": null,
-      "body_width_m": null,
-      "body_mass_g": null,
-      "body_volume_m3": null,
-      "size_basis": null,
-      "size_source": null
+      "body_length_m": 0.00000175,
+      "body_width_m": 5e-7,
+      "body_mass_g": 7.437088607289224e-13,
+      "body_volume_m3": 7.082941530751642e-19,
+      "size_basis": "family",
+      "size_source": "madin-2020",
+      "lifespan_years": null,
+      "lifespan_basis": null,
+      "lifespan_source": null,
+      "age_mya": 0,
+      "branch_length_mya": 377.4852
     },
     {
       "species_taxid": 2292278,
@@ -23320,12 +23595,17 @@
       "biomass_high_gtc": null,
       "biomass_wet_mt": null,
       "biomass_kind": null,
-      "body_length_m": null,
-      "body_width_m": null,
-      "body_mass_g": null,
-      "body_volume_m3": null,
-      "size_basis": null,
-      "size_source": null
+      "body_length_m": 0.00000175,
+      "body_width_m": 5e-7,
+      "body_mass_g": 7.437088607289224e-13,
+      "body_volume_m3": 7.082941530751642e-19,
+      "size_basis": "family",
+      "size_source": "madin-2020",
+      "lifespan_years": null,
+      "lifespan_basis": null,
+      "lifespan_source": null,
+      "age_mya": 0,
+      "branch_length_mya": 377.4852
     },
     {
       "species_taxid": 2292279,
@@ -23353,12 +23633,17 @@
       "biomass_high_gtc": null,
       "biomass_wet_mt": null,
       "biomass_kind": null,
-      "body_length_m": null,
-      "body_width_m": null,
-      "body_mass_g": null,
-      "body_volume_m3": null,
-      "size_basis": null,
-      "size_source": null
+      "body_length_m": 0.00000175,
+      "body_width_m": 5e-7,
+      "body_mass_g": 7.437088607289224e-13,
+      "body_volume_m3": 7.082941530751642e-19,
+      "size_basis": "family",
+      "size_source": "madin-2020",
+      "lifespan_years": null,
+      "lifespan_basis": null,
+      "lifespan_source": null,
+      "age_mya": 0,
+      "branch_length_mya": 377.4852
     },
     {
       "species_taxid": 665102,
@@ -23391,7 +23676,12 @@
       "body_mass_g": 1.2240273296916554e-17,
       "body_volume_m3": 1.1657403139920527e-23,
       "size_basis": "family",
-      "size_source": "viralzone-ictv"
+      "size_source": "viralzone-ictv",
+      "lifespan_years": null,
+      "lifespan_basis": null,
+      "lifespan_source": null,
+      "age_mya": 0,
+      "branch_length_mya": 409.0909
     },
     {
       "species_taxid": 2926907,
@@ -23419,12 +23709,17 @@
       "biomass_high_gtc": null,
       "biomass_wet_mt": null,
       "biomass_kind": null,
-      "body_length_m": null,
-      "body_width_m": null,
-      "body_mass_g": null,
-      "body_volume_m3": null,
-      "size_basis": null,
-      "size_source": null
+      "body_length_m": 0.0000024999999999999998,
+      "body_width_m": 5e-7,
+      "body_mass_g": 5.455179293417826e-13,
+      "body_volume_m3": 5.19540885087412e-19,
+      "size_basis": "family",
+      "size_source": "madin-2020",
+      "lifespan_years": null,
+      "lifespan_basis": null,
+      "lifespan_source": null,
+      "age_mya": 0,
+      "branch_length_mya": 61.2296
     },
     {
       "species_taxid": 2182787,
@@ -23452,12 +23747,17 @@
       "biomass_high_gtc": null,
       "biomass_wet_mt": null,
       "biomass_kind": null,
-      "body_length_m": null,
-      "body_width_m": null,
-      "body_mass_g": null,
-      "body_volume_m3": null,
-      "size_basis": null,
-      "size_source": null
+      "body_length_m": 0.00000275,
+      "body_width_m": 7e-7,
+      "body_mass_g": 8.068002633500288e-13,
+      "body_volume_m3": 7.683812031905035e-19,
+      "size_basis": "order",
+      "size_source": "madin-2020",
+      "lifespan_years": 0.01,
+      "lifespan_basis": "class",
+      "lifespan_source": "anage-14",
+      "age_mya": 0,
+      "branch_length_mya": 620.1584
     },
     {
       "species_taxid": 2320200,
@@ -23485,12 +23785,17 @@
       "biomass_high_gtc": null,
       "biomass_wet_mt": null,
       "biomass_kind": null,
-      "body_length_m": null,
-      "body_width_m": null,
-      "body_mass_g": null,
-      "body_volume_m3": null,
-      "size_basis": null,
-      "size_source": null
+      "body_length_m": 0.00000275,
+      "body_width_m": 7e-7,
+      "body_mass_g": 8.068002633500288e-13,
+      "body_volume_m3": 7.683812031905035e-19,
+      "size_basis": "order",
+      "size_source": "madin-2020",
+      "lifespan_years": 0.01,
+      "lifespan_basis": "class",
+      "lifespan_source": "anage-14",
+      "age_mya": 0,
+      "branch_length_mya": 310.0792
     },
     {
       "species_taxid": 2881234,
@@ -23518,12 +23823,17 @@
       "biomass_high_gtc": null,
       "biomass_wet_mt": null,
       "biomass_kind": null,
-      "body_length_m": null,
-      "body_width_m": null,
-      "body_mass_g": null,
-      "body_volume_m3": null,
-      "size_basis": null,
-      "size_source": null
+      "body_length_m": 0.0000014499999999999999,
+      "body_width_m": 6.5e-7,
+      "body_mass_g": 4.17488211230956e-13,
+      "body_volume_m3": 3.976078202199581e-19,
+      "size_basis": "family",
+      "size_source": "madin-2020",
+      "lifespan_years": null,
+      "lifespan_basis": null,
+      "lifespan_source": null,
+      "age_mya": 0,
+      "branch_length_mya": 3.8507
     },
     {
       "species_taxid": 1817405,
@@ -23551,12 +23861,17 @@
       "biomass_high_gtc": null,
       "biomass_wet_mt": null,
       "biomass_kind": null,
-      "body_length_m": null,
-      "body_width_m": null,
-      "body_mass_g": null,
-      "body_volume_m3": null,
-      "size_basis": null,
-      "size_source": null
+      "body_length_m": 0.0000024999999999999998,
+      "body_width_m": 7.75e-7,
+      "body_mass_g": 1.2756584232056994e-12,
+      "body_volume_m3": 1.214912784005428e-18,
+      "size_basis": "order",
+      "size_source": "madin-2020",
+      "lifespan_years": null,
+      "lifespan_basis": null,
+      "lifespan_source": null,
+      "age_mya": 0,
+      "branch_length_mya": 476.508
     },
     {
       "species_taxid": 1766203,
@@ -23584,12 +23899,17 @@
       "biomass_high_gtc": null,
       "biomass_wet_mt": null,
       "biomass_kind": null,
-      "body_length_m": null,
-      "body_width_m": null,
-      "body_mass_g": null,
-      "body_volume_m3": null,
-      "size_basis": null,
-      "size_source": null
+      "body_length_m": 0.0000057,
+      "body_width_m": 9.499999999999999e-7,
+      "body_mass_g": 4.18951997057988e-12,
+      "body_volume_m3": 3.990019019599885e-18,
+      "size_basis": "family",
+      "size_source": "madin-2020",
+      "lifespan_years": null,
+      "lifespan_basis": null,
+      "lifespan_source": null,
+      "age_mya": 0,
+      "branch_length_mya": 9.7067
     },
     {
       "species_taxid": 3035615,
@@ -23617,12 +23937,17 @@
       "biomass_high_gtc": null,
       "biomass_wet_mt": null,
       "biomass_kind": null,
-      "body_length_m": null,
-      "body_width_m": null,
-      "body_mass_g": null,
-      "body_volume_m3": null,
-      "size_basis": null,
-      "size_source": null
+      "body_length_m": 0.0000057,
+      "body_width_m": 9.499999999999999e-7,
+      "body_mass_g": 4.18951997057988e-12,
+      "body_volume_m3": 3.990019019599885e-18,
+      "size_basis": "family",
+      "size_source": "madin-2020",
+      "lifespan_years": null,
+      "lifespan_basis": null,
+      "lifespan_source": null,
+      "age_mya": 0,
+      "branch_length_mya": 4.8534
     },
     {
       "species_taxid": 596095,
@@ -23650,12 +23975,17 @@
       "biomass_high_gtc": null,
       "biomass_wet_mt": null,
       "biomass_kind": null,
-      "body_length_m": null,
-      "body_width_m": null,
-      "body_mass_g": null,
-      "body_volume_m3": null,
-      "size_basis": null,
-      "size_source": null
+      "body_length_m": 0.0000019749999999999997,
+      "body_width_m": 7.25e-7,
+      "body_mass_g": 6.229680057298134e-13,
+      "body_volume_m3": 5.933028625998222e-19,
+      "size_basis": "class",
+      "size_source": "madin-2020",
+      "lifespan_years": 0.01,
+      "lifespan_basis": "class",
+      "lifespan_source": "anage-14",
+      "age_mya": 0,
+      "branch_length_mya": 740.4901
     },
     {
       "species_taxid": 2733576,
@@ -23688,7 +24018,12 @@
       "body_mass_g": 5.34384910375624e-16,
       "body_volume_m3": 5.089380098815467e-22,
       "size_basis": "family",
-      "size_source": "viralzone-ictv"
+      "size_source": "viralzone-ictv",
+      "lifespan_years": null,
+      "lifespan_basis": null,
+      "lifespan_source": null,
+      "age_mya": 0,
+      "branch_length_mya": 525
     },
     {
       "species_taxid": 2733574,
@@ -23721,7 +24056,12 @@
       "body_mass_g": 5.34384910375624e-16,
       "body_volume_m3": 5.089380098815467e-22,
       "size_basis": "family",
-      "size_source": "viralzone-ictv"
+      "size_source": "viralzone-ictv",
+      "lifespan_years": null,
+      "lifespan_basis": null,
+      "lifespan_source": null,
+      "age_mya": 0,
+      "branch_length_mya": 525
     },
     {
       "species_taxid": 2733575,
@@ -23754,7 +24094,12 @@
       "body_mass_g": 5.34384910375624e-16,
       "body_volume_m3": 5.089380098815467e-22,
       "size_basis": "family",
-      "size_source": "viralzone-ictv"
+      "size_source": "viralzone-ictv",
+      "lifespan_years": null,
+      "lifespan_basis": null,
+      "lifespan_source": null,
+      "age_mya": 0,
+      "branch_length_mya": 525
     },
     {
       "species_taxid": 2733577,
@@ -23787,7 +24132,12 @@
       "body_mass_g": 5.34384910375624e-16,
       "body_volume_m3": 5.089380098815467e-22,
       "size_basis": "family",
-      "size_source": "viralzone-ictv"
+      "size_source": "viralzone-ictv",
+      "lifespan_years": null,
+      "lifespan_basis": null,
+      "lifespan_source": null,
+      "age_mya": 0,
+      "branch_length_mya": 525
     },
     {
       "species_taxid": 1982901,
@@ -23820,7 +24170,12 @@
       "body_mass_g": 5.34384910375624e-16,
       "body_volume_m3": 5.089380098815467e-22,
       "size_basis": "family",
-      "size_source": "viralzone-ictv"
+      "size_source": "viralzone-ictv",
+      "lifespan_years": null,
+      "lifespan_basis": null,
+      "lifespan_source": null,
+      "age_mya": 0,
+      "branch_length_mya": 787.5
     },
     {
       "species_taxid": 1982902,
@@ -23853,7 +24208,12 @@
       "body_mass_g": 5.34384910375624e-16,
       "body_volume_m3": 5.089380098815467e-22,
       "size_basis": "family",
-      "size_source": "viralzone-ictv"
+      "size_source": "viralzone-ictv",
+      "lifespan_years": null,
+      "lifespan_basis": null,
+      "lifespan_source": null,
+      "age_mya": 0,
+      "branch_length_mya": 787.5
     },
     {
       "species_taxid": 1982903,
@@ -23886,7 +24246,12 @@
       "body_mass_g": 5.34384910375624e-16,
       "body_volume_m3": 5.089380098815467e-22,
       "size_basis": "family",
-      "size_source": "viralzone-ictv"
+      "size_source": "viralzone-ictv",
+      "lifespan_years": null,
+      "lifespan_basis": null,
+      "lifespan_source": null,
+      "age_mya": 0,
+      "branch_length_mya": 787.5
     },
     {
       "species_taxid": 2955229,
@@ -23919,7 +24284,12 @@
       "body_mass_g": 5.34384910375624e-16,
       "body_volume_m3": 5.089380098815467e-22,
       "size_basis": "family",
-      "size_source": "viralzone-ictv"
+      "size_source": "viralzone-ictv",
+      "lifespan_years": null,
+      "lifespan_basis": null,
+      "lifespan_source": null,
+      "age_mya": 0,
+      "branch_length_mya": 787.5
     },
     {
       "species_taxid": 2843630,
@@ -23952,7 +24322,12 @@
       "body_mass_g": 1.201575741443235e-15,
       "body_volume_m3": 1.1443578489935572e-21,
       "size_basis": "family",
-      "size_source": "viralzone-ictv"
+      "size_source": "viralzone-ictv",
+      "lifespan_years": null,
+      "lifespan_basis": null,
+      "lifespan_source": null,
+      "age_mya": 0,
+      "branch_length_mya": 466.6667
     },
     {
       "species_taxid": 3425967,
@@ -23980,12 +24355,17 @@
       "biomass_high_gtc": null,
       "biomass_wet_mt": null,
       "biomass_kind": null,
-      "body_length_m": null,
-      "body_width_m": null,
-      "body_mass_g": null,
-      "body_volume_m3": null,
-      "size_basis": null,
-      "size_source": null
+      "body_length_m": 1.7e-8,
+      "body_width_m": 1.7e-8,
+      "body_mass_g": 2.7010628237401643e-18,
+      "body_volume_m3": 2.5724407845144423e-24,
+      "size_basis": "class",
+      "size_source": "viralzone-ictv",
+      "lifespan_years": null,
+      "lifespan_basis": null,
+      "lifespan_source": null,
+      "age_mya": 0,
+      "branch_length_mya": 511.3636
     },
     {
       "species_taxid": 3425968,
@@ -24013,12 +24393,17 @@
       "biomass_high_gtc": null,
       "biomass_wet_mt": null,
       "biomass_kind": null,
-      "body_length_m": null,
-      "body_width_m": null,
-      "body_mass_g": null,
-      "body_volume_m3": null,
-      "size_basis": null,
-      "size_source": null
+      "body_length_m": 1.7e-8,
+      "body_width_m": 1.7e-8,
+      "body_mass_g": 2.7010628237401643e-18,
+      "body_volume_m3": 2.5724407845144423e-24,
+      "size_basis": "class",
+      "size_source": "viralzone-ictv",
+      "lifespan_years": null,
+      "lifespan_basis": null,
+      "lifespan_source": null,
+      "age_mya": 0,
+      "branch_length_mya": 511.3636
     },
     {
       "species_taxid": 3425969,
@@ -24046,12 +24431,17 @@
       "biomass_high_gtc": null,
       "biomass_wet_mt": null,
       "biomass_kind": null,
-      "body_length_m": null,
-      "body_width_m": null,
-      "body_mass_g": null,
-      "body_volume_m3": null,
-      "size_basis": null,
-      "size_source": null
+      "body_length_m": 1.7e-8,
+      "body_width_m": 1.7e-8,
+      "body_mass_g": 2.7010628237401643e-18,
+      "body_volume_m3": 2.5724407845144423e-24,
+      "size_basis": "class",
+      "size_source": "viralzone-ictv",
+      "lifespan_years": null,
+      "lifespan_basis": null,
+      "lifespan_source": null,
+      "age_mya": 0,
+      "branch_length_mya": 511.3636
     },
     {
       "species_taxid": 3425970,
@@ -24079,12 +24469,17 @@
       "biomass_high_gtc": null,
       "biomass_wet_mt": null,
       "biomass_kind": null,
-      "body_length_m": null,
-      "body_width_m": null,
-      "body_mass_g": null,
-      "body_volume_m3": null,
-      "size_basis": null,
-      "size_source": null
+      "body_length_m": 1.7e-8,
+      "body_width_m": 1.7e-8,
+      "body_mass_g": 2.7010628237401643e-18,
+      "body_volume_m3": 2.5724407845144423e-24,
+      "size_basis": "class",
+      "size_source": "viralzone-ictv",
+      "lifespan_years": null,
+      "lifespan_basis": null,
+      "lifespan_source": null,
+      "age_mya": 0,
+      "branch_length_mya": 511.3636
     },
     {
       "species_taxid": 3425971,
@@ -24112,12 +24507,17 @@
       "biomass_high_gtc": null,
       "biomass_wet_mt": null,
       "biomass_kind": null,
-      "body_length_m": null,
-      "body_width_m": null,
-      "body_mass_g": null,
-      "body_volume_m3": null,
-      "size_basis": null,
-      "size_source": null
+      "body_length_m": 1.7e-8,
+      "body_width_m": 1.7e-8,
+      "body_mass_g": 2.7010628237401643e-18,
+      "body_volume_m3": 2.5724407845144423e-24,
+      "size_basis": "class",
+      "size_source": "viralzone-ictv",
+      "lifespan_years": null,
+      "lifespan_basis": null,
+      "lifespan_source": null,
+      "age_mya": 0,
+      "branch_length_mya": 511.3636
     },
     {
       "species_taxid": 3425972,
@@ -24145,12 +24545,17 @@
       "biomass_high_gtc": null,
       "biomass_wet_mt": null,
       "biomass_kind": null,
-      "body_length_m": null,
-      "body_width_m": null,
-      "body_mass_g": null,
-      "body_volume_m3": null,
-      "size_basis": null,
-      "size_source": null
+      "body_length_m": 1.7e-8,
+      "body_width_m": 1.7e-8,
+      "body_mass_g": 2.7010628237401643e-18,
+      "body_volume_m3": 2.5724407845144423e-24,
+      "size_basis": "class",
+      "size_source": "viralzone-ictv",
+      "lifespan_years": null,
+      "lifespan_basis": null,
+      "lifespan_source": null,
+      "age_mya": 0,
+      "branch_length_mya": 511.3636
     },
     {
       "species_taxid": 3425973,
@@ -24178,12 +24583,17 @@
       "biomass_high_gtc": null,
       "biomass_wet_mt": null,
       "biomass_kind": null,
-      "body_length_m": null,
-      "body_width_m": null,
-      "body_mass_g": null,
-      "body_volume_m3": null,
-      "size_basis": null,
-      "size_source": null
+      "body_length_m": 1.7e-8,
+      "body_width_m": 1.7e-8,
+      "body_mass_g": 2.7010628237401643e-18,
+      "body_volume_m3": 2.5724407845144423e-24,
+      "size_basis": "class",
+      "size_source": "viralzone-ictv",
+      "lifespan_years": null,
+      "lifespan_basis": null,
+      "lifespan_source": null,
+      "age_mya": 0,
+      "branch_length_mya": 511.3636
     },
     {
       "species_taxid": 5755,
@@ -24216,7 +24626,12 @@
       "body_mass_g": 4.398229715025709e-9,
       "body_volume_m3": 4.188790204786389e-15,
       "size_basis": "genus",
-      "size_source": "protist-bnid"
+      "size_source": "protist-bnid",
+      "lifespan_years": null,
+      "lifespan_basis": null,
+      "lifespan_source": null,
+      "age_mya": 0,
+      "branch_length_mya": 201.0571
     },
     {
       "species_taxid": 2080449,
@@ -24244,12 +24659,17 @@
       "biomass_high_gtc": null,
       "biomass_wet_mt": null,
       "biomass_kind": null,
-      "body_length_m": null,
-      "body_width_m": null,
-      "body_mass_g": null,
-      "body_volume_m3": null,
-      "size_basis": null,
-      "size_source": null
+      "body_length_m": 2e-8,
+      "body_width_m": 2e-8,
+      "body_mass_g": 4.398229715025711e-18,
+      "body_volume_m3": 4.188790204786391e-24,
+      "size_basis": "domain",
+      "size_source": "viralzone-ictv",
+      "lifespan_years": null,
+      "lifespan_basis": null,
+      "lifespan_source": null,
+      "age_mya": 0,
+      "branch_length_mya": 2916.6667
     },
     {
       "species_taxid": 133434,
@@ -24271,7 +24691,7 @@
       "release_date": "2026-01-22",
       "ncbi_url": "https://www.ncbi.nlm.nih.gov/datasets/genome/GCF_054643075.1/",
       "wikipedia_id": "Crown-of-thorns_starfish",
-      "wikipedia_source": null,
+      "wikipedia_source": "species",
       "biomass_gtc": null,
       "biomass_low_gtc": null,
       "biomass_high_gtc": null,
@@ -24282,7 +24702,12 @@
       "body_mass_g": 15.035617008818173,
       "body_volume_m3": 0.000015035617008818172,
       "size_basis": "family",
-      "size_source": "invertebrate-family"
+      "size_source": "invertebrate-family",
+      "lifespan_years": null,
+      "lifespan_basis": null,
+      "lifespan_source": null,
+      "age_mya": 0,
+      "branch_length_mya": 67.623
     },
     {
       "species_taxid": 57068,
@@ -24304,7 +24729,7 @@
       "release_date": "2014-05-27",
       "ncbi_url": "https://www.ncbi.nlm.nih.gov/datasets/genome/GCF_000695815.1/",
       "wikipedia_id": "Rifleman_(bird)",
-      "wikipedia_source": null,
+      "wikipedia_source": "species",
       "biomass_gtc": null,
       "biomass_low_gtc": null,
       "biomass_high_gtc": null,
@@ -24315,7 +24740,12 @@
       "body_mass_g": 6.9,
       "body_volume_m3": 0.0000069,
       "size_basis": "species",
-      "size_source": "avonet-2022"
+      "size_source": "avonet-2022",
+      "lifespan_years": 14,
+      "lifespan_basis": "order",
+      "lifespan_source": "anage-14",
+      "age_mya": 0,
+      "branch_length_mya": 19.6972
     },
     {
       "species_taxid": 80966,
@@ -24337,7 +24767,7 @@
       "release_date": "2022-01-11",
       "ncbi_url": "https://www.ncbi.nlm.nih.gov/datasets/genome/GCF_021347895.1/",
       "wikipedia_id": "Spiny_chromis",
-      "wikipedia_source": null,
+      "wikipedia_source": "species",
       "biomass_gtc": null,
       "biomass_low_gtc": null,
       "biomass_high_gtc": null,
@@ -24348,7 +24778,12 @@
       "body_mass_g": 40.96,
       "body_volume_m3": 0.00004096,
       "size_basis": "species",
-      "size_source": "fishbase"
+      "size_source": "fishbase",
+      "lifespan_years": 11,
+      "lifespan_basis": "family",
+      "lifespan_source": "anage-14",
+      "age_mya": 0,
+      "branch_length_mya": 29.2415
     },
     {
       "species_taxid": 8177,
@@ -24370,7 +24805,7 @@
       "release_date": "2020-10-12",
       "ncbi_url": "https://www.ncbi.nlm.nih.gov/datasets/genome/GCF_904848185.1/",
       "wikipedia_id": "Acanthopagrus_latus",
-      "wikipedia_source": null,
+      "wikipedia_source": "species",
       "biomass_gtc": null,
       "biomass_low_gtc": null,
       "biomass_high_gtc": null,
@@ -24381,7 +24816,12 @@
       "body_mass_g": 1500,
       "body_volume_m3": 0.0015,
       "size_basis": "species",
-      "size_source": "fishbase"
+      "size_source": "fishbase",
+      "lifespan_years": 20.5,
+      "lifespan_basis": "genus",
+      "lifespan_source": "anage-14",
+      "age_mya": 0,
+      "branch_length_mya": 26.6958
     },
     {
       "species_taxid": 442870,
@@ -24414,7 +24854,12 @@
       "body_mass_g": 1.9463540935774705e-12,
       "body_volume_m3": 1.853670565311877e-18,
       "size_basis": "species",
-      "size_source": "madin-2020"
+      "size_source": "madin-2020",
+      "lifespan_years": null,
+      "lifespan_basis": null,
+      "lifespan_source": null,
+      "age_mya": 0,
+      "branch_length_mya": 376.1857
     },
     {
       "species_taxid": 3059694,
@@ -24447,7 +24892,12 @@
       "body_mass_g": 3.5020904105892226e-16,
       "body_volume_m3": 3.3353242005611642e-22,
       "size_basis": "family",
-      "size_source": "viralzone-ictv"
+      "size_source": "viralzone-ictv",
+      "lifespan_years": null,
+      "lifespan_basis": null,
+      "lifespan_source": null,
+      "age_mya": 0,
+      "branch_length_mya": 560
     },
     {
       "species_taxid": 3059695,
@@ -24480,7 +24930,12 @@
       "body_mass_g": 3.5020904105892226e-16,
       "body_volume_m3": 3.3353242005611642e-22,
       "size_basis": "family",
-      "size_source": "viralzone-ictv"
+      "size_source": "viralzone-ictv",
+      "lifespan_years": null,
+      "lifespan_basis": null,
+      "lifespan_source": null,
+      "age_mya": 0,
+      "branch_length_mya": 560
     },
     {
       "species_taxid": 3059696,
@@ -24513,7 +24968,12 @@
       "body_mass_g": 3.5020904105892226e-16,
       "body_volume_m3": 3.3353242005611642e-22,
       "size_basis": "family",
-      "size_source": "viralzone-ictv"
+      "size_source": "viralzone-ictv",
+      "lifespan_years": null,
+      "lifespan_basis": null,
+      "lifespan_source": null,
+      "age_mya": 0,
+      "branch_length_mya": 560
     },
     {
       "species_taxid": 3059697,
@@ -24546,7 +25006,12 @@
       "body_mass_g": 3.5020904105892226e-16,
       "body_volume_m3": 3.3353242005611642e-22,
       "size_basis": "family",
-      "size_source": "viralzone-ictv"
+      "size_source": "viralzone-ictv",
+      "lifespan_years": null,
+      "lifespan_basis": null,
+      "lifespan_source": null,
+      "age_mya": 0,
+      "branch_length_mya": 560
     },
     {
       "species_taxid": 291968,
@@ -24579,7 +25044,12 @@
       "body_mass_g": 3.6003633557843273e-13,
       "body_volume_m3": 3.428917481699359e-19,
       "size_basis": "species",
-      "size_source": "madin-2020"
+      "size_source": "madin-2020",
+      "lifespan_years": null,
+      "lifespan_basis": null,
+      "lifespan_source": null,
+      "age_mya": 0,
+      "branch_length_mya": 16.4744
     },
     {
       "species_taxid": 215250,
@@ -24612,7 +25082,12 @@
       "body_mass_g": 7.514787802157209e-11,
       "body_volume_m3": 7.156940763959247e-17,
       "size_basis": "genus",
-      "size_source": "fungaltraits-2020"
+      "size_source": "fungaltraits-2020",
+      "lifespan_years": null,
+      "lifespan_basis": null,
+      "lifespan_source": null,
+      "age_mya": 0,
+      "branch_length_mya": 58.9994
     },
     {
       "species_taxid": 136180,
@@ -24634,7 +25109,7 @@
       "release_date": "2025-11-14",
       "ncbi_url": "https://www.ncbi.nlm.nih.gov/datasets/genome/GCF_053477335.1/",
       "wikipedia_id": "Acartia_tonsa",
-      "wikipedia_source": null,
+      "wikipedia_source": "species",
       "biomass_gtc": null,
       "biomass_low_gtc": null,
       "biomass_high_gtc": null,
@@ -24645,7 +25120,12 @@
       "body_mass_g": 0.00017888241695088636,
       "body_volume_m3": 1.7888241695088636e-10,
       "size_basis": "family",
-      "size_source": "invertebrate-family"
+      "size_source": "invertebrate-family",
+      "lifespan_years": null,
+      "lifespan_basis": null,
+      "lifespan_source": null,
+      "age_mya": 0,
+      "branch_length_mya": 68.8474
     },
     {
       "species_taxid": 1168547,
@@ -24678,7 +25158,12 @@
       "body_mass_g": 2.7010628237401643e-18,
       "body_volume_m3": 2.5724407845144423e-24,
       "size_basis": "family",
-      "size_source": "viralzone-ictv"
+      "size_source": "viralzone-ictv",
+      "lifespan_years": null,
+      "lifespan_basis": null,
+      "lifespan_source": null,
+      "age_mya": 0,
+      "branch_length_mya": 409.0909
     },
     {
       "species_taxid": 155978,
@@ -24706,12 +25191,17 @@
       "biomass_high_gtc": null,
       "biomass_wet_mt": null,
       "biomass_kind": null,
-      "body_length_m": null,
-      "body_width_m": null,
-      "body_mass_g": null,
-      "body_volume_m3": null,
-      "size_basis": null,
-      "size_source": null
+      "body_length_m": 0.000002,
+      "body_width_m": 0.0000011,
+      "body_mass_g": 1.629818998774215e-12,
+      "body_volume_m3": 1.552208570261157e-18,
+      "size_basis": "class",
+      "size_source": "madin-2020",
+      "lifespan_years": null,
+      "lifespan_basis": null,
+      "lifespan_source": null,
+      "age_mya": 0,
+      "branch_length_mya": 645.3283
     },
     {
       "species_taxid": 2740837,
@@ -24739,12 +25229,17 @@
       "biomass_high_gtc": null,
       "biomass_wet_mt": null,
       "biomass_kind": null,
-      "body_length_m": null,
-      "body_width_m": null,
-      "body_mass_g": null,
-      "body_volume_m3": null,
-      "size_basis": null,
-      "size_source": null
+      "body_length_m": 0.000002,
+      "body_width_m": 0.0000011,
+      "body_mass_g": 1.629818998774215e-12,
+      "body_volume_m3": 1.552208570261157e-18,
+      "size_basis": "class",
+      "size_source": "madin-2020",
+      "lifespan_years": null,
+      "lifespan_basis": null,
+      "lifespan_source": null,
+      "age_mya": 0,
+      "branch_length_mya": 322.6642
     },
     {
       "species_taxid": 310037,
@@ -24772,12 +25267,17 @@
       "biomass_high_gtc": null,
       "biomass_wet_mt": null,
       "biomass_kind": null,
-      "body_length_m": null,
-      "body_width_m": null,
-      "body_mass_g": null,
-      "body_volume_m3": null,
-      "size_basis": null,
-      "size_source": null
+      "body_length_m": 0.000002,
+      "body_width_m": 0.0000011,
+      "body_mass_g": 1.629818998774215e-12,
+      "body_volume_m3": 1.552208570261157e-18,
+      "size_basis": "class",
+      "size_source": "madin-2020",
+      "lifespan_years": null,
+      "lifespan_basis": null,
+      "lifespan_source": null,
+      "age_mya": 0,
+      "branch_length_mya": 322.6642
     },
     {
       "species_taxid": 2969217,
@@ -24805,12 +25305,17 @@
       "biomass_high_gtc": null,
       "biomass_wet_mt": null,
       "biomass_kind": null,
-      "body_length_m": null,
-      "body_width_m": null,
-      "body_mass_g": null,
-      "body_volume_m3": null,
-      "size_basis": null,
-      "size_source": null
+      "body_length_m": 0.000002,
+      "body_width_m": 0.0000011,
+      "body_mass_g": 1.629818998774215e-12,
+      "body_volume_m3": 1.552208570261157e-18,
+      "size_basis": "class",
+      "size_source": "madin-2020",
+      "lifespan_years": null,
+      "lifespan_basis": null,
+      "lifespan_source": null,
+      "age_mya": 0,
+      "branch_length_mya": 322.6642
     },
     {
       "species_taxid": 2969218,
@@ -24838,12 +25343,17 @@
       "biomass_high_gtc": null,
       "biomass_wet_mt": null,
       "biomass_kind": null,
-      "body_length_m": null,
-      "body_width_m": null,
-      "body_mass_g": null,
-      "body_volume_m3": null,
-      "size_basis": null,
-      "size_source": null
+      "body_length_m": 0.000002,
+      "body_width_m": 0.0000011,
+      "body_mass_g": 1.629818998774215e-12,
+      "body_volume_m3": 1.552208570261157e-18,
+      "size_basis": "class",
+      "size_source": "madin-2020",
+      "lifespan_years": null,
+      "lifespan_basis": null,
+      "lifespan_source": null,
+      "age_mya": 0,
+      "branch_length_mya": 322.6642
     },
     {
       "species_taxid": 2929456,
@@ -24871,12 +25381,17 @@
       "biomass_high_gtc": null,
       "biomass_wet_mt": null,
       "biomass_kind": null,
-      "body_length_m": null,
-      "body_width_m": null,
-      "body_mass_g": null,
-      "body_volume_m3": null,
-      "size_basis": null,
-      "size_source": null
+      "body_length_m": 0.000002,
+      "body_width_m": 0.0000011,
+      "body_mass_g": 1.629818998774215e-12,
+      "body_volume_m3": 1.552208570261157e-18,
+      "size_basis": "class",
+      "size_source": "madin-2020",
+      "lifespan_years": null,
+      "lifespan_basis": null,
+      "lifespan_source": null,
+      "age_mya": 0,
+      "branch_length_mya": 645.3283
     },
     {
       "species_taxid": 3425974,
@@ -24904,12 +25419,17 @@
       "biomass_high_gtc": null,
       "biomass_wet_mt": null,
       "biomass_kind": null,
-      "body_length_m": null,
-      "body_width_m": null,
-      "body_mass_g": null,
-      "body_volume_m3": null,
-      "size_basis": null,
-      "size_source": null
+      "body_length_m": 3.8e-8,
+      "body_width_m": 2.2000000000000002e-8,
+      "body_mass_g": 1.2240273296916554e-17,
+      "body_volume_m3": 1.1657403139920527e-23,
+      "size_basis": "order",
+      "size_source": "viralzone-ictv",
+      "lifespan_years": null,
+      "lifespan_basis": null,
+      "lifespan_source": null,
+      "age_mya": 0,
+      "branch_length_mya": 545.4545
     },
     {
       "species_taxid": 3425975,
@@ -24937,12 +25457,17 @@
       "biomass_high_gtc": null,
       "biomass_wet_mt": null,
       "biomass_kind": null,
-      "body_length_m": null,
-      "body_width_m": null,
-      "body_mass_g": null,
-      "body_volume_m3": null,
-      "size_basis": null,
-      "size_source": null
+      "body_length_m": 3.8e-8,
+      "body_width_m": 2.2000000000000002e-8,
+      "body_mass_g": 1.2240273296916554e-17,
+      "body_volume_m3": 1.1657403139920527e-23,
+      "size_basis": "order",
+      "size_source": "viralzone-ictv",
+      "lifespan_years": null,
+      "lifespan_basis": null,
+      "lifespan_source": null,
+      "age_mya": 0,
+      "branch_length_mya": 545.4545
     },
     {
       "species_taxid": 2053492,
@@ -24970,12 +25495,17 @@
       "biomass_high_gtc": null,
       "biomass_wet_mt": null,
       "biomass_kind": null,
-      "body_length_m": null,
-      "body_width_m": null,
-      "body_mass_g": null,
-      "body_volume_m3": null,
-      "size_basis": null,
-      "size_source": null
+      "body_length_m": 0.000001575,
+      "body_width_m": 6.5e-7,
+      "body_mass_g": 4.994052396733099e-13,
+      "body_volume_m3": 4.756240377841047e-19,
+      "size_basis": "class",
+      "size_source": "madin-2020",
+      "lifespan_years": null,
+      "lifespan_basis": null,
+      "lifespan_source": null,
+      "age_mya": 0,
+      "branch_length_mya": 374.4186
     },
     {
       "species_taxid": 3425976,
@@ -25008,7 +25538,12 @@
       "body_mass_g": 5.34384910375624e-16,
       "body_volume_m3": 5.089380098815467e-22,
       "size_basis": "family",
-      "size_source": "viralzone-ictv"
+      "size_source": "viralzone-ictv",
+      "lifespan_years": null,
+      "lifespan_basis": null,
+      "lifespan_source": null,
+      "age_mya": 0,
+      "branch_length_mya": 700
     },
     {
       "species_taxid": 2691583,
@@ -25036,12 +25571,17 @@
       "biomass_high_gtc": null,
       "biomass_wet_mt": null,
       "biomass_kind": null,
-      "body_length_m": null,
-      "body_width_m": null,
-      "body_mass_g": null,
-      "body_volume_m3": null,
-      "size_basis": null,
-      "size_source": null
+      "body_length_m": 0.0000016499999999999999,
+      "body_width_m": 7.5e-7,
+      "body_mass_g": 6.737881756401496e-13,
+      "body_volume_m3": 6.417030244191901e-19,
+      "size_basis": "family",
+      "size_source": "madin-2020",
+      "lifespan_years": 0.01,
+      "lifespan_basis": "order",
+      "lifespan_source": "anage-14",
+      "age_mya": 0,
+      "branch_length_mya": 82.8502
     },
     {
       "species_taxid": 2811394,
@@ -25069,12 +25609,17 @@
       "biomass_high_gtc": null,
       "biomass_wet_mt": null,
       "biomass_kind": null,
-      "body_length_m": null,
-      "body_width_m": null,
-      "body_mass_g": null,
-      "body_volume_m3": null,
-      "size_basis": null,
-      "size_source": null
+      "body_length_m": 0.0000016499999999999999,
+      "body_width_m": 7.5e-7,
+      "body_mass_g": 6.737881756401496e-13,
+      "body_volume_m3": 6.417030244191901e-19,
+      "size_basis": "family",
+      "size_source": "madin-2020",
+      "lifespan_years": 0.01,
+      "lifespan_basis": "order",
+      "lifespan_source": "anage-14",
+      "age_mya": 0,
+      "branch_length_mya": 41.4251
     },
     {
       "species_taxid": 3096008,
@@ -25102,12 +25647,17 @@
       "biomass_high_gtc": null,
       "biomass_wet_mt": null,
       "biomass_kind": null,
-      "body_length_m": null,
-      "body_width_m": null,
-      "body_mass_g": null,
-      "body_volume_m3": null,
-      "size_basis": null,
-      "size_source": null
+      "body_length_m": 0.0000016499999999999999,
+      "body_width_m": 7.5e-7,
+      "body_mass_g": 6.737881756401496e-13,
+      "body_volume_m3": 6.417030244191901e-19,
+      "size_basis": "family",
+      "size_source": "madin-2020",
+      "lifespan_years": 0.01,
+      "lifespan_basis": "order",
+      "lifespan_source": "anage-14",
+      "age_mya": 0,
+      "branch_length_mya": 41.4251
     },
     {
       "species_taxid": 58057,
@@ -25140,7 +25690,12 @@
       "body_mass_g": 384.84,
       "body_volume_m3": 0.00038483999999999995,
       "size_basis": "species",
-      "size_source": "combine-2021"
+      "size_source": "combine-2021",
+      "lifespan_years": 20.3,
+      "lifespan_basis": "family",
+      "lifespan_source": "anage-14",
+      "age_mya": 0,
+      "branch_length_mya": 17.56
     },
     {
       "species_taxid": 3369686,
@@ -25173,7 +25728,12 @@
       "body_mass_g": 352.43,
       "body_volume_m3": 0.00035243,
       "size_basis": "species",
-      "size_source": "combine-2021"
+      "size_source": "combine-2021",
+      "lifespan_years": 20.3,
+      "lifespan_basis": "family",
+      "lifespan_source": "anage-14",
+      "age_mya": 0,
+      "branch_length_mya": 11.2995
     },
     {
       "species_taxid": 505845,
@@ -25206,7 +25766,12 @@
       "body_mass_g": 1087.04,
       "body_volume_m3": 0.0010870399999999998,
       "size_basis": "species",
-      "size_source": "combine-2021"
+      "size_source": "combine-2021",
+      "lifespan_years": 20.3,
+      "lifespan_basis": "family",
+      "lifespan_source": "anage-14",
+      "age_mya": 0,
+      "branch_length_mya": 17.56
     },
     {
       "species_taxid": 3369687,
@@ -25239,7 +25804,12 @@
       "body_mass_g": 352.07,
       "body_volume_m3": 0.00035206999999999995,
       "size_basis": "species",
-      "size_source": "combine-2021"
+      "size_source": "combine-2021",
+      "lifespan_years": 20.3,
+      "lifespan_basis": "family",
+      "lifespan_source": "anage-14",
+      "age_mya": 0,
+      "branch_length_mya": 11.2995
     },
     {
       "species_taxid": 2933618,
@@ -25267,12 +25837,17 @@
       "biomass_high_gtc": 2.963e-9,
       "biomass_wet_mt": 0.00001387,
       "biomass_kind": "wild-land",
-      "body_length_m": null,
+      "body_length_m": 0.2026905,
       "body_width_m": null,
-      "body_mass_g": null,
-      "body_volume_m3": null,
-      "size_basis": null,
-      "size_source": null
+      "body_mass_g": 368.635,
+      "body_volume_m3": 0.00036863499999999997,
+      "size_basis": "genus",
+      "size_source": "combine-2021",
+      "lifespan_years": 20.3,
+      "lifespan_basis": "family",
+      "lifespan_source": "anage-14",
+      "age_mya": 0,
+      "branch_length_mya": 17.56
     },
     {
       "species_taxid": 258515,
@@ -25305,7 +25880,12 @@
       "body_mass_g": 4.3789874600224733e-13,
       "body_volume_m3": 4.1704642476404506e-19,
       "size_basis": "species",
-      "size_source": "madin-2020"
+      "size_source": "madin-2020",
+      "lifespan_years": null,
+      "lifespan_basis": null,
+      "lifespan_source": null,
+      "age_mya": 0,
+      "branch_length_mya": 33.2012
     },
     {
       "species_taxid": 2841535,
@@ -25338,7 +25918,12 @@
       "body_mass_g": 4.3789874600224733e-13,
       "body_volume_m3": 4.1704642476404506e-19,
       "size_basis": "genus",
-      "size_source": "madin-2020"
+      "size_source": "madin-2020",
+      "lifespan_years": null,
+      "lifespan_basis": null,
+      "lifespan_source": null,
+      "age_mya": 0,
+      "branch_length_mya": 16.6006
     },
     {
       "species_taxid": 2941233,
@@ -25366,12 +25951,17 @@
       "biomass_high_gtc": null,
       "biomass_wet_mt": null,
       "biomass_kind": null,
-      "body_length_m": null,
-      "body_width_m": null,
-      "body_mass_g": null,
-      "body_volume_m3": null,
-      "size_basis": null,
-      "size_source": null
+      "body_length_m": 0.000002,
+      "body_width_m": 9e-7,
+      "body_mass_g": 9.009842293569464e-13,
+      "body_volume_m3": 8.58080218435187e-19,
+      "size_basis": "family",
+      "size_source": "madin-2020",
+      "lifespan_years": null,
+      "lifespan_basis": null,
+      "lifespan_source": null,
+      "age_mya": 0,
+      "branch_length_mya": 123.6399
     },
     {
       "species_taxid": 879566,
@@ -25399,12 +25989,17 @@
       "biomass_high_gtc": null,
       "biomass_wet_mt": null,
       "biomass_kind": null,
-      "body_length_m": null,
-      "body_width_m": null,
-      "body_mass_g": null,
-      "body_volume_m3": null,
-      "size_basis": null,
-      "size_source": null
+      "body_length_m": 0.000002,
+      "body_width_m": 9e-7,
+      "body_mass_g": 9.009842293569464e-13,
+      "body_volume_m3": 8.58080218435187e-19,
+      "size_basis": "family",
+      "size_source": "madin-2020",
+      "lifespan_years": null,
+      "lifespan_basis": null,
+      "lifespan_source": null,
+      "age_mya": 0,
+      "branch_length_mya": 123.6399
     },
     {
       "species_taxid": 1872090,
@@ -25432,12 +26027,17 @@
       "biomass_high_gtc": null,
       "biomass_wet_mt": null,
       "biomass_kind": null,
-      "body_length_m": null,
-      "body_width_m": null,
-      "body_mass_g": null,
-      "body_volume_m3": null,
-      "size_basis": null,
-      "size_source": null
+      "body_length_m": 0.000002,
+      "body_width_m": 9e-7,
+      "body_mass_g": 9.009842293569464e-13,
+      "body_volume_m3": 8.58080218435187e-19,
+      "size_basis": "family",
+      "size_source": "madin-2020",
+      "lifespan_years": null,
+      "lifespan_basis": null,
+      "lifespan_source": null,
+      "age_mya": 0,
+      "branch_length_mya": 61.8199
     },
     {
       "species_taxid": 2755338,
@@ -25465,12 +26065,17 @@
       "biomass_high_gtc": null,
       "biomass_wet_mt": null,
       "biomass_kind": null,
-      "body_length_m": null,
-      "body_width_m": null,
-      "body_mass_g": null,
-      "body_volume_m3": null,
-      "size_basis": null,
-      "size_source": null
+      "body_length_m": 0.0000062499999999999995,
+      "body_width_m": 6.000000000000001e-7,
+      "body_mass_g": 1.6052335818906139e-12,
+      "body_volume_m3": 1.5287938875148704e-18,
+      "size_basis": "family",
+      "size_source": "madin-2020",
+      "lifespan_years": null,
+      "lifespan_basis": null,
+      "lifespan_source": null,
+      "age_mya": 0,
+      "branch_length_mya": 1267.2797
     },
     {
       "species_taxid": 3692757,
@@ -25498,12 +26103,17 @@
       "biomass_high_gtc": null,
       "biomass_wet_mt": null,
       "biomass_kind": null,
-      "body_length_m": null,
-      "body_width_m": null,
-      "body_mass_g": null,
-      "body_volume_m3": null,
-      "size_basis": null,
-      "size_source": null
+      "body_length_m": 0.0000062499999999999995,
+      "body_width_m": 6.000000000000001e-7,
+      "body_mass_g": 1.6052335818906139e-12,
+      "body_volume_m3": 1.5287938875148704e-18,
+      "size_basis": "family",
+      "size_source": "madin-2020",
+      "lifespan_years": null,
+      "lifespan_basis": null,
+      "lifespan_source": null,
+      "age_mya": 0,
+      "branch_length_mya": 633.6398
     },
     {
       "species_taxid": 1720083,
@@ -25531,12 +26141,17 @@
       "biomass_high_gtc": null,
       "biomass_wet_mt": null,
       "biomass_kind": null,
-      "body_length_m": null,
-      "body_width_m": null,
-      "body_mass_g": null,
-      "body_volume_m3": null,
-      "size_basis": null,
-      "size_source": null
+      "body_length_m": 0.000003,
+      "body_width_m": 8e-7,
+      "body_mass_g": 1.6144080141868002e-12,
+      "body_volume_m3": 1.5375314420826668e-18,
+      "size_basis": "family",
+      "size_source": "madin-2020",
+      "lifespan_years": null,
+      "lifespan_basis": null,
+      "lifespan_source": null,
+      "age_mya": 0,
+      "branch_length_mya": 177.7735
     },
     {
       "species_taxid": 2946587,
@@ -25564,12 +26179,17 @@
       "biomass_high_gtc": null,
       "biomass_wet_mt": null,
       "biomass_kind": null,
-      "body_length_m": null,
-      "body_width_m": null,
-      "body_mass_g": null,
-      "body_volume_m3": null,
-      "size_basis": null,
-      "size_source": null
+      "body_length_m": 0.00000175,
+      "body_width_m": 6.624999999999999e-7,
+      "body_mass_g": 5.497787143782137e-13,
+      "body_volume_m3": 5.235987755982988e-19,
+      "size_basis": "domain",
+      "size_source": "madin-2020",
+      "lifespan_years": null,
+      "lifespan_basis": null,
+      "lifespan_source": null,
+      "age_mya": 0,
+      "branch_length_mya": 454.4077
     },
     {
       "species_taxid": 2382,
@@ -25597,12 +26217,17 @@
       "biomass_high_gtc": null,
       "biomass_wet_mt": null,
       "biomass_kind": null,
-      "body_length_m": null,
-      "body_width_m": null,
-      "body_mass_g": null,
-      "body_volume_m3": null,
-      "size_basis": null,
-      "size_source": null
+      "body_length_m": 0.000002,
+      "body_width_m": 9e-7,
+      "body_mass_g": 9.009842293569464e-13,
+      "body_volume_m3": 8.58080218435187e-19,
+      "size_basis": "family",
+      "size_source": "madin-2020",
+      "lifespan_years": null,
+      "lifespan_basis": null,
+      "lifespan_source": null,
+      "age_mya": 0,
+      "branch_length_mya": 92.7299
     },
     {
       "species_taxid": 35830,
@@ -25635,7 +26260,12 @@
       "body_mass_g": 4.810563750809371e-13,
       "body_volume_m3": 4.581489286485115e-19,
       "size_basis": "species",
-      "size_source": "madin-2020"
+      "size_source": "madin-2020",
+      "lifespan_years": null,
+      "lifespan_basis": null,
+      "lifespan_source": null,
+      "age_mya": 0,
+      "branch_length_mya": 237.6254
     },
     {
       "species_taxid": 288965,
@@ -25668,7 +26298,12 @@
       "body_mass_g": 5.594342030494812e-13,
       "body_volume_m3": 5.32794479094744e-19,
       "size_basis": "species",
-      "size_source": "madin-2020"
+      "size_source": "madin-2020",
+      "lifespan_years": null,
+      "lifespan_basis": null,
+      "lifespan_source": null,
+      "age_mya": 0,
+      "branch_length_mya": 237.6254
     },
     {
       "species_taxid": 290052,
@@ -25701,7 +26336,12 @@
       "body_mass_g": 7.138876606201105e-13,
       "body_volume_m3": 6.79893010114391e-19,
       "size_basis": "species",
-      "size_source": "madin-2020"
+      "size_source": "madin-2020",
+      "lifespan_years": null,
+      "lifespan_basis": null,
+      "lifespan_source": null,
+      "age_mya": 0,
+      "branch_length_mya": 237.6254
     },
     {
       "species_taxid": 2487273,
@@ -25734,7 +26374,12 @@
       "body_mass_g": 7.138876606201105e-13,
       "body_volume_m3": 6.79893010114391e-19,
       "size_basis": "genus",
-      "size_source": "madin-2020"
+      "size_source": "madin-2020",
+      "lifespan_years": null,
+      "lifespan_basis": null,
+      "lifespan_source": null,
+      "age_mya": 0,
+      "branch_length_mya": 237.6254
     },
     {
       "species_taxid": 1677857,
@@ -25767,7 +26412,12 @@
       "body_mass_g": 7.138876606201105e-13,
       "body_volume_m3": 6.79893010114391e-19,
       "size_basis": "genus",
-      "size_source": "madin-2020"
+      "size_source": "madin-2020",
+      "lifespan_years": null,
+      "lifespan_basis": null,
+      "lifespan_source": null,
+      "age_mya": 0,
+      "branch_length_mya": 237.6254
     },
     {
       "species_taxid": 1872092,
@@ -25800,7 +26450,12 @@
       "body_mass_g": 7.138876606201105e-13,
       "body_volume_m3": 6.79893010114391e-19,
       "size_basis": "genus",
-      "size_source": "madin-2020"
+      "size_source": "madin-2020",
+      "lifespan_years": null,
+      "lifespan_basis": null,
+      "lifespan_source": null,
+      "age_mya": 0,
+      "branch_length_mya": 118.8127
     },
     {
       "species_taxid": 2841523,
@@ -25833,7 +26488,12 @@
       "body_mass_g": 7.138876606201105e-13,
       "body_volume_m3": 6.79893010114391e-19,
       "size_basis": "genus",
-      "size_source": "madin-2020"
+      "size_source": "madin-2020",
+      "lifespan_years": null,
+      "lifespan_basis": null,
+      "lifespan_source": null,
+      "age_mya": 0,
+      "branch_length_mya": 118.8127
     },
     {
       "species_taxid": 253314,
@@ -25866,7 +26526,12 @@
       "body_mass_g": 4.077704429397005e-12,
       "body_volume_m3": 3.883528027997148e-18,
       "size_basis": "species",
-      "size_source": "madin-2020"
+      "size_source": "madin-2020",
+      "lifespan_years": null,
+      "lifespan_basis": null,
+      "lifespan_source": null,
+      "age_mya": 0,
+      "branch_length_mya": 237.6254
     },
     {
       "species_taxid": 1515,
@@ -25899,7 +26564,12 @@
       "body_mass_g": 1.0539257954630356e-12,
       "body_volume_m3": 1.0037388528219387e-18,
       "size_basis": "species",
-      "size_source": "madin-2020"
+      "size_source": "madin-2020",
+      "lifespan_years": null,
+      "lifespan_basis": null,
+      "lifespan_source": null,
+      "age_mya": 0,
+      "branch_length_mya": 237.6254
     },
     {
       "species_taxid": 745369,
@@ -25932,7 +26602,12 @@
       "body_mass_g": 1.4426193465284328e-12,
       "body_volume_m3": 1.373923187169936e-18,
       "size_basis": "species",
-      "size_source": "madin-2020"
+      "size_source": "madin-2020",
+      "lifespan_years": null,
+      "lifespan_basis": null,
+      "lifespan_source": null,
+      "age_mya": 0,
+      "branch_length_mya": 166.7405
     },
     {
       "species_taxid": 1482736,
@@ -25965,7 +26640,12 @@
       "body_mass_g": 8.807455004338984e-13,
       "body_volume_m3": 8.388052385084747e-19,
       "size_basis": "genus",
-      "size_source": "madin-2020"
+      "size_source": "madin-2020",
+      "lifespan_years": null,
+      "lifespan_basis": null,
+      "lifespan_source": null,
+      "age_mya": 0,
+      "branch_length_mya": 166.7405
     },
     {
       "species_taxid": 1511,
@@ -25998,7 +26678,12 @@
       "body_mass_g": 3.1887165433936397e-13,
       "body_volume_m3": 3.036872898470133e-19,
       "size_basis": "species",
-      "size_source": "madin-2020"
+      "size_source": "madin-2020",
+      "lifespan_years": null,
+      "lifespan_basis": null,
+      "lifespan_source": null,
+      "age_mya": 0,
+      "branch_length_mya": 166.7405
     },
     {
       "species_taxid": 435,
@@ -26031,7 +26716,12 @@
       "body_mass_g": 9.15931338154104e-13,
       "body_volume_m3": 8.723155601467657e-19,
       "size_basis": "genus",
-      "size_source": "madin-2020"
+      "size_source": "madin-2020",
+      "lifespan_years": null,
+      "lifespan_basis": null,
+      "lifespan_source": null,
+      "age_mya": 0,
+      "branch_length_mya": 233.2782
     },
     {
       "species_taxid": 481146,
@@ -26064,7 +26754,12 @@
       "body_mass_g": 9.15931338154104e-13,
       "body_volume_m3": 8.723155601467657e-19,
       "size_basis": "genus",
-      "size_source": "madin-2020"
+      "size_source": "madin-2020",
+      "lifespan_years": null,
+      "lifespan_basis": null,
+      "lifespan_source": null,
+      "age_mya": 0,
+      "branch_length_mya": 466.5564
     },
     {
       "species_taxid": 178900,
@@ -26097,7 +26792,12 @@
       "body_mass_g": 9.15931338154104e-13,
       "body_volume_m3": 8.723155601467657e-19,
       "size_basis": "genus",
-      "size_source": "madin-2020"
+      "size_source": "madin-2020",
+      "lifespan_years": null,
+      "lifespan_basis": null,
+      "lifespan_source": null,
+      "age_mya": 0,
+      "branch_length_mya": 466.5564
     },
     {
       "species_taxid": 146475,
@@ -26130,7 +26830,12 @@
       "body_mass_g": 9.15931338154104e-13,
       "body_volume_m3": 8.723155601467657e-19,
       "size_basis": "genus",
-      "size_source": "madin-2020"
+      "size_source": "madin-2020",
+      "lifespan_years": null,
+      "lifespan_basis": null,
+      "lifespan_source": null,
+      "age_mya": 0,
+      "branch_length_mya": 466.5564
     },
     {
       "species_taxid": 1737472,
@@ -26163,7 +26868,12 @@
       "body_mass_g": 9.15931338154104e-13,
       "body_volume_m3": 8.723155601467657e-19,
       "size_basis": "genus",
-      "size_source": "madin-2020"
+      "size_source": "madin-2020",
+      "lifespan_years": null,
+      "lifespan_basis": null,
+      "lifespan_source": null,
+      "age_mya": 0,
+      "branch_length_mya": 466.5564
     },
     {
       "species_taxid": 104097,
@@ -26196,7 +26906,12 @@
       "body_mass_g": 9.15931338154104e-13,
       "body_volume_m3": 8.723155601467657e-19,
       "size_basis": "genus",
-      "size_source": "madin-2020"
+      "size_source": "madin-2020",
+      "lifespan_years": null,
+      "lifespan_basis": null,
+      "lifespan_source": null,
+      "age_mya": 0,
+      "branch_length_mya": 466.5564
     },
     {
       "species_taxid": 483199,
@@ -26229,7 +26944,12 @@
       "body_mass_g": 9.676105373056562e-13,
       "body_volume_m3": 9.215338450530059e-19,
       "size_basis": "species",
-      "size_source": "madin-2020"
+      "size_source": "madin-2020",
+      "lifespan_years": null,
+      "lifespan_basis": null,
+      "lifespan_source": null,
+      "age_mya": 0,
+      "branch_length_mya": 466.5564
     },
     {
       "species_taxid": 1737473,
@@ -26262,7 +26982,12 @@
       "body_mass_g": 9.15931338154104e-13,
       "body_volume_m3": 8.723155601467657e-19,
       "size_basis": "genus",
-      "size_source": "madin-2020"
+      "size_source": "madin-2020",
+      "lifespan_years": null,
+      "lifespan_basis": null,
+      "lifespan_source": null,
+      "age_mya": 0,
+      "branch_length_mya": 466.5564
     },
     {
       "species_taxid": 1260984,
@@ -26295,7 +27020,12 @@
       "body_mass_g": 9.15931338154104e-13,
       "body_volume_m3": 8.723155601467657e-19,
       "size_basis": "genus",
-      "size_source": "madin-2020"
+      "size_source": "madin-2020",
+      "lifespan_years": null,
+      "lifespan_basis": null,
+      "lifespan_source": null,
+      "age_mya": 0,
+      "branch_length_mya": 466.5564
     },
     {
       "species_taxid": 2817435,
@@ -26328,7 +27058,12 @@
       "body_mass_g": 9.15931338154104e-13,
       "body_volume_m3": 8.723155601467657e-19,
       "size_basis": "genus",
-      "size_source": "madin-2020"
+      "size_source": "madin-2020",
+      "lifespan_years": null,
+      "lifespan_basis": null,
+      "lifespan_source": null,
+      "age_mya": 0,
+      "branch_length_mya": 466.5564
     },
     {
       "species_taxid": 431306,
@@ -26361,7 +27096,12 @@
       "body_mass_g": 9.148317807253476e-13,
       "body_volume_m3": 8.712683625955692e-19,
       "size_basis": "species",
-      "size_source": "madin-2020"
+      "size_source": "madin-2020",
+      "lifespan_years": null,
+      "lifespan_basis": null,
+      "lifespan_source": null,
+      "age_mya": 0,
+      "branch_length_mya": 466.5564
     },
     {
       "species_taxid": 104101,
@@ -26394,7 +27134,12 @@
       "body_mass_g": 1.0687698207512472e-12,
       "body_volume_m3": 1.0178760197630926e-18,
       "size_basis": "species",
-      "size_source": "madin-2020"
+      "size_source": "madin-2020",
+      "lifespan_years": null,
+      "lifespan_basis": null,
+      "lifespan_source": null,
+      "age_mya": 0,
+      "branch_length_mya": 466.5564
     },
     {
       "species_taxid": 1332824,
@@ -26427,7 +27172,12 @@
       "body_mass_g": 9.15931338154104e-13,
       "body_volume_m3": 8.723155601467657e-19,
       "size_basis": "genus",
-      "size_source": "madin-2020"
+      "size_source": "madin-2020",
+      "lifespan_years": null,
+      "lifespan_basis": null,
+      "lifespan_source": null,
+      "age_mya": 0,
+      "branch_length_mya": 466.5564
     },
     {
       "species_taxid": 104100,
@@ -26460,7 +27210,12 @@
       "body_mass_g": 9.15931338154104e-13,
       "body_volume_m3": 8.723155601467657e-19,
       "size_basis": "genus",
-      "size_source": "madin-2020"
+      "size_source": "madin-2020",
+      "lifespan_years": null,
+      "lifespan_basis": null,
+      "lifespan_source": null,
+      "age_mya": 0,
+      "branch_length_mya": 466.5564
     },
     {
       "species_taxid": 178901,
@@ -26493,7 +27248,12 @@
       "body_mass_g": 9.15931338154104e-13,
       "body_volume_m3": 8.723155601467657e-19,
       "size_basis": "genus",
-      "size_source": "madin-2020"
+      "size_source": "madin-2020",
+      "lifespan_years": null,
+      "lifespan_basis": null,
+      "lifespan_source": null,
+      "age_mya": 0,
+      "branch_length_mya": 466.5564
     },
     {
       "species_taxid": 864732,
@@ -26526,7 +27286,12 @@
       "body_mass_g": 9.15931338154104e-13,
       "body_volume_m3": 8.723155601467657e-19,
       "size_basis": "genus",
-      "size_source": "madin-2020"
+      "size_source": "madin-2020",
+      "lifespan_years": null,
+      "lifespan_basis": null,
+      "lifespan_source": null,
+      "age_mya": 0,
+      "branch_length_mya": 466.5564
     },
     {
       "species_taxid": 285268,
@@ -26559,7 +27324,12 @@
       "body_mass_g": 3.154355373745002e-14,
       "body_volume_m3": 3.00414797499524e-20,
       "size_basis": "species",
-      "size_source": "madin-2020"
+      "size_source": "madin-2020",
+      "lifespan_years": null,
+      "lifespan_basis": null,
+      "lifespan_source": null,
+      "age_mya": 0,
+      "branch_length_mya": 466.5564
     },
     {
       "species_taxid": 304077,
@@ -26592,7 +27362,12 @@
       "body_mass_g": 2.4230122389433824e-12,
       "body_volume_m3": 2.3076307037556024e-18,
       "size_basis": "species",
-      "size_source": "madin-2020"
+      "size_source": "madin-2020",
+      "lifespan_years": null,
+      "lifespan_basis": null,
+      "lifespan_source": null,
+      "age_mya": 0,
+      "branch_length_mya": 466.5564
     },
     {
       "species_taxid": 1076594,
@@ -26625,7 +27400,12 @@
       "body_mass_g": 9.15931338154104e-13,
       "body_volume_m3": 8.723155601467657e-19,
       "size_basis": "genus",
-      "size_source": "madin-2020"
+      "size_source": "madin-2020",
+      "lifespan_years": null,
+      "lifespan_basis": null,
+      "lifespan_source": null,
+      "age_mya": 0,
+      "branch_length_mya": 466.5564
     },
     {
       "species_taxid": 146474,
@@ -26658,7 +27438,12 @@
       "body_mass_g": 9.15931338154104e-13,
       "body_volume_m3": 8.723155601467657e-19,
       "size_basis": "species",
-      "size_source": "madin-2020"
+      "size_source": "madin-2020",
+      "lifespan_years": null,
+      "lifespan_basis": null,
+      "lifespan_source": null,
+      "age_mya": 0,
+      "branch_length_mya": 466.5564
     },
     {
       "species_taxid": 104099,
@@ -26691,7 +27476,12 @@
       "body_mass_g": 9.15931338154104e-13,
       "body_volume_m3": 8.723155601467657e-19,
       "size_basis": "genus",
-      "size_source": "madin-2020"
+      "size_source": "madin-2020",
+      "lifespan_years": null,
+      "lifespan_basis": null,
+      "lifespan_source": null,
+      "age_mya": 0,
+      "branch_length_mya": 466.5564
     },
     {
       "species_taxid": 1633874,
@@ -26724,7 +27514,12 @@
       "body_mass_g": 9.15931338154104e-13,
       "body_volume_m3": 8.723155601467657e-19,
       "size_basis": "genus",
-      "size_source": "madin-2020"
+      "size_source": "madin-2020",
+      "lifespan_years": null,
+      "lifespan_basis": null,
+      "lifespan_source": null,
+      "age_mya": 0,
+      "branch_length_mya": 466.5564
     },
     {
       "species_taxid": 2500548,
@@ -26757,7 +27552,12 @@
       "body_mass_g": 9.15931338154104e-13,
       "body_volume_m3": 8.723155601467657e-19,
       "size_basis": "genus",
-      "size_source": "madin-2020"
+      "size_source": "madin-2020",
+      "lifespan_years": null,
+      "lifespan_basis": null,
+      "lifespan_source": null,
+      "age_mya": 0,
+      "branch_length_mya": 466.5564
     },
     {
       "species_taxid": 1076592,
@@ -26790,7 +27590,12 @@
       "body_mass_g": 9.15931338154104e-13,
       "body_volume_m3": 8.723155601467657e-19,
       "size_basis": "genus",
-      "size_source": "madin-2020"
+      "size_source": "madin-2020",
+      "lifespan_years": null,
+      "lifespan_basis": null,
+      "lifespan_source": null,
+      "age_mya": 0,
+      "branch_length_mya": 466.5564
     },
     {
       "species_taxid": 438,
@@ -26823,7 +27628,12 @@
       "body_mass_g": 9.15931338154104e-13,
       "body_volume_m3": 8.723155601467657e-19,
       "size_basis": "genus",
-      "size_source": "madin-2020"
+      "size_source": "madin-2020",
+      "lifespan_years": null,
+      "lifespan_basis": null,
+      "lifespan_source": null,
+      "age_mya": 0,
+      "branch_length_mya": 466.5564
     },
     {
       "species_taxid": 1076596,
@@ -26856,7 +27666,12 @@
       "body_mass_g": 9.15931338154104e-13,
       "body_volume_m3": 8.723155601467657e-19,
       "size_basis": "genus",
-      "size_source": "madin-2020"
+      "size_source": "madin-2020",
+      "lifespan_years": null,
+      "lifespan_basis": null,
+      "lifespan_source": null,
+      "age_mya": 0,
+      "branch_length_mya": 466.5564
     },
     {
       "species_taxid": 65959,
@@ -26889,7 +27704,12 @@
       "body_mass_g": 9.208793465835082e-13,
       "body_volume_m3": 8.770279491271507e-19,
       "size_basis": "species",
-      "size_source": "madin-2020"
+      "size_source": "madin-2020",
+      "lifespan_years": null,
+      "lifespan_basis": null,
+      "lifespan_source": null,
+      "age_mya": 0,
+      "branch_length_mya": 466.5564
     },
     {
       "species_taxid": 2661687,
@@ -26922,7 +27742,12 @@
       "body_mass_g": 9.15931338154104e-13,
       "body_volume_m3": 8.723155601467657e-19,
       "size_basis": "genus",
-      "size_source": "madin-2020"
+      "size_source": "madin-2020",
+      "lifespan_years": null,
+      "lifespan_basis": null,
+      "lifespan_source": null,
+      "age_mya": 0,
+      "branch_length_mya": 466.5564
     },
     {
       "species_taxid": 446692,
@@ -26955,7 +27780,12 @@
       "body_mass_g": 2.814867017616454e-13,
       "body_volume_m3": 2.68082573106329e-19,
       "size_basis": "species",
-      "size_source": "madin-2020"
+      "size_source": "madin-2020",
+      "lifespan_years": null,
+      "lifespan_basis": null,
+      "lifespan_source": null,
+      "age_mya": 0,
+      "branch_length_mya": 466.5564
     },
     {
       "species_taxid": 85325,
@@ -26988,7 +27818,12 @@
       "body_mass_g": 9.15931338154104e-13,
       "body_volume_m3": 8.723155601467657e-19,
       "size_basis": "genus",
-      "size_source": "madin-2020"
+      "size_source": "madin-2020",
+      "lifespan_years": null,
+      "lifespan_basis": null,
+      "lifespan_source": null,
+      "age_mya": 0,
+      "branch_length_mya": 466.5564
     },
     {
       "species_taxid": 440,
@@ -27021,7 +27856,12 @@
       "body_mass_g": 9.15931338154104e-13,
       "body_volume_m3": 8.723155601467657e-19,
       "size_basis": "genus",
-      "size_source": "madin-2020"
+      "size_source": "madin-2020",
+      "lifespan_years": null,
+      "lifespan_basis": null,
+      "lifespan_source": null,
+      "age_mya": 0,
+      "branch_length_mya": 233.2782
     },
     {
       "species_taxid": 3157859,
@@ -27054,7 +27894,12 @@
       "body_mass_g": 9.15931338154104e-13,
       "body_volume_m3": 8.723155601467657e-19,
       "size_basis": "genus",
-      "size_source": "madin-2020"
+      "size_source": "madin-2020",
+      "lifespan_years": null,
+      "lifespan_basis": null,
+      "lifespan_source": null,
+      "age_mya": 0,
+      "branch_length_mya": 233.2782
     },
     {
       "species_taxid": 3418370,
@@ -27087,7 +27932,12 @@
       "body_mass_g": 9.15931338154104e-13,
       "body_volume_m3": 8.723155601467657e-19,
       "size_basis": "genus",
-      "size_source": "madin-2020"
+      "size_source": "madin-2020",
+      "lifespan_years": null,
+      "lifespan_basis": null,
+      "lifespan_source": null,
+      "age_mya": 0,
+      "branch_length_mya": 233.2782
     },
     {
       "species_taxid": 3134142,
@@ -27120,7 +27970,12 @@
       "body_mass_g": 9.15931338154104e-13,
       "body_volume_m3": 8.723155601467657e-19,
       "size_basis": "genus",
-      "size_source": "madin-2020"
+      "size_source": "madin-2020",
+      "lifespan_years": null,
+      "lifespan_basis": null,
+      "lifespan_source": null,
+      "age_mya": 0,
+      "branch_length_mya": 233.2782
     },
     {
       "species_taxid": 2894186,
@@ -27153,7 +28008,12 @@
       "body_mass_g": 9.15931338154104e-13,
       "body_volume_m3": 8.723155601467657e-19,
       "size_basis": "genus",
-      "size_source": "madin-2020"
+      "size_source": "madin-2020",
+      "lifespan_years": null,
+      "lifespan_basis": null,
+      "lifespan_source": null,
+      "age_mya": 0,
+      "branch_length_mya": 233.2782
     },
     {
       "species_taxid": 1670658,
@@ -27186,7 +28046,12 @@
       "body_mass_g": 9.15931338154104e-13,
       "body_volume_m3": 8.723155601467657e-19,
       "size_basis": "genus",
-      "size_source": "madin-2020"
+      "size_source": "madin-2020",
+      "lifespan_years": null,
+      "lifespan_basis": null,
+      "lifespan_source": null,
+      "age_mya": 0,
+      "branch_length_mya": 233.2782
     },
     {
       "species_taxid": 2591079,
@@ -27219,7 +28084,12 @@
       "body_mass_g": 9.15931338154104e-13,
       "body_volume_m3": 8.723155601467657e-19,
       "size_basis": "genus",
-      "size_source": "madin-2020"
+      "size_source": "madin-2020",
+      "lifespan_years": null,
+      "lifespan_basis": null,
+      "lifespan_source": null,
+      "age_mya": 0,
+      "branch_length_mya": 233.2782
     },
     {
       "species_taxid": 2591078,
@@ -27252,7 +28122,12 @@
       "body_mass_g": 9.15931338154104e-13,
       "body_volume_m3": 8.723155601467657e-19,
       "size_basis": "genus",
-      "size_source": "madin-2020"
+      "size_source": "madin-2020",
+      "lifespan_years": null,
+      "lifespan_basis": null,
+      "lifespan_source": null,
+      "age_mya": 0,
+      "branch_length_mya": 233.2782
     },
     {
       "species_taxid": 2591090,
@@ -27285,7 +28160,12 @@
       "body_mass_g": 9.15931338154104e-13,
       "body_volume_m3": 8.723155601467657e-19,
       "size_basis": "genus",
-      "size_source": "madin-2020"
+      "size_source": "madin-2020",
+      "lifespan_years": null,
+      "lifespan_basis": null,
+      "lifespan_source": null,
+      "age_mya": 0,
+      "branch_length_mya": 233.2782
     },
     {
       "species_taxid": 2591081,
@@ -27318,7 +28198,12 @@
       "body_mass_g": 9.15931338154104e-13,
       "body_volume_m3": 8.723155601467657e-19,
       "size_basis": "genus",
-      "size_source": "madin-2020"
+      "size_source": "madin-2020",
+      "lifespan_years": null,
+      "lifespan_basis": null,
+      "lifespan_source": null,
+      "age_mya": 0,
+      "branch_length_mya": 233.2782
     },
     {
       "species_taxid": 2591088,
@@ -27351,7 +28236,12 @@
       "body_mass_g": 9.15931338154104e-13,
       "body_volume_m3": 8.723155601467657e-19,
       "size_basis": "genus",
-      "size_source": "madin-2020"
+      "size_source": "madin-2020",
+      "lifespan_years": null,
+      "lifespan_basis": null,
+      "lifespan_source": null,
+      "age_mya": 0,
+      "branch_length_mya": 233.2782
     },
     {
       "species_taxid": 2591089,
@@ -27384,7 +28274,12 @@
       "body_mass_g": 9.15931338154104e-13,
       "body_volume_m3": 8.723155601467657e-19,
       "size_basis": "genus",
-      "size_source": "madin-2020"
+      "size_source": "madin-2020",
+      "lifespan_years": null,
+      "lifespan_basis": null,
+      "lifespan_source": null,
+      "age_mya": 0,
+      "branch_length_mya": 233.2782
     },
     {
       "species_taxid": 2591083,
@@ -27417,7 +28312,12 @@
       "body_mass_g": 9.15931338154104e-13,
       "body_volume_m3": 8.723155601467657e-19,
       "size_basis": "genus",
-      "size_source": "madin-2020"
+      "size_source": "madin-2020",
+      "lifespan_years": null,
+      "lifespan_basis": null,
+      "lifespan_source": null,
+      "age_mya": 0,
+      "branch_length_mya": 233.2782
     },
     {
       "species_taxid": 2591080,
@@ -27450,7 +28350,12 @@
       "body_mass_g": 9.15931338154104e-13,
       "body_volume_m3": 8.723155601467657e-19,
       "size_basis": "genus",
-      "size_source": "madin-2020"
+      "size_source": "madin-2020",
+      "lifespan_years": null,
+      "lifespan_basis": null,
+      "lifespan_source": null,
+      "age_mya": 0,
+      "branch_length_mya": 233.2782
     },
     {
       "species_taxid": 2591082,
@@ -27483,7 +28388,12 @@
       "body_mass_g": 9.15931338154104e-13,
       "body_volume_m3": 8.723155601467657e-19,
       "size_basis": "genus",
-      "size_source": "madin-2020"
+      "size_source": "madin-2020",
+      "lifespan_years": null,
+      "lifespan_basis": null,
+      "lifespan_source": null,
+      "age_mya": 0,
+      "branch_length_mya": 233.2782
     },
     {
       "species_taxid": 2591085,
@@ -27516,7 +28426,12 @@
       "body_mass_g": 9.15931338154104e-13,
       "body_volume_m3": 8.723155601467657e-19,
       "size_basis": "genus",
-      "size_source": "madin-2020"
+      "size_source": "madin-2020",
+      "lifespan_years": null,
+      "lifespan_basis": null,
+      "lifespan_source": null,
+      "age_mya": 0,
+      "branch_length_mya": 233.2782
     },
     {
       "species_taxid": 2591086,
@@ -27549,7 +28464,12 @@
       "body_mass_g": 9.15931338154104e-13,
       "body_volume_m3": 8.723155601467657e-19,
       "size_basis": "genus",
-      "size_source": "madin-2020"
+      "size_source": "madin-2020",
+      "lifespan_years": null,
+      "lifespan_basis": null,
+      "lifespan_source": null,
+      "age_mya": 0,
+      "branch_length_mya": 233.2782
     },
     {
       "species_taxid": 2591087,
@@ -27582,7 +28502,12 @@
       "body_mass_g": 9.15931338154104e-13,
       "body_volume_m3": 8.723155601467657e-19,
       "size_basis": "genus",
-      "size_source": "madin-2020"
+      "size_source": "madin-2020",
+      "lifespan_years": null,
+      "lifespan_basis": null,
+      "lifespan_source": null,
+      "age_mya": 0,
+      "branch_length_mya": 233.2782
     },
     {
       "species_taxid": 2591084,
@@ -27615,7 +28540,12 @@
       "body_mass_g": 9.15931338154104e-13,
       "body_volume_m3": 8.723155601467657e-19,
       "size_basis": "genus",
-      "size_source": "madin-2020"
+      "size_source": "madin-2020",
+      "lifespan_years": null,
+      "lifespan_basis": null,
+      "lifespan_source": null,
+      "age_mya": 0,
+      "branch_length_mya": 233.2782
     },
     {
       "species_taxid": 2591091,
@@ -27648,7 +28578,12 @@
       "body_mass_g": 9.15931338154104e-13,
       "body_volume_m3": 8.723155601467657e-19,
       "size_basis": "genus",
-      "size_source": "madin-2020"
+      "size_source": "madin-2020",
+      "lifespan_years": null,
+      "lifespan_basis": null,
+      "lifespan_source": null,
+      "age_mya": 0,
+      "branch_length_mya": 233.2782
     },
     {
       "species_taxid": 1670661,
@@ -27681,7 +28616,12 @@
       "body_mass_g": 9.15931338154104e-13,
       "body_volume_m3": 8.723155601467657e-19,
       "size_basis": "genus",
-      "size_source": "madin-2020"
+      "size_source": "madin-2020",
+      "lifespan_years": null,
+      "lifespan_basis": null,
+      "lifespan_source": null,
+      "age_mya": 0,
+      "branch_length_mya": 233.2782
     },
     {
       "species_taxid": 1514894,
@@ -27714,7 +28654,12 @@
       "body_mass_g": 9.15931338154104e-13,
       "body_volume_m3": 8.723155601467657e-19,
       "size_basis": "genus",
-      "size_source": "madin-2020"
+      "size_source": "madin-2020",
+      "lifespan_years": null,
+      "lifespan_basis": null,
+      "lifespan_source": null,
+      "age_mya": 0,
+      "branch_length_mya": 233.2782
     },
     {
       "species_taxid": 1670660,
@@ -27747,7 +28692,12 @@
       "body_mass_g": 9.15931338154104e-13,
       "body_volume_m3": 8.723155601467657e-19,
       "size_basis": "genus",
-      "size_source": "madin-2020"
+      "size_source": "madin-2020",
+      "lifespan_years": null,
+      "lifespan_basis": null,
+      "lifespan_source": null,
+      "age_mya": 0,
+      "branch_length_mya": 233.2782
     },
     {
       "species_taxid": 3448738,
@@ -27780,7 +28730,12 @@
       "body_mass_g": 9.15931338154104e-13,
       "body_volume_m3": 8.723155601467657e-19,
       "size_basis": "genus",
-      "size_source": "madin-2020"
+      "size_source": "madin-2020",
+      "lifespan_years": null,
+      "lifespan_basis": null,
+      "lifespan_source": null,
+      "age_mya": 0,
+      "branch_length_mya": 233.2782
     },
     {
       "species_taxid": 3448609,
@@ -27813,7 +28768,12 @@
       "body_mass_g": 9.15931338154104e-13,
       "body_volume_m3": 8.723155601467657e-19,
       "size_basis": "genus",
-      "size_source": "madin-2020"
+      "size_source": "madin-2020",
+      "lifespan_years": null,
+      "lifespan_basis": null,
+      "lifespan_source": null,
+      "age_mya": 0,
+      "branch_length_mya": 233.2782
     },
     {
       "species_taxid": 3448746,
@@ -27846,7 +28806,12 @@
       "body_mass_g": 9.15931338154104e-13,
       "body_volume_m3": 8.723155601467657e-19,
       "size_basis": "genus",
-      "size_source": "madin-2020"
+      "size_source": "madin-2020",
+      "lifespan_years": null,
+      "lifespan_basis": null,
+      "lifespan_source": null,
+      "age_mya": 0,
+      "branch_length_mya": 233.2782
     },
     {
       "species_taxid": 2259883,
@@ -27879,7 +28844,12 @@
       "body_mass_g": 9.15931338154104e-13,
       "body_volume_m3": 8.723155601467657e-19,
       "size_basis": "genus",
-      "size_source": "madin-2020"
+      "size_source": "madin-2020",
+      "lifespan_years": null,
+      "lifespan_basis": null,
+      "lifespan_source": null,
+      "age_mya": 0,
+      "branch_length_mya": 233.2782
     },
     {
       "species_taxid": 3373674,
@@ -27912,7 +28882,12 @@
       "body_mass_g": 9.15931338154104e-13,
       "body_volume_m3": 8.723155601467657e-19,
       "size_basis": "genus",
-      "size_source": "madin-2020"
+      "size_source": "madin-2020",
+      "lifespan_years": null,
+      "lifespan_basis": null,
+      "lifespan_source": null,
+      "age_mya": 0,
+      "branch_length_mya": 233.2782
     },
     {
       "species_taxid": 2762621,
@@ -27945,7 +28920,12 @@
       "body_mass_g": 9.15931338154104e-13,
       "body_volume_m3": 8.723155601467657e-19,
       "size_basis": "genus",
-      "size_source": "madin-2020"
+      "size_source": "madin-2020",
+      "lifespan_years": null,
+      "lifespan_basis": null,
+      "lifespan_source": null,
+      "age_mya": 0,
+      "branch_length_mya": 233.2782
     },
     {
       "species_taxid": 2762620,
@@ -27978,7 +28958,12 @@
       "body_mass_g": 9.15931338154104e-13,
       "body_volume_m3": 8.723155601467657e-19,
       "size_basis": "genus",
-      "size_source": "madin-2020"
+      "size_source": "madin-2020",
+      "lifespan_years": null,
+      "lifespan_basis": null,
+      "lifespan_source": null,
+      "age_mya": 0,
+      "branch_length_mya": 233.2782
     },
     {
       "species_taxid": 3706098,
@@ -28011,7 +28996,12 @@
       "body_mass_g": 9.15931338154104e-13,
       "body_volume_m3": 8.723155601467657e-19,
       "size_basis": "genus",
-      "size_source": "madin-2020"
+      "size_source": "madin-2020",
+      "lifespan_years": null,
+      "lifespan_basis": null,
+      "lifespan_source": null,
+      "age_mya": 0,
+      "branch_length_mya": 233.2782
     },
     {
       "species_taxid": 3706099,
@@ -28044,7 +29034,12 @@
       "body_mass_g": 9.15931338154104e-13,
       "body_volume_m3": 8.723155601467657e-19,
       "size_basis": "genus",
-      "size_source": "madin-2020"
+      "size_source": "madin-2020",
+      "lifespan_years": null,
+      "lifespan_basis": null,
+      "lifespan_source": null,
+      "age_mya": 0,
+      "branch_length_mya": 233.2782
     },
     {
       "species_taxid": 3706100,
@@ -28077,7 +29072,12 @@
       "body_mass_g": 9.15931338154104e-13,
       "body_volume_m3": 8.723155601467657e-19,
       "size_basis": "genus",
-      "size_source": "madin-2020"
+      "size_source": "madin-2020",
+      "lifespan_years": null,
+      "lifespan_basis": null,
+      "lifespan_source": null,
+      "age_mya": 0,
+      "branch_length_mya": 233.2782
     }
   ],
   "landmarkSpecies": [
@@ -28101,7 +29101,7 @@
       "release_date": "2022-02-03",
       "ncbi_url": "https://www.ncbi.nlm.nih.gov/datasets/genome/GCF_000001405.40/",
       "wikipedia_id": "Homo_sapiens",
-      "wikipedia_source": null,
+      "wikipedia_source": "species",
       "biomass_gtc": 0.06,
       "biomass_low_gtc": 0.055,
       "biomass_high_gtc": 0.066,
@@ -28112,7 +29112,12 @@
       "body_mass_g": 70000,
       "body_volume_m3": 0.07,
       "size_basis": "species",
-      "size_source": "curated"
+      "size_source": "curated",
+      "lifespan_years": 122.5,
+      "lifespan_basis": "species",
+      "lifespan_source": "anage-14",
+      "age_mya": 0,
+      "branch_length_mya": 4.3591
     },
     {
       "species_taxid": 10090,
@@ -28134,7 +29139,7 @@
       "release_date": "2020-06-24",
       "ncbi_url": "https://www.ncbi.nlm.nih.gov/datasets/genome/GCF_000001635.27/",
       "wikipedia_id": "House_mouse",
-      "wikipedia_source": null,
+      "wikipedia_source": "species",
       "biomass_gtc": 0.00003,
       "biomass_low_gtc": null,
       "biomass_high_gtc": null,
@@ -28145,7 +29150,12 @@
       "body_mass_g": 25,
       "body_volume_m3": 0.000025,
       "size_basis": "species",
-      "size_source": "curated"
+      "size_source": "curated",
+      "lifespan_years": 4,
+      "lifespan_basis": "species",
+      "lifespan_source": "anage-14",
+      "age_mya": 0,
+      "branch_length_mya": 4.1404
     },
     {
       "species_taxid": 7227,
@@ -28167,7 +29177,7 @@
       "release_date": "2014-08-01",
       "ncbi_url": "https://www.ncbi.nlm.nih.gov/datasets/genome/GCF_000001215.4/",
       "wikipedia_id": "Drosophila_melanogaster",
-      "wikipedia_source": null,
+      "wikipedia_source": "species",
       "biomass_gtc": null,
       "biomass_low_gtc": null,
       "biomass_high_gtc": null,
@@ -28178,7 +29188,12 @@
       "body_mass_g": 0.001,
       "body_volume_m3": 1e-9,
       "size_basis": "species",
-      "size_source": "curated"
+      "size_source": "curated",
+      "lifespan_years": 0.3,
+      "lifespan_basis": "species",
+      "lifespan_source": "anage-14",
+      "age_mya": 0,
+      "branch_length_mya": 14.9623
     },
     {
       "species_taxid": 6239,
@@ -28200,7 +29215,7 @@
       "release_date": "2013-02-07",
       "ncbi_url": "https://www.ncbi.nlm.nih.gov/datasets/genome/GCF_000002985.6/",
       "wikipedia_id": "Caenorhabditis_elegans",
-      "wikipedia_source": null,
+      "wikipedia_source": "species",
       "biomass_gtc": null,
       "biomass_low_gtc": null,
       "biomass_high_gtc": null,
@@ -28211,7 +29226,12 @@
       "body_mass_g": 0.000003,
       "body_volume_m3": 3e-12,
       "size_basis": "species",
-      "size_source": "curated"
+      "size_source": "curated",
+      "lifespan_years": 0.16,
+      "lifespan_basis": "species",
+      "lifespan_source": "anage-14",
+      "age_mya": 0,
+      "branch_length_mya": 70.1917
     },
     {
       "species_taxid": 4932,
@@ -28233,7 +29253,7 @@
       "release_date": "2014-12-17",
       "ncbi_url": "https://www.ncbi.nlm.nih.gov/datasets/genome/GCF_000146045.2/",
       "wikipedia_id": "Saccharomyces_cerevisiae",
-      "wikipedia_source": null,
+      "wikipedia_source": "species",
       "biomass_gtc": null,
       "biomass_low_gtc": null,
       "biomass_high_gtc": null,
@@ -28244,7 +29264,12 @@
       "body_mass_g": 6.7e-11,
       "body_volume_m3": 6.36e-17,
       "size_basis": "species",
-      "size_source": "curated"
+      "size_source": "curated",
+      "lifespan_years": 0.04,
+      "lifespan_basis": "species",
+      "lifespan_source": "anage-14",
+      "age_mya": 0,
+      "branch_length_mya": 4.9805
     },
     {
       "species_taxid": 3702,
@@ -28266,7 +29291,7 @@
       "release_date": "2018-03-15",
       "ncbi_url": "https://www.ncbi.nlm.nih.gov/datasets/genome/GCF_000001735.4/",
       "wikipedia_id": "Arabidopsis_thaliana",
-      "wikipedia_source": null,
+      "wikipedia_source": "species",
       "biomass_gtc": null,
       "biomass_low_gtc": null,
       "biomass_high_gtc": null,
@@ -28277,7 +29302,12 @@
       "body_mass_g": 0.5,
       "body_volume_m3": 5e-7,
       "size_basis": "species",
-      "size_source": "curated"
+      "size_source": "curated",
+      "lifespan_years": 30.35,
+      "lifespan_basis": "class",
+      "lifespan_source": "anage-14",
+      "age_mya": 0,
+      "branch_length_mya": 8.0684
     },
     {
       "species_taxid": 4530,
@@ -28299,7 +29329,7 @@
       "release_date": "2023-12-06",
       "ncbi_url": "https://www.ncbi.nlm.nih.gov/datasets/genome/GCF_034140825.1/",
       "wikipedia_id": "Oryza_sativa",
-      "wikipedia_source": null,
+      "wikipedia_source": "species",
       "biomass_gtc": null,
       "biomass_low_gtc": null,
       "biomass_high_gtc": null,
@@ -28310,7 +29340,12 @@
       "body_mass_g": 25,
       "body_volume_m3": 0.000025,
       "size_basis": "species",
-      "size_source": "curated"
+      "size_source": "curated",
+      "lifespan_years": 30.35,
+      "lifespan_basis": "class",
+      "lifespan_source": "anage-14",
+      "age_mya": 0,
+      "branch_length_mya": 16.1988
     },
     {
       "species_taxid": 4577,
@@ -28332,7 +29367,7 @@
       "release_date": "2020-03-21",
       "ncbi_url": "https://www.ncbi.nlm.nih.gov/datasets/genome/GCF_902167145.1/",
       "wikipedia_id": "Maize",
-      "wikipedia_source": null,
+      "wikipedia_source": "species",
       "biomass_gtc": 0.2,
       "biomass_low_gtc": 0.1,
       "biomass_high_gtc": 0.4,
@@ -28343,7 +29378,12 @@
       "body_mass_g": 400,
       "body_volume_m3": 0.0004,
       "size_basis": "species",
-      "size_source": "curated"
+      "size_source": "curated",
+      "lifespan_years": 30.35,
+      "lifespan_basis": "class",
+      "lifespan_source": "anage-14",
+      "age_mya": 0,
+      "branch_length_mya": 3.7409
     },
     {
       "species_taxid": 252671,
@@ -28365,7 +29405,7 @@
       "release_date": "2020-02-04",
       "ncbi_url": "https://www.ncbi.nlm.nih.gov/datasets/genome/GCF_902728285.1/",
       "wikipedia_id": "Clytia_hemisphaerica",
-      "wikipedia_source": null,
+      "wikipedia_source": "species",
       "biomass_gtc": null,
       "biomass_low_gtc": null,
       "biomass_high_gtc": null,
@@ -28376,7 +29416,12 @@
       "body_mass_g": 0.15,
       "body_volume_m3": 1.5e-7,
       "size_basis": "species",
-      "size_source": "curated"
+      "size_source": "curated",
+      "lifespan_years": null,
+      "lifespan_basis": null,
+      "lifespan_source": null,
+      "age_mya": 0,
+      "branch_length_mya": 89.9231
     }
   ],
   "defaultCompare": {
@@ -28396,7 +29441,7 @@
         "coding_gene_share_pct": 33.53119200093634,
         "ncbi_url": "https://www.ncbi.nlm.nih.gov/datasets/genome/GCF_000001405.40/",
         "wikipedia_id": "Homo_sapiens",
-        "wikipedia_source": null
+        "wikipedia_source": "species"
       },
       {
         "species_taxid": 10090,
@@ -28413,7 +29458,7 @@
         "coding_gene_share_pct": 43.72870003742884,
         "ncbi_url": "https://www.ncbi.nlm.nih.gov/datasets/genome/GCF_000001635.27/",
         "wikipedia_id": "House_mouse",
-        "wikipedia_source": null
+        "wikipedia_source": "species"
       },
       {
         "species_taxid": 7955,
@@ -28430,7 +29475,7 @@
         "coding_gene_share_pct": 51.92896174863388,
         "ncbi_url": "https://www.ncbi.nlm.nih.gov/datasets/genome/GCF_052040795.2/",
         "wikipedia_id": "Zebrafish",
-        "wikipedia_source": null
+        "wikipedia_source": "species"
       },
       {
         "species_taxid": 7227,
@@ -28447,7 +29492,7 @@
         "coding_gene_share_pct": 78.12220232766339,
         "ncbi_url": "https://www.ncbi.nlm.nih.gov/datasets/genome/GCF_000001215.4/",
         "wikipedia_id": "Drosophila_melanogaster",
-        "wikipedia_source": null
+        "wikipedia_source": "species"
       },
       {
         "species_taxid": 3702,
@@ -28464,7 +29509,7 @@
         "coding_gene_share_pct": 71.94090624347463,
         "ncbi_url": "https://www.ncbi.nlm.nih.gov/datasets/genome/GCF_000001735.4/",
         "wikipedia_id": "Arabidopsis_thaliana",
-        "wikipedia_source": null
+        "wikipedia_source": "species"
       },
       {
         "species_taxid": 6239,
@@ -28481,7 +29526,7 @@
         "coding_gene_share_pct": 42.58406853343562,
         "ncbi_url": "https://www.ncbi.nlm.nih.gov/datasets/genome/GCF_000002985.6/",
         "wikipedia_id": "Caenorhabditis_elegans",
-        "wikipedia_source": null
+        "wikipedia_source": "species"
       },
       {
         "species_taxid": 4932,
@@ -28498,7 +29543,7 @@
         "coding_gene_share_pct": 92.95970356646596,
         "ncbi_url": "https://www.ncbi.nlm.nih.gov/datasets/genome/GCF_000146045.2/",
         "wikipedia_id": "Saccharomyces_cerevisiae",
-        "wikipedia_source": null
+        "wikipedia_source": "species"
       },
       {
         "species_taxid": 562,

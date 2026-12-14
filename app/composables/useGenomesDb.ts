@@ -173,6 +173,7 @@ function hasRangeFilters(
     | 'gcRanges'
     | 'biomassRanges'
     | 'bodyLengthRanges'
+    | 'lifespanRanges'
   >
 ): boolean {
   return Boolean(
@@ -183,7 +184,8 @@ function hasRangeFilters(
     params.genePctRanges ||
     params.gcRanges ||
     params.biomassRanges ||
-    params.bodyLengthRanges
+    params.bodyLengthRanges ||
+    params.lifespanRanges
   )
 }
 

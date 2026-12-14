@@ -79,6 +79,9 @@ interface SourceSpeciesRow {
   body_volume_m3: number | null
   size_basis: string | null
   size_source: string | null
+  lifespan_years: number | null
+  lifespan_basis: string | null
+  lifespan_source: string | null
 }
 
 interface SourceTaxaRow {
@@ -312,7 +315,8 @@ function querySpeciesRowsByIds(db: Database.Database, ids: number[]): SpeciesRow
     .prepare(
       `SELECT ${SPECIES_SELECT_COLUMNS}
        FROM species
-       WHERE species_taxid IN (${placeholders})`
+       LEFT JOIN (SELECT taxid, age_mya, branch_length_mya FROM taxa_nodes) tn ON tn.taxid = species.species_taxid
+       WHERE species.species_taxid IN (${placeholders})`
     )
     .all(...ids) as SpeciesRow[]
   const byId = new Map<number, SpeciesRow>()
@@ -341,7 +345,8 @@ function main() {
           genome_size_bp, gc_percent, total_gene_count, protein_coding_gene_count,
           release_date, ncbi_url, ftp_path, wikipedia_id, wikipedia_source,
           biomass_gtc, biomass_low_gtc, biomass_high_gtc, biomass_wet_mt, biomass_kind,
-          body_length_m, body_width_m, body_mass_g, body_volume_m3, size_basis, size_source
+          body_length_m, body_width_m, body_mass_g, body_volume_m3, size_basis, size_source,
+          lifespan_years, lifespan_basis, lifespan_source
         FROM species`
       )
       .all() as SourceSpeciesRow[]
@@ -648,6 +653,9 @@ function main() {
           body_volume_m3 REAL,
           size_basis TEXT,
           size_source TEXT,
+          lifespan_years REAL,
+          lifespan_basis TEXT,
+          lifespan_source TEXT,
           parent_taxid INTEGER,
           age_mya REAL,
           branch_length_mya REAL
@@ -662,8 +670,9 @@ function main() {
           release_date, wikipedia_id, wikipedia_source,
           biomass_gtc, biomass_low_gtc, biomass_high_gtc, biomass_wet_mt, biomass_kind,
           body_length_m, body_width_m, body_mass_g, body_volume_m3, size_basis, size_source,
+          lifespan_years, lifespan_basis, lifespan_source,
           parent_taxid, age_mya, branch_length_mya
-        ) VALUES (?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?)
+        ) VALUES (?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?)
       `)
 
       shardDb.transaction(() => {
@@ -700,6 +709,9 @@ function main() {
             sp.body_volume_m3,
             sp.size_basis,
             sp.size_source,
+            sp.lifespan_years,
+            sp.lifespan_basis,
+            sp.lifespan_source,
             tn?.parent_taxid ?? null,
             tn?.age_mya ?? null,
             tn?.branch_length_mya ?? null

@@ -5,6 +5,7 @@ import BiomassCard from '~/components/BiomassCard.vue'
 import EvolutionaryTimelineCard from '~/components/EvolutionaryTimelineCard.vue'
 import HabitatCard from '~/components/HabitatCard.vue'
 import HistogramChart from '~/components/HistogramChart.vue'
+import OrganismLifespanCard from '~/components/OrganismLifespanCard.vue'
 import OrganismSizeCard from '~/components/OrganismSizeCard.vue'
 import RightDetailDrawer from '~/components/RightDetailDrawer.vue'
 import StoryChapter from '~/components/StoryChapter.vue'
@@ -28,6 +29,7 @@ import { formatAreaKm2 } from '~/utils/habitat'
 import {
   buildGenomeStory,
   buildHabitatStory,
+  buildLifespanStory,
   buildSizeStory,
   buildTimeStory,
   formatPct,
@@ -530,6 +532,35 @@ function getLineageTaxid(label: string, value: string | null): number | null {
             mode="species"
             :species="species"
             :ancestor-taxids="speciesAncestorTaxids"
+            @select-glossary="emit('select-glossary', $event)"
+          />
+        </StoryChapter>
+      </section>
+
+      <!-- Chapter: Longevity -->
+      <section
+        v-if="species.lifespan_years != null && species.lifespan_years > 0"
+        aria-label="Longevity"
+      >
+        <StoryChapter
+          title="Longevity"
+          :meta="
+            species.lifespan_years >= 10
+              ? `${Math.round(species.lifespan_years)} yr`
+              : species.lifespan_years >= 1
+                ? `${species.lifespan_years.toFixed(1).replace(/\.0$/, '')} yr`
+                : `${Math.max(1, Math.round(species.lifespan_years * 365))} d`
+          "
+        >
+          <StoryProse
+            v-if="buildLifespanStory(species).length"
+            class="mb-4"
+            size="lead"
+            :tokens="buildLifespanStory(species)"
+            @select-glossary="emit('select-glossary', $event)"
+          />
+          <OrganismLifespanCard
+            :species="species"
             @select-glossary="emit('select-glossary', $event)"
           />
         </StoryChapter>

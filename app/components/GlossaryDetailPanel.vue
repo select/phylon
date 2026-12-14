@@ -8,6 +8,12 @@ import { useTimelineLevels, type TimelineLevelKey } from '~/composables/useTimel
 import { formatHumanYearsAgo } from '~/utils/format'
 import { GEO_EONS, GEO_ERAS, GEO_PERIODS, type GeoSpan } from '~/utils/geology'
 import { BIOMASS_NODES, BIOMASS_REFERENCES, formatGtC } from '~/utils/biomass'
+import {
+  DATA_SOURCE_GROUPS,
+  GENOME_DATA_SOURCES,
+  GENOME_PORTALS,
+  MODEL_3D_DATA_SOURCES,
+} from '~/utils/dataSources'
 import { ORGANISM_SIZE_REFERENCES } from '~/utils/organismSizeSources'
 import { GLOSSARY_TERMS, type GlossaryTermId } from '~/utils/glossary'
 
@@ -325,6 +331,225 @@ const activeTerm = computed(() =>
           </ol>
         </div>
       </template>
+
+      <!-- Longevity Data Sources (for 'lifespan' glossary entry) -->
+      <template v-if="activeTerm.id === 'lifespan'">
+        <div
+          v-for="lifespanGroup in DATA_SOURCE_GROUPS.filter(g => g.id === 'lifespan')"
+          :key="lifespanGroup.id"
+          class="rounded-lg border border-theme-border bg-theme-surface/40 p-3.5"
+        >
+          <div class="mb-2 flex items-baseline justify-between gap-2">
+            <span class="text-xs font-medium text-theme-textmuted">
+              Data Sources &amp; References ({{ lifespanGroup.items.length }})
+            </span>
+            <span class="font-mono text-[11px] font-semibold text-theme-text">
+              {{ lifespanGroup.totalSummary }}
+            </span>
+          </div>
+          <ol class="space-y-2.5 text-xs">
+            <li
+              v-for="(refItem, idx) in lifespanGroup.items"
+              :key="refItem.id"
+              class="border-t border-theme-border/50 pt-2 first:border-t-0 first:pt-0"
+            >
+              <div class="flex items-baseline justify-between gap-2">
+                <span class="font-medium text-theme-text"> {{ idx + 1 }}. {{ refItem.name }} </span>
+                <span class="shrink-0 font-mono text-[11px] font-semibold text-theme-text">
+                  {{ refItem.importedCount }}
+                </span>
+              </div>
+              <div class="mt-0.5 text-theme-textmuted">{{ refItem.citation }}</div>
+              <div class="mt-0.5 text-[11px] text-theme-textmuted">
+                <span class="font-medium text-theme-text/80">{{ refItem.scope }}</span> —
+                {{ refItem.notes }}
+              </div>
+              <a
+                :href="refItem.url"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="mt-1 inline-flex items-center gap-1 text-[11px] font-medium text-[#2383e2] hover:underline dark:text-[#4ea1f3]"
+              >
+                <span class="i-mdi-open-in-new size-3" aria-hidden="true" />
+                {{ refItem.doi ? `doi:${refItem.doi}` : refItem.url }}
+              </a>
+            </li>
+          </ol>
+        </div>
+      </template>
+
+      <!-- Genome Data Sources & Portals (for 'genome-size' glossary entry) -->
+      <template v-if="activeTerm.id === 'genome-size'">
+        <div class="rounded-lg border border-theme-border bg-theme-surface/40 p-3.5">
+          <div class="mb-2 text-xs font-medium text-theme-textmuted">
+            Data Sources &amp; References ({{ GENOME_DATA_SOURCES.length }})
+          </div>
+          <p class="mb-3 text-xs leading-relaxed text-theme-textmuted">
+            Genome sizes, GC percentages, assembly levels, and gene counts are imported from one
+            representative RefSeq/GenBank assembly per species across the NCBI Taxonomy backbone.
+          </p>
+          <ol class="space-y-2.5 text-xs">
+            <li
+              v-for="(refItem, idx) in GENOME_DATA_SOURCES"
+              :key="refItem.id"
+              class="border-t border-theme-border/50 pt-2 first:border-t-0 first:pt-0"
+            >
+              <div class="flex items-baseline justify-between gap-2">
+                <span class="font-medium text-theme-text"> {{ idx + 1 }}. {{ refItem.name }} </span>
+                <span class="shrink-0 font-mono text-[11px] font-semibold text-theme-text">
+                  {{ refItem.importedCount }}
+                </span>
+              </div>
+              <div class="mt-0.5 text-theme-textmuted">{{ refItem.citation }}</div>
+              <div class="mt-0.5 text-[11px] text-theme-textmuted">
+                <span class="font-medium text-theme-text/80">{{ refItem.scope }}</span> —
+                {{ refItem.notes }}
+              </div>
+              <a
+                :href="refItem.url"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="mt-1 inline-flex items-center gap-1 text-[11px] font-medium text-[#2383e2] hover:underline dark:text-[#4ea1f3]"
+              >
+                <span class="i-mdi-open-in-new size-3" aria-hidden="true" />
+                {{ refItem.doi ? `doi:${refItem.doi}` : refItem.url }}
+              </a>
+            </li>
+          </ol>
+        </div>
+
+        <div class="rounded-lg border border-theme-border bg-theme-surface/40 p-3.5">
+          <div class="mb-2 text-xs font-medium text-theme-textmuted">
+            Specialist Genome Portals ({{ GENOME_PORTALS.length }})
+          </div>
+          <ul class="divide-y divide-theme-border/60 text-xs">
+            <li v-for="portal in GENOME_PORTALS" :key="portal.id" class="py-2 first:pt-0 last:pb-0">
+              <a
+                :href="portal.url"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="group/portal block"
+              >
+                <div class="flex items-baseline justify-between gap-2">
+                  <span
+                    class="font-medium text-theme-text group-hover/portal:text-[#2383e2] group-hover/portal:underline dark:group-hover/portal:text-[#4ea1f3]"
+                  >
+                    {{ portal.name }}
+                  </span>
+                  <span
+                    class="shrink-0 text-[10px] uppercase tracking-[0.08em] text-theme-textmuted"
+                  >
+                    {{ portal.category }}
+                  </span>
+                </div>
+                <div class="mt-0.5 text-[11px] leading-relaxed text-theme-textmuted">
+                  {{ portal.coverage }} · {{ portal.description }}
+                </div>
+              </a>
+            </li>
+          </ul>
+        </div>
+      </template>
+
+      <!-- All Data Sources & Imported Datapoints (for 'data-sources' glossary entry) -->
+      <template v-if="activeTerm.id === 'data-sources'">
+        <div
+          v-for="group in DATA_SOURCE_GROUPS"
+          :key="group.id"
+          class="rounded-lg border border-theme-border bg-theme-surface/40 p-3.5"
+        >
+          <div class="mb-2.5 flex flex-wrap items-baseline justify-between gap-2">
+            <div>
+              <div class="text-xs font-semibold text-theme-text">{{ group.title }}</div>
+              <div class="text-[11px] text-theme-textmuted">{{ group.totalSummary }}</div>
+            </div>
+            <button
+              v-if="group.glossaryTerm"
+              type="button"
+              class="inline-flex cursor-pointer items-center gap-1 rounded bg-theme-hover px-2 py-0.5 text-[11px] font-medium text-[#2383e2] hover:underline dark:text-[#4ea1f3]"
+              @click="emit('select-term', group.glossaryTerm)"
+            >
+              <span>{{ group.glossaryLabel }}</span>
+              <span class="i-mdi-chevron-right size-3.5" aria-hidden="true" />
+            </button>
+          </div>
+
+          <ol class="space-y-2.5 text-xs">
+            <li
+              v-for="(refItem, idx) in group.items"
+              :key="refItem.id"
+              class="border-t border-theme-border/50 pt-2 first:border-t-0 first:pt-0"
+            >
+              <div class="flex items-baseline justify-between gap-2">
+                <span class="font-medium text-theme-text"> {{ idx + 1 }}. {{ refItem.name }} </span>
+                <span
+                  class="shrink-0 rounded bg-theme-hover px-1.5 py-0.5 font-mono text-[10.5px] font-semibold tabular-nums text-theme-text"
+                >
+                  {{ refItem.importedCount }}
+                </span>
+              </div>
+              <div class="mt-0.5 text-[11px] text-theme-textmuted">{{ refItem.citation }}</div>
+              <div class="mt-0.5 text-[11px] text-theme-textmuted">
+                <span class="font-medium text-theme-text/80">{{ refItem.scope }}</span> —
+                {{ refItem.notes }}
+              </div>
+              <a
+                :href="refItem.url"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="mt-1 inline-flex items-center gap-1 text-[11px] font-medium text-[#2383e2] hover:underline dark:text-[#4ea1f3]"
+              >
+                <span class="i-mdi-open-in-new size-3" aria-hidden="true" />
+                {{ refItem.doi ? `doi:${refItem.doi}` : 'Open resource' }}
+              </a>
+            </li>
+          </ol>
+        </div>
+      </template>
+
+      <!-- 3D Model Portals & Imported Counts (for '3d-models' glossary entry) -->
+      <div
+        v-if="activeTerm.id === '3d-models'"
+        class="rounded-lg border border-theme-border bg-theme-surface/40 p-3.5"
+      >
+        <div class="mb-2 text-xs font-medium text-theme-textmuted">
+          3D Model Portals &amp; Imported Counts ({{ MODEL_3D_DATA_SOURCES.length }})
+        </div>
+        <p class="mb-3 text-xs leading-relaxed text-theme-textmuted">
+          All 95 exact-species organism models and 14 scale comparison references are sourced from
+          five open-licensed 3D repositories with per-model author and licence attribution.
+        </p>
+        <ol class="space-y-2.5 text-xs">
+          <li
+            v-for="(refItem, idx) in MODEL_3D_DATA_SOURCES"
+            :key="refItem.id"
+            class="border-t border-theme-border/50 pt-2 first:border-t-0 first:pt-0"
+          >
+            <div class="flex items-baseline justify-between gap-2">
+              <span class="font-medium text-theme-text"> {{ idx + 1 }}. {{ refItem.name }} </span>
+              <span
+                class="shrink-0 rounded bg-theme-hover px-1.5 py-0.5 font-mono text-[10.5px] font-semibold tabular-nums text-theme-text"
+              >
+                {{ refItem.importedCount }}
+              </span>
+            </div>
+            <div class="mt-0.5 text-[11px] text-theme-textmuted">{{ refItem.citation }}</div>
+            <div class="mt-0.5 text-[11px] text-theme-textmuted">
+              <span class="font-medium text-theme-text/80">{{ refItem.scope }}</span> —
+              {{ refItem.notes }}
+            </div>
+            <a
+              :href="refItem.url"
+              target="_blank"
+              rel="noopener noreferrer"
+              class="mt-1 inline-flex items-center gap-1 text-[11px] font-medium text-[#2383e2] hover:underline dark:text-[#4ea1f3]"
+            >
+              <span class="i-mdi-open-in-new size-3" aria-hidden="true" />
+              Open portal
+            </a>
+          </li>
+        </ol>
+      </div>
 
       <!-- Individual Body Size & Mass References (for 'body-size' glossary entry) -->
       <div

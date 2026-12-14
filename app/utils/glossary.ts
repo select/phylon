@@ -10,7 +10,10 @@ export type GlossaryTermId =
   | 'geologic-timescale'
   | 'biomass'
   | 'body-size'
+  | 'lifespan'
   | 'species-range'
+  | '3d-models'
+  | 'data-sources'
 
 export interface GlossaryTerm {
   id: GlossaryTermId
@@ -303,6 +306,63 @@ export const GLOSSARY_TERMS: GlossaryTerm[] = [
       { label: 'Homo sapiens', value: 'Global', note: 'Cosmopolitan distribution' },
       { label: 'Panthera tigris', value: '~1.2M km²', note: 'Fragmented native range' },
       { label: 'Single-island endemic', value: '<1,000 km²', note: 'Restricted to one island' },
+    ],
+  },
+  {
+    id: '3d-models',
+    title: '3D Organism & Scale Models',
+    category: 'Visuals & Scale',
+    shortSummary:
+      'Normalized exact-species silhouettes and scale reference models in the 3D comparison viewer.',
+    summary:
+      'Curated low-poly and photogrammetry .glb models (95 exact-species organism models plus 9 organism scale references and 5 Earth biomass references) rendered in a stylized Three.js toon scene.',
+    details: [
+      'All taxon models are matched strictly by exact NCBI species_taxid (no genus or family fallbacks) and scaled to each species’ measured body_length_m.',
+      'Every .glb is pre-normalized (feet/base at y = 0, longest axis = 1.0, uncompressed geometry) with full author and licence provenance (CC0 1.0, CC BY, or Creazilla Open License).',
+    ],
+    examples: [
+      {
+        label: 'Exact-species 3D models',
+        value: '95 species',
+        note: 'Animals, plants, molluscs & insects',
+      },
+      {
+        label: 'Organism scale references',
+        value: '9 references',
+        note: '100 nm virus to 85 m sequoia',
+      },
+      { label: 'Biomass scale references', value: '5 references', note: '1.7 m person to country' },
+    ],
+  },
+  {
+    id: 'lifespan',
+    title: 'Maximum Lifespan',
+    category: 'Organism Traits',
+    shortSummary: 'Maximum recorded longevity (years) across 26,204 animal species.',
+    summary:
+      'Maximum recorded lifespan in years compiled primarily from AnAge (Build 14) with supplementary species-level records from Wikidata and English Wikipedia.',
+    details: [
+      'When an exact species record is unavailable in AnAge 14, longevity is propagated from the nearest taxonomic median (genus, family, order, or class) and tagged with its exact lifespan_basis.',
+      'Shown on a logarithmic scale from 1 day to 500 years alongside familiar benchmarks (mouse 4 yr, dog 24 yr, human 122 yr).',
+    ],
+    examples: [
+      { label: 'Drosophila melanogaster', value: '~50 d', note: 'Short-lived model insect' },
+      { label: 'Mus musculus (Mouse)', value: '4 yr', note: 'AnAge 14 maximum longevity' },
+      { label: 'Homo sapiens (Human)', value: '122.5 yr', note: 'Longest verified human' },
+      { label: 'Somniosus microcephalus', value: '392 yr', note: 'Greenland shark' },
+    ],
+  },
+  {
+    id: 'data-sources',
+    title: 'Data Sources & References',
+    category: 'Reference',
+    shortSummary:
+      'All primary databases, trait syntheses, genome portals, and imported datapoint counts.',
+    summary:
+      'Complete provenance for the 103,642 sequenced species in Tree of Life—linking each topic reference page and reporting how many datapoints were imported from every database and trait synthesis.',
+    details: [
+      'Each domain combines authoritative primary archives (NCBI RefSeq & Taxonomy, TimeTree 5, Open Tree of Life) with peer-reviewed trait, biomass, and biogeography syntheses.',
+      'Select any topic page below to inspect domain-specific methodology, or browse the per-reference import counts.',
     ],
   },
 ]

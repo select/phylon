@@ -70,6 +70,9 @@ export const SPECIES_SELECT_COLUMNS = `
   body_volume_m3,
   size_basis,
   size_source,
+  lifespan_years,
+  lifespan_basis,
+  lifespan_source,
   age_mya,
   branch_length_mya
 `
@@ -138,6 +141,7 @@ export interface HistogramFilterParams {
   gcRanges?: NumericRange[]
   biomassRanges?: NumericRange[]
   bodyLengthRanges?: NumericRange[]
+  lifespanRanges?: NumericRange[]
 }
 
 function appendRangeClause(
@@ -197,6 +201,7 @@ export const SORT_EXPRESSIONS: Record<SpeciesSortKey, string> = {
   biomass: BIOMASS_SQL,
   body_length: 'body_length_m',
   body_volume: 'body_volume_m3',
+  lifespan: 'lifespan_years',
   model3d: MODEL_3D_SQL,
   geo: GEO_SQL,
   accession: 'best_accession',
@@ -227,6 +232,7 @@ const NOT_NULL_COLUMN_SQL: Record<string, string> = {
   biomass: 'biomass_gtc IS NOT NULL',
   body_length: 'body_length_m IS NOT NULL',
   body_volume: 'body_volume_m3 IS NOT NULL',
+  lifespan: 'lifespan_years IS NOT NULL',
   model3d: `species_taxid IN (${MODEL_3D_SPECIES_IDS})`,
   geo: `species_taxid IN (${GEO_SPECIES_IDS || '0'})`,
 }
@@ -325,6 +331,7 @@ export function buildSpeciesWhere(
     appendRangeClause('gc_percent', hf.gcRanges, where, params)
     appendRangeClause('biomass_gtc', hf.biomassRanges, where, params)
     appendRangeClause('body_length_m', hf.bodyLengthRanges, where, params)
+    appendRangeClause('lifespan_years', hf.lifespanRanges, where, params)
   }
 
   if (options?.notNullColumns?.length) {
@@ -347,6 +354,7 @@ export interface SpeciesMetricRow {
   protein_coding_gene_count: number | null
   biomass_gtc?: number | null
   body_length_m?: number | null
+  lifespan_years?: number | null
 }
 
 function computeStats(values: number[]): HistogramStats {
@@ -541,6 +549,7 @@ export function computeHistogramsFromRows(
   const gcRanges = filters.gcRanges ?? []
   const biomassRanges = filters.biomassRanges ?? []
   const bodyLengthRanges = filters.bodyLengthRanges ?? []
+  const lifespanRanges = filters.lifespanRanges ?? []
 
   const hasSelection =
     sizeRanges.length > 0 ||
@@ -550,7 +559,8 @@ export function computeHistogramsFromRows(
     genePctRanges.length > 0 ||
     gcRanges.length > 0 ||
     biomassRanges.length > 0 ||
-    bodyLengthRanges.length > 0
+    bodyLengthRanges.length > 0 ||
+    lifespanRanges.length > 0
 
   function inAnyRange(val: number | null, ranges: NumericRange[]): boolean {
     if (!ranges.length) return true
@@ -566,12 +576,15 @@ export function computeHistogramsFromRows(
   const gcValues: Sample[] = []
   const biomassValues: Sample[] = []
   const bodyLengthValues: Sample[] = []
+  const lifespanValues: Sample[] = []
 
   for (const row of rows) {
     const size = row.genome_size_bp != null && row.genome_size_bp > 0 ? row.genome_size_bp : null
     const gc = row.gc_percent != null ? row.gc_percent : null
     const biomass = row.biomass_gtc != null && row.biomass_gtc > 0 ? row.biomass_gtc : null
     const bodyLength = row.body_length_m != null && row.body_length_m > 0 ? row.body_length_m : null
+    const lifespan =
+      row.lifespan_years != null && row.lifespan_years > 0 ? row.lifespan_years : null
     const codingPct =
       row.total_gene_count != null &&
       row.total_gene_count > 0 &&
@@ -600,7 +613,8 @@ export function computeHistogramsFromRows(
         inAnyRange(estPct, genePctRanges) &&
         inAnyRange(gc, gcRanges) &&
         inAnyRange(biomass, biomassRanges) &&
-        inAnyRange(bodyLength, bodyLengthRanges))
+        inAnyRange(bodyLength, bodyLengthRanges) &&
+        inAnyRange(lifespan, lifespanRanges))
 
     if (size != null) genomeSizes.push({ value: size, selected })
     if (gc != null) gcValues.push({ value: gc, selected })
@@ -610,6 +624,7 @@ export function computeHistogramsFromRows(
     if (estPct != null) estimatedGenomeGenePcts.push({ value: estPct, selected })
     if (biomass != null) biomassValues.push({ value: biomass, selected })
     if (bodyLength != null) bodyLengthValues.push({ value: bodyLength, selected })
+    if (lifespan != null) lifespanValues.push({ value: lifespan, selected })
   }
 
   return {
@@ -654,7 +669,14 @@ export function computeHistogramsFromRows(
       formatPhysicalLengthCompact,
       hasSelection
     ),
+    lifespan: buildLogHistogram(lifespanValues, -2, 3, 5, formatLifespanCompact, hasSelection),
   }
+}
+
+function formatLifespanCompact(years: number): string {
+  if (years >= 10) return `${Math.round(years)} yr`
+  if (years >= 1) return `${years.toFixed(1).replace(/\.0$/, '')} yr`
+  return `${Math.max(1, Math.round(years * 365))} d`
 }
 
 function formatLenLabel(bp: number): string {

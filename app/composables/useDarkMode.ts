@@ -26,5 +26,5 @@ export function useDarkMode() {
     apply(!isDark.value)
   }
 
-  return { isDark, toggle }
+  return { isDark, toggle, setDark: apply }
 }

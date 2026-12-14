@@ -688,3 +688,89 @@ export function buildGeoSpanStory(span: { startMya: number; endMya: number }): S
   t.push('; ', num(formatPct(pct)), ' of the ~4.2-billion-year timeline shown here.')
   return t
 }
+
+export function buildLifespanStory(species: SpeciesRow): StoryToken[] {
+  const yrs = species.lifespan_years
+  if (yrs == null || !Number.isFinite(yrs) || yrs <= 0) return []
+
+  const formatted =
+    yrs >= 10
+      ? `${Math.round(yrs)} years`
+      : yrs >= 1
+        ? `${yrs.toFixed(1).replace(/\.0$/, '')} years`
+        : `${Math.max(1, Math.round(yrs * 365))} days`
+
+  const t: StoryToken[] = []
+  const isApprox = species.lifespan_basis != null && species.lifespan_basis !== 'species'
+  if (isApprox) {
+    t.push('Estimated ', term('maximum lifespan', 'lifespan'), ' is around ', num(`~${formatted}`))
+  } else {
+    t.push('Recorded ', term('maximum lifespan', 'lifespan'), ' reaches ', num(formatted))
+  }
+
+  // Compare to a familiar benchmark
+  const humanMax = 122.5
+  const dogMax = 24
+  const mouseMax = 4
+  if (yrs >= 200) {
+    t.push(' — outliving humans by ', num(`${(yrs / humanMax).toFixed(1)}×`), '.')
+  } else if (yrs >= 80 && yrs <= 150) {
+    t.push(' — comparable to the maximum human lifespan.')
+  } else if (yrs >= 15) {
+    t.push(
+      ' — roughly ',
+      num(`${(yrs / dogMax).toFixed(1).replace(/\.0$/, '')}×`),
+      ' a dog’s lifespan.'
+    )
+  } else if (yrs >= 2) {
+    t.push(
+      ' — about ',
+      num(`${(yrs / mouseMax).toFixed(1).replace(/\.0$/, '')}×`),
+      ' that of a laboratory mouse.'
+    )
+  } else {
+    t.push(' — a brief life cycle completed within a year or two.')
+  }
+  return t
+}
+
+export function buildCladeLifespanStory(s: {
+  lifespanSpecies: number
+  minLifespanYears: number | null
+  maxLifespanYears: number | null
+  medianLifespanYears: number | null
+}): StoryToken[] {
+  if (s.medianLifespanYears == null || s.lifespanSpecies <= 0) return []
+  const fmt = (y: number) =>
+    y >= 10
+      ? `${Math.round(y)} years`
+      : y >= 1
+        ? `${y.toFixed(1).replace(/\.0$/, '')} years`
+        : `${Math.max(1, Math.round(y * 365))} days`
+
+  const t: StoryToken[] = [
+    'Across ',
+    num(formatNumber(s.lifespanSpecies)),
+    ' species with ',
+    term('maximum lifespan', 'lifespan'),
+    ' estimates, ',
+  ]
+  if (
+    s.minLifespanYears != null &&
+    s.maxLifespanYears != null &&
+    s.maxLifespanYears > s.minLifespanYears * 1.1
+  ) {
+    t.push(
+      'longevity spans from ',
+      num(fmt(s.minLifespanYears)),
+      ' to ',
+      num(fmt(s.maxLifespanYears)),
+      ', with a median of ',
+      num(fmt(s.medianLifespanYears)),
+      '.'
+    )
+  } else {
+    t.push('typical maximum longevity is around ', num(fmt(s.medianLifespanYears)), '.')
+  }
+  return t
+}

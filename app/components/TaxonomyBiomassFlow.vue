@@ -1,4 +1,5 @@
 <script setup lang="ts">
+import { useHoverPreviews } from '~/composables/useHoverPreviews'
 import { hierarchy, type HierarchyNode } from 'd3-hierarchy'
 import { computed, nextTick, onBeforeUnmount, ref } from '#imports'
 import { useElementSize, useLocalStorage } from '@vueuse/core'
@@ -11,6 +12,8 @@ import {
   type BiomassScaleMode,
 } from '~/utils/biomass'
 import { TAXON_ICON_BY_TAXID } from '~/utils/format'
+
+const hoverPreviews = useHoverPreviews()
 
 export interface PhyloTreeNodeData {
   id: string
@@ -901,7 +904,8 @@ onBeforeUnmount(() => {
     <div
       class="flex shrink-0 flex-wrap items-center justify-between gap-2 border-t border-theme-border px-3 py-1.5 text-[10px] text-theme-textmuted"
     >
-      <div class="flex flex-wrap items-center gap-2">
+      <!-- Domain shortcuts & "no biomass" legend: hidden on mobile to save space -->
+      <div class="flex flex-wrap items-center gap-2 max-md:hidden">
         <button
           v-for="dom in DOMAIN_LEGEND"
           :key="dom.taxid"
@@ -984,7 +988,7 @@ onBeforeUnmount(() => {
     <!-- Floating tooltip (matching Phylogram & table tooltip style) -->
     <Teleport to="body">
       <div
-        v-if="hoveredFlowNode && !hoveredFlowNode.data.isMoreNode"
+        v-if="hoverPreviews && hoveredFlowNode && !hoveredFlowNode.data.isMoreNode"
         ref="tooltipEl"
         class="pointer-events-none fixed left-0 top-0 z-50 will-change-transform"
       >

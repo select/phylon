@@ -1,4 +1,5 @@
 <script setup lang="ts">
+import { useHoverPreviews } from '~/composables/useHoverPreviews'
 import {
   computed,
   nextTick,
@@ -63,6 +64,8 @@ import type {
 } from '#shared/types/genomes'
 import type { HistogramsQueryParams, SpeciesIdsQueryParams } from '#shared/types/worker'
 
+const hoverPreviews = useHoverPreviews()
+
 useHead({ title: 'Species · Tree of Life' })
 
 const BATCH_SIZE = 200
@@ -126,6 +129,11 @@ const bodyVolumeScale = useLocalStorage<BarScale>(
   'log',
   SCALE_STORAGE_OPTIONS
 )
+const lifespanScale = useLocalStorage<BarScale>(
+  'tree-of-life-species-lifespan-scale',
+  'log',
+  SCALE_STORAGE_OPTIONS
+)
 
 /** Bar width (%) for a positive value within [10^minExp, 10^maxExp] on a log or linear scale. */
 function scaledBarPct(value: number, scale: BarScale, minExp: number, maxExp: number): number {
@@ -148,11 +156,22 @@ function bodyVolumeBarPct(value: number): number {
   return scaledBarPct(value, bodyVolumeScale.value, -24, 3)
 }
 
+function lifespanBarPct(value: number): number {
+  return scaledBarPct(value, lifespanScale.value, -2, 3)
+}
+
+function formatLifespanCell(years: number): string {
+  if (years >= 10) return `${Math.round(years)} yr`
+  if (years >= 1) return `${years.toFixed(1).replace(/\.0$/, '')} yr`
+  return `${Math.max(1, Math.round(years * 365))} d`
+}
+
 const COLUMN_SCALES: Partial<Record<TableColumnKey, Ref<BarScale>>> = {
   size: barScale,
   biomass: biomassScale,
   body_length: bodyLengthScale,
   body_volume: bodyVolumeScale,
+  lifespan: lifespanScale,
 }
 
 function columnScale(key: TableColumnKey): BarScale | undefined {
@@ -265,8 +284,9 @@ const genePctRanges = ref<HistogramRange[]>([])
 const gcRanges = ref<HistogramRange[]>([])
 const biomassRanges = ref<HistogramRange[]>([])
 const bodyLengthRanges = ref<HistogramRange[]>(parseNumericRanges(route.query.bodyLengthRanges))
+const lifespanRanges = ref<HistogramRange[]>(parseNumericRanges(route.query.lifespanRanges))
 
-watch([q, sort, dir, excludeOutliers, cladeTaxid, bodyLengthRanges], () => {
+watch([q, sort, dir, excludeOutliers, cladeTaxid, bodyLengthRanges, lifespanRanges], () => {
   const nextQuery: Record<string, string> = {}
   for (const [k, v] of Object.entries(route.query)) {
     if (
@@ -275,7 +295,8 @@ watch([q, sort, dir, excludeOutliers, cladeTaxid, bodyLengthRanges], () => {
       k === 'dir' ||
       k === 'excludeOutliers' ||
       k === 'clade' ||
-      k === 'bodyLengthRanges'
+      k === 'bodyLengthRanges' ||
+      k === 'lifespanRanges'
     ) {
       continue
     }
@@ -289,6 +310,8 @@ watch([q, sort, dir, excludeOutliers, cladeTaxid, bodyLengthRanges], () => {
   if (cladeTaxid.value !== null) nextQuery.clade = String(cladeTaxid.value)
   const serializedBodyLen = serializeRanges(bodyLengthRanges.value)
   if (serializedBodyLen) nextQuery.bodyLengthRanges = serializedBodyLen
+  const serializedLifespan = serializeRanges(lifespanRanges.value)
+  if (serializedLifespan) nextQuery.lifespanRanges = serializedLifespan
   router.replace({ query: nextQuery })
 })
 
@@ -306,6 +329,7 @@ type TableColumnKey =
   | 'biomass'
   | 'body_length'
   | 'body_volume'
+  | 'lifespan'
   | 'model3d'
   | 'geo'
 
@@ -340,6 +364,7 @@ const TABLE_COLUMNS: Array<{
   { key: 'biomass', label: 'Biomass', icon: 'i-mdi-sprout-outline', thClass: 'w-28 pr-3' },
   { key: 'body_length', label: 'Body Length', icon: 'i-mdi-ruler', thClass: 'w-28 pr-3' },
   { key: 'body_volume', label: 'Volume', icon: 'i-mdi-cube-outline', thClass: 'w-24 pr-3' },
+  { key: 'lifespan', label: 'Lifespan', icon: 'i-mdi-timer-sand', thClass: 'w-28 pr-3' },
   {
     key: 'model3d',
     label: '3D',
@@ -380,21 +405,10 @@ const userNotNullColumns = useLocalStorage<TableColumnKey[]>('tree-of-life-speci
   initOnMounted: true,
 })
 
-/** Columns forced non-empty by the current tree view (phylogram only has species with genomes). */
-const viewNotNullColumns = computed<TableColumnKey[]>(() =>
-  treeViewMode.value === 'phylo' ? ['size'] : []
-)
-
-const notNullColumns = computed<TableColumnKey[]>(() => [
-  ...new Set([...viewNotNullColumns.value, ...userNotNullColumns.value]),
-])
+const notNullColumns = computed<TableColumnKey[]>(() => userNotNullColumns.value)
 
 function isUserNotNull(key: TableColumnKey): boolean {
   return userNotNullColumns.value.includes(key)
-}
-
-function isViewNotNull(key: TableColumnKey): boolean {
-  return viewNotNullColumns.value.includes(key)
 }
 
 function setUserNotNull(key: TableColumnKey, value: boolean) {
@@ -471,6 +485,7 @@ const COLUMN_MIN_WIDTH: Record<TableColumnKey, number> = {
   biomass: 128,
   body_length: 128,
   body_volume: 128,
+  lifespan: 128,
   model3d: 68,
   geo: 68,
 }
@@ -564,6 +579,7 @@ const speciesIdsParams = computed<SpeciesIdsQueryParams>(() => ({
   gcRanges: serializeRanges(gcRanges.value),
   biomassRanges: serializeRanges(biomassRanges.value),
   bodyLengthRanges: serializeRanges(bodyLengthRanges.value),
+  lifespanRanges: serializeRanges(lifespanRanges.value),
   notNull: notNullParam.value,
 }))
 
@@ -606,6 +622,7 @@ const histogramsParams = computed<HistogramsQueryParams>(() => ({
   gcRanges: serializeRanges(gcRanges.value),
   biomassRanges: serializeRanges(biomassRanges.value),
   bodyLengthRanges: serializeRanges(bodyLengthRanges.value),
+  lifespanRanges: serializeRanges(lifespanRanges.value),
   notNull: notNullParam.value,
 }))
 
@@ -1120,25 +1137,25 @@ const GENOME_EXTRA_SORTS: { key: SpeciesSortKey; label: string; dotClass?: strin
     <div
       class="mx-auto mt-1 flex min-h-0 w-full max-w-[1280px] min-w-0 flex-1 flex-col gap-3 px-2 pb-2 sm:px-3 sm:pb-3 md:px-4"
     >
-      <div class="flex flex-wrap items-center justify-between gap-2 pt-2">
+      <div class="flex flex-wrap items-center justify-between gap-2 pt-2 max-md:pt-1">
         <nav
           aria-label="Taxonomy filter breadcrumb"
-          class="flex flex-wrap items-center gap-1 text-base"
+          class="flex flex-wrap items-center gap-1 text-base max-md:gap-x-0.5 max-md:gap-y-0 max-md:text-xs"
         >
           <button
             type="button"
-            class="inline-flex cursor-pointer items-center gap-1.5 rounded px-1.5 py-0.5 transition-colors hover:bg-theme-hover hover:text-theme-text"
+            class="inline-flex cursor-pointer items-center gap-1.5 rounded px-1.5 py-0.5 transition-colors hover:bg-theme-hover hover:text-theme-text max-md:gap-1 max-md:px-1"
             :class="cladeTaxid === null ? 'font-semibold text-theme-text' : 'text-theme-textmuted'"
             @click="selectBreadcrumbCrumb(null)"
           >
-            <span class="i-mdi-earth text-lg" aria-hidden="true" />
+            <span class="i-mdi-earth text-lg max-md:text-sm" aria-hidden="true" />
             <span>All</span>
           </button>
           <template v-for="(crumb, idx) in cladeBreadcrumbs" :key="crumb.taxid">
             <span class="text-theme-textmuted/50">/</span>
             <button
               type="button"
-              class="inline-flex cursor-pointer items-center gap-1.5 rounded px-1.5 py-0.5 transition-colors hover:bg-theme-hover hover:text-theme-text"
+              class="inline-flex cursor-pointer items-center gap-1.5 rounded px-1.5 py-0.5 transition-colors hover:bg-theme-hover hover:text-theme-text max-md:gap-1 max-md:px-1"
               :class="
                 idx === cladeBreadcrumbs.length - 1
                   ? 'font-semibold text-theme-text'
@@ -1149,7 +1166,7 @@ const GENOME_EXTRA_SORTS: { key: SpeciesSortKey; label: string; dotClass?: strin
               <span
                 v-if="TAXON_ICON_BY_TAXID[crumb.taxid]"
                 :class="TAXON_ICON_BY_TAXID[crumb.taxid]"
-                class="text-lg opacity-80"
+                class="text-lg opacity-80 max-md:text-sm"
                 aria-hidden="true"
               />
               <span>{{ crumb.name }}</span>
@@ -1313,6 +1330,21 @@ const GENOME_EXTRA_SORTS: { key: SpeciesSortKey; label: string; dotClass?: strin
           end-tick-label="100 m"
           :loading="histLoading"
           @update:selected-ranges="bodyLengthRanges = $event"
+        />
+        <HistogramChart
+          class="w-[195px] shrink-0 @[1400px]:w-auto @[1400px]:min-w-0 @[1400px]:flex-1"
+          compact
+          selectable
+          :selected-ranges="lifespanRanges"
+          title="Lifespan"
+          glossary-term="lifespan"
+          description="Log₁₀-spaced max longevity (yr)"
+          :data="histData?.lifespan"
+          :format-stat="v => (v != null ? formatLifespanCell(v) : '—')"
+          :bar-class="HIST_BAR_CLASS"
+          end-tick-label="1,000 yr"
+          :loading="histLoading"
+          @update:selected-ranges="lifespanRanges = $event"
         />
       </div>
 
@@ -1549,8 +1581,6 @@ const GENOME_EXTRA_SORTS: { key: SpeciesSortKey; label: string; dotClass?: strin
                         :dir="dir"
                         :nullable="isNullableColumn(col.key)"
                         :not-null="isUserNotNull(col.key)"
-                        :not-null-locked="isViewNotNull(col.key)"
-                        not-null-locked-reason="Required by the phylogram view"
                         :extra-sorts="col.key === 'size' ? GENOME_EXTRA_SORTS : undefined"
                         :active-sort-key="sort"
                         :scale="columnScale(col.key)"
@@ -1586,7 +1616,7 @@ const GENOME_EXTRA_SORTS: { key: SpeciesSortKey; label: string; dotClass?: strin
                 >
                   <template v-if="slot.row">
                     <td
-                      class="n-td max-w-0 px-3"
+                      class="n-td px-3 max-md:min-w-52 md:max-w-0"
                       :class="LANDMARK_BY_TAXID.get(slot.id)?.borderClass ?? ''"
                       @mouseenter="onTableRowHover(slot.row, $event)"
                       @mousemove="onTableRowMove"
@@ -1594,7 +1624,7 @@ const GENOME_EXTRA_SORTS: { key: SpeciesSortKey; label: string; dotClass?: strin
                     >
                       <div class="flex min-w-0 items-center gap-1.5">
                         <span
-                          class="truncate font-medium italic"
+                          class="font-medium italic max-md:line-clamp-2 max-md:break-words max-md:leading-tight md:truncate"
                           :class="LANDMARK_BY_TAXID.get(slot.id)?.textClass ?? ''"
                           :title="slot.row.scientific_name"
                         >
@@ -1743,6 +1773,34 @@ const GENOME_EXTRA_SORTS: { key: SpeciesSortKey; label: string; dotClass?: strin
                       </div>
                       <span v-else class="text-xs text-theme-textmuted">—</span>
                     </td>
+                    <td v-if="isColumnVisible('lifespan')" class="n-td pr-3">
+                      <div
+                        v-if="slot.row.lifespan_years != null && slot.row.lifespan_years > 0"
+                        class="flex w-28 flex-col gap-0.5"
+                        :title="`${formatLifespanCell(slot.row.lifespan_years)}${
+                          slot.row.lifespan_basis ? ` (${slot.row.lifespan_basis} level` : ''
+                        }${
+                          slot.row.lifespan_source ? ` · ${slot.row.lifespan_source}` : ''
+                        }${slot.row.lifespan_basis ? ')' : ''}`"
+                      >
+                        <span
+                          class="whitespace-nowrap text-right font-mono text-[10px] leading-none tabular-nums text-theme-textmuted"
+                        >
+                          <span
+                            v-if="slot.row.lifespan_basis && slot.row.lifespan_basis !== 'species'"
+                            class="opacity-70"
+                            >~</span
+                          >{{ formatLifespanCell(slot.row.lifespan_years) }}
+                        </span>
+                        <div class="h-1.5 w-full overflow-hidden rounded-full bg-theme-hover">
+                          <div
+                            class="h-full rounded-full bg-[#d97706] dark:bg-[#f59e0b]"
+                            :style="{ width: `${lifespanBarPct(slot.row.lifespan_years)}%` }"
+                          />
+                        </div>
+                      </div>
+                      <span v-else class="text-xs text-theme-textmuted">—</span>
+                    </td>
                     <td v-if="isColumnVisible('model3d')" class="n-td pr-3 text-center">
                       <span
                         v-if="getRow3dModel(slot.row)"
@@ -1793,6 +1851,9 @@ const GENOME_EXTRA_SORTS: { key: SpeciesSortKey; label: string; dotClass?: strin
                     <td v-if="isColumnVisible('body_volume')" class="n-td pr-3">
                       <span class="skeleton block h-2 w-20" />
                     </td>
+                    <td v-if="isColumnVisible('lifespan')" class="n-td pr-3">
+                      <span class="skeleton block h-2 w-20" />
+                    </td>
                   </template>
                 </tr>
                 <tr v-if="bottomSpacerHeight > 0" aria-hidden="true">
@@ -1818,7 +1879,7 @@ const GENOME_EXTRA_SORTS: { key: SpeciesSortKey; label: string; dotClass?: strin
 
     <Teleport to="body">
       <div
-        v-if="hoveredTableSpecies"
+        v-if="hoverPreviews && hoveredTableSpecies"
         class="pointer-events-none fixed left-0 top-0 z-50 will-change-transform"
         :style="{
           transform: `translate3d(${Math.min(tableTooltipPos.x + 16, 1200)}px, ${Math.max(12, tableTooltipPos.y - 24)}px, 0)`,

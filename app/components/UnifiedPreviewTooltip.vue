@@ -32,7 +32,7 @@ const props = withDefaults(
     bodyLengthM?: number | null
     bodyMassG?: number | null
     bodyVolumeM3?: number | null
-    sizeBasis?: 'species' | 'genus' | 'family' | null
+    sizeBasis?: 'species' | 'genus' | 'family' | 'order' | 'class' | 'phylum' | 'domain' | null
   }>(),
   {
     taxid: null,

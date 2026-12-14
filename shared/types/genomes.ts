@@ -58,8 +58,11 @@ export interface SpeciesRow {
   body_width_m: number | null
   body_mass_g: number | null
   body_volume_m3: number | null
-  size_basis: 'species' | 'genus' | 'family' | null
+  size_basis: 'species' | 'genus' | 'family' | 'order' | 'class' | 'phylum' | 'domain' | null
   size_source: string | null
+  lifespan_years: number | null
+  lifespan_basis: 'species' | 'genus' | 'family' | 'order' | 'class' | null
+  lifespan_source: string | null
   age_mya?: number | null
   branch_length_mya?: number | null
 }
@@ -84,6 +87,7 @@ export const SPECIES_SORT_KEYS = [
   'biomass',
   'body_length',
   'body_volume',
+  'lifespan',
   'model3d',
   'geo',
   'accession',
@@ -161,6 +165,10 @@ export interface TaxonDetailResponse {
     minBodyVolumeM3: number | null
     maxBodyVolumeM3: number | null
     medianBodyVolumeM3: number | null
+    lifespanSpecies: number
+    minLifespanYears: number | null
+    maxLifespanYears: number | null
+    medianLifespanYears: number | null
   }
 }
 
@@ -204,6 +212,7 @@ export interface HistogramsResponse {
   gcContent: HistogramData
   biomass: HistogramData
   bodyLength: HistogramData
+  lifespan: HistogramData
 }
 
 export interface SpeciesCompareRow {

@@ -1,4 +1,5 @@
 <script setup lang="ts">
+import { useHoverPreviews } from '~/composables/useHoverPreviews'
 import { hierarchy } from 'd3-hierarchy'
 import { computed, nextTick, onBeforeUnmount, onMounted, reactive, ref, watch } from '#imports'
 import { refDebounced, useLocalStorage } from '@vueuse/core'
@@ -16,6 +17,8 @@ import {
 } from '~/composables/useSpeciesTree'
 import { TAXON_ICON_BY_TAXID as DOMAIN_ICON_BY_TAXID } from '~/utils/format'
 import type { GeoSpanSelection, TaxonNode } from '#shared/types/genomes'
+
+const hoverPreviews = useHoverPreviews()
 
 const { getTaxa, getTaxaSearchPaths, getTaxonDetail } = useGenomesDb()
 
@@ -1022,7 +1025,7 @@ function isNodeGrayed(d: {
     <!-- Hover stat & legend popup -->
     <Teleport to="body">
       <div
-        v-if="hoveredNode && !hoveredNode.data.isMoreNode"
+        v-if="hoverPreviews && hoveredNode && !hoveredNode.data.isMoreNode"
         class="pointer-events-none fixed z-50 w-60 rounded-lg border border-theme-border bg-theme-background/95 p-2.5 text-xs shadow-lg backdrop-blur"
         :style="{ left: `${hoveredNode.x}px`, top: `${hoveredNode.y}px` }"
       >

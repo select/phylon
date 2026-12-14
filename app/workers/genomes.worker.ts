@@ -762,6 +762,7 @@ async function handleSpeciesIds(params: SpeciesIdsQueryParams): Promise<SpeciesI
       gcRanges: parseNumericRanges(params.gcRanges),
       biomassRanges: parseNumericRanges(params.biomassRanges),
       bodyLengthRanges: parseNumericRanges(params.bodyLengthRanges),
+      lifespanRanges: parseNumericRanges(params.lifespanRanges),
     },
   })
 
@@ -992,6 +993,7 @@ async function handleHistograms(params: HistogramsQueryParams): Promise<Histogra
     gcRanges: parseNumericRanges(params.gcRanges),
     biomassRanges: parseNumericRanges(params.biomassRanges),
     bodyLengthRanges: parseNumericRanges(params.bodyLengthRanges),
+    lifespanRanges: parseNumericRanges(params.lifespanRanges),
   }
 
   const mask = resolveDomainMask(domain === 'all' ? undefined : domain, cladeTaxid)
@@ -1012,7 +1014,7 @@ async function handleHistograms(params: HistogramsQueryParams): Promise<Histogra
 
   const rows = execAll<SpeciesMetricRow>(
     db,
-    `SELECT genome_size_bp, gc_percent, total_gene_count, protein_coding_gene_count, biomass_gtc, body_length_m
+    `SELECT genome_size_bp, gc_percent, total_gene_count, protein_coding_gene_count, biomass_gtc, body_length_m, lifespan_years
      FROM species ${whereSql}`,
     whereParams
   )
@@ -1440,6 +1442,10 @@ async function handleTaxaDetail(params: TaxaDetailQueryParams): Promise<TaxonDet
         minBodyVolumeM3: null,
         maxBodyVolumeM3: null,
         medianBodyVolumeM3: null,
+        lifespanSpecies: 0,
+        minLifespanYears: null,
+        maxLifespanYears: null,
+        medianLifespanYears: null,
       },
     }
   }
@@ -1453,17 +1459,18 @@ async function handleTaxaDetail(params: TaxaDetailQueryParams): Promise<TaxonDet
     assembly_level: string | null
     body_length_m: number | null
     body_volume_m3: number | null
+    lifespan_years: number | null
   }[]
 
   if (taxid === 1) {
     rows = execAll(
       db,
-      'SELECT genome_size_bp, gc_percent, total_gene_count, assembly_level, body_length_m, body_volume_m3 FROM species'
+      'SELECT genome_size_bp, gc_percent, total_gene_count, assembly_level, body_length_m, body_volume_m3, lifespan_years FROM species'
     )
   } else if (leafSpeciesDomainMask !== null) {
     rows = execAll(
       db,
-      'SELECT genome_size_bp, gc_percent, total_gene_count, assembly_level, body_length_m, body_volume_m3 FROM species WHERE species_taxid = ?',
+      'SELECT genome_size_bp, gc_percent, total_gene_count, assembly_level, body_length_m, body_volume_m3, lifespan_years FROM species WHERE species_taxid = ?',
       [taxid]
     )
   } else if (taxid < 0) {
@@ -1479,7 +1486,7 @@ async function handleTaxaDetail(params: TaxaDetailQueryParams): Promise<TaxonDet
          UNION ALL
          SELECT t.taxid FROM taxa_nodes t JOIN clade c ON t.parent_taxid = c.tid WHERE t.taxid != c.tid
        )
-       SELECT genome_size_bp, gc_percent, total_gene_count, assembly_level, body_length_m, body_volume_m3
+       SELECT genome_size_bp, gc_percent, total_gene_count, assembly_level, body_length_m, body_volume_m3, lifespan_years
        FROM species
        WHERE species_taxid IN (SELECT tid FROM clade)
           OR parent_taxid IN (SELECT tid FROM clade)`,
@@ -1493,7 +1500,7 @@ async function handleTaxaDetail(params: TaxaDetailQueryParams): Promise<TaxonDet
          UNION ALL
          SELECT t.taxid FROM taxa_nodes t JOIN clade c ON t.parent_taxid = c.tid WHERE t.taxid != c.tid
        )
-       SELECT genome_size_bp, gc_percent, total_gene_count, assembly_level, body_length_m, body_volume_m3
+       SELECT genome_size_bp, gc_percent, total_gene_count, assembly_level, body_length_m, body_volume_m3, lifespan_years
        FROM species
        WHERE species_taxid = ? OR parent_taxid IN (SELECT tid FROM clade)`,
       [taxid, taxid]
@@ -1512,7 +1519,9 @@ async function handleTaxaDetail(params: TaxaDetailQueryParams): Promise<TaxonDet
   const genes: number[] = []
   const bodyLengths: number[] = []
   const bodyVolumes: number[] = []
+  const lifespans: number[] = []
   let sizedSpecies = 0
+  let lifespanSpecies = 0
   const levelMap = new Map<string, number>()
 
   for (const r of rows) {
@@ -1524,6 +1533,10 @@ async function handleTaxaDetail(params: TaxaDetailQueryParams): Promise<TaxonDet
     if (hasLen) bodyLengths.push(r.body_length_m!)
     if (hasVol) bodyVolumes.push(r.body_volume_m3!)
     if (hasLen || hasVol) sizedSpecies++
+    if (r.lifespan_years != null && r.lifespan_years > 0) {
+      lifespans.push(r.lifespan_years)
+      lifespanSpecies++
+    }
     const lvl = r.assembly_level ?? 'Unknown'
     levelMap.set(lvl, (levelMap.get(lvl) ?? 0) + 1)
   }
@@ -1549,11 +1562,19 @@ async function handleTaxaDetail(params: TaxaDetailQueryParams): Promise<TaxonDet
     if (maxBodyVolumeM3 === null || v > maxBodyVolumeM3) maxBodyVolumeM3 = v
   }
 
+  let minLifespanYears: number | null = null
+  let maxLifespanYears: number | null = null
+  for (const y of lifespans) {
+    if (minLifespanYears === null || y < minLifespanYears) minLifespanYears = y
+    if (maxLifespanYears === null || y > maxLifespanYears) maxLifespanYears = y
+  }
+
   const medSize = medianOf(sizes)
   const medGc = medianOf(gcs)
   const medGenes = medianOf(genes)
   const medBodyLengthM = medianOf(bodyLengths)
   const medBodyVolumeM3 = medianOf(bodyVolumes)
+  const medLifespanYears = medianOf(lifespans)
 
   const assemblyLevels: AssemblyLevelCount[] = Array.from(levelMap.entries())
     .map(([level, count]) => ({ level, count }))
@@ -1578,6 +1599,10 @@ async function handleTaxaDetail(params: TaxaDetailQueryParams): Promise<TaxonDet
       minBodyVolumeM3,
       maxBodyVolumeM3,
       medianBodyVolumeM3: medBodyVolumeM3,
+      lifespanSpecies,
+      minLifespanYears,
+      maxLifespanYears,
+      medianLifespanYears: medLifespanYears,
     },
   }
 }

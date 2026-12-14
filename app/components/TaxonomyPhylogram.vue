@@ -1,4 +1,5 @@
 <script setup lang="ts">
+import { useHoverPreviews } from '~/composables/useHoverPreviews'
 import { hierarchy } from 'd3-hierarchy'
 import { computed, nextTick, onBeforeUnmount, ref } from '#imports'
 import { NuxtLink } from '#components'
@@ -10,6 +11,8 @@ import { useTimelineLevels, type TimelineLevelKey } from '~/composables/useTimel
 import { TAXON_ICON_BY_TAXID } from '~/utils/format'
 import { GEO_EONS, GEO_ERAS, GEO_PERIODS, type GeoSpan } from '~/utils/geology'
 import type { GeoSpanSelection } from '#shared/types/genomes'
+
+const hoverPreviews = useHoverPreviews()
 
 export interface PhyloTreeNodeData {
   id: string
@@ -130,19 +133,30 @@ function getSvgRect(): DOMRect | null {
 function applyNodePopupTransform() {
   const el = nodePopupEl.value
   if (!el) return
-  const maxY = window.innerHeight - 190
-  const left = lastNodePos.x >= POPUP_W + 20 ? lastNodePos.x - POPUP_W - 14 : lastNodePos.x + 14
-  const top = Math.min(Math.max(12, lastNodePos.y - 36), maxY)
-  el.style.transform = `translate3d(${left}px, ${top}px, 0)`
+  const elW = el.offsetWidth || POPUP_W
+  const elH = el.offsetHeight || 180
+  const maxX = window.innerWidth - elW - 12
+  const maxY = window.innerHeight - elH - 12
+  const left =
+    lastNodePos.x + 16 + elW <= window.innerWidth - 12
+      ? lastNodePos.x + 16
+      : Math.max(12, lastNodePos.x - elW - 14)
+  const top = Math.min(Math.max(12, lastNodePos.y - 24), Math.max(12, maxY))
+  el.style.transform = `translate3d(${Math.min(left, Math.max(12, maxX))}px, ${top}px, 0)`
 }
 
 function applyGeoPopupTransform() {
   const el = geoPopupEl.value
   if (!el) return
-  const left = lastGeoPos.x >= POPUP_W + 20 ? lastGeoPos.x - POPUP_W - 14 : lastGeoPos.x + 14
+  const elW = el.offsetWidth || POPUP_W
+  const maxX = window.innerWidth - elW - 12
+  const left =
+    lastGeoPos.x + 16 + elW <= window.innerWidth - 12
+      ? lastGeoPos.x + 16
+      : Math.max(12, lastGeoPos.x - elW - 14)
   const bottom = Math.max(12, window.innerHeight - cachedContainerBottom + 64)
   const top = Math.max(12, window.innerHeight - bottom - (el.offsetHeight || 132))
-  el.style.transform = `translate3d(${left}px, ${top}px, 0)`
+  el.style.transform = `translate3d(${Math.min(left, Math.max(12, maxX))}px, ${top}px, 0)`
 }
 
 function onGeoHover(span: GeoSpan, kind: 'Period' | 'Era' | 'Eon', event: MouseEvent) {
@@ -897,7 +911,7 @@ const selectedSpeciesNode = computed(() => {
     <!-- Geological Era/Eon hover popup -->
     <Teleport to="body">
       <div
-        v-if="hoveredGeoSpan"
+        v-if="hoverPreviews && hoveredGeoSpan"
         ref="geoPopupEl"
         class="pointer-events-none fixed left-0 top-0 z-50 w-72 rounded-lg border border-theme-border bg-theme-background/95 p-2.5 text-xs shadow-lg backdrop-blur-sm will-change-transform"
         role="tooltip"
@@ -931,7 +945,7 @@ const selectedSpeciesNode = computed(() => {
     <!-- iTOL-style Clade Information hover popup -->
     <Teleport to="body">
       <div
-        v-if="hoveredNode && !hoveredNode.data.isMoreNode"
+        v-if="hoverPreviews && hoveredNode && !hoveredNode.data.isMoreNode"
         ref="nodePopupEl"
         class="pointer-events-none fixed left-0 top-0 z-50 will-change-transform"
       >

@@ -85,6 +85,7 @@ export interface SpeciesIdsQueryParams {
   gcRanges?: string
   biomassRanges?: string
   bodyLengthRanges?: string
+  lifespanRanges?: string
   notNull?: string
 }
 
@@ -101,6 +102,7 @@ export interface HistogramsQueryParams {
   gcRanges?: string
   biomassRanges?: string
   bodyLengthRanges?: string
+  lifespanRanges?: string
   notNull?: string
 }
 
