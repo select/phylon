@@ -1,0 +1,98 @@
+{
+  "schemaVersion": 1,
+  "taxid": 134745,
+  "scientificName": "Sigmodon toltecus",
+  "primarySource": "phylacine-1.2",
+  "geometryKind": "expert_polygon",
+  "bbox": [-101, 15.3, -86, 27.42],
+  "centroid": [-93.83, 20.33],
+  "summary": {
+    "areaKm2": 752194,
+    "bbox": [-101, 15.3, -86, 27.42],
+    "centroid": [-93.83, 20.33],
+    "realms": ["terrestrial"],
+    "realm": "terrestrial",
+    "iucnStatus": null,
+    "quality": "expert"
+  },
+  "provenance": {
+    "sources": [
+      {
+        "sourceId": "phylacine-1.2",
+        "role": "range",
+        "sourceName": "PHYLACINE 1.2.1 (Current Mammal Ranges)",
+        "shortLabel": "PHYLACINE 1.2",
+        "sourceUrl": "https://github.com/MegaPast2Future/PHYLACINE_1.2/blob/master/Data/Ranges/Current/Sigmodon_toltecus.tif",
+        "license": "CC-BY-4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+        "datasetVersion": "1.2.1",
+        "fetchedAt": "2026-12-14",
+        "matchMethod": "exact_binomial",
+        "externalTaxonKey": "Sigmodon_toltecus",
+        "matchedName": "Sigmodon toltecus",
+        "granularity": "96.5 km Behrmann equal-area grid vectorized to WGS84",
+        "citation": "Faurby, S., Davis, M., Pedersen, R. Ø., Schowanek, S. D., Antonelli, A., & Svenning, J.-C. (2018). PHYLACINE 1.2: The Phylogenetic Atlas of Mammal Macroecology. Ecology, 99(11), 2626. [Sigmodon toltecus; key: Sigmodon_toltecus]"
+      }
+    ],
+    "method": "96.5 km Behrmann equal-area grid vectorized to WGS84",
+    "updated": "2026-12-14"
+  },
+  "range": {
+    "type": "FeatureCollection",
+    "features": [
+      {
+        "type": "Feature",
+        "properties": {
+          "presence": "native",
+          "origin": "native",
+          "sourceId": "phylacine-1.2",
+          "geometryKind": "expert_polygon"
+        },
+        "geometry": {
+          "type": "Polygon",
+          "coordinates": [
+            [
+              [-101, 24.91],
+              [-100, 24.91],
+              [-100, 20.83],
+              [-99, 20.83],
+              [-99, 20.03],
+              [-98, 20.03],
+              [-98, 18.44],
+              [-97, 18.44],
+              [-97, 16.86],
+              [-95, 16.86],
+              [-95, 16.08],
+              [-93, 16.08],
+              [-93, 16.86],
+              [-92, 16.86],
+              [-92, 16.08],
+              [-91, 16.08],
+              [-91, 15.3],
+              [-88, 15.3],
+              [-88, 17.65],
+              [-87, 17.65],
+              [-87, 20.03],
+              [-86, 20.03],
+              [-86, 21.64],
+              [-91, 21.64],
+              [-91, 19.23],
+              [-93, 19.23],
+              [-93, 18.44],
+              [-95, 18.44],
+              [-95, 19.23],
+              [-96, 19.23],
+              [-96, 20.83],
+              [-97, 20.83],
+              [-97, 26.57],
+              [-99, 26.57],
+              [-99, 27.42],
+              [-101, 27.42],
+              [-101, 24.91]
+            ]
+          ]
+        }
+      }
+    ]
+  }
+}

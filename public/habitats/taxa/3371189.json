@@ -1,0 +1,76 @@
+{
+  "schemaVersion": 1,
+  "taxid": 3371189,
+  "scientificName": "Mus oubanguii",
+  "primarySource": "phylacine-1.2",
+  "geometryKind": "expert_polygon",
+  "bbox": [17, 3.11, 23, 6.88],
+  "centroid": [20.05, 4.99],
+  "summary": {
+    "areaKm2": 185725,
+    "bbox": [17, 3.11, 23, 6.88],
+    "centroid": [20.05, 4.99],
+    "realms": ["terrestrial"],
+    "realm": "terrestrial",
+    "iucnStatus": null,
+    "quality": "expert"
+  },
+  "provenance": {
+    "sources": [
+      {
+        "sourceId": "phylacine-1.2",
+        "role": "range",
+        "sourceName": "PHYLACINE 1.2.1 (Current Mammal Ranges)",
+        "shortLabel": "PHYLACINE 1.2",
+        "sourceUrl": "https://github.com/MegaPast2Future/PHYLACINE_1.2/blob/master/Data/Ranges/Current/Mus_oubanguii.tif",
+        "license": "CC-BY-4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+        "datasetVersion": "1.2.1",
+        "fetchedAt": "2026-12-14",
+        "matchMethod": "exact_binomial",
+        "externalTaxonKey": "Mus_oubanguii",
+        "matchedName": "Mus oubanguii",
+        "granularity": "96.5 km Behrmann equal-area grid vectorized to WGS84",
+        "citation": "Faurby, S., Davis, M., Pedersen, R. Ø., Schowanek, S. D., Antonelli, A., & Svenning, J.-C. (2018). PHYLACINE 1.2: The Phylogenetic Atlas of Mammal Macroecology. Ecology, 99(11), 2626. [Mus oubanguii; key: Mus_oubanguii]"
+      }
+    ],
+    "method": "96.5 km Behrmann equal-area grid vectorized to WGS84",
+    "updated": "2026-12-14"
+  },
+  "range": {
+    "type": "FeatureCollection",
+    "features": [
+      {
+        "type": "Feature",
+        "properties": {
+          "presence": "native",
+          "origin": "native",
+          "sourceId": "phylacine-1.2",
+          "geometryKind": "expert_polygon"
+        },
+        "geometry": {
+          "type": "Polygon",
+          "coordinates": [
+            [
+              [17, 3.11],
+              [19, 3.11],
+              [19, 4.61],
+              [20, 4.61],
+              [20, 3.86],
+              [23, 3.86],
+              [23, 6.12],
+              [22, 6.12],
+              [22, 6.88],
+              [20, 6.88],
+              [20, 6.12],
+              [18, 6.12],
+              [18, 5.37],
+              [17, 5.37],
+              [17, 3.11]
+            ]
+          ]
+        }
+      }
+    ]
+  }
+}

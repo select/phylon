@@ -1,0 +1,76 @@
+{
+  "schemaVersion": 1,
+  "taxid": 1119526,
+  "scientificName": "Petrogale rothschildi",
+  "primarySource": "phylacine-1.2",
+  "geometryKind": "expert_polygon",
+  "bbox": [115, -23.86, 121, -19.81],
+  "centroid": [118.02, -21.99],
+  "summary": {
+    "areaKm2": 232343,
+    "bbox": [115, -23.86, 121, -19.81],
+    "centroid": [118.02, -21.99],
+    "realms": ["terrestrial"],
+    "realm": "terrestrial",
+    "iucnStatus": null,
+    "quality": "expert"
+  },
+  "provenance": {
+    "sources": [
+      {
+        "sourceId": "phylacine-1.2",
+        "role": "range",
+        "sourceName": "PHYLACINE 1.2.1 (Current Mammal Ranges)",
+        "shortLabel": "PHYLACINE 1.2",
+        "sourceUrl": "https://github.com/MegaPast2Future/PHYLACINE_1.2/blob/master/Data/Ranges/Current/Petrogale_rothschildi.tif",
+        "license": "CC-BY-4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+        "datasetVersion": "1.2.1",
+        "fetchedAt": "2026-12-14",
+        "matchMethod": "exact_binomial",
+        "externalTaxonKey": "Petrogale_rothschildi",
+        "matchedName": "Petrogale rothschildi",
+        "granularity": "96.5 km Behrmann equal-area grid vectorized to WGS84",
+        "citation": "Faurby, S., Davis, M., Pedersen, R. Ø., Schowanek, S. D., Antonelli, A., & Svenning, J.-C. (2018). PHYLACINE 1.2: The Phylogenetic Atlas of Mammal Macroecology. Ecology, 99(11), 2626. [Petrogale rothschildi; key: Petrogale_rothschildi]"
+      }
+    ],
+    "method": "96.5 km Behrmann equal-area grid vectorized to WGS84",
+    "updated": "2026-12-14"
+  },
+  "range": {
+    "type": "FeatureCollection",
+    "features": [
+      {
+        "type": "Feature",
+        "properties": {
+          "presence": "native",
+          "origin": "native",
+          "sourceId": "phylacine-1.2",
+          "geometryKind": "expert_polygon"
+        },
+        "geometry": {
+          "type": "Polygon",
+          "coordinates": [
+            [
+              [115, -23.86],
+              [120, -23.86],
+              [120, -23.04],
+              [121, -23.04],
+              [121, -20.61],
+              [120, -20.61],
+              [120, -19.81],
+              [118, -19.81],
+              [118, -20.61],
+              [117, -20.61],
+              [117, -19.81],
+              [116, -19.81],
+              [116, -21.42],
+              [115, -21.42],
+              [115, -23.86]
+            ]
+          ]
+        }
+      }
+    ]
+  }
+}

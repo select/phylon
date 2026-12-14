@@ -1,0 +1,141 @@
+{
+  "schemaVersion": 1,
+  "taxid": 302407,
+  "scientificName": "Epomophorus minor",
+  "primarySource": "phylacine-1.2",
+  "geometryKind": "expert_polygon",
+  "bbox": [26, -16.65, 43, 12.21],
+  "centroid": [34.45, -6.47],
+  "summary": {
+    "areaKm2": 2804069,
+    "bbox": [26, -16.65, 43, 12.21],
+    "centroid": [34.45, -6.47],
+    "realms": ["terrestrial"],
+    "realm": "terrestrial",
+    "iucnStatus": null,
+    "quality": "expert"
+  },
+  "provenance": {
+    "sources": [
+      {
+        "sourceId": "phylacine-1.2",
+        "role": "range",
+        "sourceName": "PHYLACINE 1.2.1 (Current Mammal Ranges)",
+        "shortLabel": "PHYLACINE 1.2",
+        "sourceUrl": "https://github.com/MegaPast2Future/PHYLACINE_1.2/blob/master/Data/Ranges/Current/Epomophorus_minor.tif",
+        "license": "CC-BY-4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+        "datasetVersion": "1.2.1",
+        "fetchedAt": "2026-12-14",
+        "matchMethod": "exact_binomial",
+        "externalTaxonKey": "Epomophorus_minor",
+        "matchedName": "Epomophorus minor",
+        "granularity": "96.5 km Behrmann equal-area grid vectorized to WGS84",
+        "citation": "Faurby, S., Davis, M., Pedersen, R. Ø., Schowanek, S. D., Antonelli, A., & Svenning, J.-C. (2018). PHYLACINE 1.2: The Phylogenetic Atlas of Mammal Macroecology. Ecology, 99(11), 2626. [Epomophorus minor; key: Epomophorus_minor]"
+      }
+    ],
+    "method": "96.5 km Behrmann equal-area grid vectorized to WGS84",
+    "updated": "2026-12-14"
+  },
+  "range": {
+    "type": "FeatureCollection",
+    "features": [
+      {
+        "type": "Feature",
+        "properties": {
+          "presence": "native",
+          "origin": "native",
+          "sourceId": "phylacine-1.2",
+          "geometryKind": "expert_polygon"
+        },
+        "geometry": {
+          "type": "MultiPolygon",
+          "coordinates": [
+            [
+              [
+                [26, -8.94],
+                [27, -8.94],
+                [27, -9.7],
+                [28, -9.7],
+                [28, -10.47],
+                [29, -10.47],
+                [29, -12.77],
+                [30, -12.77],
+                [30, -13.54],
+                [31, -13.54],
+                [31, -15.09],
+                [32, -15.09],
+                [32, -15.87],
+                [34, -15.87],
+                [34, -16.65],
+                [36, -16.65],
+                [36, -13.54],
+                [35, -13.54],
+                [35, -12],
+                [39, -12],
+                [39, -11.23],
+                [41, -11.23],
+                [41, -9.7],
+                [40, -9.7],
+                [40, -3.65],
+                [41, -3.65],
+                [41, 0.85],
+                [40, 0.85],
+                [40, 1.6],
+                [39, 1.6],
+                [39, 2.36],
+                [33, 2.36],
+                [33, 1.6],
+                [32, 1.6],
+                [32, -1.4],
+                [31, -1.4],
+                [31, -2.9],
+                [30, -2.9],
+                [30, -4.41],
+                [29, -4.41],
+                [29, -5.16],
+                [28, -5.16],
+                [28, -5.91],
+                [27, -5.91],
+                [27, -6.67],
+                [26, -6.67],
+                [26, -8.94]
+              ]
+            ],
+            [
+              [
+                [35, 3.86],
+                [36, 3.86],
+                [36, 3.11],
+                [38, 3.11],
+                [38, 3.86],
+                [39, 3.86],
+                [39, 4.61],
+                [41, 4.61],
+                [41, 5.37],
+                [42, 5.37],
+                [42, 6.88],
+                [43, 6.88],
+                [43, 10.68],
+                [42, 10.68],
+                [42, 11.44],
+                [39, 11.44],
+                [39, 12.21],
+                [35, 12.21],
+                [35, 9.91],
+                [36, 9.91],
+                [36, 9.15],
+                [37, 9.15],
+                [37, 6.12],
+                [36, 6.12],
+                [36, 5.37],
+                [35, 5.37],
+                [35, 3.86]
+              ]
+            ]
+          ]
+        }
+      }
+    ]
+  }
+}

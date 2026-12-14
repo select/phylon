@@ -106,7 +106,7 @@ export const SIZE_SCALE_REFERENCES: readonly ScaleReference[] = [
     id: 'rat',
     name: 'Rat',
     kind: 'glb',
-    sizeM: 0.4,
+    sizeM: 0.3,
     axis: 'length',
     tint: '#9a928b',
     model: {
@@ -128,8 +128,8 @@ export const SIZE_SCALE_REFERENCES: readonly ScaleReference[] = [
     id: 'elephant',
     name: 'Elephant',
     kind: 'glb',
-    sizeM: 3.2,
-    axis: 'height',
+    sizeM: 6.5,
+    axis: 'length',
     tint: '#9b9893',
     model: {
       file: 'elephant.glb',

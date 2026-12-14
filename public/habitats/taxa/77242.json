@@ -1,0 +1,98 @@
+{
+  "schemaVersion": 1,
+  "taxid": 77242,
+  "scientificName": "Myonycteris relicta",
+  "primarySource": "phylacine-1.2",
+  "geometryKind": "expert_polygon",
+  "bbox": [31, -20.61, 41, -3.65],
+  "centroid": [38.5, -7.49],
+  "summary": {
+    "areaKm2": 315636,
+    "bbox": [31, -20.61, 41, -3.65],
+    "centroid": [38.5, -7.49],
+    "realms": ["terrestrial"],
+    "realm": "terrestrial",
+    "iucnStatus": null,
+    "quality": "expert"
+  },
+  "provenance": {
+    "sources": [
+      {
+        "sourceId": "phylacine-1.2",
+        "role": "range",
+        "sourceName": "PHYLACINE 1.2.1 (Current Mammal Ranges)",
+        "shortLabel": "PHYLACINE 1.2",
+        "sourceUrl": "https://github.com/MegaPast2Future/PHYLACINE_1.2/blob/master/Data/Ranges/Current/Myonycteris_relicta.tif",
+        "license": "CC-BY-4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+        "datasetVersion": "1.2.1",
+        "fetchedAt": "2026-12-14",
+        "matchMethod": "exact_binomial",
+        "externalTaxonKey": "Myonycteris_relicta",
+        "matchedName": "Myonycteris relicta",
+        "granularity": "96.5 km Behrmann equal-area grid vectorized to WGS84",
+        "citation": "Faurby, S., Davis, M., Pedersen, R. Ø., Schowanek, S. D., Antonelli, A., & Svenning, J.-C. (2018). PHYLACINE 1.2: The Phylogenetic Atlas of Mammal Macroecology. Ecology, 99(11), 2626. [Myonycteris relicta; key: Myonycteris_relicta]"
+      }
+    ],
+    "method": "96.5 km Behrmann equal-area grid vectorized to WGS84",
+    "updated": "2026-12-14"
+  },
+  "range": {
+    "type": "FeatureCollection",
+    "features": [
+      {
+        "type": "Feature",
+        "properties": {
+          "presence": "native",
+          "origin": "native",
+          "sourceId": "phylacine-1.2",
+          "geometryKind": "expert_polygon"
+        },
+        "geometry": {
+          "type": "MultiPolygon",
+          "coordinates": [
+            [
+              [
+                [31, -20.61],
+                [33, -20.61],
+                [33, -19.02],
+                [32, -19.02],
+                [32, -19.81],
+                [31, -19.81],
+                [31, -20.61]
+              ]
+            ],
+            [
+              [
+                [35, -19.02],
+                [36, -19.02],
+                [36, -18.22],
+                [35, -18.22],
+                [35, -19.02]
+              ]
+            ],
+            [
+              [
+                [35, -8.18],
+                [38, -8.18],
+                [38, -11.23],
+                [40, -11.23],
+                [40, -10.47],
+                [41, -10.47],
+                [41, -8.94],
+                [40, -8.94],
+                [40, -3.65],
+                [38, -3.65],
+                [38, -5.16],
+                [37, -5.16],
+                [37, -6.67],
+                [35, -6.67],
+                [35, -8.18]
+              ]
+            ]
+          ]
+        }
+      }
+    ]
+  }
+}

@@ -1,0 +1,106 @@
+{
+  "schemaVersion": 1,
+  "taxid": 109298,
+  "scientificName": "Elaphodus cephalophus",
+  "primarySource": "phylacine-1.2",
+  "geometryKind": "expert_polygon",
+  "bbox": [97, 21.64, 123, 34.42],
+  "centroid": [108.61, 28.01],
+  "summary": {
+    "areaKm2": 2349338,
+    "bbox": [97, 21.64, 123, 34.42],
+    "centroid": [108.61, 28.01],
+    "realms": ["terrestrial"],
+    "realm": "terrestrial",
+    "iucnStatus": null,
+    "quality": "expert"
+  },
+  "provenance": {
+    "sources": [
+      {
+        "sourceId": "phylacine-1.2",
+        "role": "range",
+        "sourceName": "PHYLACINE 1.2.1 (Current Mammal Ranges)",
+        "shortLabel": "PHYLACINE 1.2",
+        "sourceUrl": "https://github.com/MegaPast2Future/PHYLACINE_1.2/blob/master/Data/Ranges/Current/Elaphodus_cephalophus.tif",
+        "license": "CC-BY-4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+        "datasetVersion": "1.2.1",
+        "fetchedAt": "2026-12-14",
+        "matchMethod": "exact_binomial",
+        "externalTaxonKey": "Elaphodus_cephalophus",
+        "matchedName": "Elaphodus cephalophus",
+        "granularity": "96.5 km Behrmann equal-area grid vectorized to WGS84",
+        "citation": "Faurby, S., Davis, M., Pedersen, R. Ø., Schowanek, S. D., Antonelli, A., & Svenning, J.-C. (2018). PHYLACINE 1.2: The Phylogenetic Atlas of Mammal Macroecology. Ecology, 99(11), 2626. [Elaphodus cephalophus; key: Elaphodus_cephalophus]"
+      }
+    ],
+    "method": "96.5 km Behrmann equal-area grid vectorized to WGS84",
+    "updated": "2026-12-14"
+  },
+  "range": {
+    "type": "FeatureCollection",
+    "features": [
+      {
+        "type": "Feature",
+        "properties": {
+          "presence": "native",
+          "origin": "native",
+          "sourceId": "phylacine-1.2",
+          "geometryKind": "expert_polygon"
+        },
+        "geometry": {
+          "type": "Polygon",
+          "coordinates": [
+            [
+              [97, 23.26],
+              [98, 23.26],
+              [98, 22.45],
+              [99, 22.45],
+              [99, 21.64],
+              [102, 21.64],
+              [102, 22.45],
+              [103, 22.45],
+              [103, 23.26],
+              [106, 23.26],
+              [106, 24.08],
+              [107, 24.08],
+              [107, 23.26],
+              [112, 23.26],
+              [112, 24.08],
+              [120, 24.08],
+              [120, 25.74],
+              [121, 25.74],
+              [121, 27.42],
+              [122, 27.42],
+              [122, 29.12],
+              [123, 29.12],
+              [123, 29.99],
+              [122, 29.99],
+              [122, 30.86],
+              [115, 30.86],
+              [115, 31.74],
+              [113, 31.74],
+              [113, 32.62],
+              [111, 32.62],
+              [111, 33.52],
+              [110, 33.52],
+              [110, 34.42],
+              [104, 34.42],
+              [104, 33.52],
+              [102, 33.52],
+              [102, 32.62],
+              [100, 32.62],
+              [100, 31.74],
+              [99, 31.74],
+              [99, 29.12],
+              [98, 29.12],
+              [98, 25.74],
+              [97, 25.74],
+              [97, 23.26]
+            ]
+          ]
+        }
+      }
+    ]
+  }
+}

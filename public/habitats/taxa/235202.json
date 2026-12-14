@@ -1,0 +1,112 @@
+{
+  "schemaVersion": 1,
+  "taxid": 235202,
+  "scientificName": "Genetta victoriae",
+  "primarySource": "phylacine-1.2",
+  "geometryKind": "expert_polygon",
+  "bbox": [18, -8.18, 31, 4.61],
+  "centroid": [25.88, 1.06],
+  "summary": {
+    "areaKm2": 835399,
+    "bbox": [18, -8.18, 31, 4.61],
+    "centroid": [25.88, 1.06],
+    "realms": ["terrestrial"],
+    "realm": "terrestrial",
+    "iucnStatus": null,
+    "quality": "expert"
+  },
+  "provenance": {
+    "sources": [
+      {
+        "sourceId": "phylacine-1.2",
+        "role": "range",
+        "sourceName": "PHYLACINE 1.2.1 (Current Mammal Ranges)",
+        "shortLabel": "PHYLACINE 1.2",
+        "sourceUrl": "https://github.com/MegaPast2Future/PHYLACINE_1.2/blob/master/Data/Ranges/Current/Genetta_victoriae.tif",
+        "license": "CC-BY-4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+        "datasetVersion": "1.2.1",
+        "fetchedAt": "2026-12-14",
+        "matchMethod": "exact_binomial",
+        "externalTaxonKey": "Genetta_victoriae",
+        "matchedName": "Genetta victoriae",
+        "granularity": "96.5 km Behrmann equal-area grid vectorized to WGS84",
+        "citation": "Faurby, S., Davis, M., Pedersen, R. Ø., Schowanek, S. D., Antonelli, A., & Svenning, J.-C. (2018). PHYLACINE 1.2: The Phylogenetic Atlas of Mammal Macroecology. Ecology, 99(11), 2626. [Genetta victoriae; key: Genetta_victoriae]"
+      }
+    ],
+    "method": "96.5 km Behrmann equal-area grid vectorized to WGS84",
+    "updated": "2026-12-14"
+  },
+  "range": {
+    "type": "FeatureCollection",
+    "features": [
+      {
+        "type": "Feature",
+        "properties": {
+          "presence": "native",
+          "origin": "native",
+          "sourceId": "phylacine-1.2",
+          "geometryKind": "expert_polygon"
+        },
+        "geometry": {
+          "type": "MultiPolygon",
+          "coordinates": [
+            [
+              [
+                [18, 0.85],
+                [20, 0.85],
+                [20, 1.6],
+                [23, 1.6],
+                [23, 0.85],
+                [24, 0.85],
+                [24, 0.1],
+                [25, 0.1],
+                [25, -0.65],
+                [23, -0.65],
+                [23, -2.15],
+                [25, -2.15],
+                [25, -2.9],
+                [26, -2.9],
+                [26, -3.65],
+                [30, -3.65],
+                [30, 0.1],
+                [31, 0.1],
+                [31, 3.11],
+                [30, 3.11],
+                [30, 3.86],
+                [29, 3.86],
+                [29, 4.61],
+                [22, 4.61],
+                [22, 3.86],
+                [20, 3.86],
+                [20, 3.11],
+                [19, 3.11],
+                [19, 2.36],
+                [18, 2.36],
+                [18, 0.85]
+              ]
+            ],
+            [
+              [
+                [19, -5.91],
+                [20, -5.91],
+                [20, -5.16],
+                [19, -5.16],
+                [19, -5.91]
+              ]
+            ],
+            [
+              [
+                [26, -8.18],
+                [27, -8.18],
+                [27, -6.67],
+                [26, -6.67],
+                [26, -8.18]
+              ]
+            ]
+          ]
+        }
+      }
+    ]
+  }
+}

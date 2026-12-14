@@ -1,0 +1,126 @@
+{
+  "schemaVersion": 1,
+  "taxid": 1833835,
+  "scientificName": "Cynomops mexicanus",
+  "primarySource": "phylacine-1.2",
+  "geometryKind": "expert_polygon",
+  "bbox": [-106, 8.39, -83, 20.03],
+  "centroid": [-95.19, 16.83],
+  "summary": {
+    "areaKm2": 631343,
+    "bbox": [-106, 8.39, -83, 20.03],
+    "centroid": [-95.19, 16.83],
+    "realms": ["terrestrial"],
+    "realm": "terrestrial",
+    "iucnStatus": null,
+    "quality": "expert"
+  },
+  "provenance": {
+    "sources": [
+      {
+        "sourceId": "phylacine-1.2",
+        "role": "range",
+        "sourceName": "PHYLACINE 1.2.1 (Current Mammal Ranges)",
+        "shortLabel": "PHYLACINE 1.2",
+        "sourceUrl": "https://github.com/MegaPast2Future/PHYLACINE_1.2/blob/master/Data/Ranges/Current/Cynomops_mexicanus.tif",
+        "license": "CC-BY-4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+        "datasetVersion": "1.2.1",
+        "fetchedAt": "2026-12-14",
+        "matchMethod": "exact_binomial",
+        "externalTaxonKey": "Cynomops_mexicanus",
+        "matchedName": "Cynomops mexicanus",
+        "granularity": "96.5 km Behrmann equal-area grid vectorized to WGS84",
+        "citation": "Faurby, S., Davis, M., Pedersen, R. Ø., Schowanek, S. D., Antonelli, A., & Svenning, J.-C. (2018). PHYLACINE 1.2: The Phylogenetic Atlas of Mammal Macroecology. Ecology, 99(11), 2626. [Cynomops mexicanus; key: Cynomops_mexicanus]"
+      }
+    ],
+    "method": "96.5 km Behrmann equal-area grid vectorized to WGS84",
+    "updated": "2026-12-14"
+  },
+  "range": {
+    "type": "FeatureCollection",
+    "features": [
+      {
+        "type": "Feature",
+        "properties": {
+          "presence": "native",
+          "origin": "native",
+          "sourceId": "phylacine-1.2",
+          "geometryKind": "expert_polygon"
+        },
+        "geometry": {
+          "type": "MultiPolygon",
+          "coordinates": [
+            [
+              [
+                [-106, 18.44],
+                [-104, 18.44],
+                [-104, 17.65],
+                [-102, 17.65],
+                [-102, 16.86],
+                [-101, 16.86],
+                [-101, 16.08],
+                [-99, 16.08],
+                [-99, 15.3],
+                [-94, 15.3],
+                [-94, 16.08],
+                [-92, 16.08],
+                [-92, 15.3],
+                [-89, 15.3],
+                [-89, 14.52],
+                [-90, 14.52],
+                [-90, 12.98],
+                [-89, 12.98],
+                [-89, 13.75],
+                [-86, 13.75],
+                [-86, 16.08],
+                [-88, 16.08],
+                [-88, 19.23],
+                [-89, 19.23],
+                [-89, 18.44],
+                [-90, 18.44],
+                [-90, 16.86],
+                [-92, 16.86],
+                [-92, 17.65],
+                [-95, 17.65],
+                [-95, 16.86],
+                [-96, 16.86],
+                [-96, 17.65],
+                [-99, 17.65],
+                [-99, 18.44],
+                [-101, 18.44],
+                [-101, 19.23],
+                [-102, 19.23],
+                [-102, 20.03],
+                [-106, 20.03],
+                [-106, 18.44]
+              ]
+            ],
+            [
+              [
+                [-86, 9.91],
+                [-85, 9.91],
+                [-85, 9.15],
+                [-84, 9.15],
+                [-84, 8.39],
+                [-83, 8.39],
+                [-83, 10.68],
+                [-86, 10.68],
+                [-86, 9.91]
+              ]
+            ],
+            [
+              [
+                [-86, 12.21],
+                [-85, 12.21],
+                [-85, 13.75],
+                [-86, 13.75],
+                [-86, 12.21]
+              ]
+            ]
+          ]
+        }
+      }
+    ]
+  }
+}

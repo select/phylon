@@ -1,0 +1,201 @@
+{
+  "schemaVersion": 1,
+  "taxid": 9891,
+  "scientificName": "Antilocapra americana",
+  "primarySource": "phylacine-1.2",
+  "geometryKind": "expert_polygon",
+  "bbox": [-122, 22.45, -95, 52.01],
+  "centroid": [-106.7, 40.09],
+  "summary": {
+    "areaKm2": 3416116,
+    "bbox": [-122, 22.45, -95, 52.01],
+    "centroid": [-106.7, 40.09],
+    "realms": ["terrestrial"],
+    "realm": "terrestrial",
+    "iucnStatus": null,
+    "quality": "expert"
+  },
+  "provenance": {
+    "sources": [
+      {
+        "sourceId": "phylacine-1.2",
+        "role": "range",
+        "sourceName": "PHYLACINE 1.2.1 (Current Mammal Ranges)",
+        "shortLabel": "PHYLACINE 1.2",
+        "sourceUrl": "https://github.com/MegaPast2Future/PHYLACINE_1.2/blob/master/Data/Ranges/Current/Antilocapra_americana.tif",
+        "license": "CC-BY-4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+        "datasetVersion": "1.2.1",
+        "fetchedAt": "2026-12-14",
+        "matchMethod": "exact_binomial",
+        "externalTaxonKey": "Antilocapra_americana",
+        "matchedName": "Antilocapra americana",
+        "granularity": "96.5 km Behrmann equal-area grid vectorized to WGS84",
+        "citation": "Faurby, S., Davis, M., Pedersen, R. Ø., Schowanek, S. D., Antonelli, A., & Svenning, J.-C. (2018). PHYLACINE 1.2: The Phylogenetic Atlas of Mammal Macroecology. Ecology, 99(11), 2626. [Antilocapra americana; key: Antilocapra_americana]"
+      }
+    ],
+    "method": "96.5 km Behrmann equal-area grid vectorized to WGS84",
+    "updated": "2026-12-14"
+  },
+  "range": {
+    "type": "FeatureCollection",
+    "features": [
+      {
+        "type": "Feature",
+        "properties": {
+          "presence": "native",
+          "origin": "native",
+          "sourceId": "phylacine-1.2",
+          "geometryKind": "expert_polygon"
+        },
+        "geometry": {
+          "type": "MultiPolygon",
+          "coordinates": [
+            [
+              [
+                [-122, 39.11],
+                [-121, 39.11],
+                [-121, 38.15],
+                [-117, 38.15],
+                [-117, 37.2],
+                [-115, 37.2],
+                [-115, 36.26],
+                [-113, 36.26],
+                [-113, 37.2],
+                [-110, 37.2],
+                [-110, 36.26],
+                [-112, 36.26],
+                [-112, 35.34],
+                [-114, 35.34],
+                [-114, 34.42],
+                [-113, 34.42],
+                [-113, 33.52],
+                [-112, 33.52],
+                [-112, 32.62],
+                [-113, 32.62],
+                [-113, 29.99],
+                [-110, 29.99],
+                [-110, 29.12],
+                [-107, 29.12],
+                [-107, 30.86],
+                [-105, 30.86],
+                [-105, 29.12],
+                [-104, 29.12],
+                [-104, 28.27],
+                [-102, 28.27],
+                [-102, 31.74],
+                [-101, 31.74],
+                [-101, 29.99],
+                [-98, 29.99],
+                [-98, 30.86],
+                [-96, 30.86],
+                [-96, 32.62],
+                [-100, 32.62],
+                [-100, 33.52],
+                [-101, 33.52],
+                [-101, 34.42],
+                [-102, 34.42],
+                [-102, 35.34],
+                [-101, 35.34],
+                [-101, 36.26],
+                [-100, 36.26],
+                [-100, 39.11],
+                [-99, 39.11],
+                [-99, 40.09],
+                [-97, 40.09],
+                [-97, 41.07],
+                [-96, 41.07],
+                [-96, 43.1],
+                [-95, 43.1],
+                [-95, 45.19],
+                [-96, 45.19],
+                [-96, 46.27],
+                [-97, 46.27],
+                [-97, 47.36],
+                [-98, 47.36],
+                [-98, 49.63],
+                [-102, 49.63],
+                [-102, 50.8],
+                [-106, 50.8],
+                [-106, 52.01],
+                [-109, 52.01],
+                [-109, 45.19],
+                [-113, 45.19],
+                [-113, 44.14],
+                [-114, 44.14],
+                [-114, 42.08],
+                [-115, 42.08],
+                [-115, 43.1],
+                [-116, 43.1],
+                [-116, 44.14],
+                [-119, 44.14],
+                [-119, 43.1],
+                [-120, 43.1],
+                [-120, 42.08],
+                [-121, 42.08],
+                [-121, 41.07],
+                [-122, 41.07],
+                [-122, 39.11]
+              ],
+              [
+                [-106, 38.15],
+                [-106, 39.11],
+                [-105, 39.11],
+                [-105, 38.15],
+                [-106, 38.15]
+              ]
+            ],
+            [
+              [
+                [-120, 45.19],
+                [-117, 45.19],
+                [-117, 47.36],
+                [-120, 47.36],
+                [-120, 45.19]
+              ]
+            ],
+            [
+              [
+                [-116, 27.42],
+                [-115, 27.42],
+                [-115, 26.57],
+                [-114, 26.57],
+                [-114, 25.74],
+                [-113, 25.74],
+                [-113, 26.57],
+                [-112, 26.57],
+                [-112, 27.42],
+                [-113, 27.42],
+                [-113, 28.27],
+                [-116, 28.27],
+                [-116, 27.42]
+              ]
+            ],
+            [
+              [
+                [-105, 25.74],
+                [-104, 25.74],
+                [-104, 24.91],
+                [-102, 24.91],
+                [-102, 27.42],
+                [-105, 27.42],
+                [-105, 25.74]
+              ]
+            ],
+            [
+              [
+                [-103, 23.26],
+                [-102, 23.26],
+                [-102, 22.45],
+                [-100, 22.45],
+                [-100, 24.08],
+                [-103, 24.08],
+                [-103, 23.26]
+              ]
+            ]
+          ]
+        }
+      }
+    ]
+  }
+}

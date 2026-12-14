@@ -1,0 +1,159 @@
+{
+  "schemaVersion": 1,
+  "taxid": 867814,
+  "scientificName": "Arielulus circumdatus",
+  "primarySource": "phylacine-1.2",
+  "geometryKind": "expert_polygon",
+  "bbox": [86, -7.43, 109, 28.27],
+  "centroid": [99.54, 24.09],
+  "summary": {
+    "areaKm2": 557261,
+    "bbox": [86, -7.43, 109, 28.27],
+    "centroid": [99.54, 24.09],
+    "realms": ["terrestrial"],
+    "realm": "terrestrial",
+    "iucnStatus": null,
+    "quality": "expert"
+  },
+  "provenance": {
+    "sources": [
+      {
+        "sourceId": "phylacine-1.2",
+        "role": "range",
+        "sourceName": "PHYLACINE 1.2.1 (Current Mammal Ranges)",
+        "shortLabel": "PHYLACINE 1.2",
+        "sourceUrl": "https://github.com/MegaPast2Future/PHYLACINE_1.2/blob/master/Data/Ranges/Current/Arielulus_circumdatus.tif",
+        "license": "CC-BY-4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+        "datasetVersion": "1.2.1",
+        "fetchedAt": "2026-12-14",
+        "matchMethod": "exact_binomial",
+        "externalTaxonKey": "Arielulus_circumdatus",
+        "matchedName": "Arielulus circumdatus",
+        "granularity": "96.5 km Behrmann equal-area grid vectorized to WGS84",
+        "citation": "Faurby, S., Davis, M., Pedersen, R. Ø., Schowanek, S. D., Antonelli, A., & Svenning, J.-C. (2018). PHYLACINE 1.2: The Phylogenetic Atlas of Mammal Macroecology. Ecology, 99(11), 2626. [Arielulus circumdatus; key: Arielulus_circumdatus]"
+      }
+    ],
+    "method": "96.5 km Behrmann equal-area grid vectorized to WGS84",
+    "updated": "2026-12-14"
+  },
+  "range": {
+    "type": "FeatureCollection",
+    "features": [
+      {
+        "type": "Feature",
+        "properties": {
+          "presence": "native",
+          "origin": "native",
+          "sourceId": "phylacine-1.2",
+          "geometryKind": "expert_polygon"
+        },
+        "geometry": {
+          "type": "MultiPolygon",
+          "coordinates": [
+            [
+              [
+                [86, 25.74],
+                [89, 25.74],
+                [89, 24.91],
+                [93, 24.91],
+                [93, 26.57],
+                [92, 26.57],
+                [92, 27.42],
+                [89, 27.42],
+                [89, 28.27],
+                [87, 28.27],
+                [87, 27.42],
+                [86, 27.42],
+                [86, 25.74]
+              ]
+            ],
+            [
+              [
+                [97, 23.26],
+                [98, 23.26],
+                [98, 22.45],
+                [100, 22.45],
+                [100, 21.64],
+                [103, 21.64],
+                [103, 23.26],
+                [101, 23.26],
+                [101, 24.08],
+                [100, 24.08],
+                [100, 24.91],
+                [99, 24.91],
+                [99, 25.74],
+                [100, 25.74],
+                [100, 27.42],
+                [98, 27.42],
+                [98, 25.74],
+                [97, 25.74],
+                [97, 23.26]
+              ]
+            ],
+            [
+              [
+                [100, 14.52],
+                [101, 14.52],
+                [101, 16.08],
+                [100, 16.08],
+                [100, 14.52]
+              ]
+            ],
+            [
+              [
+                [102, 4.61],
+                [104, 4.61],
+                [104, 5.37],
+                [103, 5.37],
+                [103, 6.12],
+                [102, 6.12],
+                [102, 4.61]
+              ]
+            ],
+            [
+              [
+                [102, 11.44],
+                [104, 11.44],
+                [104, 12.98],
+                [102, 12.98],
+                [102, 11.44]
+              ]
+            ],
+            [
+              [
+                [105, -6.67],
+                [106, -6.67],
+                [106, -7.43],
+                [109, -7.43],
+                [109, -6.67],
+                [108, -6.67],
+                [108, -5.91],
+                [105, -5.91],
+                [105, -6.67]
+              ]
+            ],
+            [
+              [
+                [105, 17.65],
+                [106, 17.65],
+                [106, 18.44],
+                [105, 18.44],
+                [105, 17.65]
+              ]
+            ],
+            [
+              [
+                [107, 12.98],
+                [109, 12.98],
+                [109, 14.52],
+                [107, 14.52],
+                [107, 12.98]
+              ]
+            ]
+          ]
+        }
+      }
+    ]
+  }
+}

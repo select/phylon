@@ -1,0 +1,76 @@
+{
+  "schemaVersion": 1,
+  "taxid": 1775600,
+  "scientificName": "Phascogale pirata",
+  "primarySource": "phylacine-1.2",
+  "geometryKind": "expert_polygon",
+  "bbox": [130, -14.31, 134, -10.47],
+  "centroid": [132, -12.29],
+  "summary": {
+    "areaKm2": 148449,
+    "bbox": [130, -14.31, 134, -10.47],
+    "centroid": [132, -12.29],
+    "realms": ["terrestrial"],
+    "realm": "terrestrial",
+    "iucnStatus": null,
+    "quality": "expert"
+  },
+  "provenance": {
+    "sources": [
+      {
+        "sourceId": "phylacine-1.2",
+        "role": "range",
+        "sourceName": "PHYLACINE 1.2.1 (Current Mammal Ranges)",
+        "shortLabel": "PHYLACINE 1.2",
+        "sourceUrl": "https://github.com/MegaPast2Future/PHYLACINE_1.2/blob/master/Data/Ranges/Current/Phascogale_pirata.tif",
+        "license": "CC-BY-4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+        "datasetVersion": "1.2.1",
+        "fetchedAt": "2026-12-14",
+        "matchMethod": "exact_binomial",
+        "externalTaxonKey": "Phascogale_pirata",
+        "matchedName": "Phascogale pirata",
+        "granularity": "96.5 km Behrmann equal-area grid vectorized to WGS84",
+        "citation": "Faurby, S., Davis, M., Pedersen, R. Ø., Schowanek, S. D., Antonelli, A., & Svenning, J.-C. (2018). PHYLACINE 1.2: The Phylogenetic Atlas of Mammal Macroecology. Ecology, 99(11), 2626. [Phascogale pirata; key: Phascogale_pirata]"
+      }
+    ],
+    "method": "96.5 km Behrmann equal-area grid vectorized to WGS84",
+    "updated": "2026-12-14"
+  },
+  "range": {
+    "type": "FeatureCollection",
+    "features": [
+      {
+        "type": "Feature",
+        "properties": {
+          "presence": "native",
+          "origin": "native",
+          "sourceId": "phylacine-1.2",
+          "geometryKind": "expert_polygon"
+        },
+        "geometry": {
+          "type": "Polygon",
+          "coordinates": [
+            [
+              [130, -13.54],
+              [131, -13.54],
+              [131, -14.31],
+              [133, -14.31],
+              [133, -13.54],
+              [134, -13.54],
+              [134, -11.23],
+              [133, -11.23],
+              [133, -10.47],
+              [130, -10.47],
+              [130, -12],
+              [131, -12],
+              [131, -12.77],
+              [130, -12.77],
+              [130, -13.54]
+            ]
+          ]
+        }
+      }
+    ]
+  }
+}

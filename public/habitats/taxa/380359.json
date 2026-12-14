@@ -1,0 +1,150 @@
+{
+  "schemaVersion": 1,
+  "taxid": 380359,
+  "scientificName": "Scotophilus nigrita",
+  "primarySource": "phylacine-1.2",
+  "geometryKind": "expert_polygon",
+  "bbox": [-17, -21.42, 40, 16.08],
+  "centroid": [33.96, -10.75],
+  "summary": {
+    "areaKm2": 2840841,
+    "bbox": [-17, -21.42, 40, 16.08],
+    "centroid": [33.96, -10.75],
+    "realms": ["terrestrial"],
+    "realm": "terrestrial",
+    "iucnStatus": null,
+    "quality": "expert"
+  },
+  "provenance": {
+    "sources": [
+      {
+        "sourceId": "phylacine-1.2",
+        "role": "range",
+        "sourceName": "PHYLACINE 1.2.1 (Current Mammal Ranges)",
+        "shortLabel": "PHYLACINE 1.2",
+        "sourceUrl": "https://github.com/MegaPast2Future/PHYLACINE_1.2/blob/master/Data/Ranges/Current/Scotophilus_nigrita.tif",
+        "license": "CC-BY-4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+        "datasetVersion": "1.2.1",
+        "fetchedAt": "2026-12-14",
+        "matchMethod": "exact_binomial",
+        "externalTaxonKey": "Scotophilus_nigrita",
+        "matchedName": "Scotophilus nigrita",
+        "granularity": "96.5 km Behrmann equal-area grid vectorized to WGS84",
+        "citation": "Faurby, S., Davis, M., Pedersen, R. Ø., Schowanek, S. D., Antonelli, A., & Svenning, J.-C. (2018). PHYLACINE 1.2: The Phylogenetic Atlas of Mammal Macroecology. Ecology, 99(11), 2626. [Scotophilus nigrita; key: Scotophilus_nigrita]"
+      }
+    ],
+    "method": "96.5 km Behrmann equal-area grid vectorized to WGS84",
+    "updated": "2026-12-14"
+  },
+  "range": {
+    "type": "FeatureCollection",
+    "features": [
+      {
+        "type": "Feature",
+        "properties": {
+          "presence": "native",
+          "origin": "native",
+          "sourceId": "phylacine-1.2",
+          "geometryKind": "expert_polygon"
+        },
+        "geometry": {
+          "type": "MultiPolygon",
+          "coordinates": [
+            [
+              [
+                [-17, 14.52],
+                [-16, 14.52],
+                [-16, 12.98],
+                [-15, 12.98],
+                [-15, 12.21],
+                [-14, 12.21],
+                [-14, 11.44],
+                [-13, 11.44],
+                [-13, 10.68],
+                [-12, 10.68],
+                [-12, 9.91],
+                [-11, 9.91],
+                [-11, 9.15],
+                [-10, 9.15],
+                [-10, 8.39],
+                [-9, 8.39],
+                [-9, 7.63],
+                [-8, 7.63],
+                [-8, 6.88],
+                [-7, 6.88],
+                [-7, 6.12],
+                [-5, 6.12],
+                [-5, 5.37],
+                [2, 5.37],
+                [2, 6.12],
+                [4, 6.12],
+                [4, 8.39],
+                [3, 8.39],
+                [3, 9.15],
+                [2, 9.15],
+                [2, 10.68],
+                [-1, 10.68],
+                [-1, 11.44],
+                [-4, 11.44],
+                [-4, 12.21],
+                [-7, 12.21],
+                [-7, 12.98],
+                [-9, 12.98],
+                [-9, 13.75],
+                [-10, 13.75],
+                [-10, 14.52],
+                [-12, 14.52],
+                [-12, 15.3],
+                [-14, 15.3],
+                [-14, 16.08],
+                [-17, 16.08],
+                [-17, 14.52]
+              ]
+            ],
+            [
+              [
+                [28, -7.43],
+                [29, -7.43],
+                [29, -11.23],
+                [30, -11.23],
+                [30, -15.09],
+                [31, -15.09],
+                [31, -18.22],
+                [32, -18.22],
+                [32, -21.42],
+                [35, -21.42],
+                [35, -18.22],
+                [36, -18.22],
+                [36, -15.87],
+                [37, -15.87],
+                [37, -12.77],
+                [38, -12.77],
+                [38, -10.47],
+                [39, -10.47],
+                [39, -7.43],
+                [40, -7.43],
+                [40, -3.65],
+                [35, -3.65],
+                [35, -4.41],
+                [29, -4.41],
+                [29, -5.16],
+                [28, -5.16],
+                [28, -7.43]
+              ]
+            ],
+            [
+              [
+                [29, 10.68],
+                [30, 10.68],
+                [30, 11.44],
+                [29, 11.44],
+                [29, 10.68]
+              ]
+            ]
+          ]
+        }
+      }
+    ]
+  }
+}

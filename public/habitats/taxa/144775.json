@@ -1,0 +1,90 @@
+{
+  "schemaVersion": 1,
+  "taxid": 144775,
+  "scientificName": "Sorex preblei",
+  "primarySource": "phylacine-1.2",
+  "geometryKind": "expert_polygon",
+  "bbox": [-122, 39.11, -104, 49.63],
+  "centroid": [-113.87, 44.05],
+  "summary": {
+    "areaKm2": 927757,
+    "bbox": [-122, 39.11, -104, 49.63],
+    "centroid": [-113.87, 44.05],
+    "realms": ["terrestrial"],
+    "realm": "terrestrial",
+    "iucnStatus": null,
+    "quality": "expert"
+  },
+  "provenance": {
+    "sources": [
+      {
+        "sourceId": "phylacine-1.2",
+        "role": "range",
+        "sourceName": "PHYLACINE 1.2.1 (Current Mammal Ranges)",
+        "shortLabel": "PHYLACINE 1.2",
+        "sourceUrl": "https://github.com/MegaPast2Future/PHYLACINE_1.2/blob/master/Data/Ranges/Current/Sorex_preblei.tif",
+        "license": "CC-BY-4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+        "datasetVersion": "1.2.1",
+        "fetchedAt": "2026-12-14",
+        "matchMethod": "exact_binomial",
+        "externalTaxonKey": "Sorex_preblei",
+        "matchedName": "Sorex preblei",
+        "granularity": "96.5 km Behrmann equal-area grid vectorized to WGS84",
+        "citation": "Faurby, S., Davis, M., Pedersen, R. Ø., Schowanek, S. D., Antonelli, A., & Svenning, J.-C. (2018). PHYLACINE 1.2: The Phylogenetic Atlas of Mammal Macroecology. Ecology, 99(11), 2626. [Sorex preblei; key: Sorex_preblei]"
+      }
+    ],
+    "method": "96.5 km Behrmann equal-area grid vectorized to WGS84",
+    "updated": "2026-12-14"
+  },
+  "range": {
+    "type": "FeatureCollection",
+    "features": [
+      {
+        "type": "Feature",
+        "properties": {
+          "presence": "native",
+          "origin": "native",
+          "sourceId": "phylacine-1.2",
+          "geometryKind": "expert_polygon"
+        },
+        "geometry": {
+          "type": "Polygon",
+          "coordinates": [
+            [
+              [-122, 41.07],
+              [-121, 41.07],
+              [-121, 40.09],
+              [-114, 40.09],
+              [-114, 39.11],
+              [-111, 39.11],
+              [-111, 40.09],
+              [-110, 40.09],
+              [-110, 42.08],
+              [-109, 42.08],
+              [-109, 44.14],
+              [-107, 44.14],
+              [-107, 45.19],
+              [-104, 45.19],
+              [-104, 47.36],
+              [-112, 47.36],
+              [-112, 48.48],
+              [-113, 48.48],
+              [-113, 49.63],
+              [-115, 49.63],
+              [-115, 47.36],
+              [-118, 47.36],
+              [-118, 46.27],
+              [-120, 46.27],
+              [-120, 45.19],
+              [-121, 45.19],
+              [-121, 43.1],
+              [-122, 43.1],
+              [-122, 41.07]
+            ]
+          ]
+        }
+      }
+    ]
+  }
+}

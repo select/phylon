@@ -1,0 +1,153 @@
+{
+  "schemaVersion": 1,
+  "taxid": 713925,
+  "scientificName": "Leopardus jacobita",
+  "primarySource": "phylacine-1.2",
+  "geometryKind": "expert_polygon",
+  "bbox": [-78, -38.85, -64, -8.94],
+  "centroid": [-71.85, -14.72],
+  "summary": {
+    "areaKm2": 1104774,
+    "bbox": [-78, -38.85, -64, -8.94],
+    "centroid": [-71.85, -14.72],
+    "realms": ["terrestrial"],
+    "realm": "terrestrial",
+    "iucnStatus": null,
+    "quality": "expert"
+  },
+  "provenance": {
+    "sources": [
+      {
+        "sourceId": "phylacine-1.2",
+        "role": "range",
+        "sourceName": "PHYLACINE 1.2.1 (Current Mammal Ranges)",
+        "shortLabel": "PHYLACINE 1.2",
+        "sourceUrl": "https://github.com/MegaPast2Future/PHYLACINE_1.2/blob/master/Data/Ranges/Current/Leopardus_jacobita.tif",
+        "license": "CC-BY-4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+        "datasetVersion": "1.2.1",
+        "fetchedAt": "2026-12-14",
+        "matchMethod": "exact_binomial",
+        "externalTaxonKey": "Leopardus_jacobita",
+        "matchedName": "Leopardus jacobita",
+        "granularity": "96.5 km Behrmann equal-area grid vectorized to WGS84",
+        "citation": "Faurby, S., Davis, M., Pedersen, R. Ø., Schowanek, S. D., Antonelli, A., & Svenning, J.-C. (2018). PHYLACINE 1.2: The Phylogenetic Atlas of Mammal Macroecology. Ecology, 99(11), 2626. [Leopardus jacobita; key: Leopardus_jacobita]"
+      }
+    ],
+    "method": "96.5 km Behrmann equal-area grid vectorized to WGS84",
+    "updated": "2026-12-14"
+  },
+  "range": {
+    "type": "FeatureCollection",
+    "features": [
+      {
+        "type": "Feature",
+        "properties": {
+          "presence": "native",
+          "origin": "native",
+          "sourceId": "phylacine-1.2",
+          "geometryKind": "expert_polygon"
+        },
+        "geometry": {
+          "type": "MultiPolygon",
+          "coordinates": [
+            [
+              [
+                [-78, -11.23],
+                [-77, -11.23],
+                [-77, -12.77],
+                [-76, -12.77],
+                [-76, -14.31],
+                [-75, -14.31],
+                [-75, -15.09],
+                [-74, -15.09],
+                [-74, -15.87],
+                [-73, -15.87],
+                [-73, -16.65],
+                [-72, -16.65],
+                [-72, -17.43],
+                [-71, -17.43],
+                [-71, -19.02],
+                [-70, -19.02],
+                [-70, -19.81],
+                [-68, -19.81],
+                [-68, -18.22],
+                [-66, -18.22],
+                [-66, -17.43],
+                [-65, -17.43],
+                [-65, -16.65],
+                [-67, -16.65],
+                [-67, -17.43],
+                [-68, -17.43],
+                [-68, -14.31],
+                [-69, -14.31],
+                [-69, -13.54],
+                [-70, -13.54],
+                [-70, -12.77],
+                [-71, -12.77],
+                [-71, -12],
+                [-74, -12],
+                [-74, -11.23],
+                [-75, -11.23],
+                [-75, -10.47],
+                [-76, -10.47],
+                [-76, -8.94],
+                [-77, -8.94],
+                [-77, -9.7],
+                [-78, -9.7],
+                [-78, -11.23]
+              ]
+            ],
+            [
+              [
+                [-71, -38.85],
+                [-68, -38.85],
+                [-68, -36.01],
+                [-67, -36.01],
+                [-67, -35.09],
+                [-68, -35.09],
+                [-68, -34.17],
+                [-70, -34.17],
+                [-70, -35.09],
+                [-71, -35.09],
+                [-71, -38.85]
+              ]
+            ],
+            [
+              [
+                [-71, -28.89],
+                [-70, -28.89],
+                [-70, -29.75],
+                [-68, -29.75],
+                [-68, -28.03],
+                [-69, -28.03],
+                [-69, -27.19],
+                [-71, -27.19],
+                [-71, -28.89]
+              ]
+            ],
+            [
+              [
+                [-69, -25.51],
+                [-68, -25.51],
+                [-68, -27.19],
+                [-67, -27.19],
+                [-67, -28.03],
+                [-65, -28.03],
+                [-65, -24.68],
+                [-64, -24.68],
+                [-64, -21.42],
+                [-65, -21.42],
+                [-65, -20.61],
+                [-68, -20.61],
+                [-68, -21.42],
+                [-69, -21.42],
+                [-69, -25.51]
+              ]
+            ]
+          ]
+        }
+      }
+    ]
+  }
+}

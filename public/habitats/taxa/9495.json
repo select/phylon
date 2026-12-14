@@ -1,0 +1,119 @@
+{
+  "schemaVersion": 1,
+  "taxid": 9495,
+  "scientificName": "Callimico goeldii",
+  "primarySource": "phylacine-1.2",
+  "geometryKind": "expert_polygon",
+  "bbox": [-78, -12.77, -67, 1.6],
+  "centroid": [-72.5, -6.2],
+  "summary": {
+    "areaKm2": 1012043,
+    "bbox": [-78, -12.77, -67, 1.6],
+    "centroid": [-72.5, -6.2],
+    "realms": ["terrestrial"],
+    "realm": "terrestrial",
+    "iucnStatus": null,
+    "quality": "expert"
+  },
+  "provenance": {
+    "sources": [
+      {
+        "sourceId": "phylacine-1.2",
+        "role": "range",
+        "sourceName": "PHYLACINE 1.2.1 (Current Mammal Ranges)",
+        "shortLabel": "PHYLACINE 1.2",
+        "sourceUrl": "https://github.com/MegaPast2Future/PHYLACINE_1.2/blob/master/Data/Ranges/Current/Callimico_goeldii.tif",
+        "license": "CC-BY-4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+        "datasetVersion": "1.2.1",
+        "fetchedAt": "2026-12-14",
+        "matchMethod": "exact_binomial",
+        "externalTaxonKey": "Callimico_goeldii",
+        "matchedName": "Callimico goeldii",
+        "granularity": "96.5 km Behrmann equal-area grid vectorized to WGS84",
+        "citation": "Faurby, S., Davis, M., Pedersen, R. Ø., Schowanek, S. D., Antonelli, A., & Svenning, J.-C. (2018). PHYLACINE 1.2: The Phylogenetic Atlas of Mammal Macroecology. Ecology, 99(11), 2626. [Callimico goeldii; key: Callimico_goeldii]"
+      }
+    ],
+    "method": "96.5 km Behrmann equal-area grid vectorized to WGS84",
+    "updated": "2026-12-14"
+  },
+  "range": {
+    "type": "FeatureCollection",
+    "features": [
+      {
+        "type": "Feature",
+        "properties": {
+          "presence": "native",
+          "origin": "native",
+          "sourceId": "phylacine-1.2",
+          "geometryKind": "expert_polygon"
+        },
+        "geometry": {
+          "type": "Polygon",
+          "coordinates": [
+            [
+              [-78, 0.1],
+              [-76, 0.1],
+              [-76, -3.65],
+              [-75, -3.65],
+              [-75, -5.91],
+              [-77, -5.91],
+              [-77, -8.18],
+              [-76, -8.18],
+              [-76, -10.47],
+              [-75, -10.47],
+              [-75, -11.23],
+              [-73, -11.23],
+              [-73, -12],
+              [-72, -12],
+              [-72, -12.77],
+              [-69, -12.77],
+              [-69, -12],
+              [-68, -12],
+              [-68, -11.23],
+              [-67, -11.23],
+              [-67, -8.18],
+              [-70, -8.18],
+              [-70, -7.43],
+              [-69, -7.43],
+              [-69, -6.67],
+              [-70, -6.67],
+              [-70, -5.91],
+              [-71, -5.91],
+              [-71, -6.67],
+              [-73, -6.67],
+              [-73, -5.91],
+              [-72, -5.91],
+              [-72, -5.16],
+              [-73, -5.16],
+              [-73, -3.65],
+              [-72, -3.65],
+              [-72, -4.41],
+              [-69, -4.41],
+              [-69, -3.65],
+              [-68, -3.65],
+              [-68, -2.15],
+              [-71, -2.15],
+              [-71, -0.65],
+              [-72, -0.65],
+              [-72, 0.1],
+              [-74, 0.1],
+              [-74, 0.85],
+              [-75, 0.85],
+              [-75, 1.6],
+              [-78, 1.6],
+              [-78, 0.1]
+            ],
+            [
+              [-70, -8.18],
+              [-70, -8.94],
+              [-71, -8.94],
+              [-71, -8.18],
+              [-70, -8.18]
+            ]
+          ]
+        }
+      }
+    ]
+  }
+}

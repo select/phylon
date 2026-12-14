@@ -1,0 +1,76 @@
+{
+  "schemaVersion": 1,
+  "taxid": 330465,
+  "scientificName": "Arabitragus jayakari",
+  "primarySource": "phylacine-1.2",
+  "geometryKind": "expert_polygon",
+  "bbox": [55, 21.64, 60, 26.57],
+  "centroid": [57.22, 23.74],
+  "summary": {
+    "areaKm2": 139065,
+    "bbox": [55, 21.64, 60, 26.57],
+    "centroid": [57.22, 23.74],
+    "realms": ["terrestrial"],
+    "realm": "terrestrial",
+    "iucnStatus": null,
+    "quality": "expert"
+  },
+  "provenance": {
+    "sources": [
+      {
+        "sourceId": "phylacine-1.2",
+        "role": "range",
+        "sourceName": "PHYLACINE 1.2.1 (Current Mammal Ranges)",
+        "shortLabel": "PHYLACINE 1.2",
+        "sourceUrl": "https://github.com/MegaPast2Future/PHYLACINE_1.2/blob/master/Data/Ranges/Current/Arabitragus_jayakari.tif",
+        "license": "CC-BY-4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+        "datasetVersion": "1.2.1",
+        "fetchedAt": "2026-12-14",
+        "matchMethod": "exact_binomial",
+        "externalTaxonKey": "Arabitragus_jayakari",
+        "matchedName": "Arabitragus jayakari",
+        "granularity": "96.5 km Behrmann equal-area grid vectorized to WGS84",
+        "citation": "Faurby, S., Davis, M., Pedersen, R. Ø., Schowanek, S. D., Antonelli, A., & Svenning, J.-C. (2018). PHYLACINE 1.2: The Phylogenetic Atlas of Mammal Macroecology. Ecology, 99(11), 2626. [Arabitragus jayakari; key: Arabitragus_jayakari]"
+      }
+    ],
+    "method": "96.5 km Behrmann equal-area grid vectorized to WGS84",
+    "updated": "2026-12-14"
+  },
+  "range": {
+    "type": "FeatureCollection",
+    "features": [
+      {
+        "type": "Feature",
+        "properties": {
+          "presence": "native",
+          "origin": "native",
+          "sourceId": "phylacine-1.2",
+          "geometryKind": "expert_polygon"
+        },
+        "geometry": {
+          "type": "Polygon",
+          "coordinates": [
+            [
+              [55, 23.26],
+              [56, 23.26],
+              [56, 22.45],
+              [58, 22.45],
+              [58, 21.64],
+              [60, 21.64],
+              [60, 23.26],
+              [59, 23.26],
+              [59, 24.08],
+              [57, 24.08],
+              [57, 26.57],
+              [56, 26.57],
+              [56, 25.74],
+              [55, 25.74],
+              [55, 23.26]
+            ]
+          ]
+        }
+      }
+    ]
+  }
+}

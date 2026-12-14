@@ -1,0 +1,98 @@
+{
+  "schemaVersion": 1,
+  "taxid": 32556,
+  "scientificName": "Planigale gilesi",
+  "primarySource": "phylacine-1.2",
+  "geometryKind": "expert_polygon",
+  "bbox": [135, -35.09, 150, -23.86],
+  "centroid": [142.06, -29],
+  "summary": {
+    "areaKm2": 1206777,
+    "bbox": [135, -35.09, 150, -23.86],
+    "centroid": [142.06, -29],
+    "realms": ["terrestrial"],
+    "realm": "terrestrial",
+    "iucnStatus": null,
+    "quality": "expert"
+  },
+  "provenance": {
+    "sources": [
+      {
+        "sourceId": "phylacine-1.2",
+        "role": "range",
+        "sourceName": "PHYLACINE 1.2.1 (Current Mammal Ranges)",
+        "shortLabel": "PHYLACINE 1.2",
+        "sourceUrl": "https://github.com/MegaPast2Future/PHYLACINE_1.2/blob/master/Data/Ranges/Current/Planigale_gilesi.tif",
+        "license": "CC-BY-4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+        "datasetVersion": "1.2.1",
+        "fetchedAt": "2026-12-14",
+        "matchMethod": "exact_binomial",
+        "externalTaxonKey": "Planigale_gilesi",
+        "matchedName": "Planigale gilesi",
+        "granularity": "96.5 km Behrmann equal-area grid vectorized to WGS84",
+        "citation": "Faurby, S., Davis, M., Pedersen, R. Ø., Schowanek, S. D., Antonelli, A., & Svenning, J.-C. (2018). PHYLACINE 1.2: The Phylogenetic Atlas of Mammal Macroecology. Ecology, 99(11), 2626. [Planigale gilesi; key: Planigale_gilesi]"
+      }
+    ],
+    "method": "96.5 km Behrmann equal-area grid vectorized to WGS84",
+    "updated": "2026-12-14"
+  },
+  "range": {
+    "type": "FeatureCollection",
+    "features": [
+      {
+        "type": "Feature",
+        "properties": {
+          "presence": "native",
+          "origin": "native",
+          "sourceId": "phylacine-1.2",
+          "geometryKind": "expert_polygon"
+        },
+        "geometry": {
+          "type": "Polygon",
+          "coordinates": [
+            [
+              [135, -30.62],
+              [136, -30.62],
+              [136, -31.49],
+              [137, -31.49],
+              [137, -32.38],
+              [138, -32.38],
+              [138, -31.49],
+              [140, -31.49],
+              [140, -32.38],
+              [141, -32.38],
+              [141, -33.27],
+              [140, -33.27],
+              [140, -34.17],
+              [142, -34.17],
+              [142, -35.09],
+              [146, -35.09],
+              [146, -34.17],
+              [147, -34.17],
+              [147, -32.38],
+              [146, -32.38],
+              [146, -30.62],
+              [150, -30.62],
+              [150, -28.03],
+              [148, -28.03],
+              [148, -27.19],
+              [147, -27.19],
+              [147, -25.51],
+              [146, -25.51],
+              [146, -24.68],
+              [144, -24.68],
+              [144, -23.86],
+              [138, -23.86],
+              [138, -27.19],
+              [137, -27.19],
+              [137, -24.68],
+              [135, -24.68],
+              [135, -30.62]
+            ]
+          ]
+        }
+      }
+    ]
+  }
+}

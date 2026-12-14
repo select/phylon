@@ -1,0 +1,141 @@
+{
+  "schemaVersion": 1,
+  "taxid": 2545426,
+  "scientificName": "Allactaga severtzovi",
+  "primarySource": "phylacine-1.2",
+  "geometryKind": "expert_polygon",
+  "bbox": [50, 36.26, 79, 47.36],
+  "centroid": [62.22, 42.18],
+  "summary": {
+    "areaKm2": 1392669,
+    "bbox": [50, 36.26, 79, 47.36],
+    "centroid": [62.22, 42.18],
+    "realms": ["terrestrial"],
+    "realm": "terrestrial",
+    "iucnStatus": null,
+    "quality": "expert"
+  },
+  "provenance": {
+    "sources": [
+      {
+        "sourceId": "phylacine-1.2",
+        "role": "range",
+        "sourceName": "PHYLACINE 1.2.1 (Current Mammal Ranges)",
+        "shortLabel": "PHYLACINE 1.2",
+        "sourceUrl": "https://github.com/MegaPast2Future/PHYLACINE_1.2/blob/master/Data/Ranges/Current/Allactaga_severtzovi.tif",
+        "license": "CC-BY-4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+        "datasetVersion": "1.2.1",
+        "fetchedAt": "2026-12-14",
+        "matchMethod": "exact_binomial",
+        "externalTaxonKey": "Allactaga_severtzovi",
+        "matchedName": "Allactaga severtzovi",
+        "granularity": "96.5 km Behrmann equal-area grid vectorized to WGS84",
+        "citation": "Faurby, S., Davis, M., Pedersen, R. Ø., Schowanek, S. D., Antonelli, A., & Svenning, J.-C. (2018). PHYLACINE 1.2: The Phylogenetic Atlas of Mammal Macroecology. Ecology, 99(11), 2626. [Allactaga severtzovi; key: Allactaga_severtzovi]"
+      }
+    ],
+    "method": "96.5 km Behrmann equal-area grid vectorized to WGS84",
+    "updated": "2026-12-14"
+  },
+  "range": {
+    "type": "FeatureCollection",
+    "features": [
+      {
+        "type": "Feature",
+        "properties": {
+          "presence": "native",
+          "origin": "native",
+          "sourceId": "phylacine-1.2",
+          "geometryKind": "expert_polygon"
+        },
+        "geometry": {
+          "type": "MultiPolygon",
+          "coordinates": [
+            [
+              [
+                [50, 43.1],
+                [51, 43.1],
+                [51, 42.08],
+                [52, 42.08],
+                [52, 39.11],
+                [58, 39.11],
+                [58, 40.09],
+                [60, 40.09],
+                [60, 41.07],
+                [61, 41.07],
+                [61, 40.09],
+                [62, 40.09],
+                [62, 39.11],
+                [63, 39.11],
+                [63, 38.15],
+                [64, 38.15],
+                [64, 37.2],
+                [65, 37.2],
+                [65, 36.26],
+                [69, 36.26],
+                [69, 38.15],
+                [67, 38.15],
+                [67, 39.11],
+                [72, 39.11],
+                [72, 41.07],
+                [69, 41.07],
+                [69, 43.1],
+                [70, 43.1],
+                [70, 42.08],
+                [72, 42.08],
+                [72, 43.1],
+                [74, 43.1],
+                [74, 45.19],
+                [68, 45.19],
+                [68, 46.27],
+                [61, 46.27],
+                [61, 44.14],
+                [59, 44.14],
+                [59, 46.27],
+                [57, 46.27],
+                [57, 45.19],
+                [50, 45.19],
+                [50, 43.1]
+              ],
+              [
+                [65, 42.08],
+                [65, 43.1],
+                [66, 43.1],
+                [66, 42.08],
+                [65, 42.08]
+              ],
+              [
+                [66, 41.07],
+                [66, 42.08],
+                [67, 42.08],
+                [67, 41.07],
+                [66, 41.07]
+              ]
+            ],
+            [
+              [
+                [74, 45.19],
+                [75, 45.19],
+                [75, 44.14],
+                [76, 44.14],
+                [76, 43.1],
+                [78, 43.1],
+                [78, 44.14],
+                [79, 44.14],
+                [79, 45.19],
+                [78, 45.19],
+                [78, 46.27],
+                [77, 46.27],
+                [77, 47.36],
+                [75, 47.36],
+                [75, 46.27],
+                [74, 46.27],
+                [74, 45.19]
+              ]
+            ]
+          ]
+        }
+      }
+    ]
+  }
+}

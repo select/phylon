@@ -1,0 +1,127 @@
+{
+  "schemaVersion": 1,
+  "taxid": 94961,
+  "scientificName": "Mystacina tuberculata",
+  "primarySource": "phylacine-1.2",
+  "geometryKind": "expert_polygon",
+  "bbox": [167, -47.06, 179, -34.17],
+  "centroid": [176.13, -38.92],
+  "summary": {
+    "areaKm2": 195087,
+    "bbox": [167, -47.06, 179, -34.17],
+    "centroid": [176.13, -38.92],
+    "realms": ["terrestrial"],
+    "realm": "terrestrial",
+    "iucnStatus": null,
+    "quality": "expert"
+  },
+  "provenance": {
+    "sources": [
+      {
+        "sourceId": "phylacine-1.2",
+        "role": "range",
+        "sourceName": "PHYLACINE 1.2.1 (Current Mammal Ranges)",
+        "shortLabel": "PHYLACINE 1.2",
+        "sourceUrl": "https://github.com/MegaPast2Future/PHYLACINE_1.2/blob/master/Data/Ranges/Current/Mystacina_tuberculata.tif",
+        "license": "CC-BY-4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+        "datasetVersion": "1.2.1",
+        "fetchedAt": "2026-12-14",
+        "matchMethod": "exact_binomial",
+        "externalTaxonKey": "Mystacina_tuberculata",
+        "matchedName": "Mystacina tuberculata",
+        "granularity": "96.5 km Behrmann equal-area grid vectorized to WGS84",
+        "citation": "Faurby, S., Davis, M., Pedersen, R. Ø., Schowanek, S. D., Antonelli, A., & Svenning, J.-C. (2018). PHYLACINE 1.2: The Phylogenetic Atlas of Mammal Macroecology. Ecology, 99(11), 2626. [Mystacina tuberculata; key: Mystacina_tuberculata]"
+      }
+    ],
+    "method": "96.5 km Behrmann equal-area grid vectorized to WGS84",
+    "updated": "2026-12-14"
+  },
+  "range": {
+    "type": "FeatureCollection",
+    "features": [
+      {
+        "type": "Feature",
+        "properties": {
+          "presence": "native",
+          "origin": "native",
+          "sourceId": "phylacine-1.2",
+          "geometryKind": "expert_polygon"
+        },
+        "geometry": {
+          "type": "MultiPolygon",
+          "coordinates": [
+            [
+              [
+                [167, -47.06],
+                [168, -47.06],
+                [168, -45.97],
+                [167, -45.97],
+                [167, -47.06]
+              ]
+            ],
+            [
+              [
+                [167, -44.9],
+                [169, -44.9],
+                [169, -43.85],
+                [167, -43.85],
+                [167, -44.9]
+              ]
+            ],
+            [
+              [
+                [171, -42.82],
+                [172, -42.82],
+                [172, -41.8],
+                [173, -41.8],
+                [173, -39.82],
+                [172, -39.82],
+                [172, -40.8],
+                [171, -40.8],
+                [171, -42.82]
+              ]
+            ],
+            [
+              [
+                [173, -36.01],
+                [174, -36.01],
+                [174, -34.17],
+                [173, -34.17],
+                [173, -36.01]
+              ]
+            ],
+            [
+              [
+                [174, -39.82],
+                [175, -39.82],
+                [175, -41.8],
+                [176, -41.8],
+                [176, -39.82],
+                [177, -39.82],
+                [177, -38.85],
+                [178, -38.85],
+                [178, -37.89],
+                [179, -37.89],
+                [179, -36.94],
+                [177, -36.94],
+                [177, -37.89],
+                [174, -37.89],
+                [174, -39.82]
+              ]
+            ],
+            [
+              [
+                [175, -36.01],
+                [176, -36.01],
+                [176, -35.09],
+                [175, -35.09],
+                [175, -36.01]
+              ]
+            ]
+          ]
+        }
+      }
+    ]
+  }
+}

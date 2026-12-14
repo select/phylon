@@ -1,0 +1,115 @@
+{
+  "schemaVersion": 1,
+  "taxid": 130821,
+  "scientificName": "Ochotona cansus",
+  "primarySource": "phylacine-1.2",
+  "geometryKind": "expert_polygon",
+  "bbox": [95, 28.27, 113, 40.09],
+  "centroid": [102.57, 34.03],
+  "summary": {
+    "areaKm2": 1029829,
+    "bbox": [95, 28.27, 113, 40.09],
+    "centroid": [102.57, 34.03],
+    "realms": ["terrestrial"],
+    "realm": "terrestrial",
+    "iucnStatus": null,
+    "quality": "expert"
+  },
+  "provenance": {
+    "sources": [
+      {
+        "sourceId": "phylacine-1.2",
+        "role": "range",
+        "sourceName": "PHYLACINE 1.2.1 (Current Mammal Ranges)",
+        "shortLabel": "PHYLACINE 1.2",
+        "sourceUrl": "https://github.com/MegaPast2Future/PHYLACINE_1.2/blob/master/Data/Ranges/Current/Ochotona_cansus.tif",
+        "license": "CC-BY-4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+        "datasetVersion": "1.2.1",
+        "fetchedAt": "2026-12-14",
+        "matchMethod": "exact_binomial",
+        "externalTaxonKey": "Ochotona_cansus",
+        "matchedName": "Ochotona cansus",
+        "granularity": "96.5 km Behrmann equal-area grid vectorized to WGS84",
+        "citation": "Faurby, S., Davis, M., Pedersen, R. Ø., Schowanek, S. D., Antonelli, A., & Svenning, J.-C. (2018). PHYLACINE 1.2: The Phylogenetic Atlas of Mammal Macroecology. Ecology, 99(11), 2626. [Ochotona cansus; key: Ochotona_cansus]"
+      }
+    ],
+    "method": "96.5 km Behrmann equal-area grid vectorized to WGS84",
+    "updated": "2026-12-14"
+  },
+  "range": {
+    "type": "FeatureCollection",
+    "features": [
+      {
+        "type": "Feature",
+        "properties": {
+          "presence": "native",
+          "origin": "native",
+          "sourceId": "phylacine-1.2",
+          "geometryKind": "expert_polygon"
+        },
+        "geometry": {
+          "type": "MultiPolygon",
+          "coordinates": [
+            [
+              [
+                [95, 31.74],
+                [97, 31.74],
+                [97, 30.86],
+                [99, 30.86],
+                [99, 29.12],
+                [100, 29.12],
+                [100, 28.27],
+                [103, 28.27],
+                [103, 29.99],
+                [104, 29.99],
+                [104, 30.86],
+                [105, 30.86],
+                [105, 31.74],
+                [106, 31.74],
+                [106, 30.86],
+                [110, 30.86],
+                [110, 34.42],
+                [108, 34.42],
+                [108, 36.26],
+                [107, 36.26],
+                [107, 38.15],
+                [104, 38.15],
+                [104, 37.2],
+                [103, 37.2],
+                [103, 38.15],
+                [102, 38.15],
+                [102, 39.11],
+                [101, 39.11],
+                [101, 40.09],
+                [98, 40.09],
+                [98, 39.11],
+                [97, 39.11],
+                [97, 38.15],
+                [98, 38.15],
+                [98, 36.26],
+                [99, 36.26],
+                [99, 34.42],
+                [97, 34.42],
+                [97, 33.52],
+                [96, 33.52],
+                [96, 32.62],
+                [95, 32.62],
+                [95, 31.74]
+              ]
+            ],
+            [
+              [
+                [111, 38.15],
+                [113, 38.15],
+                [113, 39.11],
+                [111, 39.11],
+                [111, 38.15]
+              ]
+            ]
+          ]
+        }
+      }
+    ]
+  }
+}

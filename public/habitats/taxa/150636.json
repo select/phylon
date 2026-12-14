@@ -1,0 +1,187 @@
+{
+  "schemaVersion": 1,
+  "taxid": 150636,
+  "scientificName": "Gastrolobium bilobum",
+  "primarySource": "kew-wcvp-tdwg",
+  "geometryKind": "region_polygon",
+  "bbox": [112.95, -35.13, 129, -13.75],
+  "centroid": [122.17, -25.47],
+  "summary": {
+    "areaKm2": 2532325,
+    "bbox": [112.95, -35.13, 129, -13.75],
+    "centroid": [122.17, -25.47],
+    "realms": ["terrestrial"],
+    "realm": "terrestrial",
+    "regions": ["Western Australia"],
+    "tdwgRegions": ["WAU"],
+    "iucnStatus": null,
+    "quality": "expert"
+  },
+  "provenance": {
+    "sources": [
+      {
+        "sourceId": "kew-wcvp-tdwg",
+        "role": "range",
+        "sourceName": "Kew World Checklist of Vascular Plants + TDWG WGSRPD Level 3",
+        "shortLabel": "Kew WCVP + TDWG",
+        "sourceUrl": "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:2817424",
+        "license": "CC-BY-3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/3.0/",
+        "datasetVersion": "WCVP / WGSRPD Level 3",
+        "fetchedAt": "2026-12-14",
+        "matchMethod": "exact_binomial",
+        "externalTaxonKey": "2817424",
+        "matchedName": "Gastrolobium bilobum",
+        "granularity": "TDWG Level 3 botanical countries",
+        "citation": "Govaerts, R., Nic Lughadha, E., Black, N., Turner, R., & Paton, A. (2021). The World Checklist of Vascular Plants. Scientific Data, 8, 215; Brummitt, R. K. (2001). World Geographical Scheme for Recording Plant Distributions (TDWG Level 3). [Gastrolobium bilobum; key: 2817424]",
+        "notes": "1 native, 0 introduced TDWG L3 regions"
+      }
+    ],
+    "method": "TDWG Level 3 botanical countries",
+    "updated": "2026-12-14"
+  },
+  "range": {
+    "type": "FeatureCollection",
+    "features": [
+      {
+        "type": "Feature",
+        "properties": {
+          "presence": "native",
+          "origin": "native",
+          "sourceId": "kew-wcvp-tdwg",
+          "geometryKind": "region_polygon"
+        },
+        "geometry": {
+          "type": "MultiPolygon",
+          "coordinates": [
+            [
+              [
+                [112.95, -25.49],
+                [112.95, -25.79],
+                [113.21, -26.14],
+                [112.95, -25.49]
+              ]
+            ],
+            [
+              [
+                [113.22, -26.24],
+                [113.94, -27.2],
+                [114.16, -28.1],
+                [114.89, -29.2],
+                [115.05, -30.51],
+                [115.71, -31.72],
+                [115.71, -33.26],
+                [115.4, -33.62],
+                [114.99, -33.52],
+                [115.12, -34.36],
+                [116.46, -35],
+                [117.93, -35.13],
+                [119.82, -33.98],
+                [121.37, -33.82],
+                [123.17, -34.02],
+                [123.69, -33.82],
+                [124.28, -32.99],
+                [125.96, -32.27],
+                [127.33, -32.27],
+                [129, -31.69],
+                [129, -14.87],
+                [128.39, -14.8],
+                [128.45, -15.05],
+                [128.19, -15.07],
+                [128.29, -15.41],
+                [128.13, -15.21],
+                [128.01, -15.5],
+                [128.17, -14.7],
+                [127.42, -13.95],
+                [126.86, -13.75],
+                [126.6, -14.23],
+                [126.5, -13.96],
+                [126.29, -14.23],
+                [126.02, -13.92],
+                [126.14, -14.19],
+                [125.91, -14.65],
+                [125.72, -14.4],
+                [125.64, -14.63],
+                [125.73, -14.28],
+                [125.24, -14.6],
+                [125.18, -14.95],
+                [125.43, -15.14],
+                [124.82, -15.16],
+                [125.05, -15.16],
+                [124.9, -15.33],
+                [125.18, -15.52],
+                [124.67, -15.26],
+                [124.45, -15.48],
+                [124.49, -15.94],
+                [124.73, -15.81],
+                [124.4, -16.33],
+                [124.9, -16.41],
+                [123.57, -16.17],
+                [123.71, -16.43],
+                [123.42, -16.5],
+                [123.89, -16.89],
+                [123.92, -17.2],
+                [123.6, -16.99],
+                [123.58, -17.6],
+                [122.96, -16.59],
+                [123.06, -16.45],
+                [122.52, -16.85],
+                [122.17, -17.24],
+                [122.35, -18.11],
+                [121.81, -18.46],
+                [121.03, -19.59],
+                [119.58, -20.07],
+                [119.08, -19.97],
+                [118.8, -20.29],
+                [118.18, -20.34],
+                [117.69, -20.68],
+                [116.71, -20.65],
+                [114.65, -21.84],
+                [114.15, -22.53],
+                [114.17, -21.81],
+                [113.93, -21.98],
+                [113.66, -22.6],
+                [113.76, -23.47],
+                [113.39, -24.43],
+                [114.26, -25.85],
+                [114.22, -26.3],
+                [114.07, -26.46],
+                [113.88, -26.03],
+                [113.71, -26.2],
+                [113.47, -25.54],
+                [113.86, -26.51],
+                [113.64, -26.65],
+                [113.28, -26.02],
+                [113.22, -26.24]
+              ]
+            ],
+            [
+              [
+                [115.3, -20.87],
+                [115.45, -20.78],
+                [115.44, -20.67],
+                [115.3, -20.87]
+              ]
+            ],
+            [
+              [
+                [124.49, -15.29],
+                [124.52, -15.45],
+                [124.62, -15.41],
+                [124.49, -15.29]
+              ]
+            ],
+            [
+              [
+                [125.08, -14.62],
+                [125.21, -14.49],
+                [125.16, -14.44],
+                [125.08, -14.62]
+              ]
+            ]
+          ]
+        }
+      }
+    ]
+  }
+}

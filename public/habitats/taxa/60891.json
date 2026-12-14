@@ -1,0 +1,76 @@
+{
+  "schemaVersion": 1,
+  "taxid": 60891,
+  "scientificName": "Sylvilagus transitionalis",
+  "primarySource": "phylacine-1.2",
+  "geometryKind": "expert_polygon",
+  "bbox": [-74, 40.09, -69, 44.14],
+  "centroid": [-71.56, 42.04],
+  "summary": {
+    "areaKm2": 130099,
+    "bbox": [-74, 40.09, -69, 44.14],
+    "centroid": [-71.56, 42.04],
+    "realms": ["terrestrial"],
+    "realm": "terrestrial",
+    "iucnStatus": null,
+    "quality": "expert"
+  },
+  "provenance": {
+    "sources": [
+      {
+        "sourceId": "phylacine-1.2",
+        "role": "range",
+        "sourceName": "PHYLACINE 1.2.1 (Current Mammal Ranges)",
+        "shortLabel": "PHYLACINE 1.2",
+        "sourceUrl": "https://github.com/MegaPast2Future/PHYLACINE_1.2/blob/master/Data/Ranges/Current/Sylvilagus_transitionalis.tif",
+        "license": "CC-BY-4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+        "datasetVersion": "1.2.1",
+        "fetchedAt": "2026-12-14",
+        "matchMethod": "exact_binomial",
+        "externalTaxonKey": "Sylvilagus_transitionalis",
+        "matchedName": "Sylvilagus transitionalis",
+        "granularity": "96.5 km Behrmann equal-area grid vectorized to WGS84",
+        "citation": "Faurby, S., Davis, M., Pedersen, R. Ø., Schowanek, S. D., Antonelli, A., & Svenning, J.-C. (2018). PHYLACINE 1.2: The Phylogenetic Atlas of Mammal Macroecology. Ecology, 99(11), 2626. [Sylvilagus transitionalis; key: Sylvilagus_transitionalis]"
+      }
+    ],
+    "method": "96.5 km Behrmann equal-area grid vectorized to WGS84",
+    "updated": "2026-12-14"
+  },
+  "range": {
+    "type": "FeatureCollection",
+    "features": [
+      {
+        "type": "Feature",
+        "properties": {
+          "presence": "native",
+          "origin": "native",
+          "sourceId": "phylacine-1.2",
+          "geometryKind": "expert_polygon"
+        },
+        "geometry": {
+          "type": "Polygon",
+          "coordinates": [
+            [
+              [-74, 40.09],
+              [-71, 40.09],
+              [-71, 41.07],
+              [-69, 41.07],
+              [-69, 42.08],
+              [-70, 42.08],
+              [-70, 43.1],
+              [-69, 43.1],
+              [-69, 44.14],
+              [-72, 44.14],
+              [-72, 42.08],
+              [-73, 42.08],
+              [-73, 43.1],
+              [-74, 43.1],
+              [-74, 40.09]
+            ]
+          ]
+        }
+      }
+    ]
+  }
+}

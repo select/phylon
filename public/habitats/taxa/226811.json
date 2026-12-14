@@ -1,0 +1,90 @@
+{
+  "schemaVersion": 1,
+  "taxid": 226811,
+  "scientificName": "Eoglaucomys fimbriatus",
+  "primarySource": "phylacine-1.2",
+  "geometryKind": "expert_polygon",
+  "bbox": [68, 29.12, 80, 37.2],
+  "centroid": [74.49, 33.39],
+  "summary": {
+    "areaKm2": 371081,
+    "bbox": [68, 29.12, 80, 37.2],
+    "centroid": [74.49, 33.39],
+    "realms": ["terrestrial"],
+    "realm": "terrestrial",
+    "iucnStatus": null,
+    "quality": "expert"
+  },
+  "provenance": {
+    "sources": [
+      {
+        "sourceId": "phylacine-1.2",
+        "role": "range",
+        "sourceName": "PHYLACINE 1.2.1 (Current Mammal Ranges)",
+        "shortLabel": "PHYLACINE 1.2",
+        "sourceUrl": "https://github.com/MegaPast2Future/PHYLACINE_1.2/blob/master/Data/Ranges/Current/Eoglaucomys_fimbriatus.tif",
+        "license": "CC-BY-4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+        "datasetVersion": "1.2.1",
+        "fetchedAt": "2026-12-14",
+        "matchMethod": "exact_binomial",
+        "externalTaxonKey": "Eoglaucomys_fimbriatus",
+        "matchedName": "Eoglaucomys fimbriatus",
+        "granularity": "96.5 km Behrmann equal-area grid vectorized to WGS84",
+        "citation": "Faurby, S., Davis, M., Pedersen, R. Ø., Schowanek, S. D., Antonelli, A., & Svenning, J.-C. (2018). PHYLACINE 1.2: The Phylogenetic Atlas of Mammal Macroecology. Ecology, 99(11), 2626. [Eoglaucomys fimbriatus; key: Eoglaucomys_fimbriatus]"
+      }
+    ],
+    "method": "96.5 km Behrmann equal-area grid vectorized to WGS84",
+    "updated": "2026-12-14"
+  },
+  "range": {
+    "type": "FeatureCollection",
+    "features": [
+      {
+        "type": "Feature",
+        "properties": {
+          "presence": "native",
+          "origin": "native",
+          "sourceId": "phylacine-1.2",
+          "geometryKind": "expert_polygon"
+        },
+        "geometry": {
+          "type": "Polygon",
+          "coordinates": [
+            [
+              [68, 32.62],
+              [71, 32.62],
+              [71, 34.42],
+              [72, 34.42],
+              [72, 33.52],
+              [73, 33.52],
+              [73, 32.62],
+              [75, 32.62],
+              [75, 31.74],
+              [76, 31.74],
+              [76, 30.86],
+              [78, 30.86],
+              [78, 29.12],
+              [80, 29.12],
+              [80, 30.86],
+              [79, 30.86],
+              [79, 34.42],
+              [75, 34.42],
+              [75, 35.34],
+              [74, 35.34],
+              [74, 36.26],
+              [73, 36.26],
+              [73, 37.2],
+              [72, 37.2],
+              [72, 36.26],
+              [70, 36.26],
+              [70, 34.42],
+              [68, 34.42],
+              [68, 32.62]
+            ]
+          ]
+        }
+      }
+    ]
+  }
+}

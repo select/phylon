@@ -1,0 +1,95 @@
+{
+  "schemaVersion": 1,
+  "taxid": 214447,
+  "scientificName": "Crocidura maurisca",
+  "primarySource": "phylacine-1.2",
+  "geometryKind": "expert_polygon",
+  "bbox": [12, -3.65, 33, 2.36],
+  "centroid": [22.54, 0.03],
+  "summary": {
+    "areaKm2": 863763,
+    "bbox": [12, -3.65, 33, 2.36],
+    "centroid": [22.54, 0.03],
+    "realms": ["terrestrial"],
+    "realm": "terrestrial",
+    "iucnStatus": null,
+    "quality": "expert"
+  },
+  "provenance": {
+    "sources": [
+      {
+        "sourceId": "phylacine-1.2",
+        "role": "range",
+        "sourceName": "PHYLACINE 1.2.1 (Current Mammal Ranges)",
+        "shortLabel": "PHYLACINE 1.2",
+        "sourceUrl": "https://github.com/MegaPast2Future/PHYLACINE_1.2/blob/master/Data/Ranges/Current/Crocidura_maurisca.tif",
+        "license": "CC-BY-4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+        "datasetVersion": "1.2.1",
+        "fetchedAt": "2026-12-14",
+        "matchMethod": "exact_binomial",
+        "externalTaxonKey": "Crocidura_maurisca",
+        "matchedName": "Crocidura maurisca",
+        "granularity": "96.5 km Behrmann equal-area grid vectorized to WGS84",
+        "citation": "Faurby, S., Davis, M., Pedersen, R. Ø., Schowanek, S. D., Antonelli, A., & Svenning, J.-C. (2018). PHYLACINE 1.2: The Phylogenetic Atlas of Mammal Macroecology. Ecology, 99(11), 2626. [Crocidura maurisca; key: Crocidura_maurisca]"
+      }
+    ],
+    "method": "96.5 km Behrmann equal-area grid vectorized to WGS84",
+    "updated": "2026-12-14"
+  },
+  "range": {
+    "type": "FeatureCollection",
+    "features": [
+      {
+        "type": "Feature",
+        "properties": {
+          "presence": "native",
+          "origin": "native",
+          "sourceId": "phylacine-1.2",
+          "geometryKind": "expert_polygon"
+        },
+        "geometry": {
+          "type": "MultiPolygon",
+          "coordinates": [
+            [
+              [
+                [12, 0.85],
+                [13, 0.85],
+                [13, 0.1],
+                [15, 0.1],
+                [15, -0.65],
+                [18, -0.65],
+                [18, -1.4],
+                [22, -1.4],
+                [22, -2.15],
+                [26, -2.15],
+                [26, -2.9],
+                [29, -2.9],
+                [29, -3.65],
+                [31, -3.65],
+                [31, -0.65],
+                [30, -0.65],
+                [30, 0.85],
+                [29, 0.85],
+                [29, 1.6],
+                [25, 1.6],
+                [25, 2.36],
+                [12, 2.36],
+                [12, 0.85]
+              ]
+            ],
+            [
+              [
+                [32, -0.65],
+                [33, -0.65],
+                [33, 0.85],
+                [32, 0.85],
+                [32, -0.65]
+              ]
+            ]
+          ]
+        }
+      }
+    ]
+  }
+}

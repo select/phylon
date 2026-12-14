@@ -1,0 +1,74 @@
+{
+  "schemaVersion": 1,
+  "taxid": 3370448,
+  "scientificName": "Oligoryzomys griseolus",
+  "primarySource": "phylacine-1.2",
+  "geometryKind": "expert_polygon",
+  "bbox": [-75, 3.11, -71, 8.39],
+  "centroid": [-73.32, 5.75],
+  "summary": {
+    "areaKm2": 157789,
+    "bbox": [-75, 3.11, -71, 8.39],
+    "centroid": [-73.32, 5.75],
+    "realms": ["terrestrial"],
+    "realm": "terrestrial",
+    "iucnStatus": null,
+    "quality": "expert"
+  },
+  "provenance": {
+    "sources": [
+      {
+        "sourceId": "phylacine-1.2",
+        "role": "range",
+        "sourceName": "PHYLACINE 1.2.1 (Current Mammal Ranges)",
+        "shortLabel": "PHYLACINE 1.2",
+        "sourceUrl": "https://github.com/MegaPast2Future/PHYLACINE_1.2/blob/master/Data/Ranges/Current/Oligoryzomys_griseolus.tif",
+        "license": "CC-BY-4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+        "datasetVersion": "1.2.1",
+        "fetchedAt": "2026-12-14",
+        "matchMethod": "exact_binomial",
+        "externalTaxonKey": "Oligoryzomys_griseolus",
+        "matchedName": "Oligoryzomys griseolus",
+        "granularity": "96.5 km Behrmann equal-area grid vectorized to WGS84",
+        "citation": "Faurby, S., Davis, M., Pedersen, R. Ø., Schowanek, S. D., Antonelli, A., & Svenning, J.-C. (2018). PHYLACINE 1.2: The Phylogenetic Atlas of Mammal Macroecology. Ecology, 99(11), 2626. [Oligoryzomys griseolus; key: Oligoryzomys_griseolus]"
+      }
+    ],
+    "method": "96.5 km Behrmann equal-area grid vectorized to WGS84",
+    "updated": "2026-12-14"
+  },
+  "range": {
+    "type": "FeatureCollection",
+    "features": [
+      {
+        "type": "Feature",
+        "properties": {
+          "presence": "native",
+          "origin": "native",
+          "sourceId": "phylacine-1.2",
+          "geometryKind": "expert_polygon"
+        },
+        "geometry": {
+          "type": "Polygon",
+          "coordinates": [
+            [
+              [-75, 3.11],
+              [-73, 3.11],
+              [-73, 4.61],
+              [-72, 4.61],
+              [-72, 6.12],
+              [-71, 6.12],
+              [-71, 6.88],
+              [-72, 6.88],
+              [-72, 8.39],
+              [-74, 8.39],
+              [-74, 6.12],
+              [-75, 6.12],
+              [-75, 3.11]
+            ]
+          ]
+        }
+      }
+    ]
+  }
+}

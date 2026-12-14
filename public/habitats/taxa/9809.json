@@ -1,0 +1,101 @@
+{
+  "schemaVersion": 1,
+  "taxid": 9809,
+  "scientificName": "Rhinoceros unicornis",
+  "primarySource": "phylacine-1.2",
+  "geometryKind": "expert_polygon",
+  "bbox": [80, 25.74, 94, 29.12],
+  "centroid": [91.35, 26.4],
+  "summary": {
+    "areaKm2": 120539,
+    "bbox": [80, 25.74, 94, 29.12],
+    "centroid": [91.35, 26.4],
+    "realms": ["terrestrial"],
+    "realm": "terrestrial",
+    "iucnStatus": null,
+    "quality": "expert"
+  },
+  "provenance": {
+    "sources": [
+      {
+        "sourceId": "phylacine-1.2",
+        "role": "range",
+        "sourceName": "PHYLACINE 1.2.1 (Current Mammal Ranges)",
+        "shortLabel": "PHYLACINE 1.2",
+        "sourceUrl": "https://github.com/MegaPast2Future/PHYLACINE_1.2/blob/master/Data/Ranges/Current/Rhinoceros_unicornis.tif",
+        "license": "CC-BY-4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+        "datasetVersion": "1.2.1",
+        "fetchedAt": "2026-12-14",
+        "matchMethod": "exact_binomial",
+        "externalTaxonKey": "Rhinoceros_unicornis",
+        "matchedName": "Rhinoceros unicornis",
+        "granularity": "96.5 km Behrmann equal-area grid vectorized to WGS84",
+        "citation": "Faurby, S., Davis, M., Pedersen, R. Ø., Schowanek, S. D., Antonelli, A., & Svenning, J.-C. (2018). PHYLACINE 1.2: The Phylogenetic Atlas of Mammal Macroecology. Ecology, 99(11), 2626. [Rhinoceros unicornis; key: Rhinoceros_unicornis]"
+      }
+    ],
+    "method": "96.5 km Behrmann equal-area grid vectorized to WGS84",
+    "updated": "2026-12-14"
+  },
+  "range": {
+    "type": "FeatureCollection",
+    "features": [
+      {
+        "type": "Feature",
+        "properties": {
+          "presence": "native",
+          "origin": "native",
+          "sourceId": "phylacine-1.2",
+          "geometryKind": "expert_polygon"
+        },
+        "geometry": {
+          "type": "MultiPolygon",
+          "coordinates": [
+            [
+              [
+                [80, 28.27],
+                [81, 28.27],
+                [81, 27.42],
+                [82, 27.42],
+                [82, 29.12],
+                [80, 29.12],
+                [80, 28.27]
+              ]
+            ],
+            [
+              [
+                [84, 26.57],
+                [85, 26.57],
+                [85, 28.27],
+                [84, 28.27],
+                [84, 26.57]
+              ]
+            ],
+            [
+              [
+                [88, 26.57],
+                [89, 26.57],
+                [89, 27.42],
+                [88, 27.42],
+                [88, 26.57]
+              ]
+            ],
+            [
+              [
+                [89, 25.74],
+                [94, 25.74],
+                [94, 26.57],
+                [92, 26.57],
+                [92, 27.42],
+                [90, 27.42],
+                [90, 26.57],
+                [89, 26.57],
+                [89, 25.74]
+              ]
+            ]
+          ]
+        }
+      }
+    ]
+  }
+}

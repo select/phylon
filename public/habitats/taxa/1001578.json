@@ -1,0 +1,156 @@
+{
+  "schemaVersion": 1,
+  "taxid": 1001578,
+  "scientificName": "Eumops maurus",
+  "primarySource": "phylacine-1.2",
+  "geometryKind": "expert_polygon",
+  "bbox": [-77, -23.04, -46, 10.68],
+  "centroid": [-65.49, 4],
+  "summary": {
+    "areaKm2": 1662339,
+    "bbox": [-77, -23.04, -46, 10.68],
+    "centroid": [-65.49, 4],
+    "realms": ["terrestrial"],
+    "realm": "terrestrial",
+    "iucnStatus": null,
+    "quality": "expert"
+  },
+  "provenance": {
+    "sources": [
+      {
+        "sourceId": "phylacine-1.2",
+        "role": "range",
+        "sourceName": "PHYLACINE 1.2.1 (Current Mammal Ranges)",
+        "shortLabel": "PHYLACINE 1.2",
+        "sourceUrl": "https://github.com/MegaPast2Future/PHYLACINE_1.2/blob/master/Data/Ranges/Current/Eumops_maurus.tif",
+        "license": "CC-BY-4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+        "datasetVersion": "1.2.1",
+        "fetchedAt": "2026-12-14",
+        "matchMethod": "exact_binomial",
+        "externalTaxonKey": "Eumops_maurus",
+        "matchedName": "Eumops maurus",
+        "granularity": "96.5 km Behrmann equal-area grid vectorized to WGS84",
+        "citation": "Faurby, S., Davis, M., Pedersen, R. Ø., Schowanek, S. D., Antonelli, A., & Svenning, J.-C. (2018). PHYLACINE 1.2: The Phylogenetic Atlas of Mammal Macroecology. Ecology, 99(11), 2626. [Eumops maurus; key: Eumops_maurus]"
+      }
+    ],
+    "method": "96.5 km Behrmann equal-area grid vectorized to WGS84",
+    "updated": "2026-12-14"
+  },
+  "range": {
+    "type": "FeatureCollection",
+    "features": [
+      {
+        "type": "Feature",
+        "properties": {
+          "presence": "native",
+          "origin": "native",
+          "sourceId": "phylacine-1.2",
+          "geometryKind": "expert_polygon"
+        },
+        "geometry": {
+          "type": "MultiPolygon",
+          "coordinates": [
+            [
+              [
+                [-77, -1.4],
+                [-73, -1.4],
+                [-73, -0.65],
+                [-69, -0.65],
+                [-69, 0.1],
+                [-65, 0.1],
+                [-65, 0.85],
+                [-63, 0.85],
+                [-63, 1.6],
+                [-60, 1.6],
+                [-60, 2.36],
+                [-58, 2.36],
+                [-58, 3.11],
+                [-57, 3.11],
+                [-57, 3.86],
+                [-56, 3.86],
+                [-56, 6.12],
+                [-57, 6.12],
+                [-57, 6.88],
+                [-58, 6.88],
+                [-58, 8.39],
+                [-59, 8.39],
+                [-59, 9.15],
+                [-60, 9.15],
+                [-60, 9.91],
+                [-62, 9.91],
+                [-62, 10.68],
+                [-64, 10.68],
+                [-64, 8.39],
+                [-66, 8.39],
+                [-66, 7.63],
+                [-67, 7.63],
+                [-67, 6.88],
+                [-68, 6.88],
+                [-68, 6.12],
+                [-69, 6.12],
+                [-69, 5.37],
+                [-70, 5.37],
+                [-70, 4.61],
+                [-71, 4.61],
+                [-71, 3.86],
+                [-72, 3.86],
+                [-72, 3.11],
+                [-73, 3.11],
+                [-73, 2.36],
+                [-75, 2.36],
+                [-75, 1.6],
+                [-76, 1.6],
+                [-76, 0.85],
+                [-77, 0.85],
+                [-77, -1.4]
+              ]
+            ],
+            [
+              [
+                [-74, -4.41],
+                [-73, -4.41],
+                [-73, -2.9],
+                [-74, -2.9],
+                [-74, -4.41]
+              ]
+            ],
+            [
+              [
+                [-69, -13.54],
+                [-68, -13.54],
+                [-68, -12],
+                [-69, -12],
+                [-69, -13.54]
+              ]
+            ],
+            [
+              [
+                [-49, -15.09],
+                [-48, -15.09],
+                [-48, -14.31],
+                [-47, -14.31],
+                [-47, -13.54],
+                [-46, -13.54],
+                [-46, -11.23],
+                [-48, -11.23],
+                [-48, -12],
+                [-49, -12],
+                [-49, -15.09]
+              ]
+            ],
+            [
+              [
+                [-47, -23.04],
+                [-46, -23.04],
+                [-46, -22.22],
+                [-47, -22.22],
+                [-47, -23.04]
+              ]
+            ]
+          ]
+        }
+      }
+    ]
+  }
+}

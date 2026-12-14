@@ -1,0 +1,112 @@
+{
+  "schemaVersion": 1,
+  "taxid": 1385376,
+  "scientificName": "Salpingotus crassicauda",
+  "primarySource": "phylacine-1.2",
+  "geometryKind": "expert_polygon",
+  "bbox": [81, 36.26, 116, 49.63],
+  "centroid": [97.5, 43.34],
+  "summary": {
+    "areaKm2": 1922014,
+    "bbox": [81, 36.26, 116, 49.63],
+    "centroid": [97.5, 43.34],
+    "realms": ["terrestrial"],
+    "realm": "terrestrial",
+    "iucnStatus": null,
+    "quality": "expert"
+  },
+  "provenance": {
+    "sources": [
+      {
+        "sourceId": "phylacine-1.2",
+        "role": "range",
+        "sourceName": "PHYLACINE 1.2.1 (Current Mammal Ranges)",
+        "shortLabel": "PHYLACINE 1.2",
+        "sourceUrl": "https://github.com/MegaPast2Future/PHYLACINE_1.2/blob/master/Data/Ranges/Current/Salpingotus_crassicauda.tif",
+        "license": "CC-BY-4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+        "datasetVersion": "1.2.1",
+        "fetchedAt": "2026-12-14",
+        "matchMethod": "exact_binomial",
+        "externalTaxonKey": "Salpingotus_crassicauda",
+        "matchedName": "Salpingotus crassicauda",
+        "granularity": "96.5 km Behrmann equal-area grid vectorized to WGS84",
+        "citation": "Faurby, S., Davis, M., Pedersen, R. Ø., Schowanek, S. D., Antonelli, A., & Svenning, J.-C. (2018). PHYLACINE 1.2: The Phylogenetic Atlas of Mammal Macroecology. Ecology, 99(11), 2626. [Salpingotus crassicauda; key: Salpingotus_crassicauda]"
+      }
+    ],
+    "method": "96.5 km Behrmann equal-area grid vectorized to WGS84",
+    "updated": "2026-12-14"
+  },
+  "range": {
+    "type": "FeatureCollection",
+    "features": [
+      {
+        "type": "Feature",
+        "properties": {
+          "presence": "native",
+          "origin": "native",
+          "sourceId": "phylacine-1.2",
+          "geometryKind": "expert_polygon"
+        },
+        "geometry": {
+          "type": "Polygon",
+          "coordinates": [
+            [
+              [81, 43.1],
+              [95, 43.1],
+              [95, 42.08],
+              [94, 42.08],
+              [94, 41.07],
+              [93, 41.07],
+              [93, 39.11],
+              [95, 39.11],
+              [95, 38.15],
+              [99, 38.15],
+              [99, 37.2],
+              [101, 37.2],
+              [101, 36.26],
+              [104, 36.26],
+              [104, 37.2],
+              [105, 37.2],
+              [105, 38.15],
+              [106, 38.15],
+              [106, 39.11],
+              [107, 39.11],
+              [107, 40.09],
+              [109, 40.09],
+              [109, 41.07],
+              [116, 41.07],
+              [116, 44.14],
+              [111, 44.14],
+              [111, 45.19],
+              [109, 45.19],
+              [109, 44.14],
+              [106, 44.14],
+              [106, 45.19],
+              [102, 45.19],
+              [102, 46.27],
+              [98, 46.27],
+              [98, 47.36],
+              [96, 47.36],
+              [96, 48.48],
+              [93, 48.48],
+              [93, 46.27],
+              [92, 46.27],
+              [92, 47.36],
+              [90, 47.36],
+              [90, 48.48],
+              [86, 48.48],
+              [86, 49.63],
+              [81, 49.63],
+              [81, 47.36],
+              [82, 47.36],
+              [82, 45.19],
+              [81, 45.19],
+              [81, 43.1]
+            ]
+          ]
+        }
+      }
+    ]
+  }
+}

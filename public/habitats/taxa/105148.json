@@ -1,0 +1,78 @@
+{
+  "schemaVersion": 1,
+  "taxid": 105148,
+  "scientificName": "Neotoma goldmani",
+  "primarySource": "phylacine-1.2",
+  "geometryKind": "expert_polygon",
+  "bbox": [-105, 20.83, -99, 29.12],
+  "centroid": [-102.42, 24.7],
+  "summary": {
+    "areaKm2": 297037,
+    "bbox": [-105, 20.83, -99, 29.12],
+    "centroid": [-102.42, 24.7],
+    "realms": ["terrestrial"],
+    "realm": "terrestrial",
+    "iucnStatus": null,
+    "quality": "expert"
+  },
+  "provenance": {
+    "sources": [
+      {
+        "sourceId": "phylacine-1.2",
+        "role": "range",
+        "sourceName": "PHYLACINE 1.2.1 (Current Mammal Ranges)",
+        "shortLabel": "PHYLACINE 1.2",
+        "sourceUrl": "https://github.com/MegaPast2Future/PHYLACINE_1.2/blob/master/Data/Ranges/Current/Neotoma_goldmani.tif",
+        "license": "CC-BY-4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+        "datasetVersion": "1.2.1",
+        "fetchedAt": "2026-12-14",
+        "matchMethod": "exact_binomial",
+        "externalTaxonKey": "Neotoma_goldmani",
+        "matchedName": "Neotoma goldmani",
+        "granularity": "96.5 km Behrmann equal-area grid vectorized to WGS84",
+        "citation": "Faurby, S., Davis, M., Pedersen, R. Ø., Schowanek, S. D., Antonelli, A., & Svenning, J.-C. (2018). PHYLACINE 1.2: The Phylogenetic Atlas of Mammal Macroecology. Ecology, 99(11), 2626. [Neotoma goldmani; key: Neotoma_goldmani]"
+      }
+    ],
+    "method": "96.5 km Behrmann equal-area grid vectorized to WGS84",
+    "updated": "2026-12-14"
+  },
+  "range": {
+    "type": "FeatureCollection",
+    "features": [
+      {
+        "type": "Feature",
+        "properties": {
+          "presence": "native",
+          "origin": "native",
+          "sourceId": "phylacine-1.2",
+          "geometryKind": "expert_polygon"
+        },
+        "geometry": {
+          "type": "Polygon",
+          "coordinates": [
+            [
+              [-105, 24.08],
+              [-104, 24.08],
+              [-104, 22.45],
+              [-102, 22.45],
+              [-102, 21.64],
+              [-101, 21.64],
+              [-101, 20.83],
+              [-99, 20.83],
+              [-99, 22.45],
+              [-100, 22.45],
+              [-100, 25.74],
+              [-102, 25.74],
+              [-102, 26.57],
+              [-103, 26.57],
+              [-103, 29.12],
+              [-105, 29.12],
+              [-105, 24.08]
+            ]
+          ]
+        }
+      }
+    ]
+  }
+}

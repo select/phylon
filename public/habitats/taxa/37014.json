@@ -1,0 +1,115 @@
+{
+  "schemaVersion": 1,
+  "taxid": 37014,
+  "scientificName": "Oligoryzomys andinus",
+  "primarySource": "phylacine-1.2",
+  "geometryKind": "expert_polygon",
+  "bbox": [-79, -20.61, -64, -5.91],
+  "centroid": [-72.03, -13.75],
+  "summary": {
+    "areaKm2": 668279,
+    "bbox": [-79, -20.61, -64, -5.91],
+    "centroid": [-72.03, -13.75],
+    "realms": ["terrestrial"],
+    "realm": "terrestrial",
+    "iucnStatus": null,
+    "quality": "expert"
+  },
+  "provenance": {
+    "sources": [
+      {
+        "sourceId": "phylacine-1.2",
+        "role": "range",
+        "sourceName": "PHYLACINE 1.2.1 (Current Mammal Ranges)",
+        "shortLabel": "PHYLACINE 1.2",
+        "sourceUrl": "https://github.com/MegaPast2Future/PHYLACINE_1.2/blob/master/Data/Ranges/Current/Oligoryzomys_andinus.tif",
+        "license": "CC-BY-4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+        "datasetVersion": "1.2.1",
+        "fetchedAt": "2026-12-14",
+        "matchMethod": "exact_binomial",
+        "externalTaxonKey": "Oligoryzomys_andinus",
+        "matchedName": "Oligoryzomys andinus",
+        "granularity": "96.5 km Behrmann equal-area grid vectorized to WGS84",
+        "citation": "Faurby, S., Davis, M., Pedersen, R. Ø., Schowanek, S. D., Antonelli, A., & Svenning, J.-C. (2018). PHYLACINE 1.2: The Phylogenetic Atlas of Mammal Macroecology. Ecology, 99(11), 2626. [Oligoryzomys andinus; key: Oligoryzomys_andinus]"
+      }
+    ],
+    "method": "96.5 km Behrmann equal-area grid vectorized to WGS84",
+    "updated": "2026-12-14"
+  },
+  "range": {
+    "type": "FeatureCollection",
+    "features": [
+      {
+        "type": "Feature",
+        "properties": {
+          "presence": "native",
+          "origin": "native",
+          "sourceId": "phylacine-1.2",
+          "geometryKind": "expert_polygon"
+        },
+        "geometry": {
+          "type": "Polygon",
+          "coordinates": [
+            [
+              [-79, -8.94],
+              [-78, -8.94],
+              [-78, -11.23],
+              [-77, -11.23],
+              [-77, -12.77],
+              [-76, -12.77],
+              [-76, -14.31],
+              [-75, -14.31],
+              [-75, -15.09],
+              [-74, -15.09],
+              [-74, -15.87],
+              [-72, -15.87],
+              [-72, -16.65],
+              [-71, -16.65],
+              [-71, -15.09],
+              [-70, -15.09],
+              [-70, -15.87],
+              [-69, -15.87],
+              [-69, -17.43],
+              [-68, -17.43],
+              [-68, -18.22],
+              [-67, -18.22],
+              [-67, -20.61],
+              [-64, -20.61],
+              [-64, -17.43],
+              [-66, -17.43],
+              [-66, -16.65],
+              [-67, -16.65],
+              [-67, -15.09],
+              [-68, -15.09],
+              [-68, -13.54],
+              [-70, -13.54],
+              [-70, -12.77],
+              [-72, -12.77],
+              [-72, -12],
+              [-74, -12],
+              [-74, -10.47],
+              [-75, -10.47],
+              [-75, -8.94],
+              [-76, -8.94],
+              [-76, -7.43],
+              [-77, -7.43],
+              [-77, -6.67],
+              [-78, -6.67],
+              [-78, -5.91],
+              [-79, -5.91],
+              [-79, -8.94]
+            ],
+            [
+              [-71, -15.09],
+              [-72, -15.09],
+              [-72, -14.31],
+              [-71, -14.31],
+              [-71, -15.09]
+            ]
+          ]
+        }
+      }
+    ]
+  }
+}

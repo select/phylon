@@ -1,0 +1,87 @@
+{
+  "schemaVersion": 1,
+  "taxid": 166054,
+  "scientificName": "Pteropus lylei",
+  "primarySource": "phylacine-1.2",
+  "geometryKind": "expert_polygon",
+  "bbox": [99, 8.39, 106, 25.74],
+  "centroid": [102.87, 12.2],
+  "summary": {
+    "areaKm2": 352873,
+    "bbox": [99, 8.39, 106, 25.74],
+    "centroid": [102.87, 12.2],
+    "realms": ["terrestrial"],
+    "realm": "terrestrial",
+    "iucnStatus": null,
+    "quality": "expert"
+  },
+  "provenance": {
+    "sources": [
+      {
+        "sourceId": "phylacine-1.2",
+        "role": "range",
+        "sourceName": "PHYLACINE 1.2.1 (Current Mammal Ranges)",
+        "shortLabel": "PHYLACINE 1.2",
+        "sourceUrl": "https://github.com/MegaPast2Future/PHYLACINE_1.2/blob/master/Data/Ranges/Current/Pteropus_lylei.tif",
+        "license": "CC-BY-4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+        "datasetVersion": "1.2.1",
+        "fetchedAt": "2026-12-14",
+        "matchMethod": "exact_binomial",
+        "externalTaxonKey": "Pteropus_lylei",
+        "matchedName": "Pteropus lylei",
+        "granularity": "96.5 km Behrmann equal-area grid vectorized to WGS84",
+        "citation": "Faurby, S., Davis, M., Pedersen, R. Ø., Schowanek, S. D., Antonelli, A., & Svenning, J.-C. (2018). PHYLACINE 1.2: The Phylogenetic Atlas of Mammal Macroecology. Ecology, 99(11), 2626. [Pteropus lylei; key: Pteropus_lylei]"
+      }
+    ],
+    "method": "96.5 km Behrmann equal-area grid vectorized to WGS84",
+    "updated": "2026-12-14"
+  },
+  "range": {
+    "type": "FeatureCollection",
+    "features": [
+      {
+        "type": "Feature",
+        "properties": {
+          "presence": "native",
+          "origin": "native",
+          "sourceId": "phylacine-1.2",
+          "geometryKind": "expert_polygon"
+        },
+        "geometry": {
+          "type": "MultiPolygon",
+          "coordinates": [
+            [
+              [
+                [99, 12.21],
+                [102, 12.21],
+                [102, 10.68],
+                [103, 10.68],
+                [103, 9.91],
+                [104, 9.91],
+                [104, 8.39],
+                [106, 8.39],
+                [106, 12.98],
+                [105, 12.98],
+                [105, 13.75],
+                [102, 13.75],
+                [102, 15.3],
+                [99, 15.3],
+                [99, 12.21]
+              ]
+            ],
+            [
+              [
+                [102, 24.08],
+                [104, 24.08],
+                [104, 25.74],
+                [102, 25.74],
+                [102, 24.08]
+              ]
+            ]
+          ]
+        }
+      }
+    ]
+  }
+}

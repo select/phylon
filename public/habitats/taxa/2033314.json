@@ -1,0 +1,94 @@
+{
+  "schemaVersion": 1,
+  "taxid": 2033314,
+  "scientificName": "Proechimys gardneri",
+  "primarySource": "phylacine-1.2",
+  "geometryKind": "expert_polygon",
+  "bbox": [-71, -12, -60, -2.15],
+  "centroid": [-65.38, -7.04],
+  "summary": {
+    "areaKm2": 937757,
+    "bbox": [-71, -12, -60, -2.15],
+    "centroid": [-65.38, -7.04],
+    "realms": ["terrestrial"],
+    "realm": "terrestrial",
+    "iucnStatus": null,
+    "quality": "expert"
+  },
+  "provenance": {
+    "sources": [
+      {
+        "sourceId": "phylacine-1.2",
+        "role": "range",
+        "sourceName": "PHYLACINE 1.2.1 (Current Mammal Ranges)",
+        "shortLabel": "PHYLACINE 1.2",
+        "sourceUrl": "https://github.com/MegaPast2Future/PHYLACINE_1.2/blob/master/Data/Ranges/Current/Proechimys_gardneri.tif",
+        "license": "CC-BY-4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+        "datasetVersion": "1.2.1",
+        "fetchedAt": "2026-12-14",
+        "matchMethod": "exact_binomial",
+        "externalTaxonKey": "Proechimys_gardneri",
+        "matchedName": "Proechimys gardneri",
+        "granularity": "96.5 km Behrmann equal-area grid vectorized to WGS84",
+        "citation": "Faurby, S., Davis, M., Pedersen, R. Ø., Schowanek, S. D., Antonelli, A., & Svenning, J.-C. (2018). PHYLACINE 1.2: The Phylogenetic Atlas of Mammal Macroecology. Ecology, 99(11), 2626. [Proechimys gardneri; key: Proechimys_gardneri]"
+      }
+    ],
+    "method": "96.5 km Behrmann equal-area grid vectorized to WGS84",
+    "updated": "2026-12-14"
+  },
+  "range": {
+    "type": "FeatureCollection",
+    "features": [
+      {
+        "type": "Feature",
+        "properties": {
+          "presence": "native",
+          "origin": "native",
+          "sourceId": "phylacine-1.2",
+          "geometryKind": "expert_polygon"
+        },
+        "geometry": {
+          "type": "Polygon",
+          "coordinates": [
+            [
+              [-71, -8.18],
+              [-70, -8.18],
+              [-70, -9.7],
+              [-69, -9.7],
+              [-69, -11.23],
+              [-68, -11.23],
+              [-68, -12],
+              [-64, -12],
+              [-64, -11.23],
+              [-63, -11.23],
+              [-63, -10.47],
+              [-62, -10.47],
+              [-62, -8.94],
+              [-61, -8.94],
+              [-61, -7.43],
+              [-60, -7.43],
+              [-60, -4.41],
+              [-61, -4.41],
+              [-61, -3.65],
+              [-62, -3.65],
+              [-62, -2.9],
+              [-64, -2.9],
+              [-64, -2.15],
+              [-67, -2.15],
+              [-67, -2.9],
+              [-68, -2.9],
+              [-68, -3.65],
+              [-69, -3.65],
+              [-69, -5.16],
+              [-70, -5.16],
+              [-70, -6.67],
+              [-71, -6.67],
+              [-71, -8.18]
+            ]
+          ]
+        }
+      }
+    ]
+  }
+}

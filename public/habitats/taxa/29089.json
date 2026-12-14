@@ -1,0 +1,94 @@
+{
+  "schemaVersion": 1,
+  "taxid": 29089,
+  "scientificName": "Nomascus concolor",
+  "primarySource": "phylacine-1.2",
+  "geometryKind": "expert_polygon",
+  "bbox": [99, 20.03, 105, 24.91],
+  "centroid": [103.5, 22.04],
+  "summary": {
+    "areaKm2": 157948,
+    "bbox": [99, 20.03, 105, 24.91],
+    "centroid": [103.5, 22.04],
+    "realms": ["terrestrial"],
+    "realm": "terrestrial",
+    "iucnStatus": null,
+    "quality": "expert"
+  },
+  "provenance": {
+    "sources": [
+      {
+        "sourceId": "phylacine-1.2",
+        "role": "range",
+        "sourceName": "PHYLACINE 1.2.1 (Current Mammal Ranges)",
+        "shortLabel": "PHYLACINE 1.2",
+        "sourceUrl": "https://github.com/MegaPast2Future/PHYLACINE_1.2/blob/master/Data/Ranges/Current/Nomascus_concolor.tif",
+        "license": "CC-BY-4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+        "datasetVersion": "1.2.1",
+        "fetchedAt": "2026-12-14",
+        "matchMethod": "exact_binomial",
+        "externalTaxonKey": "Nomascus_concolor",
+        "matchedName": "Nomascus concolor",
+        "granularity": "96.5 km Behrmann equal-area grid vectorized to WGS84",
+        "citation": "Faurby, S., Davis, M., Pedersen, R. Ø., Schowanek, S. D., Antonelli, A., & Svenning, J.-C. (2018). PHYLACINE 1.2: The Phylogenetic Atlas of Mammal Macroecology. Ecology, 99(11), 2626. [Nomascus concolor; key: Nomascus_concolor]"
+      }
+    ],
+    "method": "96.5 km Behrmann equal-area grid vectorized to WGS84",
+    "updated": "2026-12-14"
+  },
+  "range": {
+    "type": "FeatureCollection",
+    "features": [
+      {
+        "type": "Feature",
+        "properties": {
+          "presence": "native",
+          "origin": "native",
+          "sourceId": "phylacine-1.2",
+          "geometryKind": "expert_polygon"
+        },
+        "geometry": {
+          "type": "MultiPolygon",
+          "coordinates": [
+            [
+              [
+                [99, 22.45],
+                [100, 22.45],
+                [100, 23.26],
+                [102, 23.26],
+                [102, 24.91],
+                [100, 24.91],
+                [100, 24.08],
+                [99, 24.08],
+                [99, 22.45]
+              ]
+            ],
+            [
+              [
+                [100, 20.03],
+                [102, 20.03],
+                [102, 21.64],
+                [100, 21.64],
+                [100, 20.03]
+              ]
+            ],
+            [
+              [
+                [102, 21.64],
+                [103, 21.64],
+                [103, 20.83],
+                [105, 20.83],
+                [105, 22.45],
+                [104, 22.45],
+                [104, 23.26],
+                [102, 23.26],
+                [102, 21.64]
+              ]
+            ]
+          ]
+        }
+      }
+    ]
+  }
+}

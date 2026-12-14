@@ -1,0 +1,120 @@
+{
+  "schemaVersion": 1,
+  "taxid": 10054,
+  "scientificName": "Microtus xanthognathus",
+  "primarySource": "phylacine-1.2",
+  "geometryKind": "expert_polygon",
+  "bbox": [-158, 50.8, -91, 70.97],
+  "centroid": [-124.45, 62.43],
+  "summary": {
+    "areaKm2": 3008427,
+    "bbox": [-158, 50.8, -91, 70.97],
+    "centroid": [-124.45, 62.43],
+    "realms": ["terrestrial"],
+    "realm": "terrestrial",
+    "iucnStatus": null,
+    "quality": "expert"
+  },
+  "provenance": {
+    "sources": [
+      {
+        "sourceId": "phylacine-1.2",
+        "role": "range",
+        "sourceName": "PHYLACINE 1.2.1 (Current Mammal Ranges)",
+        "shortLabel": "PHYLACINE 1.2",
+        "sourceUrl": "https://github.com/MegaPast2Future/PHYLACINE_1.2/blob/master/Data/Ranges/Current/Microtus_xanthognathus.tif",
+        "license": "CC-BY-4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+        "datasetVersion": "1.2.1",
+        "fetchedAt": "2026-12-14",
+        "matchMethod": "exact_binomial",
+        "externalTaxonKey": "Microtus_xanthognathus",
+        "matchedName": "Microtus xanthognathus",
+        "granularity": "96.5 km Behrmann equal-area grid vectorized to WGS84",
+        "citation": "Faurby, S., Davis, M., Pedersen, R. Ø., Schowanek, S. D., Antonelli, A., & Svenning, J.-C. (2018). PHYLACINE 1.2: The Phylogenetic Atlas of Mammal Macroecology. Ecology, 99(11), 2626. [Microtus xanthognathus; key: Microtus_xanthognathus]"
+      }
+    ],
+    "method": "96.5 km Behrmann equal-area grid vectorized to WGS84",
+    "updated": "2026-12-14"
+  },
+  "range": {
+    "type": "FeatureCollection",
+    "features": [
+      {
+        "type": "Feature",
+        "properties": {
+          "presence": "native",
+          "origin": "native",
+          "sourceId": "phylacine-1.2",
+          "geometryKind": "expert_polygon"
+        },
+        "geometry": {
+          "type": "Polygon",
+          "coordinates": [
+            [
+              [-158, 61.62],
+              [-146, 61.62],
+              [-146, 63.24],
+              [-144, 63.24],
+              [-144, 61.62],
+              [-131, 61.62],
+              [-131, 60.08],
+              [-125, 60.08],
+              [-125, 58.61],
+              [-123, 58.61],
+              [-123, 57.19],
+              [-122, 57.19],
+              [-122, 55.83],
+              [-121, 55.83],
+              [-121, 53.24],
+              [-120, 53.24],
+              [-120, 52.01],
+              [-118, 52.01],
+              [-118, 50.8],
+              [-116, 50.8],
+              [-116, 52.01],
+              [-114, 52.01],
+              [-114, 53.24],
+              [-112, 53.24],
+              [-112, 54.52],
+              [-110, 54.52],
+              [-110, 55.83],
+              [-91, 55.83],
+              [-91, 57.19],
+              [-92, 57.19],
+              [-92, 58.61],
+              [-94, 58.61],
+              [-94, 60.08],
+              [-102, 60.08],
+              [-102, 61.62],
+              [-109, 61.62],
+              [-109, 63.24],
+              [-113, 63.24],
+              [-113, 64.96],
+              [-116, 64.96],
+              [-116, 66.8],
+              [-119, 66.8],
+              [-119, 68.79],
+              [-121, 68.79],
+              [-121, 70.97],
+              [-136, 70.97],
+              [-136, 68.79],
+              [-138, 68.79],
+              [-138, 70.97],
+              [-143, 70.97],
+              [-143, 68.79],
+              [-145, 68.79],
+              [-145, 66.8],
+              [-153, 66.8],
+              [-153, 64.96],
+              [-157, 64.96],
+              [-157, 63.24],
+              [-158, 63.24],
+              [-158, 61.62]
+            ]
+          ]
+        }
+      }
+    ]
+  }
+}

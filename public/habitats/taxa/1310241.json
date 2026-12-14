@@ -1,0 +1,84 @@
+{
+  "schemaVersion": 1,
+  "taxid": 1310241,
+  "scientificName": "Coendou nycthemera",
+  "primarySource": "phylacine-1.2",
+  "geometryKind": "expert_polygon",
+  "bbox": [-61, -5.91, -47, 0.1],
+  "centroid": [-53.72, -3.11],
+  "summary": {
+    "areaKm2": 640194,
+    "bbox": [-61, -5.91, -47, 0.1],
+    "centroid": [-53.72, -3.11],
+    "realms": ["terrestrial"],
+    "realm": "terrestrial",
+    "iucnStatus": null,
+    "quality": "expert"
+  },
+  "provenance": {
+    "sources": [
+      {
+        "sourceId": "phylacine-1.2",
+        "role": "range",
+        "sourceName": "PHYLACINE 1.2.1 (Current Mammal Ranges)",
+        "shortLabel": "PHYLACINE 1.2",
+        "sourceUrl": "https://github.com/MegaPast2Future/PHYLACINE_1.2/blob/master/Data/Ranges/Current/Coendou_nycthemera.tif",
+        "license": "CC-BY-4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+        "datasetVersion": "1.2.1",
+        "fetchedAt": "2026-12-14",
+        "matchMethod": "exact_binomial",
+        "externalTaxonKey": "Coendou_nycthemera",
+        "matchedName": "Coendou nycthemera",
+        "granularity": "96.5 km Behrmann equal-area grid vectorized to WGS84",
+        "citation": "Faurby, S., Davis, M., Pedersen, R. Ø., Schowanek, S. D., Antonelli, A., & Svenning, J.-C. (2018). PHYLACINE 1.2: The Phylogenetic Atlas of Mammal Macroecology. Ecology, 99(11), 2626. [Coendou nycthemera; key: Coendou_nycthemera]"
+      }
+    ],
+    "method": "96.5 km Behrmann equal-area grid vectorized to WGS84",
+    "updated": "2026-12-14"
+  },
+  "range": {
+    "type": "FeatureCollection",
+    "features": [
+      {
+        "type": "Feature",
+        "properties": {
+          "presence": "native",
+          "origin": "native",
+          "sourceId": "phylacine-1.2",
+          "geometryKind": "expert_polygon"
+        },
+        "geometry": {
+          "type": "Polygon",
+          "coordinates": [
+            [
+              [-61, -5.91],
+              [-57, -5.91],
+              [-57, -5.16],
+              [-50, -5.16],
+              [-50, -4.41],
+              [-49, -4.41],
+              [-49, -3.65],
+              [-48, -3.65],
+              [-48, -2.15],
+              [-47, -2.15],
+              [-47, 0.1],
+              [-51, 0.1],
+              [-51, -0.65],
+              [-52, -0.65],
+              [-52, -1.4],
+              [-57, -1.4],
+              [-57, -2.15],
+              [-59, -2.15],
+              [-59, -2.9],
+              [-60, -2.9],
+              [-60, -3.65],
+              [-61, -3.65],
+              [-61, -5.91]
+            ]
+          ]
+        }
+      }
+    ]
+  }
+}

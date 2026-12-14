@@ -1,0 +1,137 @@
+{
+  "schemaVersion": 1,
+  "taxid": 153291,
+  "scientificName": "Euderma maculatum",
+  "primarySource": "phylacine-1.2",
+  "geometryKind": "expert_polygon",
+  "bbox": [-121, 20.03, -99, 52.01],
+  "centroid": [-111.95, 38.46],
+  "summary": {
+    "areaKm2": 2590197,
+    "bbox": [-121, 20.03, -99, 52.01],
+    "centroid": [-111.95, 38.46],
+    "realms": ["terrestrial"],
+    "realm": "terrestrial",
+    "iucnStatus": null,
+    "quality": "expert"
+  },
+  "provenance": {
+    "sources": [
+      {
+        "sourceId": "phylacine-1.2",
+        "role": "range",
+        "sourceName": "PHYLACINE 1.2.1 (Current Mammal Ranges)",
+        "shortLabel": "PHYLACINE 1.2",
+        "sourceUrl": "https://github.com/MegaPast2Future/PHYLACINE_1.2/blob/master/Data/Ranges/Current/Euderma_maculatum.tif",
+        "license": "CC-BY-4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+        "datasetVersion": "1.2.1",
+        "fetchedAt": "2026-12-14",
+        "matchMethod": "exact_binomial",
+        "externalTaxonKey": "Euderma_maculatum",
+        "matchedName": "Euderma maculatum",
+        "granularity": "96.5 km Behrmann equal-area grid vectorized to WGS84",
+        "citation": "Faurby, S., Davis, M., Pedersen, R. Ø., Schowanek, S. D., Antonelli, A., & Svenning, J.-C. (2018). PHYLACINE 1.2: The Phylogenetic Atlas of Mammal Macroecology. Ecology, 99(11), 2626. [Euderma maculatum; key: Euderma_maculatum]"
+      }
+    ],
+    "method": "96.5 km Behrmann equal-area grid vectorized to WGS84",
+    "updated": "2026-12-14"
+  },
+  "range": {
+    "type": "FeatureCollection",
+    "features": [
+      {
+        "type": "Feature",
+        "properties": {
+          "presence": "native",
+          "origin": "native",
+          "sourceId": "phylacine-1.2",
+          "geometryKind": "expert_polygon"
+        },
+        "geometry": {
+          "type": "MultiPolygon",
+          "coordinates": [
+            [
+              [
+                [-121, 38.15],
+                [-120, 38.15],
+                [-120, 36.26],
+                [-118, 36.26],
+                [-118, 35.34],
+                [-117, 35.34],
+                [-117, 34.42],
+                [-116, 34.42],
+                [-116, 33.52],
+                [-115, 33.52],
+                [-115, 32.62],
+                [-113, 32.62],
+                [-113, 31.74],
+                [-112, 31.74],
+                [-112, 30.86],
+                [-111, 30.86],
+                [-111, 29.99],
+                [-110, 29.99],
+                [-110, 29.12],
+                [-109, 29.12],
+                [-109, 27.42],
+                [-108, 27.42],
+                [-108, 26.57],
+                [-107, 26.57],
+                [-107, 24.91],
+                [-103, 24.91],
+                [-103, 28.27],
+                [-102, 28.27],
+                [-102, 31.74],
+                [-103, 31.74],
+                [-103, 33.52],
+                [-104, 33.52],
+                [-104, 36.26],
+                [-105, 36.26],
+                [-105, 38.15],
+                [-106, 38.15],
+                [-106, 39.11],
+                [-107, 39.11],
+                [-107, 42.08],
+                [-108, 42.08],
+                [-108, 43.1],
+                [-109, 43.1],
+                [-109, 45.19],
+                [-110, 45.19],
+                [-110, 46.27],
+                [-111, 46.27],
+                [-111, 47.36],
+                [-112, 47.36],
+                [-112, 48.48],
+                [-113, 48.48],
+                [-113, 49.63],
+                [-114, 49.63],
+                [-114, 50.8],
+                [-116, 50.8],
+                [-116, 52.01],
+                [-120, 52.01],
+                [-120, 50.8],
+                [-119, 50.8],
+                [-119, 46.27],
+                [-120, 46.27],
+                [-120, 43.1],
+                [-121, 43.1],
+                [-121, 38.15]
+              ]
+            ],
+            [
+              [
+                [-101, 20.03],
+                [-99, 20.03],
+                [-99, 21.64],
+                [-100, 21.64],
+                [-100, 20.83],
+                [-101, 20.83],
+                [-101, 20.03]
+              ]
+            ]
+          ]
+        }
+      }
+    ]
+  }
+}

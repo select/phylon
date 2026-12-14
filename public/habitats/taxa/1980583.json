@@ -1,0 +1,88 @@
+{
+  "schemaVersion": 1,
+  "taxid": 1980583,
+  "scientificName": "Hipposideros durgadasi",
+  "primarySource": "phylacine-1.2",
+  "geometryKind": "expert_polygon",
+  "bbox": [75, 12.98, 81, 24.08],
+  "centroid": [79.93, 22.28],
+  "summary": {
+    "areaKm2": 92846,
+    "bbox": [75, 12.98, 81, 24.08],
+    "centroid": [79.93, 22.28],
+    "realms": ["terrestrial"],
+    "realm": "terrestrial",
+    "iucnStatus": null,
+    "quality": "expert"
+  },
+  "provenance": {
+    "sources": [
+      {
+        "sourceId": "phylacine-1.2",
+        "role": "range",
+        "sourceName": "PHYLACINE 1.2.1 (Current Mammal Ranges)",
+        "shortLabel": "PHYLACINE 1.2",
+        "sourceUrl": "https://github.com/MegaPast2Future/PHYLACINE_1.2/blob/master/Data/Ranges/Current/Hipposideros_durgadasi.tif",
+        "license": "CC-BY-4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+        "datasetVersion": "1.2.1",
+        "fetchedAt": "2026-12-14",
+        "matchMethod": "exact_binomial",
+        "externalTaxonKey": "Hipposideros_durgadasi",
+        "matchedName": "Hipposideros durgadasi",
+        "granularity": "96.5 km Behrmann equal-area grid vectorized to WGS84",
+        "citation": "Faurby, S., Davis, M., Pedersen, R. Ø., Schowanek, S. D., Antonelli, A., & Svenning, J.-C. (2018). PHYLACINE 1.2: The Phylogenetic Atlas of Mammal Macroecology. Ecology, 99(11), 2626. [Hipposideros durgadasi; key: Hipposideros_durgadasi]"
+      }
+    ],
+    "method": "96.5 km Behrmann equal-area grid vectorized to WGS84",
+    "updated": "2026-12-14"
+  },
+  "range": {
+    "type": "FeatureCollection",
+    "features": [
+      {
+        "type": "Feature",
+        "properties": {
+          "presence": "native",
+          "origin": "native",
+          "sourceId": "phylacine-1.2",
+          "geometryKind": "expert_polygon"
+        },
+        "geometry": {
+          "type": "MultiPolygon",
+          "coordinates": [
+            [
+              [
+                [75, 12.98],
+                [76, 12.98],
+                [76, 13.75],
+                [75, 13.75],
+                [75, 12.98]
+              ]
+            ],
+            [
+              [
+                [76, 14.52],
+                [77, 14.52],
+                [77, 16.08],
+                [76, 16.08],
+                [76, 14.52]
+              ]
+            ],
+            [
+              [
+                [79, 20.83],
+                [81, 20.83],
+                [81, 23.26],
+                [80, 23.26],
+                [80, 24.08],
+                [79, 24.08],
+                [79, 20.83]
+              ]
+            ]
+          ]
+        }
+      }
+    ]
+  }
+}

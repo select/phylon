@@ -1,0 +1,102 @@
+{
+  "schemaVersion": 1,
+  "taxid": 48008,
+  "scientificName": "Oligoryzomys microtis",
+  "primarySource": "phylacine-1.2",
+  "geometryKind": "expert_polygon",
+  "bbox": [-76, -19.02, -55, -2.15],
+  "centroid": [-64, -9.89],
+  "summary": {
+    "areaKm2": 3119485,
+    "bbox": [-76, -19.02, -55, -2.15],
+    "centroid": [-64, -9.89],
+    "realms": ["terrestrial"],
+    "realm": "terrestrial",
+    "iucnStatus": null,
+    "quality": "expert"
+  },
+  "provenance": {
+    "sources": [
+      {
+        "sourceId": "phylacine-1.2",
+        "role": "range",
+        "sourceName": "PHYLACINE 1.2.1 (Current Mammal Ranges)",
+        "shortLabel": "PHYLACINE 1.2",
+        "sourceUrl": "https://github.com/MegaPast2Future/PHYLACINE_1.2/blob/master/Data/Ranges/Current/Oligoryzomys_microtis.tif",
+        "license": "CC-BY-4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+        "datasetVersion": "1.2.1",
+        "fetchedAt": "2026-12-14",
+        "matchMethod": "exact_binomial",
+        "externalTaxonKey": "Oligoryzomys_microtis",
+        "matchedName": "Oligoryzomys microtis",
+        "granularity": "96.5 km Behrmann equal-area grid vectorized to WGS84",
+        "citation": "Faurby, S., Davis, M., Pedersen, R. Ø., Schowanek, S. D., Antonelli, A., & Svenning, J.-C. (2018). PHYLACINE 1.2: The Phylogenetic Atlas of Mammal Macroecology. Ecology, 99(11), 2626. [Oligoryzomys microtis; key: Oligoryzomys_microtis]"
+      }
+    ],
+    "method": "96.5 km Behrmann equal-area grid vectorized to WGS84",
+    "updated": "2026-12-14"
+  },
+  "range": {
+    "type": "FeatureCollection",
+    "features": [
+      {
+        "type": "Feature",
+        "properties": {
+          "presence": "native",
+          "origin": "native",
+          "sourceId": "phylacine-1.2",
+          "geometryKind": "expert_polygon"
+        },
+        "geometry": {
+          "type": "Polygon",
+          "coordinates": [
+            [
+              [-76, -8.94],
+              [-75, -8.94],
+              [-75, -10.47],
+              [-74, -10.47],
+              [-74, -12],
+              [-73, -12],
+              [-73, -12.77],
+              [-71, -12.77],
+              [-71, -13.54],
+              [-70, -13.54],
+              [-70, -14.31],
+              [-68, -14.31],
+              [-68, -15.87],
+              [-67, -15.87],
+              [-67, -16.65],
+              [-66, -16.65],
+              [-66, -17.43],
+              [-65, -17.43],
+              [-65, -18.22],
+              [-63, -18.22],
+              [-63, -19.02],
+              [-60, -19.02],
+              [-60, -18.22],
+              [-57, -18.22],
+              [-57, -17.43],
+              [-56, -17.43],
+              [-56, -14.31],
+              [-55, -14.31],
+              [-55, -2.15],
+              [-60, -2.15],
+              [-60, -2.9],
+              [-62, -2.9],
+              [-62, -3.65],
+              [-65, -3.65],
+              [-65, -4.41],
+              [-70, -4.41],
+              [-70, -3.65],
+              [-75, -3.65],
+              [-75, -4.41],
+              [-76, -4.41],
+              [-76, -8.94]
+            ]
+          ]
+        }
+      }
+    ]
+  }
+}

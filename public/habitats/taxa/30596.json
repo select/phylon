@@ -1,0 +1,117 @@
+{
+  "schemaVersion": 1,
+  "taxid": 30596,
+  "scientificName": "Cacajao calvus",
+  "primarySource": "phylacine-1.2",
+  "geometryKind": "expert_polygon",
+  "bbox": [-76, -12, -65, -1.4],
+  "centroid": [-71.98, -5.86],
+  "summary": {
+    "areaKm2": 529212,
+    "bbox": [-76, -12, -65, -1.4],
+    "centroid": [-71.98, -5.86],
+    "realms": ["terrestrial"],
+    "realm": "terrestrial",
+    "iucnStatus": null,
+    "quality": "expert"
+  },
+  "provenance": {
+    "sources": [
+      {
+        "sourceId": "phylacine-1.2",
+        "role": "range",
+        "sourceName": "PHYLACINE 1.2.1 (Current Mammal Ranges)",
+        "shortLabel": "PHYLACINE 1.2",
+        "sourceUrl": "https://github.com/MegaPast2Future/PHYLACINE_1.2/blob/master/Data/Ranges/Current/Cacajao_calvus.tif",
+        "license": "CC-BY-4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+        "datasetVersion": "1.2.1",
+        "fetchedAt": "2026-12-14",
+        "matchMethod": "exact_binomial",
+        "externalTaxonKey": "Cacajao_calvus",
+        "matchedName": "Cacajao calvus",
+        "granularity": "96.5 km Behrmann equal-area grid vectorized to WGS84",
+        "citation": "Faurby, S., Davis, M., Pedersen, R. Ø., Schowanek, S. D., Antonelli, A., & Svenning, J.-C. (2018). PHYLACINE 1.2: The Phylogenetic Atlas of Mammal Macroecology. Ecology, 99(11), 2626. [Cacajao calvus; key: Cacajao_calvus]"
+      }
+    ],
+    "method": "96.5 km Behrmann equal-area grid vectorized to WGS84",
+    "updated": "2026-12-14"
+  },
+  "range": {
+    "type": "FeatureCollection",
+    "features": [
+      {
+        "type": "Feature",
+        "properties": {
+          "presence": "native",
+          "origin": "native",
+          "sourceId": "phylacine-1.2",
+          "geometryKind": "expert_polygon"
+        },
+        "geometry": {
+          "type": "MultiPolygon",
+          "coordinates": [
+            [
+              [
+                [-76, -8.18],
+                [-75, -8.18],
+                [-75, -10.47],
+                [-74, -10.47],
+                [-74, -11.23],
+                [-73, -11.23],
+                [-73, -12],
+                [-72, -12],
+                [-72, -8.94],
+                [-73, -8.94],
+                [-73, -5.91],
+                [-72, -5.91],
+                [-72, -5.16],
+                [-71, -5.16],
+                [-71, -4.41],
+                [-69, -4.41],
+                [-69, -3.65],
+                [-67, -3.65],
+                [-67, -2.9],
+                [-65, -2.9],
+                [-65, -1.4],
+                [-68, -1.4],
+                [-68, -2.15],
+                [-69, -2.15],
+                [-69, -2.9],
+                [-70, -2.9],
+                [-70, -3.65],
+                [-71, -3.65],
+                [-71, -2.9],
+                [-74, -2.9],
+                [-74, -4.41],
+                [-75, -4.41],
+                [-75, -5.91],
+                [-76, -5.91],
+                [-76, -8.18]
+              ]
+            ],
+            [
+              [
+                [-72, -8.18],
+                [-70, -8.18],
+                [-70, -7.43],
+                [-69, -7.43],
+                [-69, -6.67],
+                [-67, -6.67],
+                [-67, -4.41],
+                [-68, -4.41],
+                [-68, -5.16],
+                [-69, -5.16],
+                [-69, -5.91],
+                [-71, -5.91],
+                [-71, -6.67],
+                [-72, -6.67],
+                [-72, -8.18]
+              ]
+            ]
+          ]
+        }
+      }
+    ]
+  }
+}

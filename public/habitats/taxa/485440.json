@@ -1,0 +1,106 @@
+{
+  "schemaVersion": 1,
+  "taxid": 485440,
+  "scientificName": "Stenocephalemys albipes",
+  "primarySource": "phylacine-1.2",
+  "geometryKind": "expert_polygon",
+  "bbox": [34, 3.11, 43, 16.08],
+  "centroid": [37.91, 8.56],
+  "summary": {
+    "areaKm2": 612594,
+    "bbox": [34, 3.11, 43, 16.08],
+    "centroid": [37.91, 8.56],
+    "realms": ["terrestrial"],
+    "realm": "terrestrial",
+    "iucnStatus": null,
+    "quality": "expert"
+  },
+  "provenance": {
+    "sources": [
+      {
+        "sourceId": "phylacine-1.2",
+        "role": "range",
+        "sourceName": "PHYLACINE 1.2.1 (Current Mammal Ranges)",
+        "shortLabel": "PHYLACINE 1.2",
+        "sourceUrl": "https://github.com/MegaPast2Future/PHYLACINE_1.2/blob/master/Data/Ranges/Current/Stenocephalemys_albipes.tif",
+        "license": "CC-BY-4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+        "datasetVersion": "1.2.1",
+        "fetchedAt": "2026-12-14",
+        "matchMethod": "exact_binomial",
+        "externalTaxonKey": "Stenocephalemys_albipes",
+        "matchedName": "Stenocephalemys albipes",
+        "granularity": "96.5 km Behrmann equal-area grid vectorized to WGS84",
+        "citation": "Faurby, S., Davis, M., Pedersen, R. Ø., Schowanek, S. D., Antonelli, A., & Svenning, J.-C. (2018). PHYLACINE 1.2: The Phylogenetic Atlas of Mammal Macroecology. Ecology, 99(11), 2626. [Stenocephalemys albipes; key: Stenocephalemys_albipes]"
+      }
+    ],
+    "method": "96.5 km Behrmann equal-area grid vectorized to WGS84",
+    "updated": "2026-12-14"
+  },
+  "range": {
+    "type": "FeatureCollection",
+    "features": [
+      {
+        "type": "Feature",
+        "properties": {
+          "presence": "native",
+          "origin": "native",
+          "sourceId": "phylacine-1.2",
+          "geometryKind": "expert_polygon"
+        },
+        "geometry": {
+          "type": "MultiPolygon",
+          "coordinates": [
+            [
+              [
+                [34, 6.88],
+                [35, 6.88],
+                [35, 6.12],
+                [36, 6.12],
+                [36, 5.37],
+                [37, 5.37],
+                [37, 4.61],
+                [39, 4.61],
+                [39, 5.37],
+                [40, 5.37],
+                [40, 6.12],
+                [41, 6.12],
+                [41, 8.39],
+                [43, 8.39],
+                [43, 9.91],
+                [40, 9.91],
+                [40, 12.21],
+                [37, 12.21],
+                [37, 11.44],
+                [35, 11.44],
+                [35, 10.68],
+                [34, 10.68],
+                [34, 6.88]
+              ]
+            ],
+            [
+              [
+                [37, 13.75],
+                [40, 13.75],
+                [40, 16.08],
+                [38, 16.08],
+                [38, 14.52],
+                [37, 14.52],
+                [37, 13.75]
+              ]
+            ],
+            [
+              [
+                [39, 3.11],
+                [40, 3.11],
+                [40, 3.86],
+                [39, 3.86],
+                [39, 3.11]
+              ]
+            ]
+          ]
+        }
+      }
+    ]
+  }
+}

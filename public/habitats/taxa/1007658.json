@@ -1,0 +1,112 @@
+{
+  "schemaVersion": 1,
+  "taxid": 1007658,
+  "scientificName": "Neotomys ebriosus",
+  "primarySource": "phylacine-1.2",
+  "geometryKind": "expert_polygon",
+  "bbox": [-79, -29.75, -64, -8.18],
+  "centroid": [-69.65, -18.63],
+  "summary": {
+    "areaKm2": 1141876,
+    "bbox": [-79, -29.75, -64, -8.18],
+    "centroid": [-69.65, -18.63],
+    "realms": ["terrestrial"],
+    "realm": "terrestrial",
+    "iucnStatus": null,
+    "quality": "expert"
+  },
+  "provenance": {
+    "sources": [
+      {
+        "sourceId": "phylacine-1.2",
+        "role": "range",
+        "sourceName": "PHYLACINE 1.2.1 (Current Mammal Ranges)",
+        "shortLabel": "PHYLACINE 1.2",
+        "sourceUrl": "https://github.com/MegaPast2Future/PHYLACINE_1.2/blob/master/Data/Ranges/Current/Neotomys_ebriosus.tif",
+        "license": "CC-BY-4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+        "datasetVersion": "1.2.1",
+        "fetchedAt": "2026-12-14",
+        "matchMethod": "exact_binomial",
+        "externalTaxonKey": "Neotomys_ebriosus",
+        "matchedName": "Neotomys ebriosus",
+        "granularity": "96.5 km Behrmann equal-area grid vectorized to WGS84",
+        "citation": "Faurby, S., Davis, M., Pedersen, R. Ø., Schowanek, S. D., Antonelli, A., & Svenning, J.-C. (2018). PHYLACINE 1.2: The Phylogenetic Atlas of Mammal Macroecology. Ecology, 99(11), 2626. [Neotomys ebriosus; key: Neotomys_ebriosus]"
+      }
+    ],
+    "method": "96.5 km Behrmann equal-area grid vectorized to WGS84",
+    "updated": "2026-12-14"
+  },
+  "range": {
+    "type": "FeatureCollection",
+    "features": [
+      {
+        "type": "Feature",
+        "properties": {
+          "presence": "native",
+          "origin": "native",
+          "sourceId": "phylacine-1.2",
+          "geometryKind": "expert_polygon"
+        },
+        "geometry": {
+          "type": "Polygon",
+          "coordinates": [
+            [
+              [-79, -9.7],
+              [-78, -9.7],
+              [-78, -11.23],
+              [-77, -11.23],
+              [-77, -12],
+              [-76, -12],
+              [-76, -14.31],
+              [-75, -14.31],
+              [-75, -15.09],
+              [-74, -15.09],
+              [-74, -15.87],
+              [-73, -15.87],
+              [-73, -16.65],
+              [-71, -16.65],
+              [-71, -17.43],
+              [-70, -17.43],
+              [-70, -20.61],
+              [-69, -20.61],
+              [-69, -27.19],
+              [-70, -27.19],
+              [-70, -29.75],
+              [-68, -29.75],
+              [-68, -28.89],
+              [-67, -28.89],
+              [-67, -28.03],
+              [-66, -28.03],
+              [-66, -27.19],
+              [-65, -27.19],
+              [-65, -21.42],
+              [-64, -21.42],
+              [-64, -17.43],
+              [-65, -17.43],
+              [-65, -16.65],
+              [-66, -16.65],
+              [-66, -15.87],
+              [-68, -15.87],
+              [-68, -15.09],
+              [-69, -15.09],
+              [-69, -13.54],
+              [-70, -13.54],
+              [-70, -12.77],
+              [-73, -12.77],
+              [-73, -12],
+              [-74, -12],
+              [-74, -10.47],
+              [-75, -10.47],
+              [-75, -8.94],
+              [-77, -8.94],
+              [-77, -8.18],
+              [-79, -8.18],
+              [-79, -9.7]
+            ]
+          ]
+        }
+      }
+    ]
+  }
+}

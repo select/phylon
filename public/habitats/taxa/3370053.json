@@ -1,0 +1,88 @@
+{
+  "schemaVersion": 1,
+  "taxid": 3370053,
+  "scientificName": "Herpestes ochraceus",
+  "primarySource": "phylacine-1.2",
+  "geometryKind": "expert_polygon",
+  "bbox": [41, 1.6, 51, 10.68],
+  "centroid": [45.8, 6.49],
+  "summary": {
+    "areaKm2": 687387,
+    "bbox": [41, 1.6, 51, 10.68],
+    "centroid": [45.8, 6.49],
+    "realms": ["terrestrial"],
+    "realm": "terrestrial",
+    "iucnStatus": null,
+    "quality": "expert"
+  },
+  "provenance": {
+    "sources": [
+      {
+        "sourceId": "phylacine-1.2",
+        "role": "range",
+        "sourceName": "PHYLACINE 1.2.1 (Current Mammal Ranges)",
+        "shortLabel": "PHYLACINE 1.2",
+        "sourceUrl": "https://github.com/MegaPast2Future/PHYLACINE_1.2/blob/master/Data/Ranges/Current/Herpestes_ochraceus.tif",
+        "license": "CC-BY-4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+        "datasetVersion": "1.2.1",
+        "fetchedAt": "2026-12-14",
+        "matchMethod": "exact_binomial",
+        "externalTaxonKey": "Herpestes_ochraceus",
+        "matchedName": "Herpestes ochraceus",
+        "granularity": "96.5 km Behrmann equal-area grid vectorized to WGS84",
+        "citation": "Faurby, S., Davis, M., Pedersen, R. Ø., Schowanek, S. D., Antonelli, A., & Svenning, J.-C. (2018). PHYLACINE 1.2: The Phylogenetic Atlas of Mammal Macroecology. Ecology, 99(11), 2626. [Herpestes ochraceus; key: Herpestes_ochraceus]"
+      }
+    ],
+    "method": "96.5 km Behrmann equal-area grid vectorized to WGS84",
+    "updated": "2026-12-14"
+  },
+  "range": {
+    "type": "FeatureCollection",
+    "features": [
+      {
+        "type": "Feature",
+        "properties": {
+          "presence": "native",
+          "origin": "native",
+          "sourceId": "phylacine-1.2",
+          "geometryKind": "expert_polygon"
+        },
+        "geometry": {
+          "type": "Polygon",
+          "coordinates": [
+            [
+              [41, 2.36],
+              [42, 2.36],
+              [42, 1.6],
+              [46, 1.6],
+              [46, 3.11],
+              [47, 3.11],
+              [47, 3.86],
+              [48, 3.86],
+              [48, 5.37],
+              [49, 5.37],
+              [49, 6.88],
+              [50, 6.88],
+              [50, 8.39],
+              [51, 8.39],
+              [51, 9.91],
+              [50, 9.91],
+              [50, 10.68],
+              [43, 10.68],
+              [43, 8.39],
+              [44, 8.39],
+              [44, 6.12],
+              [43, 6.12],
+              [43, 5.37],
+              [42, 5.37],
+              [42, 4.61],
+              [41, 4.61],
+              [41, 2.36]
+            ]
+          ]
+        }
+      }
+    ]
+  }
+}

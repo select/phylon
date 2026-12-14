@@ -1,0 +1,74 @@
+{
+  "schemaVersion": 1,
+  "taxid": 323378,
+  "scientificName": "Dipodomys compactus",
+  "primarySource": "phylacine-1.2",
+  "geometryKind": "expert_polygon",
+  "bbox": [-100, 25.74, -96, 29.99],
+  "centroid": [-98.21, 27.86],
+  "summary": {
+    "areaKm2": 130059,
+    "bbox": [-100, 25.74, -96, 29.99],
+    "centroid": [-98.21, 27.86],
+    "realms": ["terrestrial"],
+    "realm": "terrestrial",
+    "iucnStatus": null,
+    "quality": "expert"
+  },
+  "provenance": {
+    "sources": [
+      {
+        "sourceId": "phylacine-1.2",
+        "role": "range",
+        "sourceName": "PHYLACINE 1.2.1 (Current Mammal Ranges)",
+        "shortLabel": "PHYLACINE 1.2",
+        "sourceUrl": "https://github.com/MegaPast2Future/PHYLACINE_1.2/blob/master/Data/Ranges/Current/Dipodomys_compactus.tif",
+        "license": "CC-BY-4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+        "datasetVersion": "1.2.1",
+        "fetchedAt": "2026-12-14",
+        "matchMethod": "exact_binomial",
+        "externalTaxonKey": "Dipodomys_compactus",
+        "matchedName": "Dipodomys compactus",
+        "granularity": "96.5 km Behrmann equal-area grid vectorized to WGS84",
+        "citation": "Faurby, S., Davis, M., Pedersen, R. Ø., Schowanek, S. D., Antonelli, A., & Svenning, J.-C. (2018). PHYLACINE 1.2: The Phylogenetic Atlas of Mammal Macroecology. Ecology, 99(11), 2626. [Dipodomys compactus; key: Dipodomys_compactus]"
+      }
+    ],
+    "method": "96.5 km Behrmann equal-area grid vectorized to WGS84",
+    "updated": "2026-12-14"
+  },
+  "range": {
+    "type": "FeatureCollection",
+    "features": [
+      {
+        "type": "Feature",
+        "properties": {
+          "presence": "native",
+          "origin": "native",
+          "sourceId": "phylacine-1.2",
+          "geometryKind": "expert_polygon"
+        },
+        "geometry": {
+          "type": "Polygon",
+          "coordinates": [
+            [
+              [-100, 26.57],
+              [-99, 26.57],
+              [-99, 25.74],
+              [-97, 25.74],
+              [-97, 27.42],
+              [-96, 27.42],
+              [-96, 28.27],
+              [-97, 28.27],
+              [-97, 29.99],
+              [-99, 29.99],
+              [-99, 29.12],
+              [-100, 29.12],
+              [-100, 26.57]
+            ]
+          ]
+        }
+      }
+    ]
+  }
+}

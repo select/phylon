@@ -1,0 +1,78 @@
+{
+  "schemaVersion": 1,
+  "taxid": 187268,
+  "scientificName": "Pseudomys australis",
+  "primarySource": "phylacine-1.2",
+  "geometryKind": "expert_polygon",
+  "bbox": [133, -32.38, 138, -24.68],
+  "centroid": [135.89, -28.44],
+  "summary": {
+    "areaKm2": 315669,
+    "bbox": [133, -32.38, 138, -24.68],
+    "centroid": [135.89, -28.44],
+    "realms": ["terrestrial"],
+    "realm": "terrestrial",
+    "iucnStatus": null,
+    "quality": "expert"
+  },
+  "provenance": {
+    "sources": [
+      {
+        "sourceId": "phylacine-1.2",
+        "role": "range",
+        "sourceName": "PHYLACINE 1.2.1 (Current Mammal Ranges)",
+        "shortLabel": "PHYLACINE 1.2",
+        "sourceUrl": "https://github.com/MegaPast2Future/PHYLACINE_1.2/blob/master/Data/Ranges/Current/Pseudomys_australis.tif",
+        "license": "CC-BY-4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+        "datasetVersion": "1.2.1",
+        "fetchedAt": "2026-12-14",
+        "matchMethod": "exact_binomial",
+        "externalTaxonKey": "Pseudomys_australis",
+        "matchedName": "Pseudomys australis",
+        "granularity": "96.5 km Behrmann equal-area grid vectorized to WGS84",
+        "citation": "Faurby, S., Davis, M., Pedersen, R. Ø., Schowanek, S. D., Antonelli, A., & Svenning, J.-C. (2018). PHYLACINE 1.2: The Phylogenetic Atlas of Mammal Macroecology. Ecology, 99(11), 2626. [Pseudomys australis; key: Pseudomys_australis]"
+      }
+    ],
+    "method": "96.5 km Behrmann equal-area grid vectorized to WGS84",
+    "updated": "2026-12-14"
+  },
+  "range": {
+    "type": "FeatureCollection",
+    "features": [
+      {
+        "type": "Feature",
+        "properties": {
+          "presence": "native",
+          "origin": "native",
+          "sourceId": "phylacine-1.2",
+          "geometryKind": "expert_polygon"
+        },
+        "geometry": {
+          "type": "Polygon",
+          "coordinates": [
+            [
+              [133, -29.75],
+              [134, -29.75],
+              [134, -30.62],
+              [135, -30.62],
+              [135, -31.49],
+              [136, -31.49],
+              [136, -32.38],
+              [138, -32.38],
+              [138, -25.51],
+              [137, -25.51],
+              [137, -24.68],
+              [135, -24.68],
+              [135, -25.51],
+              [134, -25.51],
+              [134, -27.19],
+              [133, -27.19],
+              [133, -29.75]
+            ]
+          ]
+        }
+      }
+    ]
+  }
+}

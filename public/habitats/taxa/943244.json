@@ -1,0 +1,122 @@
+{
+  "schemaVersion": 1,
+  "taxid": 943244,
+  "scientificName": "Monodelphis glirina",
+  "primarySource": "phylacine-1.2",
+  "geometryKind": "expert_polygon",
+  "bbox": [-74, -15.87, -48, 2.36],
+  "centroid": [-59.97, -7.59],
+  "summary": {
+    "areaKm2": 2079872,
+    "bbox": [-74, -15.87, -48, 2.36],
+    "centroid": [-59.97, -7.59],
+    "realms": ["terrestrial"],
+    "realm": "terrestrial",
+    "iucnStatus": null,
+    "quality": "expert"
+  },
+  "provenance": {
+    "sources": [
+      {
+        "sourceId": "phylacine-1.2",
+        "role": "range",
+        "sourceName": "PHYLACINE 1.2.1 (Current Mammal Ranges)",
+        "shortLabel": "PHYLACINE 1.2",
+        "sourceUrl": "https://github.com/MegaPast2Future/PHYLACINE_1.2/blob/master/Data/Ranges/Current/Monodelphis_glirina.tif",
+        "license": "CC-BY-4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+        "datasetVersion": "1.2.1",
+        "fetchedAt": "2026-12-14",
+        "matchMethod": "exact_binomial",
+        "externalTaxonKey": "Monodelphis_glirina",
+        "matchedName": "Monodelphis glirina",
+        "granularity": "96.5 km Behrmann equal-area grid vectorized to WGS84",
+        "citation": "Faurby, S., Davis, M., Pedersen, R. Ø., Schowanek, S. D., Antonelli, A., & Svenning, J.-C. (2018). PHYLACINE 1.2: The Phylogenetic Atlas of Mammal Macroecology. Ecology, 99(11), 2626. [Monodelphis glirina; key: Monodelphis_glirina]"
+      }
+    ],
+    "method": "96.5 km Behrmann equal-area grid vectorized to WGS84",
+    "updated": "2026-12-14"
+  },
+  "range": {
+    "type": "FeatureCollection",
+    "features": [
+      {
+        "type": "Feature",
+        "properties": {
+          "presence": "native",
+          "origin": "native",
+          "sourceId": "phylacine-1.2",
+          "geometryKind": "expert_polygon"
+        },
+        "geometry": {
+          "type": "Polygon",
+          "coordinates": [
+            [
+              [-74, -12.77],
+              [-73, -12.77],
+              [-73, -13.54],
+              [-72, -13.54],
+              [-72, -14.31],
+              [-71, -14.31],
+              [-71, -15.09],
+              [-70, -15.09],
+              [-70, -15.87],
+              [-68, -15.87],
+              [-68, -13.54],
+              [-67, -13.54],
+              [-67, -12],
+              [-58, -12],
+              [-58, -11.23],
+              [-56, -11.23],
+              [-56, -10.47],
+              [-54, -10.47],
+              [-54, -8.94],
+              [-53, -8.94],
+              [-53, -8.18],
+              [-52, -8.18],
+              [-52, -7.43],
+              [-51, -7.43],
+              [-51, -6.67],
+              [-50, -6.67],
+              [-50, -5.16],
+              [-49, -5.16],
+              [-49, -2.15],
+              [-48, -2.15],
+              [-48, 0.85],
+              [-50, 0.85],
+              [-50, 2.36],
+              [-51, 2.36],
+              [-51, 0.85],
+              [-53, 0.85],
+              [-53, -0.65],
+              [-54, -0.65],
+              [-54, -1.4],
+              [-56, -1.4],
+              [-56, -2.9],
+              [-57, -2.9],
+              [-57, -3.65],
+              [-58, -3.65],
+              [-58, -5.16],
+              [-60, -5.16],
+              [-60, -5.91],
+              [-62, -5.91],
+              [-62, -6.67],
+              [-67, -6.67],
+              [-67, -7.43],
+              [-70, -7.43],
+              [-70, -8.18],
+              [-71, -8.18],
+              [-71, -8.94],
+              [-72, -8.94],
+              [-72, -9.7],
+              [-73, -9.7],
+              [-73, -12],
+              [-74, -12],
+              [-74, -12.77]
+            ]
+          ]
+        }
+      }
+    ]
+  }
+}

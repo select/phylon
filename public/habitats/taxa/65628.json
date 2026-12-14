@@ -1,0 +1,123 @@
+{
+  "schemaVersion": 1,
+  "taxid": 65628,
+  "scientificName": "Peroryctes raffrayana",
+  "primarySource": "phylacine-1.2",
+  "geometryKind": "expert_polygon",
+  "bbox": [132, -10.47, 151, 0.1],
+  "centroid": [143.51, -6.23],
+  "summary": {
+    "areaKm2": 612803,
+    "bbox": [132, -10.47, 151, 0.1],
+    "centroid": [143.51, -6.23],
+    "realms": ["terrestrial"],
+    "realm": "terrestrial",
+    "iucnStatus": null,
+    "quality": "expert"
+  },
+  "provenance": {
+    "sources": [
+      {
+        "sourceId": "phylacine-1.2",
+        "role": "range",
+        "sourceName": "PHYLACINE 1.2.1 (Current Mammal Ranges)",
+        "shortLabel": "PHYLACINE 1.2",
+        "sourceUrl": "https://github.com/MegaPast2Future/PHYLACINE_1.2/blob/master/Data/Ranges/Current/Peroryctes_raffrayana.tif",
+        "license": "CC-BY-4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+        "datasetVersion": "1.2.1",
+        "fetchedAt": "2026-12-14",
+        "matchMethod": "exact_binomial",
+        "externalTaxonKey": "Peroryctes_raffrayana",
+        "matchedName": "Peroryctes raffrayana",
+        "granularity": "96.5 km Behrmann equal-area grid vectorized to WGS84",
+        "citation": "Faurby, S., Davis, M., Pedersen, R. Ø., Schowanek, S. D., Antonelli, A., & Svenning, J.-C. (2018). PHYLACINE 1.2: The Phylogenetic Atlas of Mammal Macroecology. Ecology, 99(11), 2626. [Peroryctes raffrayana; key: Peroryctes_raffrayana]"
+      }
+    ],
+    "method": "96.5 km Behrmann equal-area grid vectorized to WGS84",
+    "updated": "2026-12-14"
+  },
+  "range": {
+    "type": "FeatureCollection",
+    "features": [
+      {
+        "type": "Feature",
+        "properties": {
+          "presence": "native",
+          "origin": "native",
+          "sourceId": "phylacine-1.2",
+          "geometryKind": "expert_polygon"
+        },
+        "geometry": {
+          "type": "MultiPolygon",
+          "coordinates": [
+            [
+              [
+                [132, -2.15],
+                [137, -2.15],
+                [137, -1.4],
+                [135, -1.4],
+                [135, -0.65],
+                [134, -0.65],
+                [134, 0.1],
+                [132, 0.1],
+                [132, -2.15]
+              ]
+            ],
+            [
+              [
+                [135, -4.41],
+                [137, -4.41],
+                [137, -5.16],
+                [140, -5.16],
+                [140, -5.91],
+                [142, -5.91],
+                [142, -7.43],
+                [145, -7.43],
+                [145, -8.18],
+                [146, -8.18],
+                [146, -9.7],
+                [147, -9.7],
+                [147, -10.47],
+                [151, -10.47],
+                [151, -9.7],
+                [150, -9.7],
+                [150, -8.94],
+                [149, -8.94],
+                [149, -8.18],
+                [148, -8.18],
+                [148, -5.16],
+                [145, -5.16],
+                [145, -4.41],
+                [141, -4.41],
+                [141, -3.65],
+                [140, -3.65],
+                [140, -2.9],
+                [135, -2.9],
+                [135, -4.41]
+              ]
+            ],
+            [
+              [
+                [140, -2.9],
+                [141, -2.9],
+                [141, -2.15],
+                [140, -2.15],
+                [140, -2.9]
+              ]
+            ],
+            [
+              [
+                [141, -3.65],
+                [143, -3.65],
+                [143, -2.9],
+                [141, -2.9],
+                [141, -3.65]
+              ]
+            ]
+          ]
+        }
+      }
+    ]
+  }
+}

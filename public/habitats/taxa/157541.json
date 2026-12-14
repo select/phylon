@@ -1,0 +1,132 @@
+{
+  "schemaVersion": 1,
+  "taxid": 157541,
+  "scientificName": "Zygodontomys brevicauda",
+  "primarySource": "phylacine-1.2",
+  "geometryKind": "expert_polygon",
+  "bbox": [-84, 1.6, -51, 12.21],
+  "centroid": [-66.54, 6.66],
+  "summary": {
+    "areaKm2": 2338889,
+    "bbox": [-84, 1.6, -51, 12.21],
+    "centroid": [-66.54, 6.66],
+    "realms": ["terrestrial"],
+    "realm": "terrestrial",
+    "iucnStatus": null,
+    "quality": "expert"
+  },
+  "provenance": {
+    "sources": [
+      {
+        "sourceId": "phylacine-1.2",
+        "role": "range",
+        "sourceName": "PHYLACINE 1.2.1 (Current Mammal Ranges)",
+        "shortLabel": "PHYLACINE 1.2",
+        "sourceUrl": "https://github.com/MegaPast2Future/PHYLACINE_1.2/blob/master/Data/Ranges/Current/Zygodontomys_brevicauda.tif",
+        "license": "CC-BY-4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+        "datasetVersion": "1.2.1",
+        "fetchedAt": "2026-12-14",
+        "matchMethod": "exact_binomial",
+        "externalTaxonKey": "Zygodontomys_brevicauda",
+        "matchedName": "Zygodontomys brevicauda",
+        "granularity": "96.5 km Behrmann equal-area grid vectorized to WGS84",
+        "citation": "Faurby, S., Davis, M., Pedersen, R. Ø., Schowanek, S. D., Antonelli, A., & Svenning, J.-C. (2018). PHYLACINE 1.2: The Phylogenetic Atlas of Mammal Macroecology. Ecology, 99(11), 2626. [Zygodontomys brevicauda; key: Zygodontomys_brevicauda]"
+      }
+    ],
+    "method": "96.5 km Behrmann equal-area grid vectorized to WGS84",
+    "updated": "2026-12-14"
+  },
+  "range": {
+    "type": "FeatureCollection",
+    "features": [
+      {
+        "type": "Feature",
+        "properties": {
+          "presence": "native",
+          "origin": "native",
+          "sourceId": "phylacine-1.2",
+          "geometryKind": "expert_polygon"
+        },
+        "geometry": {
+          "type": "Polygon",
+          "coordinates": [
+            [
+              [-84, 7.63],
+              [-82, 7.63],
+              [-82, 6.88],
+              [-79, 6.88],
+              [-79, 7.63],
+              [-78, 7.63],
+              [-78, 6.12],
+              [-77, 6.12],
+              [-77, 6.88],
+              [-76, 6.88],
+              [-76, 6.12],
+              [-74, 6.12],
+              [-74, 7.63],
+              [-72, 7.63],
+              [-72, 6.12],
+              [-73, 6.12],
+              [-73, 4.61],
+              [-74, 4.61],
+              [-74, 1.6],
+              [-72, 1.6],
+              [-72, 2.36],
+              [-69, 2.36],
+              [-69, 3.11],
+              [-66, 3.11],
+              [-66, 2.36],
+              [-60, 2.36],
+              [-60, 1.6],
+              [-57, 1.6],
+              [-57, 2.36],
+              [-54, 2.36],
+              [-54, 3.11],
+              [-53, 3.11],
+              [-53, 2.36],
+              [-52, 2.36],
+              [-52, 3.11],
+              [-51, 3.11],
+              [-51, 5.37],
+              [-52, 5.37],
+              [-52, 6.12],
+              [-57, 6.12],
+              [-57, 6.88],
+              [-58, 6.88],
+              [-58, 8.39],
+              [-59, 8.39],
+              [-59, 9.15],
+              [-60, 9.15],
+              [-60, 11.44],
+              [-63, 11.44],
+              [-63, 10.68],
+              [-68, 10.68],
+              [-68, 11.44],
+              [-69, 11.44],
+              [-69, 12.21],
+              [-70, 12.21],
+              [-70, 11.44],
+              [-72, 11.44],
+              [-72, 12.21],
+              [-73, 12.21],
+              [-73, 11.44],
+              [-76, 11.44],
+              [-76, 9.91],
+              [-77, 9.91],
+              [-77, 9.15],
+              [-78, 9.15],
+              [-78, 9.91],
+              [-81, 9.91],
+              [-81, 9.15],
+              [-83, 9.15],
+              [-83, 9.91],
+              [-84, 9.91],
+              [-84, 7.63]
+            ]
+          ]
+        }
+      }
+    ]
+  }
+}

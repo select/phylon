@@ -1,0 +1,107 @@
+{
+  "schemaVersion": 1,
+  "taxid": 3369961,
+  "scientificName": "Emballonura furax",
+  "primarySource": "phylacine-1.2",
+  "geometryKind": "expert_polygon",
+  "bbox": [135, -8.18, 147, 0.1],
+  "centroid": [143.74, -6.38],
+  "summary": {
+    "areaKm2": 222729,
+    "bbox": [135, -8.18, 147, 0.1],
+    "centroid": [143.74, -6.38],
+    "realms": ["terrestrial"],
+    "realm": "terrestrial",
+    "iucnStatus": null,
+    "quality": "expert"
+  },
+  "provenance": {
+    "sources": [
+      {
+        "sourceId": "phylacine-1.2",
+        "role": "range",
+        "sourceName": "PHYLACINE 1.2.1 (Current Mammal Ranges)",
+        "shortLabel": "PHYLACINE 1.2",
+        "sourceUrl": "https://github.com/MegaPast2Future/PHYLACINE_1.2/blob/master/Data/Ranges/Current/Emballonura_furax.tif",
+        "license": "CC-BY-4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+        "datasetVersion": "1.2.1",
+        "fetchedAt": "2026-12-14",
+        "matchMethod": "exact_binomial",
+        "externalTaxonKey": "Emballonura_furax",
+        "matchedName": "Emballonura furax",
+        "granularity": "96.5 km Behrmann equal-area grid vectorized to WGS84",
+        "citation": "Faurby, S., Davis, M., Pedersen, R. Ø., Schowanek, S. D., Antonelli, A., & Svenning, J.-C. (2018). PHYLACINE 1.2: The Phylogenetic Atlas of Mammal Macroecology. Ecology, 99(11), 2626. [Emballonura furax; key: Emballonura_furax]"
+      }
+    ],
+    "method": "96.5 km Behrmann equal-area grid vectorized to WGS84",
+    "updated": "2026-12-14"
+  },
+  "range": {
+    "type": "FeatureCollection",
+    "features": [
+      {
+        "type": "Feature",
+        "properties": {
+          "presence": "native",
+          "origin": "native",
+          "sourceId": "phylacine-1.2",
+          "geometryKind": "expert_polygon"
+        },
+        "geometry": {
+          "type": "MultiPolygon",
+          "coordinates": [
+            [
+              [
+                [135, -2.15],
+                [137, -2.15],
+                [137, -0.65],
+                [136, -0.65],
+                [136, 0.1],
+                [135, 0.1],
+                [135, -2.15]
+              ]
+            ],
+            [
+              [
+                [136, -5.16],
+                [137, -5.16],
+                [137, -4.41],
+                [136, -4.41],
+                [136, -5.16]
+              ]
+            ],
+            [
+              [
+                [141, -6.67],
+                [142, -6.67],
+                [142, -7.43],
+                [145, -7.43],
+                [145, -8.18],
+                [147, -8.18],
+                [147, -6.67],
+                [146, -6.67],
+                [146, -5.91],
+                [144, -5.91],
+                [144, -5.16],
+                [143, -5.16],
+                [143, -4.41],
+                [141, -4.41],
+                [141, -6.67]
+              ]
+            ],
+            [
+              [
+                [143, -3.65],
+                [144, -3.65],
+                [144, -2.9],
+                [143, -2.9],
+                [143, -3.65]
+              ]
+            ]
+          ]
+        }
+      }
+    ]
+  }
+}

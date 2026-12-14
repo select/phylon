@@ -1,0 +1,166 @@
+{
+  "schemaVersion": 1,
+  "taxid": 205655,
+  "scientificName": "Prionodon pardicolor",
+  "primarySource": "phylacine-1.2",
+  "geometryKind": "expert_polygon",
+  "bbox": [83, 9.91, 117, 31.74],
+  "centroid": [101.89, 23.95],
+  "summary": {
+    "areaKm2": 3166029,
+    "bbox": [83, 9.91, 117, 31.74],
+    "centroid": [101.89, 23.95],
+    "realms": ["terrestrial"],
+    "realm": "terrestrial",
+    "iucnStatus": null,
+    "quality": "expert"
+  },
+  "provenance": {
+    "sources": [
+      {
+        "sourceId": "phylacine-1.2",
+        "role": "range",
+        "sourceName": "PHYLACINE 1.2.1 (Current Mammal Ranges)",
+        "shortLabel": "PHYLACINE 1.2",
+        "sourceUrl": "https://github.com/MegaPast2Future/PHYLACINE_1.2/blob/master/Data/Ranges/Current/Prionodon_pardicolor.tif",
+        "license": "CC-BY-4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+        "datasetVersion": "1.2.1",
+        "fetchedAt": "2026-12-14",
+        "matchMethod": "exact_binomial",
+        "externalTaxonKey": "Prionodon_pardicolor",
+        "matchedName": "Prionodon pardicolor",
+        "granularity": "96.5 km Behrmann equal-area grid vectorized to WGS84",
+        "citation": "Faurby, S., Davis, M., Pedersen, R. Ø., Schowanek, S. D., Antonelli, A., & Svenning, J.-C. (2018). PHYLACINE 1.2: The Phylogenetic Atlas of Mammal Macroecology. Ecology, 99(11), 2626. [Prionodon pardicolor; key: Prionodon_pardicolor]"
+      }
+    ],
+    "method": "96.5 km Behrmann equal-area grid vectorized to WGS84",
+    "updated": "2026-12-14"
+  },
+  "range": {
+    "type": "FeatureCollection",
+    "features": [
+      {
+        "type": "Feature",
+        "properties": {
+          "presence": "native",
+          "origin": "native",
+          "sourceId": "phylacine-1.2",
+          "geometryKind": "expert_polygon"
+        },
+        "geometry": {
+          "type": "MultiPolygon",
+          "coordinates": [
+            [
+              [
+                [83, 26.57],
+                [87, 26.57],
+                [87, 25.74],
+                [93, 25.74],
+                [93, 23.26],
+                [95, 23.26],
+                [95, 24.91],
+                [97, 24.91],
+                [97, 24.08],
+                [96, 24.08],
+                [96, 17.65],
+                [97, 17.65],
+                [97, 16.86],
+                [98, 16.86],
+                [98, 16.08],
+                [99, 16.08],
+                [99, 17.65],
+                [100, 17.65],
+                [100, 16.86],
+                [101, 16.86],
+                [101, 15.3],
+                [102, 15.3],
+                [102, 16.08],
+                [103, 16.08],
+                [103, 16.86],
+                [102, 16.86],
+                [102, 17.65],
+                [105, 17.65],
+                [105, 14.52],
+                [106, 14.52],
+                [106, 13.75],
+                [108, 13.75],
+                [108, 12.98],
+                [106, 12.98],
+                [106, 10.68],
+                [110, 10.68],
+                [110, 15.3],
+                [109, 15.3],
+                [109, 16.86],
+                [107, 16.86],
+                [107, 18.44],
+                [106, 18.44],
+                [106, 19.23],
+                [107, 19.23],
+                [107, 21.64],
+                [108, 21.64],
+                [108, 22.45],
+                [110, 22.45],
+                [110, 23.26],
+                [113, 23.26],
+                [113, 24.08],
+                [116, 24.08],
+                [116, 24.91],
+                [117, 24.91],
+                [117, 26.57],
+                [115, 26.57],
+                [115, 27.42],
+                [114, 27.42],
+                [114, 28.27],
+                [113, 28.27],
+                [113, 29.12],
+                [106, 29.12],
+                [106, 29.99],
+                [105, 29.99],
+                [105, 30.86],
+                [104, 30.86],
+                [104, 31.74],
+                [100, 31.74],
+                [100, 30.86],
+                [98, 30.86],
+                [98, 29.99],
+                [95, 29.99],
+                [95, 29.12],
+                [91, 29.12],
+                [91, 29.99],
+                [90, 29.99],
+                [90, 29.12],
+                [84, 29.12],
+                [84, 28.27],
+                [83, 28.27],
+                [83, 26.57]
+              ]
+            ],
+            [
+              [
+                [101, 13.75],
+                [103, 13.75],
+                [103, 14.52],
+                [101, 14.52],
+                [101, 13.75]
+              ]
+            ],
+            [
+              [
+                [102, 11.44],
+                [103, 11.44],
+                [103, 9.91],
+                [105, 9.91],
+                [105, 12.21],
+                [104, 12.21],
+                [104, 12.98],
+                [102, 12.98],
+                [102, 11.44]
+              ]
+            ]
+          ]
+        }
+      }
+    ]
+  }
+}

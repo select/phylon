@@ -1,0 +1,81 @@
+{
+  "schemaVersion": 1,
+  "taxid": 3370914,
+  "scientificName": "Thyroptera devivoi",
+  "primarySource": "phylacine-1.2",
+  "geometryKind": "expert_polygon",
+  "bbox": [-60, -10.47, -44, 3.11],
+  "centroid": [-46, -8.74],
+  "summary": {
+    "areaKm2": 204462,
+    "bbox": [-60, -10.47, -44, 3.11],
+    "centroid": [-46, -8.74],
+    "realms": ["terrestrial"],
+    "realm": "terrestrial",
+    "iucnStatus": null,
+    "quality": "expert"
+  },
+  "provenance": {
+    "sources": [
+      {
+        "sourceId": "phylacine-1.2",
+        "role": "range",
+        "sourceName": "PHYLACINE 1.2.1 (Current Mammal Ranges)",
+        "shortLabel": "PHYLACINE 1.2",
+        "sourceUrl": "https://github.com/MegaPast2Future/PHYLACINE_1.2/blob/master/Data/Ranges/Current/Thyroptera_devivoi.tif",
+        "license": "CC-BY-4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+        "datasetVersion": "1.2.1",
+        "fetchedAt": "2026-12-14",
+        "matchMethod": "exact_binomial",
+        "externalTaxonKey": "Thyroptera_devivoi",
+        "matchedName": "Thyroptera devivoi",
+        "granularity": "96.5 km Behrmann equal-area grid vectorized to WGS84",
+        "citation": "Faurby, S., Davis, M., Pedersen, R. Ø., Schowanek, S. D., Antonelli, A., & Svenning, J.-C. (2018). PHYLACINE 1.2: The Phylogenetic Atlas of Mammal Macroecology. Ecology, 99(11), 2626. [Thyroptera devivoi; key: Thyroptera_devivoi]"
+      }
+    ],
+    "method": "96.5 km Behrmann equal-area grid vectorized to WGS84",
+    "updated": "2026-12-14"
+  },
+  "range": {
+    "type": "FeatureCollection",
+    "features": [
+      {
+        "type": "Feature",
+        "properties": {
+          "presence": "native",
+          "origin": "native",
+          "sourceId": "phylacine-1.2",
+          "geometryKind": "expert_polygon"
+        },
+        "geometry": {
+          "type": "MultiPolygon",
+          "coordinates": [
+            [
+              [
+                [-60, 1.6],
+                [-58, 1.6],
+                [-58, 3.11],
+                [-60, 3.11],
+                [-60, 1.6]
+              ]
+            ],
+            [
+              [
+                [-48, -10.47],
+                [-44, -10.47],
+                [-44, -7.43],
+                [-45, -7.43],
+                [-45, -6.67],
+                [-47, -6.67],
+                [-47, -7.43],
+                [-48, -7.43],
+                [-48, -10.47]
+              ]
+            ]
+          ]
+        }
+      }
+    ]
+  }
+}

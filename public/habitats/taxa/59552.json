@@ -1,0 +1,114 @@
+{
+  "schemaVersion": 1,
+  "taxid": 59552,
+  "scientificName": "Pelea capreolus",
+  "primarySource": "phylacine-1.2",
+  "geometryKind": "expert_polygon",
+  "bbox": [16, -35.09, 32, -22.22],
+  "centroid": [25.07, -29.47],
+  "summary": {
+    "areaKm2": 909553,
+    "bbox": [16, -35.09, 32, -22.22],
+    "centroid": [25.07, -29.47],
+    "realms": ["terrestrial"],
+    "realm": "terrestrial",
+    "iucnStatus": null,
+    "quality": "expert"
+  },
+  "provenance": {
+    "sources": [
+      {
+        "sourceId": "phylacine-1.2",
+        "role": "range",
+        "sourceName": "PHYLACINE 1.2.1 (Current Mammal Ranges)",
+        "shortLabel": "PHYLACINE 1.2",
+        "sourceUrl": "https://github.com/MegaPast2Future/PHYLACINE_1.2/blob/master/Data/Ranges/Current/Pelea_capreolus.tif",
+        "license": "CC-BY-4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+        "datasetVersion": "1.2.1",
+        "fetchedAt": "2026-12-14",
+        "matchMethod": "exact_binomial",
+        "externalTaxonKey": "Pelea_capreolus",
+        "matchedName": "Pelea capreolus",
+        "granularity": "96.5 km Behrmann equal-area grid vectorized to WGS84",
+        "citation": "Faurby, S., Davis, M., Pedersen, R. Ø., Schowanek, S. D., Antonelli, A., & Svenning, J.-C. (2018). PHYLACINE 1.2: The Phylogenetic Atlas of Mammal Macroecology. Ecology, 99(11), 2626. [Pelea capreolus; key: Pelea_capreolus]"
+      }
+    ],
+    "method": "96.5 km Behrmann equal-area grid vectorized to WGS84",
+    "updated": "2026-12-14"
+  },
+  "range": {
+    "type": "FeatureCollection",
+    "features": [
+      {
+        "type": "Feature",
+        "properties": {
+          "presence": "native",
+          "origin": "native",
+          "sourceId": "phylacine-1.2",
+          "geometryKind": "expert_polygon"
+        },
+        "geometry": {
+          "type": "Polygon",
+          "coordinates": [
+            [
+              [16, -29.75],
+              [17, -29.75],
+              [17, -31.49],
+              [18, -31.49],
+              [18, -34.17],
+              [19, -34.17],
+              [19, -35.09],
+              [22, -35.09],
+              [22, -34.17],
+              [26, -34.17],
+              [26, -33.27],
+              [28, -33.27],
+              [28, -32.38],
+              [29, -32.38],
+              [29, -31.49],
+              [30, -31.49],
+              [30, -29.75],
+              [31, -29.75],
+              [31, -27.19],
+              [32, -27.19],
+              [32, -23.86],
+              [31, -23.86],
+              [31, -23.04],
+              [30, -23.04],
+              [30, -22.22],
+              [28, -22.22],
+              [28, -23.04],
+              [27, -23.04],
+              [27, -23.86],
+              [26, -23.86],
+              [26, -25.51],
+              [27, -25.51],
+              [27, -27.19],
+              [28, -27.19],
+              [28, -28.03],
+              [27, -28.03],
+              [27, -28.89],
+              [26, -28.89],
+              [26, -29.75],
+              [25, -29.75],
+              [25, -30.62],
+              [23, -30.62],
+              [23, -31.49],
+              [21, -31.49],
+              [21, -30.62],
+              [20, -30.62],
+              [20, -29.75],
+              [19, -29.75],
+              [19, -28.89],
+              [18, -28.89],
+              [18, -27.19],
+              [16, -27.19],
+              [16, -29.75]
+            ]
+          ]
+        }
+      }
+    ]
+  }
+}

@@ -1,0 +1,108 @@
+{
+  "schemaVersion": 1,
+  "taxid": 516693,
+  "scientificName": "Crocidura attila",
+  "primarySource": "phylacine-1.2",
+  "geometryKind": "expert_polygon",
+  "bbox": [8, 0.1, 31, 9.15],
+  "centroid": [18.33, 4.82],
+  "summary": {
+    "areaKm2": 1178946,
+    "bbox": [8, 0.1, 31, 9.15],
+    "centroid": [18.33, 4.82],
+    "realms": ["terrestrial"],
+    "realm": "terrestrial",
+    "iucnStatus": null,
+    "quality": "expert"
+  },
+  "provenance": {
+    "sources": [
+      {
+        "sourceId": "phylacine-1.2",
+        "role": "range",
+        "sourceName": "PHYLACINE 1.2.1 (Current Mammal Ranges)",
+        "shortLabel": "PHYLACINE 1.2",
+        "sourceUrl": "https://github.com/MegaPast2Future/PHYLACINE_1.2/blob/master/Data/Ranges/Current/Crocidura_attila.tif",
+        "license": "CC-BY-4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+        "datasetVersion": "1.2.1",
+        "fetchedAt": "2026-12-14",
+        "matchMethod": "exact_binomial",
+        "externalTaxonKey": "Crocidura_attila",
+        "matchedName": "Crocidura attila",
+        "granularity": "96.5 km Behrmann equal-area grid vectorized to WGS84",
+        "citation": "Faurby, S., Davis, M., Pedersen, R. Ø., Schowanek, S. D., Antonelli, A., & Svenning, J.-C. (2018). PHYLACINE 1.2: The Phylogenetic Atlas of Mammal Macroecology. Ecology, 99(11), 2626. [Crocidura attila; key: Crocidura_attila]"
+      }
+    ],
+    "method": "96.5 km Behrmann equal-area grid vectorized to WGS84",
+    "updated": "2026-12-14"
+  },
+  "range": {
+    "type": "FeatureCollection",
+    "features": [
+      {
+        "type": "Feature",
+        "properties": {
+          "presence": "native",
+          "origin": "native",
+          "sourceId": "phylacine-1.2",
+          "geometryKind": "expert_polygon"
+        },
+        "geometry": {
+          "type": "Polygon",
+          "coordinates": [
+            [
+              [8, 3.86],
+              [9, 3.86],
+              [9, 2.36],
+              [15, 2.36],
+              [15, 3.11],
+              [17, 3.11],
+              [17, 3.86],
+              [19, 3.86],
+              [19, 4.61],
+              [22, 4.61],
+              [22, 3.86],
+              [24, 3.86],
+              [24, 3.11],
+              [25, 3.11],
+              [25, 2.36],
+              [26, 2.36],
+              [26, 0.85],
+              [28, 0.85],
+              [28, 0.1],
+              [30, 0.1],
+              [30, 0.85],
+              [31, 0.85],
+              [31, 3.11],
+              [30, 3.11],
+              [30, 3.86],
+              [29, 3.86],
+              [29, 4.61],
+              [28, 4.61],
+              [28, 5.37],
+              [27, 5.37],
+              [27, 6.12],
+              [24, 6.12],
+              [24, 6.88],
+              [17, 6.88],
+              [17, 7.63],
+              [15, 7.63],
+              [15, 8.39],
+              [14, 8.39],
+              [14, 9.15],
+              [11, 9.15],
+              [11, 8.39],
+              [10, 8.39],
+              [10, 7.63],
+              [9, 7.63],
+              [9, 6.88],
+              [8, 6.88],
+              [8, 3.86]
+            ]
+          ]
+        }
+      }
+    ]
+  }
+}

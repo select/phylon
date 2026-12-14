@@ -1,0 +1,105 @@
+{
+  "schemaVersion": 1,
+  "taxid": 42060,
+  "scientificName": "Pronolagus randensis",
+  "primarySource": "phylacine-1.2",
+  "geometryKind": "expert_polygon",
+  "bbox": [12, -27.19, 34, -15.87],
+  "centroid": [29.68, -21.32],
+  "summary": {
+    "areaKm2": 965733,
+    "bbox": [12, -27.19, 34, -15.87],
+    "centroid": [29.68, -21.32],
+    "realms": ["terrestrial"],
+    "realm": "terrestrial",
+    "iucnStatus": null,
+    "quality": "expert"
+  },
+  "provenance": {
+    "sources": [
+      {
+        "sourceId": "phylacine-1.2",
+        "role": "range",
+        "sourceName": "PHYLACINE 1.2.1 (Current Mammal Ranges)",
+        "shortLabel": "PHYLACINE 1.2",
+        "sourceUrl": "https://github.com/MegaPast2Future/PHYLACINE_1.2/blob/master/Data/Ranges/Current/Pronolagus_randensis.tif",
+        "license": "CC-BY-4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+        "datasetVersion": "1.2.1",
+        "fetchedAt": "2026-12-14",
+        "matchMethod": "exact_binomial",
+        "externalTaxonKey": "Pronolagus_randensis",
+        "matchedName": "Pronolagus randensis",
+        "granularity": "96.5 km Behrmann equal-area grid vectorized to WGS84",
+        "citation": "Faurby, S., Davis, M., Pedersen, R. Ø., Schowanek, S. D., Antonelli, A., & Svenning, J.-C. (2018). PHYLACINE 1.2: The Phylogenetic Atlas of Mammal Macroecology. Ecology, 99(11), 2626. [Pronolagus randensis; key: Pronolagus_randensis]"
+      }
+    ],
+    "method": "96.5 km Behrmann equal-area grid vectorized to WGS84",
+    "updated": "2026-12-14"
+  },
+  "range": {
+    "type": "FeatureCollection",
+    "features": [
+      {
+        "type": "Feature",
+        "properties": {
+          "presence": "native",
+          "origin": "native",
+          "sourceId": "phylacine-1.2",
+          "geometryKind": "expert_polygon"
+        },
+        "geometry": {
+          "type": "MultiPolygon",
+          "coordinates": [
+            [
+              [
+                [12, -19.02],
+                [13, -19.02],
+                [13, -19.81],
+                [14, -19.81],
+                [14, -21.42],
+                [15, -21.42],
+                [15, -24.68],
+                [16, -24.68],
+                [16, -25.51],
+                [18, -25.51],
+                [18, -19.02],
+                [17, -19.02],
+                [17, -18.22],
+                [16, -18.22],
+                [16, -17.43],
+                [14, -17.43],
+                [14, -15.87],
+                [12, -15.87],
+                [12, -19.02]
+              ]
+            ],
+            [
+              [
+                [26, -24.68],
+                [27, -24.68],
+                [27, -27.19],
+                [30, -27.19],
+                [30, -24.68],
+                [31, -24.68],
+                [31, -22.22],
+                [32, -22.22],
+                [32, -20.61],
+                [33, -20.61],
+                [33, -19.81],
+                [34, -19.81],
+                [34, -16.65],
+                [29, -16.65],
+                [29, -18.22],
+                [27, -18.22],
+                [27, -22.22],
+                [26, -22.22],
+                [26, -24.68]
+              ]
+            ]
+          ]
+        }
+      }
+    ]
+  }
+}

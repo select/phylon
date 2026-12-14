@@ -1,0 +1,103 @@
+{
+  "schemaVersion": 1,
+  "taxid": 765126,
+  "scientificName": "Melomys lutillus",
+  "primarySource": "phylacine-1.2",
+  "geometryKind": "expert_polygon",
+  "bbox": [136, -10.47, 151, -1.4],
+  "centroid": [142.51, -5.73],
+  "summary": {
+    "areaKm2": 640513,
+    "bbox": [136, -10.47, 151, -1.4],
+    "centroid": [142.51, -5.73],
+    "realms": ["terrestrial"],
+    "realm": "terrestrial",
+    "iucnStatus": null,
+    "quality": "expert"
+  },
+  "provenance": {
+    "sources": [
+      {
+        "sourceId": "phylacine-1.2",
+        "role": "range",
+        "sourceName": "PHYLACINE 1.2.1 (Current Mammal Ranges)",
+        "shortLabel": "PHYLACINE 1.2",
+        "sourceUrl": "https://github.com/MegaPast2Future/PHYLACINE_1.2/blob/master/Data/Ranges/Current/Melomys_lutillus.tif",
+        "license": "CC-BY-4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+        "datasetVersion": "1.2.1",
+        "fetchedAt": "2026-12-14",
+        "matchMethod": "exact_binomial",
+        "externalTaxonKey": "Melomys_lutillus",
+        "matchedName": "Melomys lutillus",
+        "granularity": "96.5 km Behrmann equal-area grid vectorized to WGS84",
+        "citation": "Faurby, S., Davis, M., Pedersen, R. Ø., Schowanek, S. D., Antonelli, A., & Svenning, J.-C. (2018). PHYLACINE 1.2: The Phylogenetic Atlas of Mammal Macroecology. Ecology, 99(11), 2626. [Melomys lutillus; key: Melomys_lutillus]"
+      }
+    ],
+    "method": "96.5 km Behrmann equal-area grid vectorized to WGS84",
+    "updated": "2026-12-14"
+  },
+  "range": {
+    "type": "FeatureCollection",
+    "features": [
+      {
+        "type": "Feature",
+        "properties": {
+          "presence": "native",
+          "origin": "native",
+          "sourceId": "phylacine-1.2",
+          "geometryKind": "expert_polygon"
+        },
+        "geometry": {
+          "type": "Polygon",
+          "coordinates": [
+            [
+              [136, -3.65],
+              [139, -3.65],
+              [139, -4.41],
+              [140, -4.41],
+              [140, -5.91],
+              [139, -5.91],
+              [139, -8.18],
+              [141, -8.18],
+              [141, -8.94],
+              [144, -8.94],
+              [144, -8.18],
+              [146, -8.18],
+              [146, -9.7],
+              [147, -9.7],
+              [147, -10.47],
+              [151, -10.47],
+              [151, -9.7],
+              [149, -9.7],
+              [149, -8.94],
+              [148, -8.94],
+              [148, -8.18],
+              [147, -8.18],
+              [147, -6.67],
+              [144, -6.67],
+              [144, -5.91],
+              [146, -5.91],
+              [146, -3.65],
+              [144, -3.65],
+              [144, -2.9],
+              [142, -2.9],
+              [142, -2.15],
+              [140, -2.15],
+              [140, -1.4],
+              [136, -1.4],
+              [136, -3.65]
+            ],
+            [
+              [144, -5.91],
+              [143, -5.91],
+              [143, -5.16],
+              [144, -5.16],
+              [144, -5.91]
+            ]
+          ]
+        }
+      }
+    ]
+  }
+}

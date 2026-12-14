@@ -1,0 +1,120 @@
+{
+  "schemaVersion": 1,
+  "taxid": 209873,
+  "scientificName": "Zelotomys hildegardeae",
+  "primarySource": "phylacine-1.2",
+  "geometryKind": "expert_polygon",
+  "bbox": [14, -14.31, 39, 6.12],
+  "centroid": [27.89, -5.32],
+  "summary": {
+    "areaKm2": 3528908,
+    "bbox": [14, -14.31, 39, 6.12],
+    "centroid": [27.89, -5.32],
+    "realms": ["terrestrial"],
+    "realm": "terrestrial",
+    "iucnStatus": null,
+    "quality": "expert"
+  },
+  "provenance": {
+    "sources": [
+      {
+        "sourceId": "phylacine-1.2",
+        "role": "range",
+        "sourceName": "PHYLACINE 1.2.1 (Current Mammal Ranges)",
+        "shortLabel": "PHYLACINE 1.2",
+        "sourceUrl": "https://github.com/MegaPast2Future/PHYLACINE_1.2/blob/master/Data/Ranges/Current/Zelotomys_hildegardeae.tif",
+        "license": "CC-BY-4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+        "datasetVersion": "1.2.1",
+        "fetchedAt": "2026-12-14",
+        "matchMethod": "exact_binomial",
+        "externalTaxonKey": "Zelotomys_hildegardeae",
+        "matchedName": "Zelotomys hildegardeae",
+        "granularity": "96.5 km Behrmann equal-area grid vectorized to WGS84",
+        "citation": "Faurby, S., Davis, M., Pedersen, R. Ø., Schowanek, S. D., Antonelli, A., & Svenning, J.-C. (2018). PHYLACINE 1.2: The Phylogenetic Atlas of Mammal Macroecology. Ecology, 99(11), 2626. [Zelotomys hildegardeae; key: Zelotomys_hildegardeae]"
+      }
+    ],
+    "method": "96.5 km Behrmann equal-area grid vectorized to WGS84",
+    "updated": "2026-12-14"
+  },
+  "range": {
+    "type": "FeatureCollection",
+    "features": [
+      {
+        "type": "Feature",
+        "properties": {
+          "presence": "native",
+          "origin": "native",
+          "sourceId": "phylacine-1.2",
+          "geometryKind": "expert_polygon"
+        },
+        "geometry": {
+          "type": "Polygon",
+          "coordinates": [
+            [
+              [14, -12],
+              [15, -12],
+              [15, -13.54],
+              [16, -13.54],
+              [16, -14.31],
+              [21, -14.31],
+              [21, -13.54],
+              [22, -13.54],
+              [22, -12.77],
+              [28, -12.77],
+              [28, -13.54],
+              [30, -13.54],
+              [30, -12.77],
+              [34, -12.77],
+              [34, -12],
+              [35, -12],
+              [35, -11.23],
+              [34, -11.23],
+              [34, -10.47],
+              [35, -10.47],
+              [35, -9.7],
+              [36, -9.7],
+              [36, -8.18],
+              [38, -8.18],
+              [38, -5.91],
+              [39, -5.91],
+              [39, -2.15],
+              [38, -2.15],
+              [38, 1.6],
+              [37, 1.6],
+              [37, 2.36],
+              [36, 2.36],
+              [36, 3.86],
+              [34, 3.86],
+              [34, 4.61],
+              [32, 4.61],
+              [32, 5.37],
+              [31, 5.37],
+              [31, 6.12],
+              [26, 6.12],
+              [26, 5.37],
+              [24, 5.37],
+              [24, 3.86],
+              [23, 3.86],
+              [23, 3.11],
+              [24, 3.11],
+              [24, 1.6],
+              [26, 1.6],
+              [26, 0.85],
+              [27, 0.85],
+              [27, -1.4],
+              [29, -1.4],
+              [29, -2.15],
+              [28, -2.15],
+              [28, -5.91],
+              [15, -5.91],
+              [15, -6.67],
+              [14, -6.67],
+              [14, -12]
+            ]
+          ]
+        }
+      }
+    ]
+  }
+}

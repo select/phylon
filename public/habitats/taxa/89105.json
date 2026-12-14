@@ -1,0 +1,111 @@
+{
+  "schemaVersion": 1,
+  "taxid": 89105,
+  "scientificName": "Rhipidomys nitela",
+  "primarySource": "phylacine-1.2",
+  "geometryKind": "expert_polygon",
+  "bbox": [-68, -3.65, -50, 9.15],
+  "centroid": [-59.37, 2.93],
+  "summary": {
+    "areaKm2": 1801029,
+    "bbox": [-68, -3.65, -50, 9.15],
+    "centroid": [-59.37, 2.93],
+    "realms": ["terrestrial"],
+    "realm": "terrestrial",
+    "iucnStatus": null,
+    "quality": "expert"
+  },
+  "provenance": {
+    "sources": [
+      {
+        "sourceId": "phylacine-1.2",
+        "role": "range",
+        "sourceName": "PHYLACINE 1.2.1 (Current Mammal Ranges)",
+        "shortLabel": "PHYLACINE 1.2",
+        "sourceUrl": "https://github.com/MegaPast2Future/PHYLACINE_1.2/blob/master/Data/Ranges/Current/Rhipidomys_nitela.tif",
+        "license": "CC-BY-4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+        "datasetVersion": "1.2.1",
+        "fetchedAt": "2026-12-14",
+        "matchMethod": "exact_binomial",
+        "externalTaxonKey": "Rhipidomys_nitela",
+        "matchedName": "Rhipidomys nitela",
+        "granularity": "96.5 km Behrmann equal-area grid vectorized to WGS84",
+        "citation": "Faurby, S., Davis, M., Pedersen, R. Ø., Schowanek, S. D., Antonelli, A., & Svenning, J.-C. (2018). PHYLACINE 1.2: The Phylogenetic Atlas of Mammal Macroecology. Ecology, 99(11), 2626. [Rhipidomys nitela; key: Rhipidomys_nitela]"
+      }
+    ],
+    "method": "96.5 km Behrmann equal-area grid vectorized to WGS84",
+    "updated": "2026-12-14"
+  },
+  "range": {
+    "type": "FeatureCollection",
+    "features": [
+      {
+        "type": "Feature",
+        "properties": {
+          "presence": "native",
+          "origin": "native",
+          "sourceId": "phylacine-1.2",
+          "geometryKind": "expert_polygon"
+        },
+        "geometry": {
+          "type": "Polygon",
+          "coordinates": [
+            [
+              [-68, 1.6],
+              [-67, 1.6],
+              [-67, 0.1],
+              [-65, 0.1],
+              [-65, 0.85],
+              [-61, 0.85],
+              [-61, 0.1],
+              [-62, 0.1],
+              [-62, -2.9],
+              [-61, -2.9],
+              [-61, -3.65],
+              [-58, -3.65],
+              [-58, -2.9],
+              [-57, -2.9],
+              [-57, -2.15],
+              [-53, -2.15],
+              [-53, -0.65],
+              [-52, -0.65],
+              [-52, 0.1],
+              [-51, 0.1],
+              [-51, 1.6],
+              [-50, 1.6],
+              [-50, 3.11],
+              [-51, 3.11],
+              [-51, 5.37],
+              [-52, 5.37],
+              [-52, 6.12],
+              [-57, 6.12],
+              [-57, 6.88],
+              [-58, 6.88],
+              [-58, 8.39],
+              [-61, 8.39],
+              [-61, 9.15],
+              [-63, 9.15],
+              [-63, 7.63],
+              [-65, 7.63],
+              [-65, 8.39],
+              [-66, 8.39],
+              [-66, 7.63],
+              [-67, 7.63],
+              [-67, 6.88],
+              [-68, 6.88],
+              [-68, 1.6]
+            ],
+            [
+              [-61, 0.85],
+              [-61, 1.6],
+              [-60, 1.6],
+              [-60, 0.85],
+              [-61, 0.85]
+            ]
+          ]
+        }
+      }
+    ]
+  }
+}

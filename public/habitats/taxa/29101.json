@@ -1,0 +1,86 @@
+{
+  "schemaVersion": 1,
+  "taxid": 29101,
+  "scientificName": "Akodon toba",
+  "primarySource": "phylacine-1.2",
+  "geometryKind": "expert_polygon",
+  "bbox": [-64, -28.03, -57, -17.43],
+  "centroid": [-61.05, -22.81],
+  "summary": {
+    "areaKm2": 621891,
+    "bbox": [-64, -28.03, -57, -17.43],
+    "centroid": [-61.05, -22.81],
+    "realms": ["terrestrial"],
+    "realm": "terrestrial",
+    "iucnStatus": null,
+    "quality": "expert"
+  },
+  "provenance": {
+    "sources": [
+      {
+        "sourceId": "phylacine-1.2",
+        "role": "range",
+        "sourceName": "PHYLACINE 1.2.1 (Current Mammal Ranges)",
+        "shortLabel": "PHYLACINE 1.2",
+        "sourceUrl": "https://github.com/MegaPast2Future/PHYLACINE_1.2/blob/master/Data/Ranges/Current/Akodon_toba.tif",
+        "license": "CC-BY-4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+        "datasetVersion": "1.2.1",
+        "fetchedAt": "2026-12-14",
+        "matchMethod": "exact_binomial",
+        "externalTaxonKey": "Akodon_toba",
+        "matchedName": "Akodon toba",
+        "granularity": "96.5 km Behrmann equal-area grid vectorized to WGS84",
+        "citation": "Faurby, S., Davis, M., Pedersen, R. Ø., Schowanek, S. D., Antonelli, A., & Svenning, J.-C. (2018). PHYLACINE 1.2: The Phylogenetic Atlas of Mammal Macroecology. Ecology, 99(11), 2626. [Akodon toba; key: Akodon_toba]"
+      }
+    ],
+    "method": "96.5 km Behrmann equal-area grid vectorized to WGS84",
+    "updated": "2026-12-14"
+  },
+  "range": {
+    "type": "FeatureCollection",
+    "features": [
+      {
+        "type": "Feature",
+        "properties": {
+          "presence": "native",
+          "origin": "native",
+          "sourceId": "phylacine-1.2",
+          "geometryKind": "expert_polygon"
+        },
+        "geometry": {
+          "type": "Polygon",
+          "coordinates": [
+            [
+              [-64, -26.34],
+              [-63, -26.34],
+              [-63, -28.03],
+              [-60, -28.03],
+              [-60, -27.19],
+              [-59, -27.19],
+              [-59, -26.34],
+              [-58, -26.34],
+              [-58, -25.51],
+              [-57, -25.51],
+              [-57, -23.86],
+              [-58, -23.86],
+              [-58, -23.04],
+              [-59, -23.04],
+              [-59, -20.61],
+              [-58, -20.61],
+              [-58, -19.02],
+              [-59, -19.02],
+              [-59, -18.22],
+              [-60, -18.22],
+              [-60, -17.43],
+              [-63, -17.43],
+              [-63, -19.02],
+              [-64, -19.02],
+              [-64, -26.34]
+            ]
+          ]
+        }
+      }
+    ]
+  }
+}

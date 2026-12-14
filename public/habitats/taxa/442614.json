@@ -1,0 +1,110 @@
+{
+  "schemaVersion": 1,
+  "taxid": 442614,
+  "scientificName": "Pseudomys novaehollandiae",
+  "primarySource": "phylacine-1.2",
+  "geometryKind": "expert_polygon",
+  "bbox": [144, -42.82, 154, -27.19],
+  "centroid": [151.44, -31.22],
+  "summary": {
+    "areaKm2": 380753,
+    "bbox": [144, -42.82, 154, -27.19],
+    "centroid": [151.44, -31.22],
+    "realms": ["terrestrial"],
+    "realm": "terrestrial",
+    "iucnStatus": null,
+    "quality": "expert"
+  },
+  "provenance": {
+    "sources": [
+      {
+        "sourceId": "phylacine-1.2",
+        "role": "range",
+        "sourceName": "PHYLACINE 1.2.1 (Current Mammal Ranges)",
+        "shortLabel": "PHYLACINE 1.2",
+        "sourceUrl": "https://github.com/MegaPast2Future/PHYLACINE_1.2/blob/master/Data/Ranges/Current/Pseudomys_novaehollandiae.tif",
+        "license": "CC-BY-4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+        "datasetVersion": "1.2.1",
+        "fetchedAt": "2026-12-14",
+        "matchMethod": "exact_binomial",
+        "externalTaxonKey": "Pseudomys_novaehollandiae",
+        "matchedName": "Pseudomys novaehollandiae",
+        "granularity": "96.5 km Behrmann equal-area grid vectorized to WGS84",
+        "citation": "Faurby, S., Davis, M., Pedersen, R. Ø., Schowanek, S. D., Antonelli, A., & Svenning, J.-C. (2018). PHYLACINE 1.2: The Phylogenetic Atlas of Mammal Macroecology. Ecology, 99(11), 2626. [Pseudomys novaehollandiae; key: Pseudomys_novaehollandiae]"
+      }
+    ],
+    "method": "96.5 km Behrmann equal-area grid vectorized to WGS84",
+    "updated": "2026-12-14"
+  },
+  "range": {
+    "type": "FeatureCollection",
+    "features": [
+      {
+        "type": "Feature",
+        "properties": {
+          "presence": "native",
+          "origin": "native",
+          "sourceId": "phylacine-1.2",
+          "geometryKind": "expert_polygon"
+        },
+        "geometry": {
+          "type": "MultiPolygon",
+          "coordinates": [
+            [
+              [
+                [144, -38.85],
+                [145, -38.85],
+                [145, -37.89],
+                [144, -37.89],
+                [144, -38.85]
+              ]
+            ],
+            [
+              [
+                [145, -41.8],
+                [147, -41.8],
+                [147, -42.82],
+                [149, -42.82],
+                [149, -38.85],
+                [148, -38.85],
+                [148, -36.94],
+                [147, -36.94],
+                [147, -37.89],
+                [146, -37.89],
+                [146, -38.85],
+                [147, -38.85],
+                [147, -39.82],
+                [145, -39.82],
+                [145, -41.8]
+              ]
+            ],
+            [
+              [
+                [148, -33.27],
+                [150, -33.27],
+                [150, -35.09],
+                [151, -35.09],
+                [151, -34.17],
+                [152, -34.17],
+                [152, -33.27],
+                [153, -33.27],
+                [153, -30.62],
+                [154, -30.62],
+                [154, -28.03],
+                [153, -28.03],
+                [153, -27.19],
+                [152, -27.19],
+                [152, -28.03],
+                [151, -28.03],
+                [151, -31.49],
+                [148, -31.49],
+                [148, -33.27]
+              ]
+            ]
+          ]
+        }
+      }
+    ]
+  }
+}

@@ -1,0 +1,125 @@
+{
+  "schemaVersion": 1,
+  "taxid": 9281,
+  "scientificName": "Dasyurus maculatus",
+  "primarySource": "phylacine-1.2",
+  "geometryKind": "expert_polygon",
+  "bbox": [141, -43.85, 154, -15.09],
+  "centroid": [148.81, -34.72],
+  "summary": {
+    "areaKm2": 956285,
+    "bbox": [141, -43.85, 154, -15.09],
+    "centroid": [148.81, -34.72],
+    "realms": ["terrestrial"],
+    "realm": "terrestrial",
+    "iucnStatus": null,
+    "quality": "expert"
+  },
+  "provenance": {
+    "sources": [
+      {
+        "sourceId": "phylacine-1.2",
+        "role": "range",
+        "sourceName": "PHYLACINE 1.2.1 (Current Mammal Ranges)",
+        "shortLabel": "PHYLACINE 1.2",
+        "sourceUrl": "https://github.com/MegaPast2Future/PHYLACINE_1.2/blob/master/Data/Ranges/Current/Dasyurus_maculatus.tif",
+        "license": "CC-BY-4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+        "datasetVersion": "1.2.1",
+        "fetchedAt": "2026-12-14",
+        "matchMethod": "exact_binomial",
+        "externalTaxonKey": "Dasyurus_maculatus",
+        "matchedName": "Dasyurus maculatus",
+        "granularity": "96.5 km Behrmann equal-area grid vectorized to WGS84",
+        "citation": "Faurby, S., Davis, M., Pedersen, R. Ø., Schowanek, S. D., Antonelli, A., & Svenning, J.-C. (2018). PHYLACINE 1.2: The Phylogenetic Atlas of Mammal Macroecology. Ecology, 99(11), 2626. [Dasyurus maculatus; key: Dasyurus_maculatus]"
+      }
+    ],
+    "method": "96.5 km Behrmann equal-area grid vectorized to WGS84",
+    "updated": "2026-12-14"
+  },
+  "range": {
+    "type": "FeatureCollection",
+    "features": [
+      {
+        "type": "Feature",
+        "properties": {
+          "presence": "native",
+          "origin": "native",
+          "sourceId": "phylacine-1.2",
+          "geometryKind": "expert_polygon"
+        },
+        "geometry": {
+          "type": "MultiPolygon",
+          "coordinates": [
+            [
+              [
+                [141, -38.85],
+                [146, -38.85],
+                [146, -39.82],
+                [144, -39.82],
+                [144, -41.8],
+                [145, -41.8],
+                [145, -43.85],
+                [148, -43.85],
+                [148, -42.82],
+                [149, -42.82],
+                [149, -39.82],
+                [147, -39.82],
+                [147, -38.85],
+                [148, -38.85],
+                [148, -37.89],
+                [151, -37.89],
+                [151, -34.17],
+                [152, -34.17],
+                [152, -33.27],
+                [153, -33.27],
+                [153, -31.49],
+                [154, -31.49],
+                [154, -25.51],
+                [153, -25.51],
+                [153, -23.86],
+                [152, -23.86],
+                [152, -26.34],
+                [151, -26.34],
+                [151, -28.03],
+                [150, -28.03],
+                [150, -29.75],
+                [149, -29.75],
+                [149, -30.62],
+                [148, -30.62],
+                [148, -29.75],
+                [147, -29.75],
+                [147, -32.38],
+                [148, -32.38],
+                [148, -35.09],
+                [146, -35.09],
+                [146, -36.01],
+                [144, -36.01],
+                [144, -37.89],
+                [142, -37.89],
+                [142, -36.94],
+                [141, -36.94],
+                [141, -38.85]
+              ]
+            ],
+            [
+              [
+                [144, -16.65],
+                [145, -16.65],
+                [145, -19.02],
+                [147, -19.02],
+                [147, -16.65],
+                [146, -16.65],
+                [146, -15.09],
+                [145, -15.09],
+                [145, -15.87],
+                [144, -15.87],
+                [144, -16.65]
+              ]
+            ]
+          ]
+        }
+      }
+    ]
+  }
+}

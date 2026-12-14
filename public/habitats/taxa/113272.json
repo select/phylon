@@ -1,0 +1,157 @@
+{
+  "schemaVersion": 1,
+  "taxid": 113272,
+  "scientificName": "Petrodromus tetradactylus",
+  "primarySource": "phylacine-1.2",
+  "geometryKind": "expert_polygon",
+  "bbox": [15, -28.89, 42, 1.6],
+  "centroid": [32.97, -12.8],
+  "summary": {
+    "areaKm2": 4010528,
+    "bbox": [15, -28.89, 42, 1.6],
+    "centroid": [32.97, -12.8],
+    "realms": ["terrestrial"],
+    "realm": "terrestrial",
+    "iucnStatus": null,
+    "quality": "expert"
+  },
+  "provenance": {
+    "sources": [
+      {
+        "sourceId": "phylacine-1.2",
+        "role": "range",
+        "sourceName": "PHYLACINE 1.2.1 (Current Mammal Ranges)",
+        "shortLabel": "PHYLACINE 1.2",
+        "sourceUrl": "https://github.com/MegaPast2Future/PHYLACINE_1.2/blob/master/Data/Ranges/Current/Petrodromus_tetradactylus.tif",
+        "license": "CC-BY-4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+        "datasetVersion": "1.2.1",
+        "fetchedAt": "2026-12-14",
+        "matchMethod": "exact_binomial",
+        "externalTaxonKey": "Petrodromus_tetradactylus",
+        "matchedName": "Petrodromus tetradactylus",
+        "granularity": "96.5 km Behrmann equal-area grid vectorized to WGS84",
+        "citation": "Faurby, S., Davis, M., Pedersen, R. Ø., Schowanek, S. D., Antonelli, A., & Svenning, J.-C. (2018). PHYLACINE 1.2: The Phylogenetic Atlas of Mammal Macroecology. Ecology, 99(11), 2626. [Petrodromus tetradactylus; key: Petrodromus_tetradactylus]"
+      }
+    ],
+    "method": "96.5 km Behrmann equal-area grid vectorized to WGS84",
+    "updated": "2026-12-14"
+  },
+  "range": {
+    "type": "FeatureCollection",
+    "features": [
+      {
+        "type": "Feature",
+        "properties": {
+          "presence": "native",
+          "origin": "native",
+          "sourceId": "phylacine-1.2",
+          "geometryKind": "expert_polygon"
+        },
+        "geometry": {
+          "type": "MultiPolygon",
+          "coordinates": [
+            [
+              [
+                [15, -5.91],
+                [16, -5.91],
+                [16, -6.67],
+                [18, -6.67],
+                [18, -7.43],
+                [23, -7.43],
+                [23, -5.91],
+                [24, -5.91],
+                [24, -1.4],
+                [25, -1.4],
+                [25, -0.65],
+                [26, -0.65],
+                [26, 0.85],
+                [25, 0.85],
+                [25, 1.6],
+                [20, 1.6],
+                [20, 0.85],
+                [19, 0.85],
+                [19, 0.1],
+                [18, 0.1],
+                [18, -0.65],
+                [17, -0.65],
+                [17, -1.4],
+                [16, -1.4],
+                [16, -3.65],
+                [15, -3.65],
+                [15, -5.91]
+              ]
+            ],
+            [
+              [
+                [22, -14.31],
+                [24, -14.31],
+                [24, -13.54],
+                [26, -13.54],
+                [26, -15.87],
+                [25, -15.87],
+                [25, -18.22],
+                [27, -18.22],
+                [27, -17.43],
+                [28, -17.43],
+                [28, -16.65],
+                [33, -16.65],
+                [33, -19.02],
+                [32, -19.02],
+                [32, -20.61],
+                [31, -20.61],
+                [31, -21.42],
+                [30, -21.42],
+                [30, -27.19],
+                [31, -27.19],
+                [31, -28.89],
+                [33, -28.89],
+                [33, -25.51],
+                [35, -25.51],
+                [35, -24.68],
+                [36, -24.68],
+                [36, -19.02],
+                [37, -19.02],
+                [37, -18.22],
+                [38, -18.22],
+                [38, -17.43],
+                [40, -17.43],
+                [40, -16.65],
+                [41, -16.65],
+                [41, -9.7],
+                [40, -9.7],
+                [40, -3.65],
+                [41, -3.65],
+                [41, -2.15],
+                [42, -2.15],
+                [42, -1.4],
+                [40, -1.4],
+                [40, -2.15],
+                [38, -2.15],
+                [38, -1.4],
+                [37, -1.4],
+                [37, -3.65],
+                [38, -3.65],
+                [38, -5.91],
+                [37, -5.91],
+                [37, -4.41],
+                [35, -4.41],
+                [35, -3.65],
+                [33, -3.65],
+                [33, -2.15],
+                [31, -2.15],
+                [31, -1.4],
+                [29, -1.4],
+                [29, -8.18],
+                [26, -8.18],
+                [26, -9.7],
+                [22, -9.7],
+                [22, -14.31]
+              ]
+            ]
+          ]
+        }
+      }
+    ]
+  }
+}

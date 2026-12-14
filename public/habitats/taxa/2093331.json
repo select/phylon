@@ -1,0 +1,90 @@
+{
+  "schemaVersion": 1,
+  "taxid": 2093331,
+  "scientificName": "Glauconycteris humeralis",
+  "primarySource": "phylacine-1.2",
+  "geometryKind": "expert_polygon",
+  "bbox": [21, -2.15, 36, 3.11],
+  "centroid": [27.71, 0.76],
+  "summary": {
+    "areaKm2": 566834,
+    "bbox": [21, -2.15, 36, 3.11],
+    "centroid": [27.71, 0.76],
+    "realms": ["terrestrial"],
+    "realm": "terrestrial",
+    "iucnStatus": null,
+    "quality": "expert"
+  },
+  "provenance": {
+    "sources": [
+      {
+        "sourceId": "phylacine-1.2",
+        "role": "range",
+        "sourceName": "PHYLACINE 1.2.1 (Current Mammal Ranges)",
+        "shortLabel": "PHYLACINE 1.2",
+        "sourceUrl": "https://github.com/MegaPast2Future/PHYLACINE_1.2/blob/master/Data/Ranges/Current/Glauconycteris_humeralis.tif",
+        "license": "CC-BY-4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+        "datasetVersion": "1.2.1",
+        "fetchedAt": "2026-12-14",
+        "matchMethod": "exact_binomial",
+        "externalTaxonKey": "Glauconycteris_humeralis",
+        "matchedName": "Glauconycteris humeralis",
+        "granularity": "96.5 km Behrmann equal-area grid vectorized to WGS84",
+        "citation": "Faurby, S., Davis, M., Pedersen, R. Ø., Schowanek, S. D., Antonelli, A., & Svenning, J.-C. (2018). PHYLACINE 1.2: The Phylogenetic Atlas of Mammal Macroecology. Ecology, 99(11), 2626. [Glauconycteris humeralis; key: Glauconycteris_humeralis]"
+      }
+    ],
+    "method": "96.5 km Behrmann equal-area grid vectorized to WGS84",
+    "updated": "2026-12-14"
+  },
+  "range": {
+    "type": "FeatureCollection",
+    "features": [
+      {
+        "type": "Feature",
+        "properties": {
+          "presence": "native",
+          "origin": "native",
+          "sourceId": "phylacine-1.2",
+          "geometryKind": "expert_polygon"
+        },
+        "geometry": {
+          "type": "Polygon",
+          "coordinates": [
+            [
+              [21, 1.6],
+              [22, 1.6],
+              [22, 0.85],
+              [23, 0.85],
+              [23, 0.1],
+              [24, 0.1],
+              [24, -0.65],
+              [25, -0.65],
+              [25, -1.4],
+              [26, -1.4],
+              [26, -2.15],
+              [30, -2.15],
+              [30, -0.65],
+              [32, -0.65],
+              [32, 0.1],
+              [34, 0.1],
+              [34, -0.65],
+              [36, -0.65],
+              [36, 0.1],
+              [35, 0.1],
+              [35, 0.85],
+              [34, 0.85],
+              [34, 1.6],
+              [32, 1.6],
+              [32, 2.36],
+              [28, 2.36],
+              [28, 3.11],
+              [21, 3.11],
+              [21, 1.6]
+            ]
+          ]
+        }
+      }
+    ]
+  }
+}

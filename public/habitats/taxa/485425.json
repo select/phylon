@@ -1,0 +1,108 @@
+{
+  "schemaVersion": 1,
+  "taxid": 485425,
+  "scientificName": "Mastomys kollmannspergeri",
+  "primarySource": "phylacine-1.2",
+  "geometryKind": "expert_polygon",
+  "bbox": [7, 8.39, 36, 20.83],
+  "centroid": [20.03, 13.69],
+  "summary": {
+    "areaKm2": 2033081,
+    "bbox": [7, 8.39, 36, 20.83],
+    "centroid": [20.03, 13.69],
+    "realms": ["terrestrial"],
+    "realm": "terrestrial",
+    "iucnStatus": null,
+    "quality": "expert"
+  },
+  "provenance": {
+    "sources": [
+      {
+        "sourceId": "phylacine-1.2",
+        "role": "range",
+        "sourceName": "PHYLACINE 1.2.1 (Current Mammal Ranges)",
+        "shortLabel": "PHYLACINE 1.2",
+        "sourceUrl": "https://github.com/MegaPast2Future/PHYLACINE_1.2/blob/master/Data/Ranges/Current/Mastomys_kollmannspergeri.tif",
+        "license": "CC-BY-4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+        "datasetVersion": "1.2.1",
+        "fetchedAt": "2026-12-14",
+        "matchMethod": "exact_binomial",
+        "externalTaxonKey": "Mastomys_kollmannspergeri",
+        "matchedName": "Mastomys kollmannspergeri",
+        "granularity": "96.5 km Behrmann equal-area grid vectorized to WGS84",
+        "citation": "Faurby, S., Davis, M., Pedersen, R. Ø., Schowanek, S. D., Antonelli, A., & Svenning, J.-C. (2018). PHYLACINE 1.2: The Phylogenetic Atlas of Mammal Macroecology. Ecology, 99(11), 2626. [Mastomys kollmannspergeri; key: Mastomys_kollmannspergeri]"
+      }
+    ],
+    "method": "96.5 km Behrmann equal-area grid vectorized to WGS84",
+    "updated": "2026-12-14"
+  },
+  "range": {
+    "type": "FeatureCollection",
+    "features": [
+      {
+        "type": "Feature",
+        "properties": {
+          "presence": "native",
+          "origin": "native",
+          "sourceId": "phylacine-1.2",
+          "geometryKind": "expert_polygon"
+        },
+        "geometry": {
+          "type": "Polygon",
+          "coordinates": [
+            [
+              [7, 16.08],
+              [8, 16.08],
+              [8, 15.3],
+              [10, 15.3],
+              [10, 14.52],
+              [11, 14.52],
+              [11, 12.98],
+              [12, 12.98],
+              [12, 12.21],
+              [13, 12.21],
+              [13, 9.91],
+              [14, 9.91],
+              [14, 8.39],
+              [16, 8.39],
+              [16, 9.15],
+              [21, 9.15],
+              [21, 9.91],
+              [31, 9.91],
+              [31, 10.68],
+              [35, 10.68],
+              [35, 11.44],
+              [36, 11.44],
+              [36, 12.98],
+              [35, 12.98],
+              [35, 13.75],
+              [33, 13.75],
+              [33, 14.52],
+              [30, 14.52],
+              [30, 15.3],
+              [26, 15.3],
+              [26, 16.08],
+              [20, 16.08],
+              [20, 16.86],
+              [15, 16.86],
+              [15, 17.65],
+              [14, 17.65],
+              [14, 18.44],
+              [12, 18.44],
+              [12, 19.23],
+              [11, 19.23],
+              [11, 20.03],
+              [10, 20.03],
+              [10, 20.83],
+              [8, 20.83],
+              [8, 20.03],
+              [7, 20.03],
+              [7, 16.08]
+            ]
+          ]
+        }
+      }
+    ]
+  }
+}

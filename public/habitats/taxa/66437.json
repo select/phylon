@@ -1,0 +1,102 @@
+{
+  "schemaVersion": 1,
+  "taxid": 66437,
+  "scientificName": "Tragelaphus angasii",
+  "primarySource": "phylacine-1.2",
+  "geometryKind": "expert_polygon",
+  "bbox": [27, -28.89, 37, -15.09],
+  "centroid": [32.3, -21.22],
+  "summary": {
+    "areaKm2": 631547,
+    "bbox": [27, -28.89, 37, -15.09],
+    "centroid": [32.3, -21.22],
+    "realms": ["terrestrial"],
+    "realm": "terrestrial",
+    "iucnStatus": null,
+    "quality": "expert"
+  },
+  "provenance": {
+    "sources": [
+      {
+        "sourceId": "phylacine-1.2",
+        "role": "range",
+        "sourceName": "PHYLACINE 1.2.1 (Current Mammal Ranges)",
+        "shortLabel": "PHYLACINE 1.2",
+        "sourceUrl": "https://github.com/MegaPast2Future/PHYLACINE_1.2/blob/master/Data/Ranges/Current/Tragelaphus_angasii.tif",
+        "license": "CC-BY-4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+        "datasetVersion": "1.2.1",
+        "fetchedAt": "2026-12-14",
+        "matchMethod": "exact_binomial",
+        "externalTaxonKey": "Tragelaphus_angasii",
+        "matchedName": "Tragelaphus angasii",
+        "granularity": "96.5 km Behrmann equal-area grid vectorized to WGS84",
+        "citation": "Faurby, S., Davis, M., Pedersen, R. Ø., Schowanek, S. D., Antonelli, A., & Svenning, J.-C. (2018). PHYLACINE 1.2: The Phylogenetic Atlas of Mammal Macroecology. Ecology, 99(11), 2626. [Tragelaphus angasii; key: Tragelaphus_angasii]"
+      }
+    ],
+    "method": "96.5 km Behrmann equal-area grid vectorized to WGS84",
+    "updated": "2026-12-14"
+  },
+  "range": {
+    "type": "FeatureCollection",
+    "features": [
+      {
+        "type": "Feature",
+        "properties": {
+          "presence": "native",
+          "origin": "native",
+          "sourceId": "phylacine-1.2",
+          "geometryKind": "expert_polygon"
+        },
+        "geometry": {
+          "type": "Polygon",
+          "coordinates": [
+            [
+              [27, -23.86],
+              [29, -23.86],
+              [29, -23.04],
+              [30, -23.04],
+              [30, -23.86],
+              [31, -23.86],
+              [31, -28.89],
+              [33, -28.89],
+              [33, -24.68],
+              [34, -24.68],
+              [34, -23.86],
+              [35, -23.86],
+              [35, -22.22],
+              [36, -22.22],
+              [36, -20.61],
+              [35, -20.61],
+              [35, -19.02],
+              [37, -19.02],
+              [37, -17.43],
+              [36, -17.43],
+              [36, -16.65],
+              [35, -16.65],
+              [35, -15.09],
+              [28, -15.09],
+              [28, -16.65],
+              [31, -16.65],
+              [31, -15.87],
+              [33, -15.87],
+              [33, -17.43],
+              [34, -17.43],
+              [34, -19.81],
+              [31, -19.81],
+              [31, -21.42],
+              [30, -21.42],
+              [30, -20.61],
+              [29, -20.61],
+              [29, -21.42],
+              [28, -21.42],
+              [28, -22.22],
+              [27, -22.22],
+              [27, -23.86]
+            ]
+          ]
+        }
+      }
+    ]
+  }
+}

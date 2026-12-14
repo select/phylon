@@ -1,0 +1,131 @@
+{
+  "schemaVersion": 1,
+  "taxid": 77229,
+  "scientificName": "Balionycteris maculata",
+  "primarySource": "phylacine-1.2",
+  "geometryKind": "expert_polygon",
+  "bbox": [99, -2.15, 120, 8.39],
+  "centroid": [114.57, 2.56],
+  "summary": {
+    "areaKm2": 1003162,
+    "bbox": [99, -2.15, 120, 8.39],
+    "centroid": [114.57, 2.56],
+    "realms": ["terrestrial"],
+    "realm": "terrestrial",
+    "iucnStatus": null,
+    "quality": "expert"
+  },
+  "provenance": {
+    "sources": [
+      {
+        "sourceId": "phylacine-1.2",
+        "role": "range",
+        "sourceName": "PHYLACINE 1.2.1 (Current Mammal Ranges)",
+        "shortLabel": "PHYLACINE 1.2",
+        "sourceUrl": "https://github.com/MegaPast2Future/PHYLACINE_1.2/blob/master/Data/Ranges/Current/Balionycteris_maculata.tif",
+        "license": "CC-BY-4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+        "datasetVersion": "1.2.1",
+        "fetchedAt": "2026-12-14",
+        "matchMethod": "exact_binomial",
+        "externalTaxonKey": "Balionycteris_maculata",
+        "matchedName": "Balionycteris maculata",
+        "granularity": "96.5 km Behrmann equal-area grid vectorized to WGS84",
+        "citation": "Faurby, S., Davis, M., Pedersen, R. Ø., Schowanek, S. D., Antonelli, A., & Svenning, J.-C. (2018). PHYLACINE 1.2: The Phylogenetic Atlas of Mammal Macroecology. Ecology, 99(11), 2626. [Balionycteris maculata; key: Balionycteris_maculata]"
+      }
+    ],
+    "method": "96.5 km Behrmann equal-area grid vectorized to WGS84",
+    "updated": "2026-12-14"
+  },
+  "range": {
+    "type": "FeatureCollection",
+    "features": [
+      {
+        "type": "Feature",
+        "properties": {
+          "presence": "native",
+          "origin": "native",
+          "sourceId": "phylacine-1.2",
+          "geometryKind": "expert_polygon"
+        },
+        "geometry": {
+          "type": "MultiPolygon",
+          "coordinates": [
+            [
+              [
+                [99, 6.88],
+                [100, 6.88],
+                [100, 8.39],
+                [99, 8.39],
+                [99, 6.88]
+              ]
+            ],
+            [
+              [
+                [100, 3.11],
+                [101, 3.11],
+                [101, 1.6],
+                [103, 1.6],
+                [103, 0.1],
+                [105, 0.1],
+                [105, 2.36],
+                [104, 2.36],
+                [104, 6.12],
+                [103, 6.12],
+                [103, 6.88],
+                [100, 6.88],
+                [100, 3.11]
+              ]
+            ],
+            [
+              [
+                [102, -2.15],
+                [103, -2.15],
+                [103, -0.65],
+                [102, -0.65],
+                [102, -2.15]
+              ]
+            ],
+            [
+              [
+                [108, 0.1],
+                [109, 0.1],
+                [109, -1.4],
+                [111, -1.4],
+                [111, -0.65],
+                [114, -0.65],
+                [114, 0.1],
+                [119, 0.1],
+                [119, 3.11],
+                [118, 3.11],
+                [118, 3.86],
+                [119, 3.86],
+                [119, 4.61],
+                [120, 4.61],
+                [120, 6.12],
+                [118, 6.12],
+                [118, 7.63],
+                [116, 7.63],
+                [116, 6.12],
+                [115, 6.12],
+                [115, 5.37],
+                [114, 5.37],
+                [114, 4.61],
+                [113, 4.61],
+                [113, 3.86],
+                [112, 3.86],
+                [112, 3.11],
+                [111, 3.11],
+                [111, 2.36],
+                [109, 2.36],
+                [109, 1.6],
+                [108, 1.6],
+                [108, 0.1]
+              ]
+            ]
+          ]
+        }
+      }
+    ]
+  }
+}

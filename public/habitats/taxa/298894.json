@@ -1,0 +1,210 @@
+{
+  "schemaVersion": 1,
+  "taxid": 298894,
+  "scientificName": "Pachyuromys duprasi",
+  "primarySource": "phylacine-1.2",
+  "geometryKind": "expert_polygon",
+  "bbox": [-17, 18.44, 32, 37.2],
+  "centroid": [4.3, 32.29],
+  "summary": {
+    "areaKm2": 1939697,
+    "bbox": [-17, 18.44, 32, 37.2],
+    "centroid": [4.3, 32.29],
+    "realms": ["terrestrial"],
+    "realm": "terrestrial",
+    "iucnStatus": null,
+    "quality": "expert"
+  },
+  "provenance": {
+    "sources": [
+      {
+        "sourceId": "phylacine-1.2",
+        "role": "range",
+        "sourceName": "PHYLACINE 1.2.1 (Current Mammal Ranges)",
+        "shortLabel": "PHYLACINE 1.2",
+        "sourceUrl": "https://github.com/MegaPast2Future/PHYLACINE_1.2/blob/master/Data/Ranges/Current/Pachyuromys_duprasi.tif",
+        "license": "CC-BY-4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+        "datasetVersion": "1.2.1",
+        "fetchedAt": "2026-12-14",
+        "matchMethod": "exact_binomial",
+        "externalTaxonKey": "Pachyuromys_duprasi",
+        "matchedName": "Pachyuromys duprasi",
+        "granularity": "96.5 km Behrmann equal-area grid vectorized to WGS84",
+        "citation": "Faurby, S., Davis, M., Pedersen, R. Ø., Schowanek, S. D., Antonelli, A., & Svenning, J.-C. (2018). PHYLACINE 1.2: The Phylogenetic Atlas of Mammal Macroecology. Ecology, 99(11), 2626. [Pachyuromys duprasi; key: Pachyuromys_duprasi]"
+      }
+    ],
+    "method": "96.5 km Behrmann equal-area grid vectorized to WGS84",
+    "updated": "2026-12-14"
+  },
+  "range": {
+    "type": "FeatureCollection",
+    "features": [
+      {
+        "type": "Feature",
+        "properties": {
+          "presence": "native",
+          "origin": "native",
+          "sourceId": "phylacine-1.2",
+          "geometryKind": "expert_polygon"
+        },
+        "geometry": {
+          "type": "MultiPolygon",
+          "coordinates": [
+            [
+              [
+                [-17, 20.03],
+                [-16, 20.03],
+                [-16, 20.83],
+                [-17, 20.83],
+                [-17, 20.03]
+              ]
+            ],
+            [
+              [
+                [-16, 19.23],
+                [-15, 19.23],
+                [-15, 20.03],
+                [-16, 20.03],
+                [-16, 19.23]
+              ]
+            ],
+            [
+              [
+                [-15, 22.45],
+                [-14, 22.45],
+                [-14, 24.08],
+                [-15, 24.08],
+                [-15, 22.45]
+              ]
+            ],
+            [
+              [
+                [-13, 24.91],
+                [-12, 24.91],
+                [-12, 25.74],
+                [-13, 25.74],
+                [-13, 24.91]
+              ]
+            ],
+            [
+              [
+                [-11, 28.27],
+                [-9, 28.27],
+                [-9, 29.12],
+                [-7, 29.12],
+                [-7, 29.99],
+                [-4, 29.99],
+                [-4, 29.12],
+                [-3, 29.12],
+                [-3, 28.27],
+                [-2, 28.27],
+                [-2, 27.42],
+                [2, 27.42],
+                [2, 28.27],
+                [3, 28.27],
+                [3, 29.99],
+                [6, 29.99],
+                [6, 30.86],
+                [9, 30.86],
+                [9, 29.99],
+                [14, 29.99],
+                [14, 29.12],
+                [16, 29.12],
+                [16, 28.27],
+                [18, 28.27],
+                [18, 26.57],
+                [19, 26.57],
+                [19, 29.12],
+                [20, 29.12],
+                [20, 30.86],
+                [18, 30.86],
+                [18, 31.74],
+                [16, 31.74],
+                [16, 32.62],
+                [14, 32.62],
+                [14, 33.52],
+                [11, 33.52],
+                [11, 34.42],
+                [12, 34.42],
+                [12, 37.2],
+                [1, 37.2],
+                [1, 36.26],
+                [-2, 36.26],
+                [-2, 35.34],
+                [-4, 35.34],
+                [-4, 34.42],
+                [-5, 34.42],
+                [-5, 33.52],
+                [-6, 33.52],
+                [-6, 32.62],
+                [-8, 32.62],
+                [-8, 31.74],
+                [-9, 31.74],
+                [-9, 30.86],
+                [-10, 30.86],
+                [-10, 29.99],
+                [-11, 29.99],
+                [-11, 28.27]
+              ]
+            ],
+            [
+              [
+                [-1, 18.44],
+                [0, 18.44],
+                [0, 19.23],
+                [-1, 19.23],
+                [-1, 18.44]
+              ]
+            ],
+            [
+              [
+                [3, 24.91],
+                [4, 24.91],
+                [4, 25.74],
+                [3, 25.74],
+                [3, 24.91]
+              ]
+            ],
+            [
+              [
+                [6, 23.26],
+                [7, 23.26],
+                [7, 24.08],
+                [6, 24.08],
+                [6, 23.26]
+              ]
+            ],
+            [
+              [
+                [25, 29.99],
+                [26, 29.99],
+                [26, 30.86],
+                [25, 30.86],
+                [25, 29.99]
+              ]
+            ],
+            [
+              [
+                [27, 29.99],
+                [28, 29.99],
+                [28, 31.74],
+                [27, 31.74],
+                [27, 29.99]
+              ]
+            ],
+            [
+              [
+                [29, 29.12],
+                [32, 29.12],
+                [32, 31.74],
+                [29, 31.74],
+                [29, 29.12]
+              ]
+            ]
+          ]
+        }
+      }
+    ]
+  }
+}

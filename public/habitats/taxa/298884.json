@@ -1,0 +1,97 @@
+{
+  "schemaVersion": 1,
+  "taxid": 298884,
+  "scientificName": "Sekeetamys calurus",
+  "primarySource": "phylacine-1.2",
+  "geometryKind": "expert_polygon",
+  "bbox": [31, 21.64, 47, 31.74],
+  "centroid": [34.07, 27.25],
+  "summary": {
+    "areaKm2": 445863,
+    "bbox": [31, 21.64, 47, 31.74],
+    "centroid": [34.07, 27.25],
+    "realms": ["terrestrial"],
+    "realm": "terrestrial",
+    "iucnStatus": null,
+    "quality": "expert"
+  },
+  "provenance": {
+    "sources": [
+      {
+        "sourceId": "phylacine-1.2",
+        "role": "range",
+        "sourceName": "PHYLACINE 1.2.1 (Current Mammal Ranges)",
+        "shortLabel": "PHYLACINE 1.2",
+        "sourceUrl": "https://github.com/MegaPast2Future/PHYLACINE_1.2/blob/master/Data/Ranges/Current/Sekeetamys_calurus.tif",
+        "license": "CC-BY-4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+        "datasetVersion": "1.2.1",
+        "fetchedAt": "2026-12-14",
+        "matchMethod": "exact_binomial",
+        "externalTaxonKey": "Sekeetamys_calurus",
+        "matchedName": "Sekeetamys calurus",
+        "granularity": "96.5 km Behrmann equal-area grid vectorized to WGS84",
+        "citation": "Faurby, S., Davis, M., Pedersen, R. Ø., Schowanek, S. D., Antonelli, A., & Svenning, J.-C. (2018). PHYLACINE 1.2: The Phylogenetic Atlas of Mammal Macroecology. Ecology, 99(11), 2626. [Sekeetamys calurus; key: Sekeetamys_calurus]"
+      }
+    ],
+    "method": "96.5 km Behrmann equal-area grid vectorized to WGS84",
+    "updated": "2026-12-14"
+  },
+  "range": {
+    "type": "FeatureCollection",
+    "features": [
+      {
+        "type": "Feature",
+        "properties": {
+          "presence": "native",
+          "origin": "native",
+          "sourceId": "phylacine-1.2",
+          "geometryKind": "expert_polygon"
+        },
+        "geometry": {
+          "type": "MultiPolygon",
+          "coordinates": [
+            [
+              [
+                [31, 26.57],
+                [32, 26.57],
+                [32, 25.74],
+                [33, 25.74],
+                [33, 23.26],
+                [34, 23.26],
+                [34, 22.45],
+                [35, 22.45],
+                [35, 21.64],
+                [37, 21.64],
+                [37, 23.26],
+                [36, 23.26],
+                [36, 24.91],
+                [35, 24.91],
+                [35, 28.27],
+                [37, 28.27],
+                [37, 30.86],
+                [36, 30.86],
+                [36, 31.74],
+                [35, 31.74],
+                [35, 30.86],
+                [31, 30.86],
+                [31, 26.57]
+              ]
+            ],
+            [
+              [
+                [45, 24.08],
+                [46, 24.08],
+                [46, 23.26],
+                [47, 23.26],
+                [47, 25.74],
+                [45, 25.74],
+                [45, 24.08]
+              ]
+            ]
+          ]
+        }
+      }
+    ]
+  }
+}

@@ -1,0 +1,116 @@
+{
+  "schemaVersion": 1,
+  "taxid": 101673,
+  "scientificName": "Eozapus setchuanus",
+  "primarySource": "phylacine-1.2",
+  "geometryKind": "expert_polygon",
+  "bbox": [92, 26.57, 110, 39.11],
+  "centroid": [101.25, 32.93],
+  "summary": {
+    "areaKm2": 881196,
+    "bbox": [92, 26.57, 110, 39.11],
+    "centroid": [101.25, 32.93],
+    "realms": ["terrestrial"],
+    "realm": "terrestrial",
+    "iucnStatus": null,
+    "quality": "expert"
+  },
+  "provenance": {
+    "sources": [
+      {
+        "sourceId": "phylacine-1.2",
+        "role": "range",
+        "sourceName": "PHYLACINE 1.2.1 (Current Mammal Ranges)",
+        "shortLabel": "PHYLACINE 1.2",
+        "sourceUrl": "https://github.com/MegaPast2Future/PHYLACINE_1.2/blob/master/Data/Ranges/Current/Eozapus_setchuanus.tif",
+        "license": "CC-BY-4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+        "datasetVersion": "1.2.1",
+        "fetchedAt": "2026-12-14",
+        "matchMethod": "exact_binomial",
+        "externalTaxonKey": "Eozapus_setchuanus",
+        "matchedName": "Eozapus setchuanus",
+        "granularity": "96.5 km Behrmann equal-area grid vectorized to WGS84",
+        "citation": "Faurby, S., Davis, M., Pedersen, R. Ø., Schowanek, S. D., Antonelli, A., & Svenning, J.-C. (2018). PHYLACINE 1.2: The Phylogenetic Atlas of Mammal Macroecology. Ecology, 99(11), 2626. [Eozapus setchuanus; key: Eozapus_setchuanus]"
+      }
+    ],
+    "method": "96.5 km Behrmann equal-area grid vectorized to WGS84",
+    "updated": "2026-12-14"
+  },
+  "range": {
+    "type": "FeatureCollection",
+    "features": [
+      {
+        "type": "Feature",
+        "properties": {
+          "presence": "native",
+          "origin": "native",
+          "sourceId": "phylacine-1.2",
+          "geometryKind": "expert_polygon"
+        },
+        "geometry": {
+          "type": "Polygon",
+          "coordinates": [
+            [
+              [92, 33.52],
+              [93, 33.52],
+              [93, 32.62],
+              [94, 32.62],
+              [94, 31.74],
+              [96, 31.74],
+              [96, 30.86],
+              [97, 30.86],
+              [97, 31.74],
+              [98, 31.74],
+              [98, 29.99],
+              [99, 29.99],
+              [99, 29.12],
+              [98, 29.12],
+              [98, 26.57],
+              [100, 26.57],
+              [100, 27.42],
+              [101, 27.42],
+              [101, 28.27],
+              [102, 28.27],
+              [102, 29.12],
+              [103, 29.12],
+              [103, 29.99],
+              [104, 29.99],
+              [104, 30.86],
+              [105, 30.86],
+              [105, 31.74],
+              [106, 31.74],
+              [106, 32.62],
+              [108, 32.62],
+              [108, 31.74],
+              [110, 31.74],
+              [110, 33.52],
+              [109, 33.52],
+              [109, 34.42],
+              [107, 34.42],
+              [107, 36.26],
+              [105, 36.26],
+              [105, 35.34],
+              [103, 35.34],
+              [103, 37.2],
+              [102, 37.2],
+              [102, 38.15],
+              [101, 38.15],
+              [101, 39.11],
+              [99, 39.11],
+              [99, 35.34],
+              [100, 35.34],
+              [100, 34.42],
+              [98, 34.42],
+              [98, 33.52],
+              [96, 33.52],
+              [96, 34.42],
+              [92, 34.42],
+              [92, 33.52]
+            ]
+          ]
+        }
+      }
+    ]
+  }
+}

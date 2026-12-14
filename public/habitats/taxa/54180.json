@@ -1,0 +1,86 @@
+{
+  "schemaVersion": 1,
+  "taxid": 54180,
+  "scientificName": "Trachypithecus francoisi",
+  "primarySource": "phylacine-1.2",
+  "geometryKind": "expert_polygon",
+  "bbox": [104, 20.83, 110, 29.99],
+  "centroid": [107.05, 25.07],
+  "summary": {
+    "areaKm2": 445623,
+    "bbox": [104, 20.83, 110, 29.99],
+    "centroid": [107.05, 25.07],
+    "realms": ["terrestrial"],
+    "realm": "terrestrial",
+    "iucnStatus": null,
+    "quality": "expert"
+  },
+  "provenance": {
+    "sources": [
+      {
+        "sourceId": "phylacine-1.2",
+        "role": "range",
+        "sourceName": "PHYLACINE 1.2.1 (Current Mammal Ranges)",
+        "shortLabel": "PHYLACINE 1.2",
+        "sourceUrl": "https://github.com/MegaPast2Future/PHYLACINE_1.2/blob/master/Data/Ranges/Current/Trachypithecus_francoisi.tif",
+        "license": "CC-BY-4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+        "datasetVersion": "1.2.1",
+        "fetchedAt": "2026-12-14",
+        "matchMethod": "exact_binomial",
+        "externalTaxonKey": "Trachypithecus_francoisi",
+        "matchedName": "Trachypithecus francoisi",
+        "granularity": "96.5 km Behrmann equal-area grid vectorized to WGS84",
+        "citation": "Faurby, S., Davis, M., Pedersen, R. Ø., Schowanek, S. D., Antonelli, A., & Svenning, J.-C. (2018). PHYLACINE 1.2: The Phylogenetic Atlas of Mammal Macroecology. Ecology, 99(11), 2626. [Trachypithecus francoisi; key: Trachypithecus_francoisi]"
+      }
+    ],
+    "method": "96.5 km Behrmann equal-area grid vectorized to WGS84",
+    "updated": "2026-12-14"
+  },
+  "range": {
+    "type": "FeatureCollection",
+    "features": [
+      {
+        "type": "Feature",
+        "properties": {
+          "presence": "native",
+          "origin": "native",
+          "sourceId": "phylacine-1.2",
+          "geometryKind": "expert_polygon"
+        },
+        "geometry": {
+          "type": "Polygon",
+          "coordinates": [
+            [
+              [104, 21.64],
+              [105, 21.64],
+              [105, 20.83],
+              [109, 20.83],
+              [109, 22.45],
+              [110, 22.45],
+              [110, 24.08],
+              [109, 24.08],
+              [109, 24.91],
+              [108, 24.91],
+              [108, 25.74],
+              [109, 25.74],
+              [109, 27.42],
+              [110, 27.42],
+              [110, 29.12],
+              [109, 29.12],
+              [109, 29.99],
+              [106, 29.99],
+              [106, 26.57],
+              [104, 26.57],
+              [104, 24.08],
+              [105, 24.08],
+              [105, 23.26],
+              [104, 23.26],
+              [104, 21.64]
+            ]
+          ]
+        }
+      }
+    ]
+  }
+}

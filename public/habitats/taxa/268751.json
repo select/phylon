@@ -1,0 +1,114 @@
+{
+  "schemaVersion": 1,
+  "taxid": 268751,
+  "scientificName": "Suncus stoliczkanus",
+  "primarySource": "phylacine-1.2",
+  "geometryKind": "expert_polygon",
+  "bbox": [67, 14.52, 88, 31.74],
+  "centroid": [75.38, 24.55],
+  "summary": {
+    "areaKm2": 1774413,
+    "bbox": [67, 14.52, 88, 31.74],
+    "centroid": [75.38, 24.55],
+    "realms": ["terrestrial"],
+    "realm": "terrestrial",
+    "iucnStatus": null,
+    "quality": "expert"
+  },
+  "provenance": {
+    "sources": [
+      {
+        "sourceId": "phylacine-1.2",
+        "role": "range",
+        "sourceName": "PHYLACINE 1.2.1 (Current Mammal Ranges)",
+        "shortLabel": "PHYLACINE 1.2",
+        "sourceUrl": "https://github.com/MegaPast2Future/PHYLACINE_1.2/blob/master/Data/Ranges/Current/Suncus_stoliczkanus.tif",
+        "license": "CC-BY-4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+        "datasetVersion": "1.2.1",
+        "fetchedAt": "2026-12-14",
+        "matchMethod": "exact_binomial",
+        "externalTaxonKey": "Suncus_stoliczkanus",
+        "matchedName": "Suncus stoliczkanus",
+        "granularity": "96.5 km Behrmann equal-area grid vectorized to WGS84",
+        "citation": "Faurby, S., Davis, M., Pedersen, R. Ø., Schowanek, S. D., Antonelli, A., & Svenning, J.-C. (2018). PHYLACINE 1.2: The Phylogenetic Atlas of Mammal Macroecology. Ecology, 99(11), 2626. [Suncus stoliczkanus; key: Suncus_stoliczkanus]"
+      }
+    ],
+    "method": "96.5 km Behrmann equal-area grid vectorized to WGS84",
+    "updated": "2026-12-14"
+  },
+  "range": {
+    "type": "FeatureCollection",
+    "features": [
+      {
+        "type": "Feature",
+        "properties": {
+          "presence": "native",
+          "origin": "native",
+          "sourceId": "phylacine-1.2",
+          "geometryKind": "expert_polygon"
+        },
+        "geometry": {
+          "type": "Polygon",
+          "coordinates": [
+            [
+              [67, 23.26],
+              [68, 23.26],
+              [68, 21.64],
+              [69, 21.64],
+              [69, 20.83],
+              [70, 20.83],
+              [70, 20.03],
+              [72, 20.03],
+              [72, 20.83],
+              [73, 20.83],
+              [73, 17.65],
+              [74, 17.65],
+              [74, 14.52],
+              [77, 14.52],
+              [77, 17.65],
+              [78, 17.65],
+              [78, 19.23],
+              [81, 19.23],
+              [81, 21.64],
+              [80, 21.64],
+              [80, 22.45],
+              [79, 22.45],
+              [79, 27.42],
+              [78, 27.42],
+              [78, 28.27],
+              [77, 28.27],
+              [77, 29.12],
+              [79, 29.12],
+              [79, 28.27],
+              [81, 28.27],
+              [81, 27.42],
+              [85, 27.42],
+              [85, 26.57],
+              [88, 26.57],
+              [88, 28.27],
+              [85, 28.27],
+              [85, 29.12],
+              [83, 29.12],
+              [83, 29.99],
+              [81, 29.99],
+              [81, 30.86],
+              [79, 30.86],
+              [79, 31.74],
+              [73, 31.74],
+              [73, 29.99],
+              [71, 29.99],
+              [71, 29.12],
+              [70, 29.12],
+              [70, 28.27],
+              [68, 28.27],
+              [68, 24.91],
+              [67, 24.91],
+              [67, 23.26]
+            ]
+          ]
+        }
+      }
+    ]
+  }
+}

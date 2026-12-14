@@ -1,0 +1,102 @@
+{
+  "schemaVersion": 1,
+  "taxid": 37316,
+  "scientificName": "Erinaceus concolor",
+  "primarySource": "phylacine-1.2",
+  "geometryKind": "expert_polygon",
+  "bbox": [26, 29.12, 54, 43.1],
+  "centroid": [39.33, 37.9],
+  "summary": {
+    "areaKm2": 1856737,
+    "bbox": [26, 29.12, 54, 43.1],
+    "centroid": [39.33, 37.9],
+    "realms": ["terrestrial"],
+    "realm": "terrestrial",
+    "iucnStatus": null,
+    "quality": "expert"
+  },
+  "provenance": {
+    "sources": [
+      {
+        "sourceId": "phylacine-1.2",
+        "role": "range",
+        "sourceName": "PHYLACINE 1.2.1 (Current Mammal Ranges)",
+        "shortLabel": "PHYLACINE 1.2",
+        "sourceUrl": "https://github.com/MegaPast2Future/PHYLACINE_1.2/blob/master/Data/Ranges/Current/Erinaceus_concolor.tif",
+        "license": "CC-BY-4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+        "datasetVersion": "1.2.1",
+        "fetchedAt": "2026-12-14",
+        "matchMethod": "exact_binomial",
+        "externalTaxonKey": "Erinaceus_concolor",
+        "matchedName": "Erinaceus concolor",
+        "granularity": "96.5 km Behrmann equal-area grid vectorized to WGS84",
+        "citation": "Faurby, S., Davis, M., Pedersen, R. Ø., Schowanek, S. D., Antonelli, A., & Svenning, J.-C. (2018). PHYLACINE 1.2: The Phylogenetic Atlas of Mammal Macroecology. Ecology, 99(11), 2626. [Erinaceus concolor; key: Erinaceus_concolor]"
+      }
+    ],
+    "method": "96.5 km Behrmann equal-area grid vectorized to WGS84",
+    "updated": "2026-12-14"
+  },
+  "range": {
+    "type": "FeatureCollection",
+    "features": [
+      {
+        "type": "Feature",
+        "properties": {
+          "presence": "native",
+          "origin": "native",
+          "sourceId": "phylacine-1.2",
+          "geometryKind": "expert_polygon"
+        },
+        "geometry": {
+          "type": "Polygon",
+          "coordinates": [
+            [
+              [26, 37.2],
+              [27, 37.2],
+              [27, 35.34],
+              [31, 35.34],
+              [31, 36.26],
+              [32, 36.26],
+              [32, 35.34],
+              [35, 35.34],
+              [35, 32.62],
+              [34, 32.62],
+              [34, 29.99],
+              [35, 29.99],
+              [35, 29.12],
+              [36, 29.12],
+              [36, 30.86],
+              [37, 30.86],
+              [37, 33.52],
+              [38, 33.52],
+              [38, 34.42],
+              [51, 34.42],
+              [51, 35.34],
+              [54, 35.34],
+              [54, 37.2],
+              [50, 37.2],
+              [50, 39.11],
+              [51, 39.11],
+              [51, 41.07],
+              [48, 41.07],
+              [48, 42.08],
+              [46, 42.08],
+              [46, 43.1],
+              [40, 43.1],
+              [40, 42.08],
+              [41, 42.08],
+              [41, 41.07],
+              [37, 41.07],
+              [37, 42.08],
+              [31, 42.08],
+              [31, 41.07],
+              [26, 41.07],
+              [26, 37.2]
+            ]
+          ]
+        }
+      }
+    ]
+  }
+}

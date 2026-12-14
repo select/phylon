@@ -153,72 +153,80 @@ const stats = computed(() => [
 
       <!-- Chapter: Timeline -->
       <section aria-label="Timeline">
-        <StoryChapter title="Timeline" />
-        <StoryProse size="lead" :tokens="story" />
+        <StoryChapter title="Timeline" :meta="formatEvolutionaryTime(duration)">
+          <StoryProse size="lead" :tokens="story" />
 
-        <dl class="mt-4 grid grid-cols-3 gap-x-3 border-y border-theme-border py-3">
-          <div v-for="stat in stats" :key="stat.label" class="min-w-0">
-            <dt class="text-[10px] font-medium uppercase tracking-[0.08em] text-theme-textmuted">
-              {{ stat.label }}
-            </dt>
-            <dd
-              class="mt-0.5 truncate text-[15px] font-semibold tabular-nums leading-tight text-theme-text"
-            >
-              {{ stat.value }}
-            </dd>
-          </div>
-        </dl>
+          <dl class="mt-4 grid grid-cols-3 gap-x-3 border-y border-theme-border py-3">
+            <div v-for="stat in stats" :key="stat.label" class="min-w-0">
+              <dt class="text-[10px] font-medium uppercase tracking-[0.08em] text-theme-textmuted">
+                {{ stat.label }}
+              </dt>
+              <dd
+                class="mt-0.5 truncate text-[15px] font-semibold tabular-nums leading-tight text-theme-text"
+              >
+                {{ stat.value }}
+              </dd>
+            </div>
+          </dl>
 
-        <figure class="m-0 mt-5">
-          <EvolutionaryTimelineCard
-            variant="bare"
-            hide-post-segment
-            :active-geo-label="span.label"
-            :age-mya="span.endMya"
-            :branch-length-mya="duration"
-            @select-geo="emit('select-geo', $event)"
-            @select-glossary="openGlossary($event)"
-          />
-        </figure>
+          <figure class="m-0 mt-5">
+            <EvolutionaryTimelineCard
+              variant="bare"
+              hide-post-segment
+              :active-geo-label="span.label"
+              :age-mya="span.endMya"
+              :branch-length-mya="duration"
+              @select-geo="emit('select-geo', $event)"
+              @select-glossary="openGlossary($event)"
+            />
+          </figure>
+        </StoryChapter>
       </section>
 
       <!-- Chapter: Subdivisions -->
       <section v-if="subdivisions.length" :aria-label="subKindLabel">
-        <StoryChapter :title="subKindLabel" :meta="`${subdivisions.length}`" />
-        <ul class="divide-y divide-theme-border/70">
-          <li v-for="sub in subdivisions" :key="sub.label">
-            <button
-              type="button"
-              class="group/sub flex w-full cursor-pointer items-center gap-3 py-2 text-left"
-              @click="emit('select-geo', sub)"
-            >
-              <span
-                class="inline-block size-2.5 shrink-0 rounded-xs ring-1 ring-inset ring-black/10"
-                :style="{ backgroundColor: sub.color }"
-                aria-hidden="true"
-              />
-              <span
-                class="min-w-0 flex-1 truncate text-[13px] text-theme-text group-hover/sub:underline"
+        <StoryChapter
+          :title="subKindLabel"
+          :meta="`${subdivisions.length}`"
+          fold-key="geo-subdivisions"
+        >
+          <ul class="divide-y divide-theme-border/70">
+            <li v-for="sub in subdivisions" :key="sub.label">
+              <button
+                type="button"
+                class="group/sub flex w-full cursor-pointer items-center gap-3 py-2 text-left"
+                @click="emit('select-geo', sub)"
               >
-                {{ sub.label }}
-              </span>
-              <span class="h-1 w-16 shrink-0 overflow-hidden rounded-full bg-theme-hover">
                 <span
-                  class="block h-full rounded-full"
-                  :style="{
-                    width: `${((sub.startMya - sub.endMya) / maxSubDuration) * 100}%`,
-                    backgroundColor: sub.color,
-                  }"
+                  class="inline-block size-2.5 shrink-0 rounded-xs ring-1 ring-inset ring-black/10"
+                  :style="{ backgroundColor: sub.color }"
+                  aria-hidden="true"
                 />
-              </span>
-              <span class="w-24 shrink-0 text-right text-xs tabular-nums text-theme-textmuted">
-                {{ formatEvolutionaryTime(sub.startMya) }} –
-                {{ sub.endMya <= 0 ? 'now' : formatEvolutionaryTime(sub.endMya) }}
-              </span>
-            </button>
-          </li>
-        </ul>
-        <p class="mt-1.5 text-[10.5px] text-theme-textmuted">Bar length shows relative duration.</p>
+                <span
+                  class="min-w-0 flex-1 truncate text-[13px] text-theme-text group-hover/sub:underline"
+                >
+                  {{ sub.label }}
+                </span>
+                <span class="h-1 w-16 shrink-0 overflow-hidden rounded-full bg-theme-hover">
+                  <span
+                    class="block h-full rounded-full"
+                    :style="{
+                      width: `${((sub.startMya - sub.endMya) / maxSubDuration) * 100}%`,
+                      backgroundColor: sub.color,
+                    }"
+                  />
+                </span>
+                <span class="w-24 shrink-0 text-right text-xs tabular-nums text-theme-textmuted">
+                  {{ formatEvolutionaryTime(sub.startMya) }} –
+                  {{ sub.endMya <= 0 ? 'now' : formatEvolutionaryTime(sub.endMya) }}
+                </span>
+              </button>
+            </li>
+          </ul>
+          <p class="mt-1.5 text-[10.5px] text-theme-textmuted">
+            Bar length shows relative duration.
+          </p>
+        </StoryChapter>
       </section>
 
       <!-- Further reading -->

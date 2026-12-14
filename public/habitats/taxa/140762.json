@@ -1,0 +1,76 @@
+{
+  "schemaVersion": 1,
+  "taxid": 140762,
+  "scientificName": "Akodon varius",
+  "primarySource": "phylacine-1.2",
+  "geometryKind": "expert_polygon",
+  "bbox": [-68, -22.22, -61, -15.87],
+  "centroid": [-64.22, -18.55],
+  "summary": {
+    "areaKm2": 370842,
+    "bbox": [-68, -22.22, -61, -15.87],
+    "centroid": [-64.22, -18.55],
+    "realms": ["terrestrial"],
+    "realm": "terrestrial",
+    "iucnStatus": null,
+    "quality": "expert"
+  },
+  "provenance": {
+    "sources": [
+      {
+        "sourceId": "phylacine-1.2",
+        "role": "range",
+        "sourceName": "PHYLACINE 1.2.1 (Current Mammal Ranges)",
+        "shortLabel": "PHYLACINE 1.2",
+        "sourceUrl": "https://github.com/MegaPast2Future/PHYLACINE_1.2/blob/master/Data/Ranges/Current/Akodon_varius.tif",
+        "license": "CC-BY-4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+        "datasetVersion": "1.2.1",
+        "fetchedAt": "2026-12-14",
+        "matchMethod": "exact_binomial",
+        "externalTaxonKey": "Akodon_varius",
+        "matchedName": "Akodon varius",
+        "granularity": "96.5 km Behrmann equal-area grid vectorized to WGS84",
+        "citation": "Faurby, S., Davis, M., Pedersen, R. Ø., Schowanek, S. D., Antonelli, A., & Svenning, J.-C. (2018). PHYLACINE 1.2: The Phylogenetic Atlas of Mammal Macroecology. Ecology, 99(11), 2626. [Akodon varius; key: Akodon_varius]"
+      }
+    ],
+    "method": "96.5 km Behrmann equal-area grid vectorized to WGS84",
+    "updated": "2026-12-14"
+  },
+  "range": {
+    "type": "FeatureCollection",
+    "features": [
+      {
+        "type": "Feature",
+        "properties": {
+          "presence": "native",
+          "origin": "native",
+          "sourceId": "phylacine-1.2",
+          "geometryKind": "expert_polygon"
+        },
+        "geometry": {
+          "type": "Polygon",
+          "coordinates": [
+            [
+              [-68, -18.22],
+              [-67, -18.22],
+              [-67, -19.81],
+              [-66, -19.81],
+              [-66, -20.61],
+              [-65, -20.61],
+              [-65, -22.22],
+              [-62, -22.22],
+              [-62, -18.22],
+              [-61, -18.22],
+              [-61, -15.87],
+              [-67, -15.87],
+              [-67, -16.65],
+              [-68, -16.65],
+              [-68, -18.22]
+            ]
+          ]
+        }
+      }
+    ]
+  }
+}

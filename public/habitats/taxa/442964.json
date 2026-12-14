@@ -1,0 +1,78 @@
+{
+  "schemaVersion": 1,
+  "taxid": 442964,
+  "scientificName": "Thylogale thetis",
+  "primarySource": "phylacine-1.2",
+  "geometryKind": "expert_polygon",
+  "bbox": [149, -33.27, 154, -27.19],
+  "centroid": [151.92, -30.34],
+  "summary": {
+    "areaKm2": 194787,
+    "bbox": [149, -33.27, 154, -27.19],
+    "centroid": [151.92, -30.34],
+    "realms": ["terrestrial"],
+    "realm": "terrestrial",
+    "iucnStatus": null,
+    "quality": "expert"
+  },
+  "provenance": {
+    "sources": [
+      {
+        "sourceId": "phylacine-1.2",
+        "role": "range",
+        "sourceName": "PHYLACINE 1.2.1 (Current Mammal Ranges)",
+        "shortLabel": "PHYLACINE 1.2",
+        "sourceUrl": "https://github.com/MegaPast2Future/PHYLACINE_1.2/blob/master/Data/Ranges/Current/Thylogale_thetis.tif",
+        "license": "CC-BY-4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+        "datasetVersion": "1.2.1",
+        "fetchedAt": "2026-12-14",
+        "matchMethod": "exact_binomial",
+        "externalTaxonKey": "Thylogale_thetis",
+        "matchedName": "Thylogale thetis",
+        "granularity": "96.5 km Behrmann equal-area grid vectorized to WGS84",
+        "citation": "Faurby, S., Davis, M., Pedersen, R. Ø., Schowanek, S. D., Antonelli, A., & Svenning, J.-C. (2018). PHYLACINE 1.2: The Phylogenetic Atlas of Mammal Macroecology. Ecology, 99(11), 2626. [Thylogale thetis; key: Thylogale_thetis]"
+      }
+    ],
+    "method": "96.5 km Behrmann equal-area grid vectorized to WGS84",
+    "updated": "2026-12-14"
+  },
+  "range": {
+    "type": "FeatureCollection",
+    "features": [
+      {
+        "type": "Feature",
+        "properties": {
+          "presence": "native",
+          "origin": "native",
+          "sourceId": "phylacine-1.2",
+          "geometryKind": "expert_polygon"
+        },
+        "geometry": {
+          "type": "Polygon",
+          "coordinates": [
+            [
+              [149, -32.38],
+              [151, -32.38],
+              [151, -33.27],
+              [152, -33.27],
+              [152, -32.38],
+              [153, -32.38],
+              [153, -31.49],
+              [154, -31.49],
+              [154, -27.19],
+              [152, -27.19],
+              [152, -28.89],
+              [151, -28.89],
+              [151, -29.75],
+              [150, -29.75],
+              [150, -30.62],
+              [149, -30.62],
+              [149, -32.38]
+            ]
+          ]
+        }
+      }
+    ]
+  }
+}

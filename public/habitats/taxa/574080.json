@@ -1,0 +1,84 @@
+{
+  "schemaVersion": 1,
+  "taxid": 574080,
+  "scientificName": "Platyrrhinus masu",
+  "primarySource": "phylacine-1.2",
+  "geometryKind": "expert_polygon",
+  "bbox": [-76, -15.87, -66, -8.94],
+  "centroid": [-71.15, -12.46],
+  "summary": {
+    "areaKm2": 334512,
+    "bbox": [-76, -15.87, -66, -8.94],
+    "centroid": [-71.15, -12.46],
+    "realms": ["terrestrial"],
+    "realm": "terrestrial",
+    "iucnStatus": null,
+    "quality": "expert"
+  },
+  "provenance": {
+    "sources": [
+      {
+        "sourceId": "phylacine-1.2",
+        "role": "range",
+        "sourceName": "PHYLACINE 1.2.1 (Current Mammal Ranges)",
+        "shortLabel": "PHYLACINE 1.2",
+        "sourceUrl": "https://github.com/MegaPast2Future/PHYLACINE_1.2/blob/master/Data/Ranges/Current/Platyrrhinus_masu.tif",
+        "license": "CC-BY-4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+        "datasetVersion": "1.2.1",
+        "fetchedAt": "2026-12-14",
+        "matchMethod": "exact_binomial",
+        "externalTaxonKey": "Platyrrhinus_masu",
+        "matchedName": "Platyrrhinus masu",
+        "granularity": "96.5 km Behrmann equal-area grid vectorized to WGS84",
+        "citation": "Faurby, S., Davis, M., Pedersen, R. Ø., Schowanek, S. D., Antonelli, A., & Svenning, J.-C. (2018). PHYLACINE 1.2: The Phylogenetic Atlas of Mammal Macroecology. Ecology, 99(11), 2626. [Platyrrhinus masu; key: Platyrrhinus_masu]"
+      }
+    ],
+    "method": "96.5 km Behrmann equal-area grid vectorized to WGS84",
+    "updated": "2026-12-14"
+  },
+  "range": {
+    "type": "FeatureCollection",
+    "features": [
+      {
+        "type": "Feature",
+        "properties": {
+          "presence": "native",
+          "origin": "native",
+          "sourceId": "phylacine-1.2",
+          "geometryKind": "expert_polygon"
+        },
+        "geometry": {
+          "type": "Polygon",
+          "coordinates": [
+            [
+              [-76, -11.23],
+              [-75, -11.23],
+              [-75, -12.77],
+              [-72, -12.77],
+              [-72, -13.54],
+              [-71, -13.54],
+              [-71, -14.31],
+              [-69, -14.31],
+              [-69, -15.87],
+              [-66, -15.87],
+              [-66, -14.31],
+              [-67, -14.31],
+              [-67, -12.77],
+              [-69, -12.77],
+              [-69, -11.23],
+              [-72, -11.23],
+              [-72, -10.47],
+              [-73, -10.47],
+              [-73, -9.7],
+              [-74, -9.7],
+              [-74, -8.94],
+              [-76, -8.94],
+              [-76, -11.23]
+            ]
+          ]
+        }
+      }
+    ]
+  }
+}

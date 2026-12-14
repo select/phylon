@@ -1,0 +1,140 @@
+{
+  "schemaVersion": 1,
+  "taxid": 82468,
+  "scientificName": "Eothenomys melanogaster",
+  "primarySource": "phylacine-1.2",
+  "geometryKind": "expert_polygon",
+  "bbox": [96, 17.65, 123, 36.26],
+  "centroid": [107.87, 28.09],
+  "summary": {
+    "areaKm2": 2256302,
+    "bbox": [96, 17.65, 123, 36.26],
+    "centroid": [107.87, 28.09],
+    "realms": ["terrestrial"],
+    "realm": "terrestrial",
+    "iucnStatus": null,
+    "quality": "expert"
+  },
+  "provenance": {
+    "sources": [
+      {
+        "sourceId": "phylacine-1.2",
+        "role": "range",
+        "sourceName": "PHYLACINE 1.2.1 (Current Mammal Ranges)",
+        "shortLabel": "PHYLACINE 1.2",
+        "sourceUrl": "https://github.com/MegaPast2Future/PHYLACINE_1.2/blob/master/Data/Ranges/Current/Eothenomys_melanogaster.tif",
+        "license": "CC-BY-4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+        "datasetVersion": "1.2.1",
+        "fetchedAt": "2026-12-14",
+        "matchMethod": "exact_binomial",
+        "externalTaxonKey": "Eothenomys_melanogaster",
+        "matchedName": "Eothenomys melanogaster",
+        "granularity": "96.5 km Behrmann equal-area grid vectorized to WGS84",
+        "citation": "Faurby, S., Davis, M., Pedersen, R. Ø., Schowanek, S. D., Antonelli, A., & Svenning, J.-C. (2018). PHYLACINE 1.2: The Phylogenetic Atlas of Mammal Macroecology. Ecology, 99(11), 2626. [Eothenomys melanogaster; key: Eothenomys_melanogaster]"
+      }
+    ],
+    "method": "96.5 km Behrmann equal-area grid vectorized to WGS84",
+    "updated": "2026-12-14"
+  },
+  "range": {
+    "type": "FeatureCollection",
+    "features": [
+      {
+        "type": "Feature",
+        "properties": {
+          "presence": "native",
+          "origin": "native",
+          "sourceId": "phylacine-1.2",
+          "geometryKind": "expert_polygon"
+        },
+        "geometry": {
+          "type": "MultiPolygon",
+          "coordinates": [
+            [
+              [
+                [96, 25.74],
+                [97, 25.74],
+                [97, 23.26],
+                [98, 23.26],
+                [98, 22.45],
+                [100, 22.45],
+                [100, 21.64],
+                [103, 21.64],
+                [103, 20.83],
+                [105, 20.83],
+                [105, 24.08],
+                [109, 24.08],
+                [109, 24.91],
+                [111, 24.91],
+                [111, 24.08],
+                [114, 24.08],
+                [114, 24.91],
+                [115, 24.91],
+                [115, 25.74],
+                [121, 25.74],
+                [121, 27.42],
+                [122, 27.42],
+                [122, 29.12],
+                [123, 29.12],
+                [123, 29.99],
+                [122, 29.99],
+                [122, 30.86],
+                [121, 30.86],
+                [121, 31.74],
+                [120, 31.74],
+                [120, 30.86],
+                [116, 30.86],
+                [116, 29.99],
+                [113, 29.99],
+                [113, 30.86],
+                [112, 30.86],
+                [112, 31.74],
+                [111, 31.74],
+                [111, 32.62],
+                [110, 32.62],
+                [110, 33.52],
+                [109, 33.52],
+                [109, 34.42],
+                [108, 34.42],
+                [108, 35.34],
+                [106, 35.34],
+                [106, 36.26],
+                [105, 36.26],
+                [105, 35.34],
+                [103, 35.34],
+                [103, 34.42],
+                [102, 34.42],
+                [102, 29.99],
+                [101, 29.99],
+                [101, 28.27],
+                [99, 28.27],
+                [99, 29.12],
+                [96, 29.12],
+                [96, 25.74]
+              ]
+            ],
+            [
+              [
+                [98, 17.65],
+                [99, 17.65],
+                [99, 19.23],
+                [98, 19.23],
+                [98, 17.65]
+              ]
+            ],
+            [
+              [
+                [120, 22.45],
+                [122, 22.45],
+                [122, 24.91],
+                [120, 24.91],
+                [120, 22.45]
+              ]
+            ]
+          ]
+        }
+      }
+    ]
+  }
+}

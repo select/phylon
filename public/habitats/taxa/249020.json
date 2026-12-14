@@ -1,0 +1,130 @@
+{
+  "schemaVersion": 1,
+  "taxid": 249020,
+  "scientificName": "Hipposideros abae",
+  "primarySource": "phylacine-1.2",
+  "geometryKind": "expert_polygon",
+  "bbox": [-15, 2.36, 33, 12.21],
+  "centroid": [6.17, 8.16],
+  "summary": {
+    "areaKm2": 2969913,
+    "bbox": [-15, 2.36, 33, 12.21],
+    "centroid": [6.17, 8.16],
+    "realms": ["terrestrial"],
+    "realm": "terrestrial",
+    "iucnStatus": null,
+    "quality": "expert"
+  },
+  "provenance": {
+    "sources": [
+      {
+        "sourceId": "phylacine-1.2",
+        "role": "range",
+        "sourceName": "PHYLACINE 1.2.1 (Current Mammal Ranges)",
+        "shortLabel": "PHYLACINE 1.2",
+        "sourceUrl": "https://github.com/MegaPast2Future/PHYLACINE_1.2/blob/master/Data/Ranges/Current/Hipposideros_abae.tif",
+        "license": "CC-BY-4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+        "datasetVersion": "1.2.1",
+        "fetchedAt": "2026-12-14",
+        "matchMethod": "exact_binomial",
+        "externalTaxonKey": "Hipposideros_abae",
+        "matchedName": "Hipposideros abae",
+        "granularity": "96.5 km Behrmann equal-area grid vectorized to WGS84",
+        "citation": "Faurby, S., Davis, M., Pedersen, R. Ø., Schowanek, S. D., Antonelli, A., & Svenning, J.-C. (2018). PHYLACINE 1.2: The Phylogenetic Atlas of Mammal Macroecology. Ecology, 99(11), 2626. [Hipposideros abae; key: Hipposideros_abae]"
+      }
+    ],
+    "method": "96.5 km Behrmann equal-area grid vectorized to WGS84",
+    "updated": "2026-12-14"
+  },
+  "range": {
+    "type": "FeatureCollection",
+    "features": [
+      {
+        "type": "Feature",
+        "properties": {
+          "presence": "native",
+          "origin": "native",
+          "sourceId": "phylacine-1.2",
+          "geometryKind": "expert_polygon"
+        },
+        "geometry": {
+          "type": "Polygon",
+          "coordinates": [
+            [
+              [-15, 9.15],
+              [-14, 9.15],
+              [-14, 7.63],
+              [-13, 7.63],
+              [-13, 6.88],
+              [-11, 6.88],
+              [-11, 6.12],
+              [-10, 6.12],
+              [-10, 5.37],
+              [-8, 5.37],
+              [-8, 4.61],
+              [-6, 4.61],
+              [-6, 5.37],
+              [-4, 5.37],
+              [-4, 4.61],
+              [0, 4.61],
+              [0, 5.37],
+              [2, 5.37],
+              [2, 6.12],
+              [5, 6.12],
+              [5, 5.37],
+              [7, 5.37],
+              [7, 4.61],
+              [9, 4.61],
+              [9, 5.37],
+              [12, 5.37],
+              [12, 6.12],
+              [15, 6.12],
+              [15, 6.88],
+              [23, 6.88],
+              [23, 6.12],
+              [24, 6.12],
+              [24, 5.37],
+              [26, 5.37],
+              [26, 4.61],
+              [27, 4.61],
+              [27, 3.86],
+              [28, 3.86],
+              [28, 3.11],
+              [29, 3.11],
+              [29, 2.36],
+              [32, 2.36],
+              [32, 3.11],
+              [33, 3.11],
+              [33, 3.86],
+              [32, 3.86],
+              [32, 5.37],
+              [31, 5.37],
+              [31, 6.88],
+              [30, 6.88],
+              [30, 7.63],
+              [29, 7.63],
+              [29, 8.39],
+              [27, 8.39],
+              [27, 9.15],
+              [21, 9.15],
+              [21, 9.91],
+              [15, 9.91],
+              [15, 10.68],
+              [12, 10.68],
+              [12, 11.44],
+              [5, 11.44],
+              [5, 12.21],
+              [-1, 12.21],
+              [-1, 11.44],
+              [-8, 11.44],
+              [-8, 12.21],
+              [-15, 12.21],
+              [-15, 9.15]
+            ]
+          ]
+        }
+      }
+    ]
+  }
+}

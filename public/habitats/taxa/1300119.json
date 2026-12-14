@@ -1,0 +1,113 @@
+{
+  "schemaVersion": 1,
+  "taxid": 1300119,
+  "scientificName": "Parascaptor leucura",
+  "primarySource": "phylacine-1.2",
+  "geometryKind": "expert_polygon",
+  "bbox": [91, 20.03, 103, 30.86],
+  "centroid": [99.32, 26.31],
+  "summary": {
+    "areaKm2": 715352,
+    "bbox": [91, 20.03, 103, 30.86],
+    "centroid": [99.32, 26.31],
+    "realms": ["terrestrial"],
+    "realm": "terrestrial",
+    "iucnStatus": null,
+    "quality": "expert"
+  },
+  "provenance": {
+    "sources": [
+      {
+        "sourceId": "phylacine-1.2",
+        "role": "range",
+        "sourceName": "PHYLACINE 1.2.1 (Current Mammal Ranges)",
+        "shortLabel": "PHYLACINE 1.2",
+        "sourceUrl": "https://github.com/MegaPast2Future/PHYLACINE_1.2/blob/master/Data/Ranges/Current/Parascaptor_leucura.tif",
+        "license": "CC-BY-4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+        "datasetVersion": "1.2.1",
+        "fetchedAt": "2026-12-14",
+        "matchMethod": "exact_binomial",
+        "externalTaxonKey": "Parascaptor_leucura",
+        "matchedName": "Parascaptor leucura",
+        "granularity": "96.5 km Behrmann equal-area grid vectorized to WGS84",
+        "citation": "Faurby, S., Davis, M., Pedersen, R. Ø., Schowanek, S. D., Antonelli, A., & Svenning, J.-C. (2018). PHYLACINE 1.2: The Phylogenetic Atlas of Mammal Macroecology. Ecology, 99(11), 2626. [Parascaptor leucura; key: Parascaptor_leucura]"
+      }
+    ],
+    "method": "96.5 km Behrmann equal-area grid vectorized to WGS84",
+    "updated": "2026-12-14"
+  },
+  "range": {
+    "type": "FeatureCollection",
+    "features": [
+      {
+        "type": "Feature",
+        "properties": {
+          "presence": "native",
+          "origin": "native",
+          "sourceId": "phylacine-1.2",
+          "geometryKind": "expert_polygon"
+        },
+        "geometry": {
+          "type": "MultiPolygon",
+          "coordinates": [
+            [
+              [
+                [91, 24.08],
+                [92, 24.08],
+                [92, 22.45],
+                [93, 22.45],
+                [93, 20.03],
+                [95, 20.03],
+                [95, 21.64],
+                [94, 21.64],
+                [94, 23.26],
+                [95, 23.26],
+                [95, 24.08],
+                [93, 24.08],
+                [93, 25.74],
+                [91, 25.74],
+                [91, 24.08]
+              ]
+            ],
+            [
+              [
+                [93, 26.57],
+                [95, 26.57],
+                [95, 27.42],
+                [96, 27.42],
+                [96, 25.74],
+                [97, 25.74],
+                [97, 23.26],
+                [98, 23.26],
+                [98, 22.45],
+                [99, 22.45],
+                [99, 20.83],
+                [102, 20.83],
+                [102, 24.91],
+                [101, 24.91],
+                [101, 25.74],
+                [102, 25.74],
+                [102, 26.57],
+                [103, 26.57],
+                [103, 30.86],
+                [99, 30.86],
+                [99, 28.27],
+                [98, 28.27],
+                [98, 29.12],
+                [97, 29.12],
+                [97, 28.27],
+                [96, 28.27],
+                [96, 29.12],
+                [95, 29.12],
+                [95, 28.27],
+                [93, 28.27],
+                [93, 26.57]
+              ]
+            ]
+          ]
+        }
+      }
+    ]
+  }
+}

@@ -1,0 +1,98 @@
+{
+  "schemaVersion": 1,
+  "taxid": 255064,
+  "scientificName": "Marmosops pinheiroi",
+  "primarySource": "phylacine-1.2",
+  "geometryKind": "expert_polygon",
+  "bbox": [-64, -2.9, -47, 7.63],
+  "centroid": [-54.68, 2.96],
+  "summary": {
+    "areaKm2": 891228,
+    "bbox": [-64, -2.9, -47, 7.63],
+    "centroid": [-54.68, 2.96],
+    "realms": ["terrestrial"],
+    "realm": "terrestrial",
+    "iucnStatus": null,
+    "quality": "expert"
+  },
+  "provenance": {
+    "sources": [
+      {
+        "sourceId": "phylacine-1.2",
+        "role": "range",
+        "sourceName": "PHYLACINE 1.2.1 (Current Mammal Ranges)",
+        "shortLabel": "PHYLACINE 1.2",
+        "sourceUrl": "https://github.com/MegaPast2Future/PHYLACINE_1.2/blob/master/Data/Ranges/Current/Marmosops_pinheiroi.tif",
+        "license": "CC-BY-4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+        "datasetVersion": "1.2.1",
+        "fetchedAt": "2026-12-14",
+        "matchMethod": "exact_binomial",
+        "externalTaxonKey": "Marmosops_pinheiroi",
+        "matchedName": "Marmosops pinheiroi",
+        "granularity": "96.5 km Behrmann equal-area grid vectorized to WGS84",
+        "citation": "Faurby, S., Davis, M., Pedersen, R. Ø., Schowanek, S. D., Antonelli, A., & Svenning, J.-C. (2018). PHYLACINE 1.2: The Phylogenetic Atlas of Mammal Macroecology. Ecology, 99(11), 2626. [Marmosops pinheiroi; key: Marmosops_pinheiroi]"
+      }
+    ],
+    "method": "96.5 km Behrmann equal-area grid vectorized to WGS84",
+    "updated": "2026-12-14"
+  },
+  "range": {
+    "type": "FeatureCollection",
+    "features": [
+      {
+        "type": "Feature",
+        "properties": {
+          "presence": "native",
+          "origin": "native",
+          "sourceId": "phylacine-1.2",
+          "geometryKind": "expert_polygon"
+        },
+        "geometry": {
+          "type": "Polygon",
+          "coordinates": [
+            [
+              [-64, 4.61],
+              [-62, 4.61],
+              [-62, 3.86],
+              [-60, 3.86],
+              [-60, 3.11],
+              [-57, 3.11],
+              [-57, 2.36],
+              [-55, 2.36],
+              [-55, 1.6],
+              [-54, 1.6],
+              [-54, 0.85],
+              [-53, 0.85],
+              [-53, -1.4],
+              [-52, -1.4],
+              [-52, -2.15],
+              [-51, -2.15],
+              [-51, -2.9],
+              [-47, -2.9],
+              [-47, 0.1],
+              [-50, 0.1],
+              [-50, 0.85],
+              [-49, 0.85],
+              [-49, 2.36],
+              [-50, 2.36],
+              [-50, 3.11],
+              [-51, 3.11],
+              [-51, 5.37],
+              [-52, 5.37],
+              [-52, 6.12],
+              [-57, 6.12],
+              [-57, 6.88],
+              [-58, 6.88],
+              [-58, 7.63],
+              [-60, 7.63],
+              [-60, 6.88],
+              [-64, 6.88],
+              [-64, 4.61]
+            ]
+          ]
+        }
+      }
+    ]
+  }
+}

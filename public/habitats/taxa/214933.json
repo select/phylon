@@ -1,0 +1,98 @@
+{
+  "schemaVersion": 1,
+  "taxid": 214933,
+  "scientificName": "Apodemus latronum",
+  "primarySource": "phylacine-1.2",
+  "geometryKind": "expert_polygon",
+  "bbox": [94, 24.08, 105, 37.2],
+  "centroid": [100.05, 30.43],
+  "summary": {
+    "areaKm2": 872601,
+    "bbox": [94, 24.08, 105, 37.2],
+    "centroid": [100.05, 30.43],
+    "realms": ["terrestrial"],
+    "realm": "terrestrial",
+    "iucnStatus": null,
+    "quality": "expert"
+  },
+  "provenance": {
+    "sources": [
+      {
+        "sourceId": "phylacine-1.2",
+        "role": "range",
+        "sourceName": "PHYLACINE 1.2.1 (Current Mammal Ranges)",
+        "shortLabel": "PHYLACINE 1.2",
+        "sourceUrl": "https://github.com/MegaPast2Future/PHYLACINE_1.2/blob/master/Data/Ranges/Current/Apodemus_latronum.tif",
+        "license": "CC-BY-4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+        "datasetVersion": "1.2.1",
+        "fetchedAt": "2026-12-14",
+        "matchMethod": "exact_binomial",
+        "externalTaxonKey": "Apodemus_latronum",
+        "matchedName": "Apodemus latronum",
+        "granularity": "96.5 km Behrmann equal-area grid vectorized to WGS84",
+        "citation": "Faurby, S., Davis, M., Pedersen, R. Ø., Schowanek, S. D., Antonelli, A., & Svenning, J.-C. (2018). PHYLACINE 1.2: The Phylogenetic Atlas of Mammal Macroecology. Ecology, 99(11), 2626. [Apodemus latronum; key: Apodemus_latronum]"
+      }
+    ],
+    "method": "96.5 km Behrmann equal-area grid vectorized to WGS84",
+    "updated": "2026-12-14"
+  },
+  "range": {
+    "type": "FeatureCollection",
+    "features": [
+      {
+        "type": "Feature",
+        "properties": {
+          "presence": "native",
+          "origin": "native",
+          "sourceId": "phylacine-1.2",
+          "geometryKind": "expert_polygon"
+        },
+        "geometry": {
+          "type": "Polygon",
+          "coordinates": [
+            [
+              [94, 27.42],
+              [95, 27.42],
+              [95, 25.74],
+              [96, 25.74],
+              [96, 26.57],
+              [98, 26.57],
+              [98, 24.08],
+              [99, 24.08],
+              [99, 24.91],
+              [101, 24.91],
+              [101, 25.74],
+              [102, 25.74],
+              [102, 26.57],
+              [104, 26.57],
+              [104, 29.99],
+              [105, 29.99],
+              [105, 34.42],
+              [104, 34.42],
+              [104, 36.26],
+              [103, 36.26],
+              [103, 37.2],
+              [100, 37.2],
+              [100, 32.62],
+              [101, 32.62],
+              [101, 29.12],
+              [100, 29.12],
+              [100, 30.86],
+              [99, 30.86],
+              [99, 32.62],
+              [98, 32.62],
+              [98, 33.52],
+              [96, 33.52],
+              [96, 32.62],
+              [95, 32.62],
+              [95, 29.12],
+              [94, 29.12],
+              [94, 27.42]
+            ]
+          ]
+        }
+      }
+    ]
+  }
+}

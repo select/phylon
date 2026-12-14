@@ -1,0 +1,156 @@
+{
+  "schemaVersion": 1,
+  "taxid": 59555,
+  "scientificName": "Redunca fulvorufula",
+  "primarySource": "phylacine-1.2",
+  "geometryKind": "expert_polygon",
+  "bbox": [10, -34.17, 41, 10.68],
+  "centroid": [28.15, -27.93],
+  "summary": {
+    "areaKm2": 1689346,
+    "bbox": [10, -34.17, 41, 10.68],
+    "centroid": [28.15, -27.93],
+    "realms": ["terrestrial"],
+    "realm": "terrestrial",
+    "iucnStatus": null,
+    "quality": "expert"
+  },
+  "provenance": {
+    "sources": [
+      {
+        "sourceId": "phylacine-1.2",
+        "role": "range",
+        "sourceName": "PHYLACINE 1.2.1 (Current Mammal Ranges)",
+        "shortLabel": "PHYLACINE 1.2",
+        "sourceUrl": "https://github.com/MegaPast2Future/PHYLACINE_1.2/blob/master/Data/Ranges/Current/Redunca_fulvorufula.tif",
+        "license": "CC-BY-4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+        "datasetVersion": "1.2.1",
+        "fetchedAt": "2026-12-14",
+        "matchMethod": "exact_binomial",
+        "externalTaxonKey": "Redunca_fulvorufula",
+        "matchedName": "Redunca fulvorufula",
+        "granularity": "96.5 km Behrmann equal-area grid vectorized to WGS84",
+        "citation": "Faurby, S., Davis, M., Pedersen, R. Ø., Schowanek, S. D., Antonelli, A., & Svenning, J.-C. (2018). PHYLACINE 1.2: The Phylogenetic Atlas of Mammal Macroecology. Ecology, 99(11), 2626. [Redunca fulvorufula; key: Redunca_fulvorufula]"
+      }
+    ],
+    "method": "96.5 km Behrmann equal-area grid vectorized to WGS84",
+    "updated": "2026-12-14"
+  },
+  "range": {
+    "type": "FeatureCollection",
+    "features": [
+      {
+        "type": "Feature",
+        "properties": {
+          "presence": "native",
+          "origin": "native",
+          "sourceId": "phylacine-1.2",
+          "geometryKind": "expert_polygon"
+        },
+        "geometry": {
+          "type": "MultiPolygon",
+          "coordinates": [
+            [
+              [
+                [10, 6.12],
+                [12, 6.12],
+                [12, 6.88],
+                [13, 6.88],
+                [13, 7.63],
+                [15, 7.63],
+                [15, 9.15],
+                [12, 9.15],
+                [12, 7.63],
+                [10, 7.63],
+                [10, 6.12]
+              ]
+            ],
+            [
+              [
+                [23, -34.17],
+                [27, -34.17],
+                [27, -33.27],
+                [28, -33.27],
+                [28, -32.38],
+                [29, -32.38],
+                [29, -31.49],
+                [30, -31.49],
+                [30, -30.62],
+                [31, -30.62],
+                [31, -29.75],
+                [32, -29.75],
+                [32, -28.89],
+                [33, -28.89],
+                [33, -23.86],
+                [32, -23.86],
+                [32, -23.04],
+                [31, -23.04],
+                [31, -21.42],
+                [29, -21.42],
+                [29, -22.22],
+                [28, -22.22],
+                [28, -23.04],
+                [27, -23.04],
+                [27, -23.86],
+                [25, -23.86],
+                [25, -26.34],
+                [27, -26.34],
+                [27, -28.03],
+                [23, -28.03],
+                [23, -30.62],
+                [25, -30.62],
+                [25, -31.49],
+                [24, -31.49],
+                [24, -32.38],
+                [23, -32.38],
+                [23, -34.17]
+              ]
+            ],
+            [
+              [
+                [32, 3.11],
+                [34, 3.11],
+                [34, -4.41],
+                [38, -4.41],
+                [38, -2.9],
+                [39, -2.9],
+                [39, -2.15],
+                [38, -2.15],
+                [38, -0.65],
+                [39, -0.65],
+                [39, 1.6],
+                [38, 1.6],
+                [38, 3.11],
+                [37, 3.11],
+                [37, 3.86],
+                [38, 3.86],
+                [38, 5.37],
+                [39, 5.37],
+                [39, 6.88],
+                [40, 6.88],
+                [40, 8.39],
+                [41, 8.39],
+                [41, 10.68],
+                [40, 10.68],
+                [40, 9.91],
+                [39, 9.91],
+                [39, 9.15],
+                [38, 9.15],
+                [38, 7.63],
+                [37, 7.63],
+                [37, 6.12],
+                [36, 6.12],
+                [36, 6.88],
+                [34, 6.88],
+                [34, 4.61],
+                [32, 4.61],
+                [32, 3.11]
+              ]
+            ]
+          ]
+        }
+      }
+    ]
+  }
+}

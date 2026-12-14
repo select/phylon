@@ -1,0 +1,86 @@
+{
+  "schemaVersion": 1,
+  "taxid": 3369818,
+  "scientificName": "Crocidura hilliana",
+  "primarySource": "phylacine-1.2",
+  "geometryKind": "expert_polygon",
+  "bbox": [101, 13.75, 106, 18.44],
+  "centroid": [105, 17.65],
+  "summary": {
+    "areaKm2": 55791,
+    "bbox": [101, 13.75, 106, 18.44],
+    "centroid": [105, 17.65],
+    "realms": ["terrestrial"],
+    "realm": "terrestrial",
+    "iucnStatus": null,
+    "quality": "expert"
+  },
+  "provenance": {
+    "sources": [
+      {
+        "sourceId": "phylacine-1.2",
+        "role": "range",
+        "sourceName": "PHYLACINE 1.2.1 (Current Mammal Ranges)",
+        "shortLabel": "PHYLACINE 1.2",
+        "sourceUrl": "https://github.com/MegaPast2Future/PHYLACINE_1.2/blob/master/Data/Ranges/Current/Crocidura_hilliana.tif",
+        "license": "CC-BY-4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+        "datasetVersion": "1.2.1",
+        "fetchedAt": "2026-12-14",
+        "matchMethod": "exact_binomial",
+        "externalTaxonKey": "Crocidura_hilliana",
+        "matchedName": "Crocidura hilliana",
+        "granularity": "96.5 km Behrmann equal-area grid vectorized to WGS84",
+        "citation": "Faurby, S., Davis, M., Pedersen, R. Ø., Schowanek, S. D., Antonelli, A., & Svenning, J.-C. (2018). PHYLACINE 1.2: The Phylogenetic Atlas of Mammal Macroecology. Ecology, 99(11), 2626. [Crocidura hilliana; key: Crocidura_hilliana]"
+      }
+    ],
+    "method": "96.5 km Behrmann equal-area grid vectorized to WGS84",
+    "updated": "2026-12-14"
+  },
+  "range": {
+    "type": "FeatureCollection",
+    "features": [
+      {
+        "type": "Feature",
+        "properties": {
+          "presence": "native",
+          "origin": "native",
+          "sourceId": "phylacine-1.2",
+          "geometryKind": "expert_polygon"
+        },
+        "geometry": {
+          "type": "MultiPolygon",
+          "coordinates": [
+            [
+              [
+                [101, 13.75],
+                [102, 13.75],
+                [102, 14.52],
+                [101, 14.52],
+                [101, 13.75]
+              ]
+            ],
+            [
+              [
+                [101, 16.86],
+                [102, 16.86],
+                [102, 17.65],
+                [101, 17.65],
+                [101, 16.86]
+              ]
+            ],
+            [
+              [
+                [104, 16.86],
+                [106, 16.86],
+                [106, 18.44],
+                [104, 18.44],
+                [104, 16.86]
+              ]
+            ]
+          ]
+        }
+      }
+    ]
+  }
+}

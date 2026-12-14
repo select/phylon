@@ -1,0 +1,114 @@
+{
+  "schemaVersion": 1,
+  "taxid": 389263,
+  "scientificName": "Crocidura nanilla",
+  "primarySource": "phylacine-1.2",
+  "geometryKind": "expert_polygon",
+  "bbox": [-18, -5.91, 39, 18.44],
+  "centroid": [-13.02, 13.98],
+  "summary": {
+    "areaKm2": 1105008,
+    "bbox": [-18, -5.91, 39, 18.44],
+    "centroid": [-13.02, 13.98],
+    "realms": ["terrestrial"],
+    "realm": "terrestrial",
+    "iucnStatus": null,
+    "quality": "expert"
+  },
+  "provenance": {
+    "sources": [
+      {
+        "sourceId": "phylacine-1.2",
+        "role": "range",
+        "sourceName": "PHYLACINE 1.2.1 (Current Mammal Ranges)",
+        "shortLabel": "PHYLACINE 1.2",
+        "sourceUrl": "https://github.com/MegaPast2Future/PHYLACINE_1.2/blob/master/Data/Ranges/Current/Crocidura_nanilla.tif",
+        "license": "CC-BY-4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+        "datasetVersion": "1.2.1",
+        "fetchedAt": "2026-12-14",
+        "matchMethod": "exact_binomial",
+        "externalTaxonKey": "Crocidura_nanilla",
+        "matchedName": "Crocidura nanilla",
+        "granularity": "96.5 km Behrmann equal-area grid vectorized to WGS84",
+        "citation": "Faurby, S., Davis, M., Pedersen, R. Ø., Schowanek, S. D., Antonelli, A., & Svenning, J.-C. (2018). PHYLACINE 1.2: The Phylogenetic Atlas of Mammal Macroecology. Ecology, 99(11), 2626. [Crocidura nanilla; key: Crocidura_nanilla]"
+      }
+    ],
+    "method": "96.5 km Behrmann equal-area grid vectorized to WGS84",
+    "updated": "2026-12-14"
+  },
+  "range": {
+    "type": "FeatureCollection",
+    "features": [
+      {
+        "type": "Feature",
+        "properties": {
+          "presence": "native",
+          "origin": "native",
+          "sourceId": "phylacine-1.2",
+          "geometryKind": "expert_polygon"
+        },
+        "geometry": {
+          "type": "MultiPolygon",
+          "coordinates": [
+            [
+              [
+                [-18, 13.75],
+                [-17, 13.75],
+                [-17, 11.44],
+                [-16, 11.44],
+                [-16, 10.68],
+                [-15, 10.68],
+                [-15, 9.91],
+                [-13, 9.91],
+                [-13, 9.15],
+                [-10, 9.15],
+                [-10, 9.91],
+                [-9, 9.91],
+                [-9, 16.86],
+                [-10, 16.86],
+                [-10, 17.65],
+                [-11, 17.65],
+                [-11, 18.44],
+                [-16, 18.44],
+                [-16, 17.65],
+                [-17, 17.65],
+                [-17, 15.3],
+                [-18, 15.3],
+                [-18, 13.75]
+              ]
+            ],
+            [
+              [
+                [32, 0.1],
+                [35, 0.1],
+                [35, 0.85],
+                [37, 0.85],
+                [37, 3.11],
+                [35, 3.11],
+                [35, 3.86],
+                [33, 3.86],
+                [33, 3.11],
+                [32, 3.11],
+                [32, 0.1]
+              ]
+            ],
+            [
+              [
+                [35, -5.16],
+                [36, -5.16],
+                [36, -5.91],
+                [39, -5.91],
+                [39, -4.41],
+                [38, -4.41],
+                [38, -2.9],
+                [35, -2.9],
+                [35, -5.16]
+              ]
+            ]
+          ]
+        }
+      }
+    ]
+  }
+}

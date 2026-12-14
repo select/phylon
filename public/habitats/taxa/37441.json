@@ -1,0 +1,104 @@
+{
+  "schemaVersion": 1,
+  "taxid": 37441,
+  "scientificName": "Cratogeomys castanops",
+  "primarySource": "phylacine-1.2",
+  "geometryKind": "expert_polygon",
+  "bbox": [-108, 24.08, -97, 39.11],
+  "centroid": [-103.02, 31.09],
+  "summary": {
+    "areaKm2": 984106,
+    "bbox": [-108, 24.08, -97, 39.11],
+    "centroid": [-103.02, 31.09],
+    "realms": ["terrestrial"],
+    "realm": "terrestrial",
+    "iucnStatus": null,
+    "quality": "expert"
+  },
+  "provenance": {
+    "sources": [
+      {
+        "sourceId": "phylacine-1.2",
+        "role": "range",
+        "sourceName": "PHYLACINE 1.2.1 (Current Mammal Ranges)",
+        "shortLabel": "PHYLACINE 1.2",
+        "sourceUrl": "https://github.com/MegaPast2Future/PHYLACINE_1.2/blob/master/Data/Ranges/Current/Cratogeomys_castanops.tif",
+        "license": "CC-BY-4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+        "datasetVersion": "1.2.1",
+        "fetchedAt": "2026-12-14",
+        "matchMethod": "exact_binomial",
+        "externalTaxonKey": "Cratogeomys_castanops",
+        "matchedName": "Cratogeomys castanops",
+        "granularity": "96.5 km Behrmann equal-area grid vectorized to WGS84",
+        "citation": "Faurby, S., Davis, M., Pedersen, R. Ø., Schowanek, S. D., Antonelli, A., & Svenning, J.-C. (2018). PHYLACINE 1.2: The Phylogenetic Atlas of Mammal Macroecology. Ecology, 99(11), 2626. [Cratogeomys castanops; key: Cratogeomys_castanops]"
+      }
+    ],
+    "method": "96.5 km Behrmann equal-area grid vectorized to WGS84",
+    "updated": "2026-12-14"
+  },
+  "range": {
+    "type": "FeatureCollection",
+    "features": [
+      {
+        "type": "Feature",
+        "properties": {
+          "presence": "native",
+          "origin": "native",
+          "sourceId": "phylacine-1.2",
+          "geometryKind": "expert_polygon"
+        },
+        "geometry": {
+          "type": "Polygon",
+          "coordinates": [
+            [
+              [-108, 30.86],
+              [-107, 30.86],
+              [-107, 26.57],
+              [-106, 26.57],
+              [-106, 24.91],
+              [-105, 24.91],
+              [-105, 24.08],
+              [-102, 24.08],
+              [-102, 24.91],
+              [-100, 24.91],
+              [-100, 25.74],
+              [-99, 25.74],
+              [-99, 24.91],
+              [-97, 24.91],
+              [-97, 26.57],
+              [-99, 26.57],
+              [-99, 28.27],
+              [-100, 28.27],
+              [-100, 29.12],
+              [-101, 29.12],
+              [-101, 30.86],
+              [-100, 30.86],
+              [-100, 31.74],
+              [-101, 31.74],
+              [-101, 34.42],
+              [-100, 34.42],
+              [-100, 37.2],
+              [-99, 37.2],
+              [-99, 39.11],
+              [-101, 39.11],
+              [-101, 38.15],
+              [-103, 38.15],
+              [-103, 39.11],
+              [-105, 39.11],
+              [-105, 35.34],
+              [-107, 35.34],
+              [-107, 34.42],
+              [-105, 34.42],
+              [-105, 33.52],
+              [-107, 33.52],
+              [-107, 31.74],
+              [-108, 31.74],
+              [-108, 30.86]
+            ]
+          ]
+        }
+      }
+    ]
+  }
+}

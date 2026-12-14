@@ -1,0 +1,153 @@
+{
+  "schemaVersion": 1,
+  "taxid": 1001556,
+  "scientificName": "Pipistrellus nanulus",
+  "primarySource": "phylacine-1.2",
+  "geometryKind": "expert_polygon",
+  "bbox": [-17, -1.4, 36, 14.52],
+  "centroid": [2.22, 7.2],
+  "summary": {
+    "areaKm2": 2199618,
+    "bbox": [-17, -1.4, 36, 14.52],
+    "centroid": [2.22, 7.2],
+    "realms": ["terrestrial"],
+    "realm": "terrestrial",
+    "iucnStatus": null,
+    "quality": "expert"
+  },
+  "provenance": {
+    "sources": [
+      {
+        "sourceId": "phylacine-1.2",
+        "role": "range",
+        "sourceName": "PHYLACINE 1.2.1 (Current Mammal Ranges)",
+        "shortLabel": "PHYLACINE 1.2",
+        "sourceUrl": "https://github.com/MegaPast2Future/PHYLACINE_1.2/blob/master/Data/Ranges/Current/Pipistrellus_nanulus.tif",
+        "license": "CC-BY-4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+        "datasetVersion": "1.2.1",
+        "fetchedAt": "2026-12-14",
+        "matchMethod": "exact_binomial",
+        "externalTaxonKey": "Pipistrellus_nanulus",
+        "matchedName": "Pipistrellus nanulus",
+        "granularity": "96.5 km Behrmann equal-area grid vectorized to WGS84",
+        "citation": "Faurby, S., Davis, M., Pedersen, R. Ø., Schowanek, S. D., Antonelli, A., & Svenning, J.-C. (2018). PHYLACINE 1.2: The Phylogenetic Atlas of Mammal Macroecology. Ecology, 99(11), 2626. [Pipistrellus nanulus; key: Pipistrellus_nanulus]"
+      }
+    ],
+    "method": "96.5 km Behrmann equal-area grid vectorized to WGS84",
+    "updated": "2026-12-14"
+  },
+  "range": {
+    "type": "FeatureCollection",
+    "features": [
+      {
+        "type": "Feature",
+        "properties": {
+          "presence": "native",
+          "origin": "native",
+          "sourceId": "phylacine-1.2",
+          "geometryKind": "expert_polygon"
+        },
+        "geometry": {
+          "type": "MultiPolygon",
+          "coordinates": [
+            [
+              [
+                [-17, 11.44],
+                [-16, 11.44],
+                [-16, 10.68],
+                [-15, 10.68],
+                [-15, 9.15],
+                [-14, 9.15],
+                [-14, 8.39],
+                [-12, 8.39],
+                [-12, 7.63],
+                [-11, 7.63],
+                [-11, 6.88],
+                [-10, 6.88],
+                [-10, 6.12],
+                [-9, 6.12],
+                [-9, 5.37],
+                [-5, 5.37],
+                [-5, 4.61],
+                [0, 4.61],
+                [0, 5.37],
+                [2, 5.37],
+                [2, 6.12],
+                [4, 6.12],
+                [4, 5.37],
+                [7, 5.37],
+                [7, 3.86],
+                [8, 3.86],
+                [8, 3.11],
+                [9, 3.11],
+                [9, 1.6],
+                [10, 1.6],
+                [10, 0.85],
+                [11, 0.85],
+                [11, 0.1],
+                [12, 0.1],
+                [12, -1.4],
+                [14, -1.4],
+                [14, 8.39],
+                [13, 8.39],
+                [13, 9.15],
+                [12, 9.15],
+                [12, 9.91],
+                [11, 9.91],
+                [11, 10.68],
+                [9, 10.68],
+                [9, 11.44],
+                [3, 11.44],
+                [3, 10.68],
+                [1, 10.68],
+                [1, 9.91],
+                [-1, 9.91],
+                [-1, 9.15],
+                [-2, 9.15],
+                [-2, 8.39],
+                [-4, 8.39],
+                [-4, 7.63],
+                [-6, 7.63],
+                [-6, 8.39],
+                [-9, 8.39],
+                [-9, 9.15],
+                [-10, 9.15],
+                [-10, 9.91],
+                [-11, 9.91],
+                [-11, 10.68],
+                [-12, 10.68],
+                [-12, 11.44],
+                [-13, 11.44],
+                [-13, 12.21],
+                [-14, 12.21],
+                [-14, 13.75],
+                [-16, 13.75],
+                [-16, 14.52],
+                [-17, 14.52],
+                [-17, 11.44]
+              ]
+            ],
+            [
+              [
+                [27, 0.1],
+                [28, 0.1],
+                [28, -0.65],
+                [29, -0.65],
+                [29, -1.4],
+                [32, -1.4],
+                [32, -0.65],
+                [36, -0.65],
+                [36, 0.85],
+                [31, 0.85],
+                [31, 1.6],
+                [27, 1.6],
+                [27, 0.1]
+              ]
+            ]
+          ]
+        }
+      }
+    ]
+  }
+}

@@ -1,0 +1,107 @@
+{
+  "schemaVersion": 1,
+  "taxid": 862699,
+  "scientificName": "Chodsigoa hypsibia",
+  "primarySource": "phylacine-1.2",
+  "geometryKind": "expert_polygon",
+  "bbox": [97, 26.57, 118, 41.07],
+  "centroid": [104.31, 31.37],
+  "summary": {
+    "areaKm2": 724264,
+    "bbox": [97, 26.57, 118, 41.07],
+    "centroid": [104.31, 31.37],
+    "realms": ["terrestrial"],
+    "realm": "terrestrial",
+    "iucnStatus": null,
+    "quality": "expert"
+  },
+  "provenance": {
+    "sources": [
+      {
+        "sourceId": "phylacine-1.2",
+        "role": "range",
+        "sourceName": "PHYLACINE 1.2.1 (Current Mammal Ranges)",
+        "shortLabel": "PHYLACINE 1.2",
+        "sourceUrl": "https://github.com/MegaPast2Future/PHYLACINE_1.2/blob/master/Data/Ranges/Current/Chodsigoa_hypsibia.tif",
+        "license": "CC-BY-4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+        "datasetVersion": "1.2.1",
+        "fetchedAt": "2026-12-14",
+        "matchMethod": "exact_binomial",
+        "externalTaxonKey": "Chodsigoa_hypsibia",
+        "matchedName": "Chodsigoa hypsibia",
+        "granularity": "96.5 km Behrmann equal-area grid vectorized to WGS84",
+        "citation": "Faurby, S., Davis, M., Pedersen, R. Ø., Schowanek, S. D., Antonelli, A., & Svenning, J.-C. (2018). PHYLACINE 1.2: The Phylogenetic Atlas of Mammal Macroecology. Ecology, 99(11), 2626. [Chodsigoa hypsibia; key: Chodsigoa_hypsibia]"
+      }
+    ],
+    "method": "96.5 km Behrmann equal-area grid vectorized to WGS84",
+    "updated": "2026-12-14"
+  },
+  "range": {
+    "type": "FeatureCollection",
+    "features": [
+      {
+        "type": "Feature",
+        "properties": {
+          "presence": "native",
+          "origin": "native",
+          "sourceId": "phylacine-1.2",
+          "geometryKind": "expert_polygon"
+        },
+        "geometry": {
+          "type": "MultiPolygon",
+          "coordinates": [
+            [
+              [
+                [97, 29.99],
+                [98, 29.99],
+                [98, 29.12],
+                [99, 29.12],
+                [99, 26.57],
+                [102, 26.57],
+                [102, 28.27],
+                [104, 28.27],
+                [104, 30.86],
+                [107, 30.86],
+                [107, 29.99],
+                [106, 29.99],
+                [106, 28.27],
+                [108, 28.27],
+                [108, 29.12],
+                [109, 29.12],
+                [109, 30.86],
+                [110, 30.86],
+                [110, 32.62],
+                [111, 32.62],
+                [111, 34.42],
+                [109, 34.42],
+                [109, 35.34],
+                [103, 35.34],
+                [103, 33.52],
+                [102, 33.52],
+                [102, 32.62],
+                [101, 32.62],
+                [101, 31.74],
+                [98, 31.74],
+                [98, 30.86],
+                [97, 30.86],
+                [97, 29.99]
+              ]
+            ],
+            [
+              [
+                [116, 39.11],
+                [118, 39.11],
+                [118, 41.07],
+                [117, 41.07],
+                [117, 40.09],
+                [116, 40.09],
+                [116, 39.11]
+              ]
+            ]
+          ]
+        }
+      }
+    ]
+  }
+}

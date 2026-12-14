@@ -1,0 +1,143 @@
+{
+  "schemaVersion": 1,
+  "taxid": 1041411,
+  "scientificName": "Cardiocranius paradoxus",
+  "primarySource": "phylacine-1.2",
+  "geometryKind": "expert_polygon",
+  "bbox": [75, 35.34, 120, 52.01],
+  "centroid": [99.8, 43.04],
+  "summary": {
+    "areaKm2": 2776202,
+    "bbox": [75, 35.34, 120, 52.01],
+    "centroid": [99.8, 43.04],
+    "realms": ["terrestrial"],
+    "realm": "terrestrial",
+    "iucnStatus": null,
+    "quality": "expert"
+  },
+  "provenance": {
+    "sources": [
+      {
+        "sourceId": "phylacine-1.2",
+        "role": "range",
+        "sourceName": "PHYLACINE 1.2.1 (Current Mammal Ranges)",
+        "shortLabel": "PHYLACINE 1.2",
+        "sourceUrl": "https://github.com/MegaPast2Future/PHYLACINE_1.2/blob/master/Data/Ranges/Current/Cardiocranius_paradoxus.tif",
+        "license": "CC-BY-4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+        "datasetVersion": "1.2.1",
+        "fetchedAt": "2026-12-14",
+        "matchMethod": "exact_binomial",
+        "externalTaxonKey": "Cardiocranius_paradoxus",
+        "matchedName": "Cardiocranius paradoxus",
+        "granularity": "96.5 km Behrmann equal-area grid vectorized to WGS84",
+        "citation": "Faurby, S., Davis, M., Pedersen, R. Ø., Schowanek, S. D., Antonelli, A., & Svenning, J.-C. (2018). PHYLACINE 1.2: The Phylogenetic Atlas of Mammal Macroecology. Ecology, 99(11), 2626. [Cardiocranius paradoxus; key: Cardiocranius_paradoxus]"
+      }
+    ],
+    "method": "96.5 km Behrmann equal-area grid vectorized to WGS84",
+    "updated": "2026-12-14"
+  },
+  "range": {
+    "type": "FeatureCollection",
+    "features": [
+      {
+        "type": "Feature",
+        "properties": {
+          "presence": "native",
+          "origin": "native",
+          "sourceId": "phylacine-1.2",
+          "geometryKind": "expert_polygon"
+        },
+        "geometry": {
+          "type": "MultiPolygon",
+          "coordinates": [
+            [
+              [
+                [75, 46.27],
+                [80, 46.27],
+                [80, 47.36],
+                [79, 47.36],
+                [79, 48.48],
+                [75, 48.48],
+                [75, 46.27]
+              ]
+            ],
+            [
+              [
+                [82, 45.19],
+                [83, 45.19],
+                [83, 43.1],
+                [92, 43.1],
+                [92, 42.08],
+                [94, 42.08],
+                [94, 41.07],
+                [93, 41.07],
+                [93, 40.09],
+                [88, 40.09],
+                [88, 38.15],
+                [90, 38.15],
+                [90, 37.2],
+                [87, 37.2],
+                [87, 35.34],
+                [93, 35.34],
+                [93, 37.2],
+                [96, 37.2],
+                [96, 38.15],
+                [98, 38.15],
+                [98, 37.2],
+                [101, 37.2],
+                [101, 40.09],
+                [102, 40.09],
+                [102, 41.07],
+                [105, 41.07],
+                [105, 38.15],
+                [104, 38.15],
+                [104, 36.26],
+                [105, 36.26],
+                [105, 35.34],
+                [107, 35.34],
+                [107, 36.26],
+                [108, 36.26],
+                [108, 37.2],
+                [109, 37.2],
+                [109, 38.15],
+                [111, 38.15],
+                [111, 39.11],
+                [114, 39.11],
+                [114, 40.09],
+                [115, 40.09],
+                [115, 41.07],
+                [119, 41.07],
+                [119, 42.08],
+                [120, 42.08],
+                [120, 44.14],
+                [115, 44.14],
+                [115, 46.27],
+                [101, 46.27],
+                [101, 47.36],
+                [98, 47.36],
+                [98, 48.48],
+                [97, 48.48],
+                [97, 49.63],
+                [96, 49.63],
+                [96, 52.01],
+                [91, 52.01],
+                [91, 50.8],
+                [90, 50.8],
+                [90, 48.48],
+                [91, 48.48],
+                [91, 47.36],
+                [86, 47.36],
+                [86, 46.27],
+                [85, 46.27],
+                [85, 47.36],
+                [82, 47.36],
+                [82, 45.19]
+              ]
+            ]
+          ]
+        }
+      }
+    ]
+  }
+}

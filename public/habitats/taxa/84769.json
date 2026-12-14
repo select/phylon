@@ -1,0 +1,158 @@
+{
+  "schemaVersion": 1,
+  "taxid": 84769,
+  "scientificName": "Lemmus sibiricus",
+  "primarySource": "phylacine-1.2",
+  "geometryKind": "expert_polygon",
+  "bbox": [-180, 63.24, 180, 79.95],
+  "centroid": [96.03, 70.74],
+  "summary": {
+    "areaKm2": 3806887,
+    "bbox": [-180, 63.24, 180, 79.95],
+    "centroid": [96.03, 70.74],
+    "realms": ["terrestrial"],
+    "realm": "terrestrial",
+    "iucnStatus": null,
+    "quality": "expert"
+  },
+  "provenance": {
+    "sources": [
+      {
+        "sourceId": "phylacine-1.2",
+        "role": "range",
+        "sourceName": "PHYLACINE 1.2.1 (Current Mammal Ranges)",
+        "shortLabel": "PHYLACINE 1.2",
+        "sourceUrl": "https://github.com/MegaPast2Future/PHYLACINE_1.2/blob/master/Data/Ranges/Current/Lemmus_sibiricus.tif",
+        "license": "CC-BY-4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+        "datasetVersion": "1.2.1",
+        "fetchedAt": "2026-12-14",
+        "matchMethod": "exact_binomial",
+        "externalTaxonKey": "Lemmus_sibiricus",
+        "matchedName": "Lemmus sibiricus",
+        "granularity": "96.5 km Behrmann equal-area grid vectorized to WGS84",
+        "citation": "Faurby, S., Davis, M., Pedersen, R. Ø., Schowanek, S. D., Antonelli, A., & Svenning, J.-C. (2018). PHYLACINE 1.2: The Phylogenetic Atlas of Mammal Macroecology. Ecology, 99(11), 2626. [Lemmus sibiricus; key: Lemmus_sibiricus]"
+      }
+    ],
+    "method": "96.5 km Behrmann equal-area grid vectorized to WGS84",
+    "updated": "2026-12-14"
+  },
+  "range": {
+    "type": "FeatureCollection",
+    "features": [
+      {
+        "type": "Feature",
+        "properties": {
+          "presence": "native",
+          "origin": "native",
+          "sourceId": "phylacine-1.2",
+          "geometryKind": "expert_polygon"
+        },
+        "geometry": {
+          "type": "MultiPolygon",
+          "coordinates": [
+            [
+              [
+                [-180, 68.79],
+                [-177, 68.79],
+                [-177, 70.97],
+                [-178, 70.97],
+                [-178, 73.43],
+                [-180, 73.43],
+                [-180, 68.79]
+              ]
+            ],
+            [
+              [
+                [39, 63.24],
+                [44, 63.24],
+                [44, 64.96],
+                [81, 64.96],
+                [81, 66.8],
+                [82, 66.8],
+                [82, 68.79],
+                [86, 68.79],
+                [86, 66.8],
+                [91, 66.8],
+                [91, 64.96],
+                [101, 64.96],
+                [101, 66.8],
+                [120, 66.8],
+                [120, 68.79],
+                [150, 68.79],
+                [150, 66.8],
+                [161, 66.8],
+                [161, 70.97],
+                [151, 70.97],
+                [151, 76.3],
+                [136, 76.3],
+                [136, 73.43],
+                [135, 73.43],
+                [135, 70.97],
+                [134, 70.97],
+                [134, 73.43],
+                [132, 73.43],
+                [132, 70.97],
+                [130, 70.97],
+                [130, 73.43],
+                [114, 73.43],
+                [114, 76.3],
+                [107, 76.3],
+                [107, 79.95],
+                [101, 79.95],
+                [101, 76.3],
+                [85, 76.3],
+                [85, 73.43],
+                [70, 73.43],
+                [70, 76.3],
+                [54, 76.3],
+                [54, 73.43],
+                [51, 73.43],
+                [51, 68.79],
+                [50, 68.79],
+                [50, 70.97],
+                [48, 70.97],
+                [48, 68.79],
+                [43, 68.79],
+                [43, 66.8],
+                [39, 66.8],
+                [39, 63.24]
+              ],
+              [
+                [58, 68.79],
+                [58, 70.97],
+                [59, 70.97],
+                [59, 73.43],
+                [68, 73.43],
+                [68, 70.97],
+                [66, 70.97],
+                [66, 68.79],
+                [65, 68.79],
+                [65, 70.97],
+                [60, 70.97],
+                [60, 68.79],
+                [58, 68.79]
+              ],
+              [
+                [137, 70.97],
+                [137, 73.43],
+                [138, 73.43],
+                [138, 70.97],
+                [137, 70.97]
+              ]
+            ],
+            [
+              [
+                [178, 68.79],
+                [180, 68.79],
+                [180, 70.97],
+                [178, 70.97],
+                [178, 68.79]
+              ]
+            ]
+          ]
+        }
+      }
+    ]
+  }
+}

@@ -1,0 +1,132 @@
+{
+  "schemaVersion": 1,
+  "taxid": 9310,
+  "scientificName": "Potorous tridactylus",
+  "primarySource": "phylacine-1.2",
+  "geometryKind": "expert_polygon",
+  "bbox": [140, -42.82, 154, -23.86],
+  "centroid": [145.26, -39.62],
+  "summary": {
+    "areaKm2": 603431,
+    "bbox": [140, -42.82, 154, -23.86],
+    "centroid": [145.26, -39.62],
+    "realms": ["terrestrial"],
+    "realm": "terrestrial",
+    "iucnStatus": null,
+    "quality": "expert"
+  },
+  "provenance": {
+    "sources": [
+      {
+        "sourceId": "phylacine-1.2",
+        "role": "range",
+        "sourceName": "PHYLACINE 1.2.1 (Current Mammal Ranges)",
+        "shortLabel": "PHYLACINE 1.2",
+        "sourceUrl": "https://github.com/MegaPast2Future/PHYLACINE_1.2/blob/master/Data/Ranges/Current/Potorous_tridactylus.tif",
+        "license": "CC-BY-4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+        "datasetVersion": "1.2.1",
+        "fetchedAt": "2026-12-14",
+        "matchMethod": "exact_binomial",
+        "externalTaxonKey": "Potorous_tridactylus",
+        "matchedName": "Potorous tridactylus",
+        "granularity": "96.5 km Behrmann equal-area grid vectorized to WGS84",
+        "citation": "Faurby, S., Davis, M., Pedersen, R. Ø., Schowanek, S. D., Antonelli, A., & Svenning, J.-C. (2018). PHYLACINE 1.2: The Phylogenetic Atlas of Mammal Macroecology. Ecology, 99(11), 2626. [Potorous tridactylus; key: Potorous_tridactylus]"
+      }
+    ],
+    "method": "96.5 km Behrmann equal-area grid vectorized to WGS84",
+    "updated": "2026-12-14"
+  },
+  "range": {
+    "type": "FeatureCollection",
+    "features": [
+      {
+        "type": "Feature",
+        "properties": {
+          "presence": "native",
+          "origin": "native",
+          "sourceId": "phylacine-1.2",
+          "geometryKind": "expert_polygon"
+        },
+        "geometry": {
+          "type": "MultiPolygon",
+          "coordinates": [
+            [
+              [
+                [140, -37.89],
+                [141, -37.89],
+                [141, -38.85],
+                [143, -38.85],
+                [143, -40.8],
+                [144, -40.8],
+                [144, -41.8],
+                [147, -41.8],
+                [147, -42.82],
+                [149, -42.82],
+                [149, -38.85],
+                [147, -38.85],
+                [147, -37.89],
+                [143, -37.89],
+                [143, -36.01],
+                [142, -36.01],
+                [142, -36.94],
+                [140, -36.94],
+                [140, -37.89]
+              ],
+              [
+                [145, -39.82],
+                [145, -38.85],
+                [146, -38.85],
+                [146, -39.82],
+                [145, -39.82]
+              ]
+            ],
+            [
+              [
+                [147, -37.89],
+                [151, -37.89],
+                [151, -34.17],
+                [150, -34.17],
+                [150, -35.09],
+                [149, -35.09],
+                [149, -36.94],
+                [147, -36.94],
+                [147, -37.89]
+              ]
+            ],
+            [
+              [
+                [150, -24.68],
+                [152, -24.68],
+                [152, -23.86],
+                [150, -23.86],
+                [150, -24.68]
+              ]
+            ],
+            [
+              [
+                [151, -34.17],
+                [152, -34.17],
+                [152, -32.38],
+                [153, -32.38],
+                [153, -31.49],
+                [154, -31.49],
+                [154, -23.86],
+                [153, -23.86],
+                [153, -24.68],
+                [152, -24.68],
+                [152, -26.34],
+                [151, -26.34],
+                [151, -28.03],
+                [152, -28.03],
+                [152, -28.89],
+                [151, -28.89],
+                [151, -34.17]
+              ]
+            ]
+          ]
+        }
+      }
+    ]
+  }
+}

@@ -1,0 +1,110 @@
+{
+  "schemaVersion": 1,
+  "taxid": 88454,
+  "scientificName": "Arvicola sapidus",
+  "primarySource": "phylacine-1.2",
+  "geometryKind": "expert_polygon",
+  "bbox": [-10, 35.34, 8, 50.8],
+  "centroid": [-1.35, 43],
+  "summary": {
+    "areaKm2": 1411391,
+    "bbox": [-10, 35.34, 8, 50.8],
+    "centroid": [-1.35, 43],
+    "realms": ["terrestrial"],
+    "realm": "terrestrial",
+    "iucnStatus": null,
+    "quality": "expert"
+  },
+  "provenance": {
+    "sources": [
+      {
+        "sourceId": "phylacine-1.2",
+        "role": "range",
+        "sourceName": "PHYLACINE 1.2.1 (Current Mammal Ranges)",
+        "shortLabel": "PHYLACINE 1.2",
+        "sourceUrl": "https://github.com/MegaPast2Future/PHYLACINE_1.2/blob/master/Data/Ranges/Current/Arvicola_sapidus.tif",
+        "license": "CC-BY-4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+        "datasetVersion": "1.2.1",
+        "fetchedAt": "2026-12-14",
+        "matchMethod": "exact_binomial",
+        "externalTaxonKey": "Arvicola_sapidus",
+        "matchedName": "Arvicola sapidus",
+        "granularity": "96.5 km Behrmann equal-area grid vectorized to WGS84",
+        "citation": "Faurby, S., Davis, M., Pedersen, R. Ø., Schowanek, S. D., Antonelli, A., & Svenning, J.-C. (2018). PHYLACINE 1.2: The Phylogenetic Atlas of Mammal Macroecology. Ecology, 99(11), 2626. [Arvicola sapidus; key: Arvicola_sapidus]"
+      }
+    ],
+    "method": "96.5 km Behrmann equal-area grid vectorized to WGS84",
+    "updated": "2026-12-14"
+  },
+  "range": {
+    "type": "FeatureCollection",
+    "features": [
+      {
+        "type": "Feature",
+        "properties": {
+          "presence": "native",
+          "origin": "native",
+          "sourceId": "phylacine-1.2",
+          "geometryKind": "expert_polygon"
+        },
+        "geometry": {
+          "type": "Polygon",
+          "coordinates": [
+            [
+              [-10, 37.2],
+              [-9, 37.2],
+              [-9, 36.26],
+              [-7, 36.26],
+              [-7, 35.34],
+              [-4, 35.34],
+              [-4, 36.26],
+              [-2, 36.26],
+              [-2, 37.2],
+              [0, 37.2],
+              [0, 38.15],
+              [1, 38.15],
+              [1, 40.09],
+              [3, 40.09],
+              [3, 41.07],
+              [4, 41.07],
+              [4, 42.08],
+              [7, 42.08],
+              [7, 43.1],
+              [8, 43.1],
+              [8, 44.14],
+              [7, 44.14],
+              [7, 45.19],
+              [6, 45.19],
+              [6, 49.63],
+              [5, 49.63],
+              [5, 50.8],
+              [1, 50.8],
+              [1, 49.63],
+              [-2, 49.63],
+              [-2, 48.48],
+              [-3, 48.48],
+              [-3, 49.63],
+              [-4, 49.63],
+              [-4, 48.48],
+              [-5, 48.48],
+              [-5, 47.36],
+              [-4, 47.36],
+              [-4, 46.27],
+              [-2, 46.27],
+              [-2, 44.14],
+              [-9, 44.14],
+              [-9, 43.1],
+              [-10, 43.1],
+              [-10, 42.08],
+              [-9, 42.08],
+              [-9, 40.09],
+              [-10, 40.09],
+              [-10, 37.2]
+            ]
+          ]
+        }
+      }
+    ]
+  }
+}

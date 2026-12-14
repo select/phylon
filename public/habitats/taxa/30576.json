@@ -1,0 +1,177 @@
+{
+  "schemaVersion": 1,
+  "taxid": 30576,
+  "scientificName": "Atelerix algirus",
+  "primarySource": "phylacine-1.2",
+  "geometryKind": "expert_polygon",
+  "bbox": [-17, 27.42, 26, 43.1],
+  "centroid": [4.56, 34.7],
+  "summary": {
+    "areaKm2": 1531049,
+    "bbox": [-17, 27.42, 26, 43.1],
+    "centroid": [4.56, 34.7],
+    "realms": ["terrestrial"],
+    "realm": "terrestrial",
+    "iucnStatus": null,
+    "quality": "expert"
+  },
+  "provenance": {
+    "sources": [
+      {
+        "sourceId": "phylacine-1.2",
+        "role": "range",
+        "sourceName": "PHYLACINE 1.2.1 (Current Mammal Ranges)",
+        "shortLabel": "PHYLACINE 1.2",
+        "sourceUrl": "https://github.com/MegaPast2Future/PHYLACINE_1.2/blob/master/Data/Ranges/Current/Atelerix_algirus.tif",
+        "license": "CC-BY-4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+        "datasetVersion": "1.2.1",
+        "fetchedAt": "2026-12-14",
+        "matchMethod": "exact_binomial",
+        "externalTaxonKey": "Atelerix_algirus",
+        "matchedName": "Atelerix algirus",
+        "granularity": "96.5 km Behrmann equal-area grid vectorized to WGS84",
+        "citation": "Faurby, S., Davis, M., Pedersen, R. Ø., Schowanek, S. D., Antonelli, A., & Svenning, J.-C. (2018). PHYLACINE 1.2: The Phylogenetic Atlas of Mammal Macroecology. Ecology, 99(11), 2626. [Atelerix algirus; key: Atelerix_algirus]"
+      }
+    ],
+    "method": "96.5 km Behrmann equal-area grid vectorized to WGS84",
+    "updated": "2026-12-14"
+  },
+  "range": {
+    "type": "FeatureCollection",
+    "features": [
+      {
+        "type": "Feature",
+        "properties": {
+          "presence": "native",
+          "origin": "native",
+          "sourceId": "phylacine-1.2",
+          "geometryKind": "expert_polygon"
+        },
+        "geometry": {
+          "type": "MultiPolygon",
+          "coordinates": [
+            [
+              [
+                [-17, 27.42],
+                [-13, 27.42],
+                [-13, 29.12],
+                [-15, 29.12],
+                [-15, 28.27],
+                [-16, 28.27],
+                [-16, 29.12],
+                [-17, 29.12],
+                [-17, 27.42]
+              ]
+            ],
+            [
+              [
+                [-10, 29.12],
+                [-8, 29.12],
+                [-8, 29.99],
+                [-7, 29.99],
+                [-7, 30.86],
+                [-5, 30.86],
+                [-5, 31.74],
+                [-2, 31.74],
+                [-2, 32.62],
+                [2, 32.62],
+                [2, 33.52],
+                [6, 33.52],
+                [6, 34.42],
+                [8, 34.42],
+                [8, 33.52],
+                [9, 33.52],
+                [9, 32.62],
+                [10, 32.62],
+                [10, 31.74],
+                [14, 31.74],
+                [14, 30.86],
+                [15, 30.86],
+                [15, 29.99],
+                [18, 29.99],
+                [18, 29.12],
+                [20, 29.12],
+                [20, 29.99],
+                [21, 29.99],
+                [21, 30.86],
+                [26, 30.86],
+                [26, 31.74],
+                [25, 31.74],
+                [25, 32.62],
+                [23, 32.62],
+                [23, 33.52],
+                [21, 33.52],
+                [21, 32.62],
+                [19, 32.62],
+                [19, 30.86],
+                [18, 30.86],
+                [18, 31.74],
+                [16, 31.74],
+                [16, 32.62],
+                [14, 32.62],
+                [14, 33.52],
+                [11, 33.52],
+                [11, 34.42],
+                [12, 34.42],
+                [12, 37.2],
+                [1, 37.2],
+                [1, 36.26],
+                [-1, 36.26],
+                [-1, 37.2],
+                [0, 37.2],
+                [0, 38.15],
+                [4, 38.15],
+                [4, 39.11],
+                [5, 39.11],
+                [5, 40.09],
+                [3, 40.09],
+                [3, 41.07],
+                [4, 41.07],
+                [4, 43.1],
+                [2, 43.1],
+                [2, 42.08],
+                [-1, 42.08],
+                [-1, 40.09],
+                [-2, 40.09],
+                [-2, 38.15],
+                [-3, 38.15],
+                [-3, 36.26],
+                [-2, 36.26],
+                [-2, 35.34],
+                [-5, 35.34],
+                [-5, 36.26],
+                [-6, 36.26],
+                [-6, 35.34],
+                [-7, 35.34],
+                [-7, 34.42],
+                [-8, 34.42],
+                [-8, 33.52],
+                [-9, 33.52],
+                [-9, 32.62],
+                [-10, 32.62],
+                [-10, 29.12]
+              ],
+              [
+                [1, 39.11],
+                [1, 40.09],
+                [2, 40.09],
+                [2, 39.11],
+                [1, 39.11]
+              ]
+            ],
+            [
+              [
+                [14, 35.34],
+                [15, 35.34],
+                [15, 36.26],
+                [14, 36.26],
+                [14, 35.34]
+              ]
+            ]
+          ]
+        }
+      }
+    ]
+  }
+}

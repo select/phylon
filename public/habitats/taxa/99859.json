@@ -1,0 +1,115 @@
+{
+  "schemaVersion": 1,
+  "taxid": 99859,
+  "scientificName": "Spermophilus suslicus",
+  "primarySource": "phylacine-1.2",
+  "geometryKind": "expert_polygon",
+  "bbox": [23, 45.19, 50, 57.19],
+  "centroid": [37.6, 51.05],
+  "summary": {
+    "areaKm2": 1160468,
+    "bbox": [23, 45.19, 50, 57.19],
+    "centroid": [37.6, 51.05],
+    "realms": ["terrestrial"],
+    "realm": "terrestrial",
+    "iucnStatus": null,
+    "quality": "expert"
+  },
+  "provenance": {
+    "sources": [
+      {
+        "sourceId": "phylacine-1.2",
+        "role": "range",
+        "sourceName": "PHYLACINE 1.2.1 (Current Mammal Ranges)",
+        "shortLabel": "PHYLACINE 1.2",
+        "sourceUrl": "https://github.com/MegaPast2Future/PHYLACINE_1.2/blob/master/Data/Ranges/Current/Spermophilus_suslicus.tif",
+        "license": "CC-BY-4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+        "datasetVersion": "1.2.1",
+        "fetchedAt": "2026-12-14",
+        "matchMethod": "exact_binomial",
+        "externalTaxonKey": "Spermophilus_suslicus",
+        "matchedName": "Spermophilus suslicus",
+        "granularity": "96.5 km Behrmann equal-area grid vectorized to WGS84",
+        "citation": "Faurby, S., Davis, M., Pedersen, R. Ø., Schowanek, S. D., Antonelli, A., & Svenning, J.-C. (2018). PHYLACINE 1.2: The Phylogenetic Atlas of Mammal Macroecology. Ecology, 99(11), 2626. [Spermophilus suslicus; key: Spermophilus_suslicus]"
+      }
+    ],
+    "method": "96.5 km Behrmann equal-area grid vectorized to WGS84",
+    "updated": "2026-12-14"
+  },
+  "range": {
+    "type": "FeatureCollection",
+    "features": [
+      {
+        "type": "Feature",
+        "properties": {
+          "presence": "native",
+          "origin": "native",
+          "sourceId": "phylacine-1.2",
+          "geometryKind": "expert_polygon"
+        },
+        "geometry": {
+          "type": "MultiPolygon",
+          "coordinates": [
+            [
+              [
+                [23, 48.48],
+                [25, 48.48],
+                [25, 47.36],
+                [27, 47.36],
+                [27, 46.27],
+                [29, 46.27],
+                [29, 45.19],
+                [33, 45.19],
+                [33, 46.27],
+                [35, 46.27],
+                [35, 47.36],
+                [36, 47.36],
+                [36, 48.48],
+                [43, 48.48],
+                [43, 49.63],
+                [46, 49.63],
+                [46, 50.8],
+                [48, 50.8],
+                [48, 52.01],
+                [49, 52.01],
+                [49, 53.24],
+                [50, 53.24],
+                [50, 55.83],
+                [47, 55.83],
+                [47, 57.19],
+                [44, 57.19],
+                [44, 55.83],
+                [41, 55.83],
+                [41, 54.52],
+                [36, 54.52],
+                [36, 53.24],
+                [34, 53.24],
+                [34, 52.01],
+                [32, 52.01],
+                [32, 54.52],
+                [31, 54.52],
+                [31, 50.8],
+                [30, 50.8],
+                [30, 49.63],
+                [26, 49.63],
+                [26, 50.8],
+                [23, 50.8],
+                [23, 48.48]
+              ]
+            ],
+            [
+              [
+                [24, 52.01],
+                [27, 52.01],
+                [27, 53.24],
+                [24, 53.24],
+                [24, 52.01]
+              ]
+            ]
+          ]
+        }
+      }
+    ]
+  }
+}

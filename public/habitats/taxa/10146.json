@@ -1,0 +1,82 @@
+{
+  "schemaVersion": 1,
+  "taxid": 10146,
+  "scientificName": "Galea musteloides",
+  "primarySource": "phylacine-1.2",
+  "geometryKind": "expert_polygon",
+  "bbox": [-72, -20.61, -63, -14.31],
+  "centroid": [-67.59, -17.44],
+  "summary": {
+    "areaKm2": 464015,
+    "bbox": [-72, -20.61, -63, -14.31],
+    "centroid": [-67.59, -17.44],
+    "realms": ["terrestrial"],
+    "realm": "terrestrial",
+    "iucnStatus": null,
+    "quality": "expert"
+  },
+  "provenance": {
+    "sources": [
+      {
+        "sourceId": "phylacine-1.2",
+        "role": "range",
+        "sourceName": "PHYLACINE 1.2.1 (Current Mammal Ranges)",
+        "shortLabel": "PHYLACINE 1.2",
+        "sourceUrl": "https://github.com/MegaPast2Future/PHYLACINE_1.2/blob/master/Data/Ranges/Current/Galea_musteloides.tif",
+        "license": "CC-BY-4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+        "datasetVersion": "1.2.1",
+        "fetchedAt": "2026-12-14",
+        "matchMethod": "exact_binomial",
+        "externalTaxonKey": "Galea_musteloides",
+        "matchedName": "Galea musteloides",
+        "granularity": "96.5 km Behrmann equal-area grid vectorized to WGS84",
+        "citation": "Faurby, S., Davis, M., Pedersen, R. Ø., Schowanek, S. D., Antonelli, A., & Svenning, J.-C. (2018). PHYLACINE 1.2: The Phylogenetic Atlas of Mammal Macroecology. Ecology, 99(11), 2626. [Galea musteloides; key: Galea_musteloides]"
+      }
+    ],
+    "method": "96.5 km Behrmann equal-area grid vectorized to WGS84",
+    "updated": "2026-12-14"
+  },
+  "range": {
+    "type": "FeatureCollection",
+    "features": [
+      {
+        "type": "Feature",
+        "properties": {
+          "presence": "native",
+          "origin": "native",
+          "sourceId": "phylacine-1.2",
+          "geometryKind": "expert_polygon"
+        },
+        "geometry": {
+          "type": "Polygon",
+          "coordinates": [
+            [
+              [-72, -17.43],
+              [-71, -17.43],
+              [-71, -19.02],
+              [-70, -19.02],
+              [-70, -19.81],
+              [-67, -19.81],
+              [-67, -20.61],
+              [-65, -20.61],
+              [-65, -19.81],
+              [-63, -19.81],
+              [-63, -17.43],
+              [-64, -17.43],
+              [-64, -15.87],
+              [-66, -15.87],
+              [-66, -15.09],
+              [-68, -15.09],
+              [-68, -14.31],
+              [-71, -14.31],
+              [-71, -15.09],
+              [-72, -15.09],
+              [-72, -17.43]
+            ]
+          ]
+        }
+      }
+    ]
+  }
+}

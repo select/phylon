@@ -1,0 +1,96 @@
+{
+  "schemaVersion": 1,
+  "taxid": 120734,
+  "scientificName": "Isoodon auratus",
+  "primarySource": "phylacine-1.2",
+  "geometryKind": "expert_polygon",
+  "bbox": [115, -21.42, 137, -10.47],
+  "centroid": [124.86, -15.62],
+  "summary": {
+    "areaKm2": 139217,
+    "bbox": [115, -21.42, 137, -10.47],
+    "centroid": [124.86, -15.62],
+    "realms": ["terrestrial"],
+    "realm": "terrestrial",
+    "iucnStatus": null,
+    "quality": "expert"
+  },
+  "provenance": {
+    "sources": [
+      {
+        "sourceId": "phylacine-1.2",
+        "role": "range",
+        "sourceName": "PHYLACINE 1.2.1 (Current Mammal Ranges)",
+        "shortLabel": "PHYLACINE 1.2",
+        "sourceUrl": "https://github.com/MegaPast2Future/PHYLACINE_1.2/blob/master/Data/Ranges/Current/Isoodon_auratus.tif",
+        "license": "CC-BY-4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+        "datasetVersion": "1.2.1",
+        "fetchedAt": "2026-12-14",
+        "matchMethod": "exact_binomial",
+        "externalTaxonKey": "Isoodon_auratus",
+        "matchedName": "Isoodon auratus",
+        "granularity": "96.5 km Behrmann equal-area grid vectorized to WGS84",
+        "citation": "Faurby, S., Davis, M., Pedersen, R. Ø., Schowanek, S. D., Antonelli, A., & Svenning, J.-C. (2018). PHYLACINE 1.2: The Phylogenetic Atlas of Mammal Macroecology. Ecology, 99(11), 2626. [Isoodon auratus; key: Isoodon_auratus]"
+      }
+    ],
+    "method": "96.5 km Behrmann equal-area grid vectorized to WGS84",
+    "updated": "2026-12-14"
+  },
+  "range": {
+    "type": "FeatureCollection",
+    "features": [
+      {
+        "type": "Feature",
+        "properties": {
+          "presence": "native",
+          "origin": "native",
+          "sourceId": "phylacine-1.2",
+          "geometryKind": "expert_polygon"
+        },
+        "geometry": {
+          "type": "MultiPolygon",
+          "coordinates": [
+            [
+              [
+                [115, -21.42],
+                [116, -21.42],
+                [116, -19.81],
+                [115, -19.81],
+                [115, -21.42]
+              ]
+            ],
+            [
+              [
+                [123, -17.43],
+                [125, -17.43],
+                [125, -16.65],
+                [126, -16.65],
+                [126, -15.09],
+                [127, -15.09],
+                [127, -14.31],
+                [126, -14.31],
+                [126, -13.54],
+                [125, -13.54],
+                [125, -14.31],
+                [124, -14.31],
+                [124, -15.87],
+                [123, -15.87],
+                [123, -17.43]
+              ]
+            ],
+            [
+              [
+                [136, -12],
+                [137, -12],
+                [137, -10.47],
+                [136, -10.47],
+                [136, -12]
+              ]
+            ]
+          ]
+        }
+      }
+    ]
+  }
+}

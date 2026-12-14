@@ -1,0 +1,126 @@
+{
+  "schemaVersion": 1,
+  "taxid": 60746,
+  "scientificName": "Acomys russatus",
+  "primarySource": "phylacine-1.2",
+  "geometryKind": "expert_polygon",
+  "bbox": [30, 12.21, 49, 33.52],
+  "centroid": [39.42, 22.7],
+  "summary": {
+    "areaKm2": 1206853,
+    "bbox": [30, 12.21, 49, 33.52],
+    "centroid": [39.42, 22.7],
+    "realms": ["terrestrial"],
+    "realm": "terrestrial",
+    "iucnStatus": null,
+    "quality": "expert"
+  },
+  "provenance": {
+    "sources": [
+      {
+        "sourceId": "phylacine-1.2",
+        "role": "range",
+        "sourceName": "PHYLACINE 1.2.1 (Current Mammal Ranges)",
+        "shortLabel": "PHYLACINE 1.2",
+        "sourceUrl": "https://github.com/MegaPast2Future/PHYLACINE_1.2/blob/master/Data/Ranges/Current/Acomys_russatus.tif",
+        "license": "CC-BY-4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+        "datasetVersion": "1.2.1",
+        "fetchedAt": "2026-12-14",
+        "matchMethod": "exact_binomial",
+        "externalTaxonKey": "Acomys_russatus",
+        "matchedName": "Acomys russatus",
+        "granularity": "96.5 km Behrmann equal-area grid vectorized to WGS84",
+        "citation": "Faurby, S., Davis, M., Pedersen, R. Ø., Schowanek, S. D., Antonelli, A., & Svenning, J.-C. (2018). PHYLACINE 1.2: The Phylogenetic Atlas of Mammal Macroecology. Ecology, 99(11), 2626. [Acomys russatus; key: Acomys_russatus]"
+      }
+    ],
+    "method": "96.5 km Behrmann equal-area grid vectorized to WGS84",
+    "updated": "2026-12-14"
+  },
+  "range": {
+    "type": "FeatureCollection",
+    "features": [
+      {
+        "type": "Feature",
+        "properties": {
+          "presence": "native",
+          "origin": "native",
+          "sourceId": "phylacine-1.2",
+          "geometryKind": "expert_polygon"
+        },
+        "geometry": {
+          "type": "Polygon",
+          "coordinates": [
+            [
+              [30, 26.57],
+              [31, 26.57],
+              [31, 25.74],
+              [32, 25.74],
+              [32, 24.91],
+              [34, 24.91],
+              [34, 25.74],
+              [35, 25.74],
+              [35, 26.57],
+              [36, 26.57],
+              [36, 24.91],
+              [37, 24.91],
+              [37, 23.26],
+              [38, 23.26],
+              [38, 21.64],
+              [39, 21.64],
+              [39, 20.03],
+              [40, 20.03],
+              [40, 18.44],
+              [41, 18.44],
+              [41, 16.86],
+              [42, 16.86],
+              [42, 13.75],
+              [43, 13.75],
+              [43, 12.21],
+              [46, 12.21],
+              [46, 12.98],
+              [48, 12.98],
+              [48, 13.75],
+              [49, 13.75],
+              [49, 14.52],
+              [48, 14.52],
+              [48, 15.3],
+              [46, 15.3],
+              [46, 18.44],
+              [45, 18.44],
+              [45, 20.03],
+              [44, 20.03],
+              [44, 21.64],
+              [43, 21.64],
+              [43, 22.45],
+              [42, 22.45],
+              [42, 24.08],
+              [41, 24.08],
+              [41, 24.91],
+              [40, 24.91],
+              [40, 26.57],
+              [38, 26.57],
+              [38, 27.42],
+              [37, 27.42],
+              [37, 29.12],
+              [36, 29.12],
+              [36, 30.86],
+              [39, 30.86],
+              [39, 33.52],
+              [36, 33.52],
+              [36, 31.74],
+              [35, 31.74],
+              [35, 30.86],
+              [34, 30.86],
+              [34, 29.99],
+              [31, 29.99],
+              [31, 29.12],
+              [30, 29.12],
+              [30, 26.57]
+            ]
+          ]
+        }
+      }
+    ]
+  }
+}

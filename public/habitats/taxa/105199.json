@@ -1,0 +1,80 @@
+{
+  "schemaVersion": 1,
+  "taxid": 105199,
+  "scientificName": "Neotoma fuscipes",
+  "primarySource": "phylacine-1.2",
+  "geometryKind": "expert_polygon",
+  "bbox": [-125, 34.42, -119, 46.27],
+  "centroid": [-122.23, 40.05],
+  "summary": {
+    "areaKm2": 371549,
+    "bbox": [-125, 34.42, -119, 46.27],
+    "centroid": [-122.23, 40.05],
+    "realms": ["terrestrial"],
+    "realm": "terrestrial",
+    "iucnStatus": null,
+    "quality": "expert"
+  },
+  "provenance": {
+    "sources": [
+      {
+        "sourceId": "phylacine-1.2",
+        "role": "range",
+        "sourceName": "PHYLACINE 1.2.1 (Current Mammal Ranges)",
+        "shortLabel": "PHYLACINE 1.2",
+        "sourceUrl": "https://github.com/MegaPast2Future/PHYLACINE_1.2/blob/master/Data/Ranges/Current/Neotoma_fuscipes.tif",
+        "license": "CC-BY-4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+        "datasetVersion": "1.2.1",
+        "fetchedAt": "2026-12-14",
+        "matchMethod": "exact_binomial",
+        "externalTaxonKey": "Neotoma_fuscipes",
+        "matchedName": "Neotoma fuscipes",
+        "granularity": "96.5 km Behrmann equal-area grid vectorized to WGS84",
+        "citation": "Faurby, S., Davis, M., Pedersen, R. Ø., Schowanek, S. D., Antonelli, A., & Svenning, J.-C. (2018). PHYLACINE 1.2: The Phylogenetic Atlas of Mammal Macroecology. Ecology, 99(11), 2626. [Neotoma fuscipes; key: Neotoma_fuscipes]"
+      }
+    ],
+    "method": "96.5 km Behrmann equal-area grid vectorized to WGS84",
+    "updated": "2026-12-14"
+  },
+  "range": {
+    "type": "FeatureCollection",
+    "features": [
+      {
+        "type": "Feature",
+        "properties": {
+          "presence": "native",
+          "origin": "native",
+          "sourceId": "phylacine-1.2",
+          "geometryKind": "expert_polygon"
+        },
+        "geometry": {
+          "type": "Polygon",
+          "coordinates": [
+            [
+              [-125, 39.11],
+              [-124, 39.11],
+              [-124, 37.2],
+              [-123, 37.2],
+              [-123, 36.26],
+              [-122, 36.26],
+              [-122, 35.34],
+              [-121, 35.34],
+              [-121, 34.42],
+              [-119, 34.42],
+              [-119, 36.26],
+              [-120, 36.26],
+              [-120, 42.08],
+              [-122, 42.08],
+              [-122, 46.27],
+              [-124, 46.27],
+              [-124, 43.1],
+              [-125, 43.1],
+              [-125, 39.11]
+            ]
+          ]
+        }
+      }
+    ]
+  }
+}

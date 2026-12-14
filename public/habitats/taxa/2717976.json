@@ -1,0 +1,100 @@
+{
+  "schemaVersion": 1,
+  "taxid": 2717976,
+  "scientificName": "Chalinolobus picatus",
+  "primarySource": "phylacine-1.2",
+  "geometryKind": "expert_polygon",
+  "bbox": [139, -35.09, 153, -20.61],
+  "centroid": [146.02, -28.14],
+  "summary": {
+    "areaKm2": 1410842,
+    "bbox": [139, -35.09, 153, -20.61],
+    "centroid": [146.02, -28.14],
+    "realms": ["terrestrial"],
+    "realm": "terrestrial",
+    "iucnStatus": null,
+    "quality": "expert"
+  },
+  "provenance": {
+    "sources": [
+      {
+        "sourceId": "phylacine-1.2",
+        "role": "range",
+        "sourceName": "PHYLACINE 1.2.1 (Current Mammal Ranges)",
+        "shortLabel": "PHYLACINE 1.2",
+        "sourceUrl": "https://github.com/MegaPast2Future/PHYLACINE_1.2/blob/master/Data/Ranges/Current/Chalinolobus_picatus.tif",
+        "license": "CC-BY-4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+        "datasetVersion": "1.2.1",
+        "fetchedAt": "2026-12-14",
+        "matchMethod": "exact_binomial",
+        "externalTaxonKey": "Chalinolobus_picatus",
+        "matchedName": "Chalinolobus picatus",
+        "granularity": "96.5 km Behrmann equal-area grid vectorized to WGS84",
+        "citation": "Faurby, S., Davis, M., Pedersen, R. Ø., Schowanek, S. D., Antonelli, A., & Svenning, J.-C. (2018). PHYLACINE 1.2: The Phylogenetic Atlas of Mammal Macroecology. Ecology, 99(11), 2626. [Chalinolobus picatus; key: Chalinolobus_picatus]"
+      }
+    ],
+    "method": "96.5 km Behrmann equal-area grid vectorized to WGS84",
+    "updated": "2026-12-14"
+  },
+  "range": {
+    "type": "FeatureCollection",
+    "features": [
+      {
+        "type": "Feature",
+        "properties": {
+          "presence": "native",
+          "origin": "native",
+          "sourceId": "phylacine-1.2",
+          "geometryKind": "expert_polygon"
+        },
+        "geometry": {
+          "type": "Polygon",
+          "coordinates": [
+            [
+              [139, -35.09],
+              [141, -35.09],
+              [141, -34.17],
+              [147, -34.17],
+              [147, -33.27],
+              [149, -33.27],
+              [149, -32.38],
+              [150, -32.38],
+              [150, -31.49],
+              [151, -31.49],
+              [151, -30.62],
+              [152, -30.62],
+              [152, -26.34],
+              [153, -26.34],
+              [153, -24.68],
+              [152, -24.68],
+              [152, -23.86],
+              [151, -23.86],
+              [151, -23.04],
+              [150, -23.04],
+              [150, -21.42],
+              [149, -21.42],
+              [149, -20.61],
+              [146, -20.61],
+              [146, -21.42],
+              [145, -21.42],
+              [145, -22.22],
+              [144, -22.22],
+              [144, -23.86],
+              [143, -23.86],
+              [143, -24.68],
+              [142, -24.68],
+              [142, -25.51],
+              [141, -25.51],
+              [141, -28.03],
+              [140, -28.03],
+              [140, -32.38],
+              [139, -32.38],
+              [139, -35.09]
+            ]
+          ]
+        }
+      }
+    ]
+  }
+}

@@ -1,0 +1,151 @@
+{
+  "schemaVersion": 1,
+  "taxid": 1041415,
+  "scientificName": "Salpingotus kozlovi",
+  "primarySource": "phylacine-1.2",
+  "geometryKind": "expert_polygon",
+  "bbox": [75, 32.62, 111, 48.48],
+  "centroid": [100.77, 40.86],
+  "summary": {
+    "areaKm2": 2210492,
+    "bbox": [75, 32.62, 111, 48.48],
+    "centroid": [100.77, 40.86],
+    "realms": ["terrestrial"],
+    "realm": "terrestrial",
+    "iucnStatus": null,
+    "quality": "expert"
+  },
+  "provenance": {
+    "sources": [
+      {
+        "sourceId": "phylacine-1.2",
+        "role": "range",
+        "sourceName": "PHYLACINE 1.2.1 (Current Mammal Ranges)",
+        "shortLabel": "PHYLACINE 1.2",
+        "sourceUrl": "https://github.com/MegaPast2Future/PHYLACINE_1.2/blob/master/Data/Ranges/Current/Salpingotus_kozlovi.tif",
+        "license": "CC-BY-4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+        "datasetVersion": "1.2.1",
+        "fetchedAt": "2026-12-14",
+        "matchMethod": "exact_binomial",
+        "externalTaxonKey": "Salpingotus_kozlovi",
+        "matchedName": "Salpingotus kozlovi",
+        "granularity": "96.5 km Behrmann equal-area grid vectorized to WGS84",
+        "citation": "Faurby, S., Davis, M., Pedersen, R. Ø., Schowanek, S. D., Antonelli, A., & Svenning, J.-C. (2018). PHYLACINE 1.2: The Phylogenetic Atlas of Mammal Macroecology. Ecology, 99(11), 2626. [Salpingotus kozlovi; key: Salpingotus_kozlovi]"
+      }
+    ],
+    "method": "96.5 km Behrmann equal-area grid vectorized to WGS84",
+    "updated": "2026-12-14"
+  },
+  "range": {
+    "type": "FeatureCollection",
+    "features": [
+      {
+        "type": "Feature",
+        "properties": {
+          "presence": "native",
+          "origin": "native",
+          "sourceId": "phylacine-1.2",
+          "geometryKind": "expert_polygon"
+        },
+        "geometry": {
+          "type": "MultiPolygon",
+          "coordinates": [
+            [
+              [
+                [75, 38.15],
+                [76, 38.15],
+                [76, 36.26],
+                [77, 36.26],
+                [77, 35.34],
+                [78, 35.34],
+                [78, 34.42],
+                [80, 34.42],
+                [80, 35.34],
+                [81, 35.34],
+                [81, 36.26],
+                [85, 36.26],
+                [85, 37.2],
+                [87, 37.2],
+                [87, 36.26],
+                [91, 36.26],
+                [91, 39.11],
+                [90, 39.11],
+                [90, 40.09],
+                [88, 40.09],
+                [88, 43.1],
+                [87, 43.1],
+                [87, 42.08],
+                [80, 42.08],
+                [80, 41.07],
+                [76, 41.07],
+                [76, 40.09],
+                [75, 40.09],
+                [75, 38.15]
+              ]
+            ],
+            [
+              [
+                [87, 46.27],
+                [88, 46.27],
+                [88, 45.19],
+                [89, 45.19],
+                [89, 44.14],
+                [90, 44.14],
+                [90, 43.1],
+                [91, 43.1],
+                [91, 42.08],
+                [93, 42.08],
+                [93, 39.11],
+                [97, 39.11],
+                [97, 38.15],
+                [100, 38.15],
+                [100, 37.2],
+                [102, 37.2],
+                [102, 36.26],
+                [103, 36.26],
+                [103, 35.34],
+                [104, 35.34],
+                [104, 33.52],
+                [106, 33.52],
+                [106, 32.62],
+                [108, 32.62],
+                [108, 36.26],
+                [109, 36.26],
+                [109, 37.2],
+                [111, 37.2],
+                [111, 39.11],
+                [108, 39.11],
+                [108, 40.09],
+                [109, 40.09],
+                [109, 41.07],
+                [110, 41.07],
+                [110, 42.08],
+                [111, 42.08],
+                [111, 44.14],
+                [107, 44.14],
+                [107, 43.1],
+                [103, 43.1],
+                [103, 44.14],
+                [99, 44.14],
+                [99, 45.19],
+                [96, 45.19],
+                [96, 46.27],
+                [94, 46.27],
+                [94, 45.19],
+                [91, 45.19],
+                [91, 46.27],
+                [90, 46.27],
+                [90, 47.36],
+                [89, 47.36],
+                [89, 48.48],
+                [87, 48.48],
+                [87, 46.27]
+              ]
+            ]
+          ]
+        }
+      }
+    ]
+  }
+}

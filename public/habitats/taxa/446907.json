@@ -1,0 +1,158 @@
+{
+  "schemaVersion": 1,
+  "taxid": 446907,
+  "scientificName": "Emballonura beccarii",
+  "primarySource": "phylacine-1.2",
+  "geometryKind": "expert_polygon",
+  "bbox": [132, -9.7, 156, 0.1],
+  "centroid": [136.81, -2.41],
+  "summary": {
+    "areaKm2": 464132,
+    "bbox": [132, -9.7, 156, 0.1],
+    "centroid": [136.81, -2.41],
+    "realms": ["terrestrial"],
+    "realm": "terrestrial",
+    "iucnStatus": null,
+    "quality": "expert"
+  },
+  "provenance": {
+    "sources": [
+      {
+        "sourceId": "phylacine-1.2",
+        "role": "range",
+        "sourceName": "PHYLACINE 1.2.1 (Current Mammal Ranges)",
+        "shortLabel": "PHYLACINE 1.2",
+        "sourceUrl": "https://github.com/MegaPast2Future/PHYLACINE_1.2/blob/master/Data/Ranges/Current/Emballonura_beccarii.tif",
+        "license": "CC-BY-4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+        "datasetVersion": "1.2.1",
+        "fetchedAt": "2026-12-14",
+        "matchMethod": "exact_binomial",
+        "externalTaxonKey": "Emballonura_beccarii",
+        "matchedName": "Emballonura beccarii",
+        "granularity": "96.5 km Behrmann equal-area grid vectorized to WGS84",
+        "citation": "Faurby, S., Davis, M., Pedersen, R. Ø., Schowanek, S. D., Antonelli, A., & Svenning, J.-C. (2018). PHYLACINE 1.2: The Phylogenetic Atlas of Mammal Macroecology. Ecology, 99(11), 2626. [Emballonura beccarii; key: Emballonura_beccarii]"
+      }
+    ],
+    "method": "96.5 km Behrmann equal-area grid vectorized to WGS84",
+    "updated": "2026-12-14"
+  },
+  "range": {
+    "type": "FeatureCollection",
+    "features": [
+      {
+        "type": "Feature",
+        "properties": {
+          "presence": "native",
+          "origin": "native",
+          "sourceId": "phylacine-1.2",
+          "geometryKind": "expert_polygon"
+        },
+        "geometry": {
+          "type": "MultiPolygon",
+          "coordinates": [
+            [
+              [
+                [132, -6.67],
+                [133, -6.67],
+                [133, -5.91],
+                [134, -5.91],
+                [134, -5.16],
+                [132, -5.16],
+                [132, -6.67]
+              ]
+            ],
+            [
+              [
+                [135, -2.15],
+                [136, -2.15],
+                [136, -4.41],
+                [138, -4.41],
+                [138, -3.65],
+                [139, -3.65],
+                [139, -2.15],
+                [137, -2.15],
+                [137, -0.65],
+                [136, -0.65],
+                [136, 0.1],
+                [135, 0.1],
+                [135, -2.15]
+              ]
+            ],
+            [
+              [
+                [141, -5.91],
+                [142, -5.91],
+                [142, -5.16],
+                [143, -5.16],
+                [143, -3.65],
+                [142, -3.65],
+                [142, -4.41],
+                [141, -4.41],
+                [141, -5.91]
+              ]
+            ],
+            [
+              [
+                [144, -7.43],
+                [145, -7.43],
+                [145, -8.18],
+                [146, -8.18],
+                [146, -8.94],
+                [147, -8.94],
+                [147, -9.7],
+                [148, -9.7],
+                [148, -7.43],
+                [147, -7.43],
+                [147, -5.91],
+                [144, -5.91],
+                [144, -7.43]
+              ]
+            ],
+            [
+              [
+                [150, -8.94],
+                [152, -8.94],
+                [152, -9.7],
+                [154, -9.7],
+                [154, -8.94],
+                [153, -8.94],
+                [153, -8.18],
+                [150, -8.18],
+                [150, -8.94]
+              ]
+            ],
+            [
+              [
+                [150, -2.9],
+                [151, -2.9],
+                [151, -3.65],
+                [152, -3.65],
+                [152, -5.16],
+                [154, -5.16],
+                [154, -3.65],
+                [153, -3.65],
+                [153, -2.9],
+                [152, -2.9],
+                [152, -2.15],
+                [150, -2.15],
+                [150, -2.9]
+              ]
+            ],
+            [
+              [
+                [154, -6.67],
+                [155, -6.67],
+                [155, -7.43],
+                [156, -7.43],
+                [156, -5.16],
+                [154, -5.16],
+                [154, -6.67]
+              ]
+            ]
+          ]
+        }
+      }
+    ]
+  }
+}

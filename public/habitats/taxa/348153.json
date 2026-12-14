@@ -1,0 +1,101 @@
+{
+  "schemaVersion": 1,
+  "taxid": 348153,
+  "scientificName": "Heteromys anomalus",
+  "primarySource": "phylacine-1.2",
+  "geometryKind": "expert_polygon",
+  "bbox": [-77, 2.36, -60, 12.21],
+  "centroid": [-70.15, 9.63],
+  "summary": {
+    "areaKm2": 687126,
+    "bbox": [-77, 2.36, -60, 12.21],
+    "centroid": [-70.15, 9.63],
+    "realms": ["terrestrial"],
+    "realm": "terrestrial",
+    "iucnStatus": null,
+    "quality": "expert"
+  },
+  "provenance": {
+    "sources": [
+      {
+        "sourceId": "phylacine-1.2",
+        "role": "range",
+        "sourceName": "PHYLACINE 1.2.1 (Current Mammal Ranges)",
+        "shortLabel": "PHYLACINE 1.2",
+        "sourceUrl": "https://github.com/MegaPast2Future/PHYLACINE_1.2/blob/master/Data/Ranges/Current/Heteromys_anomalus.tif",
+        "license": "CC-BY-4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+        "datasetVersion": "1.2.1",
+        "fetchedAt": "2026-12-14",
+        "matchMethod": "exact_binomial",
+        "externalTaxonKey": "Heteromys_anomalus",
+        "matchedName": "Heteromys anomalus",
+        "granularity": "96.5 km Behrmann equal-area grid vectorized to WGS84",
+        "citation": "Faurby, S., Davis, M., Pedersen, R. Ø., Schowanek, S. D., Antonelli, A., & Svenning, J.-C. (2018). PHYLACINE 1.2: The Phylogenetic Atlas of Mammal Macroecology. Ecology, 99(11), 2626. [Heteromys anomalus; key: Heteromys_anomalus]"
+      }
+    ],
+    "method": "96.5 km Behrmann equal-area grid vectorized to WGS84",
+    "updated": "2026-12-14"
+  },
+  "range": {
+    "type": "FeatureCollection",
+    "features": [
+      {
+        "type": "Feature",
+        "properties": {
+          "presence": "native",
+          "origin": "native",
+          "sourceId": "phylacine-1.2",
+          "geometryKind": "expert_polygon"
+        },
+        "geometry": {
+          "type": "MultiPolygon",
+          "coordinates": [
+            [
+              [
+                [-77, 6.88],
+                [-75, 6.88],
+                [-75, 7.63],
+                [-73, 7.63],
+                [-73, 6.88],
+                [-71, 6.88],
+                [-71, 7.63],
+                [-69, 7.63],
+                [-69, 8.39],
+                [-68, 8.39],
+                [-68, 9.15],
+                [-63, 9.15],
+                [-63, 9.91],
+                [-60, 9.91],
+                [-60, 11.44],
+                [-65, 11.44],
+                [-65, 10.68],
+                [-68, 10.68],
+                [-68, 11.44],
+                [-71, 11.44],
+                [-71, 12.21],
+                [-72, 12.21],
+                [-72, 11.44],
+                [-76, 11.44],
+                [-76, 9.91],
+                [-77, 9.91],
+                [-77, 6.88]
+              ]
+            ],
+            [
+              [
+                [-76, 2.36],
+                [-74, 2.36],
+                [-74, 6.12],
+                [-75, 6.12],
+                [-75, 5.37],
+                [-76, 5.37],
+                [-76, 2.36]
+              ]
+            ]
+          ]
+        }
+      }
+    ]
+  }
+}

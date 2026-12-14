@@ -1,0 +1,97 @@
+{
+  "schemaVersion": 1,
+  "taxid": 3370764,
+  "scientificName": "Salpingotus pallidus",
+  "primarySource": "phylacine-1.2",
+  "geometryKind": "expert_polygon",
+  "bbox": [58, 44.14, 79, 48.48],
+  "centroid": [61.67, 47.1],
+  "summary": {
+    "areaKm2": 194522,
+    "bbox": [58, 44.14, 79, 48.48],
+    "centroid": [61.67, 47.1],
+    "realms": ["terrestrial"],
+    "realm": "terrestrial",
+    "iucnStatus": null,
+    "quality": "expert"
+  },
+  "provenance": {
+    "sources": [
+      {
+        "sourceId": "phylacine-1.2",
+        "role": "range",
+        "sourceName": "PHYLACINE 1.2.1 (Current Mammal Ranges)",
+        "shortLabel": "PHYLACINE 1.2",
+        "sourceUrl": "https://github.com/MegaPast2Future/PHYLACINE_1.2/blob/master/Data/Ranges/Current/Salpingotus_pallidus.tif",
+        "license": "CC-BY-4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+        "datasetVersion": "1.2.1",
+        "fetchedAt": "2026-12-14",
+        "matchMethod": "exact_binomial",
+        "externalTaxonKey": "Salpingotus_pallidus",
+        "matchedName": "Salpingotus pallidus",
+        "granularity": "96.5 km Behrmann equal-area grid vectorized to WGS84",
+        "citation": "Faurby, S., Davis, M., Pedersen, R. Ø., Schowanek, S. D., Antonelli, A., & Svenning, J.-C. (2018). PHYLACINE 1.2: The Phylogenetic Atlas of Mammal Macroecology. Ecology, 99(11), 2626. [Salpingotus pallidus; key: Salpingotus_pallidus]"
+      }
+    ],
+    "method": "96.5 km Behrmann equal-area grid vectorized to WGS84",
+    "updated": "2026-12-14"
+  },
+  "range": {
+    "type": "FeatureCollection",
+    "features": [
+      {
+        "type": "Feature",
+        "properties": {
+          "presence": "native",
+          "origin": "native",
+          "sourceId": "phylacine-1.2",
+          "geometryKind": "expert_polygon"
+        },
+        "geometry": {
+          "type": "MultiPolygon",
+          "coordinates": [
+            [
+              [
+                [58, 46.27],
+                [62, 46.27],
+                [62, 45.19],
+                [63, 45.19],
+                [63, 46.27],
+                [65, 46.27],
+                [65, 47.36],
+                [64, 47.36],
+                [64, 48.48],
+                [61, 48.48],
+                [61, 47.36],
+                [60, 47.36],
+                [60, 48.48],
+                [59, 48.48],
+                [59, 47.36],
+                [58, 47.36],
+                [58, 46.27]
+              ]
+            ],
+            [
+              [
+                [74, 45.19],
+                [75, 45.19],
+                [75, 44.14],
+                [77, 44.14],
+                [77, 45.19],
+                [79, 45.19],
+                [79, 46.27],
+                [77, 46.27],
+                [77, 47.36],
+                [75, 47.36],
+                [75, 46.27],
+                [74, 46.27],
+                [74, 45.19]
+              ]
+            ]
+          ]
+        }
+      }
+    ]
+  }
+}

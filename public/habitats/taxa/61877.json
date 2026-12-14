@@ -1,0 +1,86 @@
+{
+  "schemaVersion": 1,
+  "taxid": 61877,
+  "scientificName": "Ctenomys opimus",
+  "primarySource": "phylacine-1.2",
+  "geometryKind": "expert_polygon",
+  "bbox": [-71, -29.75, -65, -15.87],
+  "centroid": [-67.59, -21.98],
+  "summary": {
+    "areaKm2": 519798,
+    "bbox": [-71, -29.75, -65, -15.87],
+    "centroid": [-67.59, -21.98],
+    "realms": ["terrestrial"],
+    "realm": "terrestrial",
+    "iucnStatus": null,
+    "quality": "expert"
+  },
+  "provenance": {
+    "sources": [
+      {
+        "sourceId": "phylacine-1.2",
+        "role": "range",
+        "sourceName": "PHYLACINE 1.2.1 (Current Mammal Ranges)",
+        "shortLabel": "PHYLACINE 1.2",
+        "sourceUrl": "https://github.com/MegaPast2Future/PHYLACINE_1.2/blob/master/Data/Ranges/Current/Ctenomys_opimus.tif",
+        "license": "CC-BY-4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+        "datasetVersion": "1.2.1",
+        "fetchedAt": "2026-12-14",
+        "matchMethod": "exact_binomial",
+        "externalTaxonKey": "Ctenomys_opimus",
+        "matchedName": "Ctenomys opimus",
+        "granularity": "96.5 km Behrmann equal-area grid vectorized to WGS84",
+        "citation": "Faurby, S., Davis, M., Pedersen, R. Ø., Schowanek, S. D., Antonelli, A., & Svenning, J.-C. (2018). PHYLACINE 1.2: The Phylogenetic Atlas of Mammal Macroecology. Ecology, 99(11), 2626. [Ctenomys opimus; key: Ctenomys_opimus]"
+      }
+    ],
+    "method": "96.5 km Behrmann equal-area grid vectorized to WGS84",
+    "updated": "2026-12-14"
+  },
+  "range": {
+    "type": "FeatureCollection",
+    "features": [
+      {
+        "type": "Feature",
+        "properties": {
+          "presence": "native",
+          "origin": "native",
+          "sourceId": "phylacine-1.2",
+          "geometryKind": "expert_polygon"
+        },
+        "geometry": {
+          "type": "Polygon",
+          "coordinates": [
+            [
+              [-71, -17.43],
+              [-70, -17.43],
+              [-70, -19.02],
+              [-69, -19.02],
+              [-69, -22.22],
+              [-68, -22.22],
+              [-68, -23.86],
+              [-69, -23.86],
+              [-69, -27.19],
+              [-70, -27.19],
+              [-70, -29.75],
+              [-68, -29.75],
+              [-68, -27.19],
+              [-67, -27.19],
+              [-67, -26.34],
+              [-66, -26.34],
+              [-66, -24.68],
+              [-65, -24.68],
+              [-65, -17.43],
+              [-67, -17.43],
+              [-67, -16.65],
+              [-69, -16.65],
+              [-69, -15.87],
+              [-71, -15.87],
+              [-71, -17.43]
+            ]
+          ]
+        }
+      }
+    ]
+  }
+}

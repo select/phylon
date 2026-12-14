@@ -1,0 +1,77 @@
+{
+  "schemaVersion": 1,
+  "taxid": 1400528,
+  "scientificName": "Olallamys albicauda",
+  "primarySource": "phylacine-1.2",
+  "geometryKind": "expert_polygon",
+  "bbox": [-76, 3.86, -73, 6.88],
+  "centroid": [-74, 4.62],
+  "summary": {
+    "areaKm2": 55781,
+    "bbox": [-76, 3.86, -73, 6.88],
+    "centroid": [-74, 4.62],
+    "realms": ["terrestrial"],
+    "realm": "terrestrial",
+    "iucnStatus": null,
+    "quality": "expert"
+  },
+  "provenance": {
+    "sources": [
+      {
+        "sourceId": "phylacine-1.2",
+        "role": "range",
+        "sourceName": "PHYLACINE 1.2.1 (Current Mammal Ranges)",
+        "shortLabel": "PHYLACINE 1.2",
+        "sourceUrl": "https://github.com/MegaPast2Future/PHYLACINE_1.2/blob/master/Data/Ranges/Current/Olallamys_albicauda.tif",
+        "license": "CC-BY-4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+        "datasetVersion": "1.2.1",
+        "fetchedAt": "2026-12-14",
+        "matchMethod": "exact_binomial",
+        "externalTaxonKey": "Olallamys_albicauda",
+        "matchedName": "Olallamys albicauda",
+        "granularity": "96.5 km Behrmann equal-area grid vectorized to WGS84",
+        "citation": "Faurby, S., Davis, M., Pedersen, R. Ø., Schowanek, S. D., Antonelli, A., & Svenning, J.-C. (2018). PHYLACINE 1.2: The Phylogenetic Atlas of Mammal Macroecology. Ecology, 99(11), 2626. [Olallamys albicauda; key: Olallamys_albicauda]"
+      }
+    ],
+    "method": "96.5 km Behrmann equal-area grid vectorized to WGS84",
+    "updated": "2026-12-14"
+  },
+  "range": {
+    "type": "FeatureCollection",
+    "features": [
+      {
+        "type": "Feature",
+        "properties": {
+          "presence": "native",
+          "origin": "native",
+          "sourceId": "phylacine-1.2",
+          "geometryKind": "expert_polygon"
+        },
+        "geometry": {
+          "type": "MultiPolygon",
+          "coordinates": [
+            [
+              [
+                [-76, 5.37],
+                [-75, 5.37],
+                [-75, 6.88],
+                [-76, 6.88],
+                [-76, 5.37]
+              ]
+            ],
+            [
+              [
+                [-75, 3.86],
+                [-73, 3.86],
+                [-73, 5.37],
+                [-75, 5.37],
+                [-75, 3.86]
+              ]
+            ]
+          ]
+        }
+      }
+    ]
+  }
+}

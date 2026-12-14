@@ -1,0 +1,202 @@
+{
+  "schemaVersion": 1,
+  "taxid": 72544,
+  "scientificName": "Capra sibirica",
+  "primarySource": "phylacine-1.2",
+  "geometryKind": "expert_polygon",
+  "bbox": [66, 30.86, 110, 53.24],
+  "centroid": [88.14, 43.39],
+  "summary": {
+    "areaKm2": 3091847,
+    "bbox": [66, 30.86, 110, 53.24],
+    "centroid": [88.14, 43.39],
+    "realms": ["terrestrial"],
+    "realm": "terrestrial",
+    "iucnStatus": null,
+    "quality": "expert"
+  },
+  "provenance": {
+    "sources": [
+      {
+        "sourceId": "phylacine-1.2",
+        "role": "range",
+        "sourceName": "PHYLACINE 1.2.1 (Current Mammal Ranges)",
+        "shortLabel": "PHYLACINE 1.2",
+        "sourceUrl": "https://github.com/MegaPast2Future/PHYLACINE_1.2/blob/master/Data/Ranges/Current/Capra_sibirica.tif",
+        "license": "CC-BY-4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+        "datasetVersion": "1.2.1",
+        "fetchedAt": "2026-12-14",
+        "matchMethod": "exact_binomial",
+        "externalTaxonKey": "Capra_sibirica",
+        "matchedName": "Capra sibirica",
+        "granularity": "96.5 km Behrmann equal-area grid vectorized to WGS84",
+        "citation": "Faurby, S., Davis, M., Pedersen, R. Ø., Schowanek, S. D., Antonelli, A., & Svenning, J.-C. (2018). PHYLACINE 1.2: The Phylogenetic Atlas of Mammal Macroecology. Ecology, 99(11), 2626. [Capra sibirica; key: Capra_sibirica]"
+      }
+    ],
+    "method": "96.5 km Behrmann equal-area grid vectorized to WGS84",
+    "updated": "2026-12-14"
+  },
+  "range": {
+    "type": "FeatureCollection",
+    "features": [
+      {
+        "type": "Feature",
+        "properties": {
+          "presence": "native",
+          "origin": "native",
+          "sourceId": "phylacine-1.2",
+          "geometryKind": "expert_polygon"
+        },
+        "geometry": {
+          "type": "MultiPolygon",
+          "coordinates": [
+            [
+              [
+                [66, 33.52],
+                [68, 33.52],
+                [68, 35.34],
+                [66, 35.34],
+                [66, 33.52]
+              ]
+            ],
+            [
+              [
+                [67, 38.15],
+                [70, 38.15],
+                [70, 34.42],
+                [72, 34.42],
+                [72, 35.34],
+                [73, 35.34],
+                [73, 34.42],
+                [74, 34.42],
+                [74, 33.52],
+                [75, 33.52],
+                [75, 32.62],
+                [76, 32.62],
+                [76, 31.74],
+                [77, 31.74],
+                [77, 30.86],
+                [79, 30.86],
+                [79, 32.62],
+                [80, 32.62],
+                [80, 33.52],
+                [82, 33.52],
+                [82, 34.42],
+                [85, 34.42],
+                [85, 36.26],
+                [79, 36.26],
+                [79, 37.2],
+                [78, 37.2],
+                [78, 38.15],
+                [77, 38.15],
+                [77, 39.11],
+                [78, 39.11],
+                [78, 40.09],
+                [80, 40.09],
+                [80, 41.07],
+                [84, 41.07],
+                [84, 42.08],
+                [87, 42.08],
+                [87, 41.07],
+                [91, 41.07],
+                [91, 42.08],
+                [96, 42.08],
+                [96, 41.07],
+                [98, 41.07],
+                [98, 42.08],
+                [100, 42.08],
+                [100, 41.07],
+                [103, 41.07],
+                [103, 40.09],
+                [105, 40.09],
+                [105, 39.11],
+                [107, 39.11],
+                [107, 40.09],
+                [109, 40.09],
+                [109, 42.08],
+                [108, 42.08],
+                [108, 43.1],
+                [107, 43.1],
+                [107, 45.19],
+                [106, 45.19],
+                [106, 46.27],
+                [105, 46.27],
+                [105, 45.19],
+                [103, 45.19],
+                [103, 47.36],
+                [100, 47.36],
+                [100, 48.48],
+                [99, 48.48],
+                [99, 49.63],
+                [101, 49.63],
+                [101, 50.8],
+                [102, 50.8],
+                [102, 49.63],
+                [103, 49.63],
+                [103, 50.8],
+                [104, 50.8],
+                [104, 52.01],
+                [100, 52.01],
+                [100, 53.24],
+                [93, 53.24],
+                [93, 52.01],
+                [88, 52.01],
+                [88, 49.63],
+                [85, 49.63],
+                [85, 48.48],
+                [84, 48.48],
+                [84, 47.36],
+                [82, 47.36],
+                [82, 46.27],
+                [80, 46.27],
+                [80, 45.19],
+                [79, 45.19],
+                [79, 43.1],
+                [70, 43.1],
+                [70, 42.08],
+                [69, 42.08],
+                [69, 41.07],
+                [70, 41.07],
+                [70, 40.09],
+                [67, 40.09],
+                [67, 38.15]
+              ],
+              [
+                [84, 44.14],
+                [84, 45.19],
+                [86, 45.19],
+                [86, 46.27],
+                [87, 46.27],
+                [87, 47.36],
+                [88, 47.36],
+                [88, 46.27],
+                [89, 46.27],
+                [89, 45.19],
+                [90, 45.19],
+                [90, 44.14],
+                [84, 44.14]
+              ],
+              [
+                [95, 43.1],
+                [95, 44.14],
+                [96, 44.14],
+                [96, 43.1],
+                [95, 43.1]
+              ]
+            ],
+            [
+              [
+                [109, 44.14],
+                [110, 44.14],
+                [110, 45.19],
+                [109, 45.19],
+                [109, 44.14]
+              ]
+            ]
+          ]
+        }
+      }
+    ]
+  }
+}

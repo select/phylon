@@ -1,0 +1,159 @@
+{
+  "schemaVersion": 1,
+  "taxid": 1041418,
+  "scientificName": "Jaculus blanfordi",
+  "primarySource": "phylacine-1.2",
+  "geometryKind": "expert_polygon",
+  "bbox": [50, 24.08, 71, 44.14],
+  "centroid": [58.63, 33.54],
+  "summary": {
+    "areaKm2": 2070030,
+    "bbox": [50, 24.08, 71, 44.14],
+    "centroid": [58.63, 33.54],
+    "realms": ["terrestrial"],
+    "realm": "terrestrial",
+    "iucnStatus": null,
+    "quality": "expert"
+  },
+  "provenance": {
+    "sources": [
+      {
+        "sourceId": "phylacine-1.2",
+        "role": "range",
+        "sourceName": "PHYLACINE 1.2.1 (Current Mammal Ranges)",
+        "shortLabel": "PHYLACINE 1.2",
+        "sourceUrl": "https://github.com/MegaPast2Future/PHYLACINE_1.2/blob/master/Data/Ranges/Current/Jaculus_blanfordi.tif",
+        "license": "CC-BY-4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+        "datasetVersion": "1.2.1",
+        "fetchedAt": "2026-12-14",
+        "matchMethod": "exact_binomial",
+        "externalTaxonKey": "Jaculus_blanfordi",
+        "matchedName": "Jaculus blanfordi",
+        "granularity": "96.5 km Behrmann equal-area grid vectorized to WGS84",
+        "citation": "Faurby, S., Davis, M., Pedersen, R. Ø., Schowanek, S. D., Antonelli, A., & Svenning, J.-C. (2018). PHYLACINE 1.2: The Phylogenetic Atlas of Mammal Macroecology. Ecology, 99(11), 2626. [Jaculus blanfordi; key: Jaculus_blanfordi]"
+      }
+    ],
+    "method": "96.5 km Behrmann equal-area grid vectorized to WGS84",
+    "updated": "2026-12-14"
+  },
+  "range": {
+    "type": "FeatureCollection",
+    "features": [
+      {
+        "type": "Feature",
+        "properties": {
+          "presence": "native",
+          "origin": "native",
+          "sourceId": "phylacine-1.2",
+          "geometryKind": "expert_polygon"
+        },
+        "geometry": {
+          "type": "MultiPolygon",
+          "coordinates": [
+            [
+              [
+                [50, 33.52],
+                [51, 33.52],
+                [51, 32.62],
+                [52, 32.62],
+                [52, 26.57],
+                [53, 26.57],
+                [53, 25.74],
+                [56, 25.74],
+                [56, 26.57],
+                [57, 26.57],
+                [57, 24.91],
+                [61, 24.91],
+                [61, 24.08],
+                [62, 24.08],
+                [62, 25.74],
+                [63, 25.74],
+                [63, 27.42],
+                [66, 27.42],
+                [66, 28.27],
+                [67, 28.27],
+                [67, 29.99],
+                [68, 29.99],
+                [68, 31.74],
+                [65, 31.74],
+                [65, 30.86],
+                [64, 30.86],
+                [64, 32.62],
+                [63, 32.62],
+                [63, 33.52],
+                [62, 33.52],
+                [62, 34.42],
+                [61, 34.42],
+                [61, 36.26],
+                [62, 36.26],
+                [62, 37.2],
+                [63, 37.2],
+                [63, 39.11],
+                [65, 39.11],
+                [65, 42.08],
+                [64, 42.08],
+                [64, 43.1],
+                [62, 43.1],
+                [62, 44.14],
+                [61, 44.14],
+                [61, 43.1],
+                [57, 43.1],
+                [57, 42.08],
+                [56, 42.08],
+                [56, 41.07],
+                [52, 41.07],
+                [52, 39.11],
+                [53, 39.11],
+                [53, 37.2],
+                [55, 37.2],
+                [55, 38.15],
+                [58, 38.15],
+                [58, 36.26],
+                [55, 36.26],
+                [55, 35.34],
+                [51, 35.34],
+                [51, 34.42],
+                [50, 34.42],
+                [50, 33.52]
+              ],
+              [
+                [63, 39.11],
+                [60, 39.11],
+                [60, 40.09],
+                [59, 40.09],
+                [59, 41.07],
+                [61, 41.07],
+                [61, 40.09],
+                [63, 40.09],
+                [63, 39.11]
+              ],
+              [
+                [53, 32.62],
+                [53, 33.52],
+                [56, 33.52],
+                [56, 32.62],
+                [53, 32.62]
+              ]
+            ],
+            [
+              [
+                [65, 35.34],
+                [70, 35.34],
+                [70, 36.26],
+                [71, 36.26],
+                [71, 38.15],
+                [69, 38.15],
+                [69, 37.2],
+                [66, 37.2],
+                [66, 38.15],
+                [65, 38.15],
+                [65, 35.34]
+              ]
+            ]
+          ]
+        }
+      }
+    ]
+  }
+}

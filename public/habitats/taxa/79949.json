@@ -1,0 +1,88 @@
+{
+  "schemaVersion": 1,
+  "taxid": 79949,
+  "scientificName": "Lemmus lemmus",
+  "primarySource": "phylacine-1.2",
+  "geometryKind": "expert_polygon",
+  "bbox": [4, 57.19, 42, 70.97],
+  "centroid": [20.79, 65.41],
+  "summary": {
+    "areaKm2": 1244616,
+    "bbox": [4, 57.19, 42, 70.97],
+    "centroid": [20.79, 65.41],
+    "realms": ["terrestrial"],
+    "realm": "terrestrial",
+    "iucnStatus": null,
+    "quality": "expert"
+  },
+  "provenance": {
+    "sources": [
+      {
+        "sourceId": "phylacine-1.2",
+        "role": "range",
+        "sourceName": "PHYLACINE 1.2.1 (Current Mammal Ranges)",
+        "shortLabel": "PHYLACINE 1.2",
+        "sourceUrl": "https://github.com/MegaPast2Future/PHYLACINE_1.2/blob/master/Data/Ranges/Current/Lemmus_lemmus.tif",
+        "license": "CC-BY-4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+        "datasetVersion": "1.2.1",
+        "fetchedAt": "2026-12-14",
+        "matchMethod": "exact_binomial",
+        "externalTaxonKey": "Lemmus_lemmus",
+        "matchedName": "Lemmus lemmus",
+        "granularity": "96.5 km Behrmann equal-area grid vectorized to WGS84",
+        "citation": "Faurby, S., Davis, M., Pedersen, R. Ø., Schowanek, S. D., Antonelli, A., & Svenning, J.-C. (2018). PHYLACINE 1.2: The Phylogenetic Atlas of Mammal Macroecology. Ecology, 99(11), 2626. [Lemmus lemmus; key: Lemmus_lemmus]"
+      }
+    ],
+    "method": "96.5 km Behrmann equal-area grid vectorized to WGS84",
+    "updated": "2026-12-14"
+  },
+  "range": {
+    "type": "FeatureCollection",
+    "features": [
+      {
+        "type": "Feature",
+        "properties": {
+          "presence": "native",
+          "origin": "native",
+          "sourceId": "phylacine-1.2",
+          "geometryKind": "expert_polygon"
+        },
+        "geometry": {
+          "type": "Polygon",
+          "coordinates": [
+            [
+              [4, 58.61],
+              [5, 58.61],
+              [5, 57.19],
+              [13, 57.19],
+              [13, 58.61],
+              [15, 58.61],
+              [15, 60.08],
+              [16, 60.08],
+              [16, 61.62],
+              [17, 61.62],
+              [17, 63.24],
+              [19, 63.24],
+              [19, 64.96],
+              [42, 64.96],
+              [42, 68.79],
+              [34, 68.79],
+              [34, 70.97],
+              [16, 70.97],
+              [16, 68.79],
+              [11, 68.79],
+              [11, 64.96],
+              [8, 64.96],
+              [8, 63.24],
+              [5, 63.24],
+              [5, 61.62],
+              [4, 61.62],
+              [4, 58.61]
+            ]
+          ]
+        }
+      }
+    ]
+  }
+}

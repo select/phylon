@@ -1,0 +1,85 @@
+{
+  "schemaVersion": 1,
+  "taxid": 526885,
+  "scientificName": "Praomys mutoni",
+  "primarySource": "phylacine-1.2",
+  "geometryKind": "expert_polygon",
+  "bbox": [23, -2.15, 29, 1.6],
+  "centroid": [25, 0.6],
+  "summary": {
+    "areaKm2": 64903,
+    "bbox": [23, -2.15, 29, 1.6],
+    "centroid": [25, 0.6],
+    "realms": ["terrestrial"],
+    "realm": "terrestrial",
+    "iucnStatus": null,
+    "quality": "expert"
+  },
+  "provenance": {
+    "sources": [
+      {
+        "sourceId": "phylacine-1.2",
+        "role": "range",
+        "sourceName": "PHYLACINE 1.2.1 (Current Mammal Ranges)",
+        "shortLabel": "PHYLACINE 1.2",
+        "sourceUrl": "https://github.com/MegaPast2Future/PHYLACINE_1.2/blob/master/Data/Ranges/Current/Praomys_mutoni.tif",
+        "license": "CC-BY-4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+        "datasetVersion": "1.2.1",
+        "fetchedAt": "2026-12-14",
+        "matchMethod": "exact_binomial",
+        "externalTaxonKey": "Praomys_mutoni",
+        "matchedName": "Praomys mutoni",
+        "granularity": "96.5 km Behrmann equal-area grid vectorized to WGS84",
+        "citation": "Faurby, S., Davis, M., Pedersen, R. Ø., Schowanek, S. D., Antonelli, A., & Svenning, J.-C. (2018). PHYLACINE 1.2: The Phylogenetic Atlas of Mammal Macroecology. Ecology, 99(11), 2626. [Praomys mutoni; key: Praomys_mutoni]"
+      }
+    ],
+    "method": "96.5 km Behrmann equal-area grid vectorized to WGS84",
+    "updated": "2026-12-14"
+  },
+  "range": {
+    "type": "FeatureCollection",
+    "features": [
+      {
+        "type": "Feature",
+        "properties": {
+          "presence": "native",
+          "origin": "native",
+          "sourceId": "phylacine-1.2",
+          "geometryKind": "expert_polygon"
+        },
+        "geometry": {
+          "type": "MultiPolygon",
+          "coordinates": [
+            [
+              [
+                [23, 0.85],
+                [24, 0.85],
+                [24, 0.1],
+                [25, 0.1],
+                [25, -0.65],
+                [26, -0.65],
+                [26, 0.1],
+                [27, 0.1],
+                [27, 0.85],
+                [25, 0.85],
+                [25, 1.6],
+                [23, 1.6],
+                [23, 0.85]
+              ]
+            ],
+            [
+              [
+                [28, -2.15],
+                [29, -2.15],
+                [29, -1.4],
+                [28, -1.4],
+                [28, -2.15]
+              ]
+            ]
+          ]
+        }
+      }
+    ]
+  }
+}

@@ -1,0 +1,98 @@
+{
+  "schemaVersion": 1,
+  "taxid": 132257,
+  "scientificName": "Cerradomys maracajuensis",
+  "primarySource": "phylacine-1.2",
+  "geometryKind": "expert_polygon",
+  "bbox": [-62, -24.68, -47, -12.77],
+  "centroid": [-55.02, -18.46],
+  "summary": {
+    "areaKm2": 1216111,
+    "bbox": [-62, -24.68, -47, -12.77],
+    "centroid": [-55.02, -18.46],
+    "realms": ["terrestrial"],
+    "realm": "terrestrial",
+    "iucnStatus": null,
+    "quality": "expert"
+  },
+  "provenance": {
+    "sources": [
+      {
+        "sourceId": "phylacine-1.2",
+        "role": "range",
+        "sourceName": "PHYLACINE 1.2.1 (Current Mammal Ranges)",
+        "shortLabel": "PHYLACINE 1.2",
+        "sourceUrl": "https://github.com/MegaPast2Future/PHYLACINE_1.2/blob/master/Data/Ranges/Current/Cerradomys_maracajuensis.tif",
+        "license": "CC-BY-4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+        "datasetVersion": "1.2.1",
+        "fetchedAt": "2026-12-14",
+        "matchMethod": "exact_binomial",
+        "externalTaxonKey": "Cerradomys_maracajuensis",
+        "matchedName": "Cerradomys maracajuensis",
+        "granularity": "96.5 km Behrmann equal-area grid vectorized to WGS84",
+        "citation": "Faurby, S., Davis, M., Pedersen, R. Ø., Schowanek, S. D., Antonelli, A., & Svenning, J.-C. (2018). PHYLACINE 1.2: The Phylogenetic Atlas of Mammal Macroecology. Ecology, 99(11), 2626. [Cerradomys maracajuensis; key: Cerradomys_maracajuensis]"
+      }
+    ],
+    "method": "96.5 km Behrmann equal-area grid vectorized to WGS84",
+    "updated": "2026-12-14"
+  },
+  "range": {
+    "type": "FeatureCollection",
+    "features": [
+      {
+        "type": "Feature",
+        "properties": {
+          "presence": "native",
+          "origin": "native",
+          "sourceId": "phylacine-1.2",
+          "geometryKind": "expert_polygon"
+        },
+        "geometry": {
+          "type": "Polygon",
+          "coordinates": [
+            [
+              [-62, -15.87],
+              [-61, -15.87],
+              [-61, -17.43],
+              [-60, -17.43],
+              [-60, -19.02],
+              [-59, -19.02],
+              [-59, -21.42],
+              [-58, -21.42],
+              [-58, -23.86],
+              [-57, -23.86],
+              [-57, -24.68],
+              [-54, -24.68],
+              [-54, -23.04],
+              [-52, -23.04],
+              [-52, -22.22],
+              [-50, -22.22],
+              [-50, -21.42],
+              [-48, -21.42],
+              [-48, -20.61],
+              [-47, -20.61],
+              [-47, -18.22],
+              [-48, -18.22],
+              [-48, -17.43],
+              [-50, -17.43],
+              [-50, -16.65],
+              [-51, -16.65],
+              [-51, -15.87],
+              [-52, -15.87],
+              [-52, -15.09],
+              [-54, -15.09],
+              [-54, -14.31],
+              [-55, -14.31],
+              [-55, -13.54],
+              [-58, -13.54],
+              [-58, -12.77],
+              [-62, -12.77],
+              [-62, -15.87]
+            ]
+          ]
+        }
+      }
+    ]
+  }
+}

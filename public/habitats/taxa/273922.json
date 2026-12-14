@@ -1,0 +1,94 @@
+{
+  "schemaVersion": 1,
+  "taxid": 273922,
+  "scientificName": "Mus haussa",
+  "primarySource": "phylacine-1.2",
+  "geometryKind": "expert_polygon",
+  "bbox": [-18, 9.91, 20, 18.44],
+  "centroid": [1.52, 13.87],
+  "summary": {
+    "areaKm2": 2961537,
+    "bbox": [-18, 9.91, 20, 18.44],
+    "centroid": [1.52, 13.87],
+    "realms": ["terrestrial"],
+    "realm": "terrestrial",
+    "iucnStatus": null,
+    "quality": "expert"
+  },
+  "provenance": {
+    "sources": [
+      {
+        "sourceId": "phylacine-1.2",
+        "role": "range",
+        "sourceName": "PHYLACINE 1.2.1 (Current Mammal Ranges)",
+        "shortLabel": "PHYLACINE 1.2",
+        "sourceUrl": "https://github.com/MegaPast2Future/PHYLACINE_1.2/blob/master/Data/Ranges/Current/Mus_haussa.tif",
+        "license": "CC-BY-4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+        "datasetVersion": "1.2.1",
+        "fetchedAt": "2026-12-14",
+        "matchMethod": "exact_binomial",
+        "externalTaxonKey": "Mus_haussa",
+        "matchedName": "Mus haussa",
+        "granularity": "96.5 km Behrmann equal-area grid vectorized to WGS84",
+        "citation": "Faurby, S., Davis, M., Pedersen, R. Ø., Schowanek, S. D., Antonelli, A., & Svenning, J.-C. (2018). PHYLACINE 1.2: The Phylogenetic Atlas of Mammal Macroecology. Ecology, 99(11), 2626. [Mus haussa; key: Mus_haussa]"
+      }
+    ],
+    "method": "96.5 km Behrmann equal-area grid vectorized to WGS84",
+    "updated": "2026-12-14"
+  },
+  "range": {
+    "type": "FeatureCollection",
+    "features": [
+      {
+        "type": "Feature",
+        "properties": {
+          "presence": "native",
+          "origin": "native",
+          "sourceId": "phylacine-1.2",
+          "geometryKind": "expert_polygon"
+        },
+        "geometry": {
+          "type": "Polygon",
+          "coordinates": [
+            [
+              [-18, 13.75],
+              [-17, 13.75],
+              [-17, 12.98],
+              [-13, 12.98],
+              [-13, 12.21],
+              [-11, 12.21],
+              [-11, 11.44],
+              [-9, 11.44],
+              [-9, 10.68],
+              [-7, 10.68],
+              [-7, 9.91],
+              [16, 9.91],
+              [16, 10.68],
+              [19, 10.68],
+              [19, 11.44],
+              [20, 11.44],
+              [20, 16.08],
+              [19, 16.08],
+              [19, 16.86],
+              [15, 16.86],
+              [15, 16.08],
+              [9, 16.08],
+              [9, 16.86],
+              [3, 16.86],
+              [3, 17.65],
+              [-2, 17.65],
+              [-2, 18.44],
+              [-6, 18.44],
+              [-6, 17.65],
+              [-17, 17.65],
+              [-17, 15.3],
+              [-18, 15.3],
+              [-18, 13.75]
+            ]
+          ]
+        }
+      }
+    ]
+  }
+}

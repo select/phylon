@@ -1,0 +1,88 @@
+{
+  "schemaVersion": 1,
+  "taxid": 33560,
+  "scientificName": "Dasykaluta rosamondae",
+  "primarySource": "phylacine-1.2",
+  "geometryKind": "expert_polygon",
+  "bbox": [113, -25.51, 125, -19.81],
+  "centroid": [119.02, -22.8],
+  "summary": {
+    "areaKm2": 575782,
+    "bbox": [113, -25.51, 125, -19.81],
+    "centroid": [119.02, -22.8],
+    "realms": ["terrestrial"],
+    "realm": "terrestrial",
+    "iucnStatus": null,
+    "quality": "expert"
+  },
+  "provenance": {
+    "sources": [
+      {
+        "sourceId": "phylacine-1.2",
+        "role": "range",
+        "sourceName": "PHYLACINE 1.2.1 (Current Mammal Ranges)",
+        "shortLabel": "PHYLACINE 1.2",
+        "sourceUrl": "https://github.com/MegaPast2Future/PHYLACINE_1.2/blob/master/Data/Ranges/Current/Dasykaluta_rosamondae.tif",
+        "license": "CC-BY-4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+        "datasetVersion": "1.2.1",
+        "fetchedAt": "2026-12-14",
+        "matchMethod": "exact_binomial",
+        "externalTaxonKey": "Dasykaluta_rosamondae",
+        "matchedName": "Dasykaluta rosamondae",
+        "granularity": "96.5 km Behrmann equal-area grid vectorized to WGS84",
+        "citation": "Faurby, S., Davis, M., Pedersen, R. Ø., Schowanek, S. D., Antonelli, A., & Svenning, J.-C. (2018). PHYLACINE 1.2: The Phylogenetic Atlas of Mammal Macroecology. Ecology, 99(11), 2626. [Dasykaluta rosamondae; key: Dasykaluta_rosamondae]"
+      }
+    ],
+    "method": "96.5 km Behrmann equal-area grid vectorized to WGS84",
+    "updated": "2026-12-14"
+  },
+  "range": {
+    "type": "FeatureCollection",
+    "features": [
+      {
+        "type": "Feature",
+        "properties": {
+          "presence": "native",
+          "origin": "native",
+          "sourceId": "phylacine-1.2",
+          "geometryKind": "expert_polygon"
+        },
+        "geometry": {
+          "type": "Polygon",
+          "coordinates": [
+            [
+              [113, -23.86],
+              [114, -23.86],
+              [114, -24.68],
+              [115, -24.68],
+              [115, -25.51],
+              [116, -25.51],
+              [116, -23.86],
+              [117, -23.86],
+              [117, -24.68],
+              [119, -24.68],
+              [119, -25.51],
+              [124, -25.51],
+              [124, -24.68],
+              [125, -24.68],
+              [125, -22.22],
+              [123, -22.22],
+              [123, -21.42],
+              [122, -21.42],
+              [122, -20.61],
+              [121, -20.61],
+              [121, -19.81],
+              [116, -19.81],
+              [116, -20.61],
+              [115, -20.61],
+              [115, -21.42],
+              [113, -21.42],
+              [113, -23.86]
+            ]
+          ]
+        }
+      }
+    ]
+  }
+}

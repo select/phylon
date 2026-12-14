@@ -1,0 +1,116 @@
+{
+  "schemaVersion": 1,
+  "taxid": 1416742,
+  "scientificName": "Aethomys hindei",
+  "primarySource": "phylacine-1.2",
+  "geometryKind": "expert_polygon",
+  "bbox": [11, -5.16, 41, 9.91],
+  "centroid": [28.57, 4],
+  "summary": {
+    "areaKm2": 2933065,
+    "bbox": [11, -5.16, 41, 9.91],
+    "centroid": [28.57, 4],
+    "realms": ["terrestrial"],
+    "realm": "terrestrial",
+    "iucnStatus": null,
+    "quality": "expert"
+  },
+  "provenance": {
+    "sources": [
+      {
+        "sourceId": "phylacine-1.2",
+        "role": "range",
+        "sourceName": "PHYLACINE 1.2.1 (Current Mammal Ranges)",
+        "shortLabel": "PHYLACINE 1.2",
+        "sourceUrl": "https://github.com/MegaPast2Future/PHYLACINE_1.2/blob/master/Data/Ranges/Current/Aethomys_hindei.tif",
+        "license": "CC-BY-4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+        "datasetVersion": "1.2.1",
+        "fetchedAt": "2026-12-14",
+        "matchMethod": "exact_binomial",
+        "externalTaxonKey": "Aethomys_hindei",
+        "matchedName": "Aethomys hindei",
+        "granularity": "96.5 km Behrmann equal-area grid vectorized to WGS84",
+        "citation": "Faurby, S., Davis, M., Pedersen, R. Ø., Schowanek, S. D., Antonelli, A., & Svenning, J.-C. (2018). PHYLACINE 1.2: The Phylogenetic Atlas of Mammal Macroecology. Ecology, 99(11), 2626. [Aethomys hindei; key: Aethomys_hindei]"
+      }
+    ],
+    "method": "96.5 km Behrmann equal-area grid vectorized to WGS84",
+    "updated": "2026-12-14"
+  },
+  "range": {
+    "type": "FeatureCollection",
+    "features": [
+      {
+        "type": "Feature",
+        "properties": {
+          "presence": "native",
+          "origin": "native",
+          "sourceId": "phylacine-1.2",
+          "geometryKind": "expert_polygon"
+        },
+        "geometry": {
+          "type": "Polygon",
+          "coordinates": [
+            [
+              [11, 5.37],
+              [12, 5.37],
+              [12, 4.61],
+              [18, 4.61],
+              [18, 3.86],
+              [23, 3.86],
+              [23, 3.11],
+              [25, 3.11],
+              [25, 2.36],
+              [26, 2.36],
+              [26, 1.6],
+              [27, 1.6],
+              [27, 0.85],
+              [28, 0.85],
+              [28, 0.1],
+              [29, 0.1],
+              [29, -0.65],
+              [30, -0.65],
+              [30, -2.15],
+              [31, -2.15],
+              [31, -3.65],
+              [32, -3.65],
+              [32, -4.41],
+              [34, -4.41],
+              [34, -2.9],
+              [36, -2.9],
+              [36, -3.65],
+              [38, -3.65],
+              [38, -4.41],
+              [39, -4.41],
+              [39, -5.16],
+              [40, -5.16],
+              [40, -3.65],
+              [41, -3.65],
+              [41, 3.86],
+              [40, 3.86],
+              [40, 5.37],
+              [39, 5.37],
+              [39, 6.12],
+              [38, 6.12],
+              [38, 6.88],
+              [36, 6.88],
+              [36, 7.63],
+              [35, 7.63],
+              [35, 8.39],
+              [31, 8.39],
+              [31, 9.15],
+              [24, 9.15],
+              [24, 9.91],
+              [13, 9.91],
+              [13, 9.15],
+              [12, 9.15],
+              [12, 7.63],
+              [11, 7.63],
+              [11, 5.37]
+            ]
+          ]
+        }
+      }
+    ]
+  }
+}

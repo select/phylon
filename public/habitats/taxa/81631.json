@@ -1,0 +1,78 @@
+{
+  "schemaVersion": 1,
+  "taxid": 81631,
+  "scientificName": "Acomys subspinosus",
+  "primarySource": "phylacine-1.2",
+  "geometryKind": "expert_polygon",
+  "bbox": [17, -35.09, 24, -31.49],
+  "centroid": [20.5, -33.36],
+  "summary": {
+    "areaKm2": 157774,
+    "bbox": [17, -35.09, 24, -31.49],
+    "centroid": [20.5, -33.36],
+    "realms": ["terrestrial"],
+    "realm": "terrestrial",
+    "iucnStatus": null,
+    "quality": "expert"
+  },
+  "provenance": {
+    "sources": [
+      {
+        "sourceId": "phylacine-1.2",
+        "role": "range",
+        "sourceName": "PHYLACINE 1.2.1 (Current Mammal Ranges)",
+        "shortLabel": "PHYLACINE 1.2",
+        "sourceUrl": "https://github.com/MegaPast2Future/PHYLACINE_1.2/blob/master/Data/Ranges/Current/Acomys_subspinosus.tif",
+        "license": "CC-BY-4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+        "datasetVersion": "1.2.1",
+        "fetchedAt": "2026-12-14",
+        "matchMethod": "exact_binomial",
+        "externalTaxonKey": "Acomys_subspinosus",
+        "matchedName": "Acomys subspinosus",
+        "granularity": "96.5 km Behrmann equal-area grid vectorized to WGS84",
+        "citation": "Faurby, S., Davis, M., Pedersen, R. Ø., Schowanek, S. D., Antonelli, A., & Svenning, J.-C. (2018). PHYLACINE 1.2: The Phylogenetic Atlas of Mammal Macroecology. Ecology, 99(11), 2626. [Acomys subspinosus; key: Acomys_subspinosus]"
+      }
+    ],
+    "method": "96.5 km Behrmann equal-area grid vectorized to WGS84",
+    "updated": "2026-12-14"
+  },
+  "range": {
+    "type": "FeatureCollection",
+    "features": [
+      {
+        "type": "Feature",
+        "properties": {
+          "presence": "native",
+          "origin": "native",
+          "sourceId": "phylacine-1.2",
+          "geometryKind": "expert_polygon"
+        },
+        "geometry": {
+          "type": "Polygon",
+          "coordinates": [
+            [
+              [17, -33.27],
+              [18, -33.27],
+              [18, -34.17],
+              [19, -34.17],
+              [19, -35.09],
+              [22, -35.09],
+              [22, -34.17],
+              [24, -34.17],
+              [24, -32.38],
+              [21, -32.38],
+              [21, -33.27],
+              [20, -33.27],
+              [20, -31.49],
+              [18, -31.49],
+              [18, -32.38],
+              [17, -32.38],
+              [17, -33.27]
+            ]
+          ]
+        }
+      }
+    ]
+  }
+}

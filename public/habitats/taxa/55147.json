@@ -1,0 +1,100 @@
+{
+  "schemaVersion": 1,
+  "taxid": 55147,
+  "scientificName": "Glirulus japonicus",
+  "primarySource": "phylacine-1.2",
+  "geometryKind": "expert_polygon",
+  "bbox": [129, 29.99, 143, 42.08],
+  "centroid": [136.69, 35.79],
+  "summary": {
+    "areaKm2": 575502,
+    "bbox": [129, 29.99, 143, 42.08],
+    "centroid": [136.69, 35.79],
+    "realms": ["terrestrial"],
+    "realm": "terrestrial",
+    "iucnStatus": null,
+    "quality": "expert"
+  },
+  "provenance": {
+    "sources": [
+      {
+        "sourceId": "phylacine-1.2",
+        "role": "range",
+        "sourceName": "PHYLACINE 1.2.1 (Current Mammal Ranges)",
+        "shortLabel": "PHYLACINE 1.2",
+        "sourceUrl": "https://github.com/MegaPast2Future/PHYLACINE_1.2/blob/master/Data/Ranges/Current/Glirulus_japonicus.tif",
+        "license": "CC-BY-4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+        "datasetVersion": "1.2.1",
+        "fetchedAt": "2026-12-14",
+        "matchMethod": "exact_binomial",
+        "externalTaxonKey": "Glirulus_japonicus",
+        "matchedName": "Glirulus japonicus",
+        "granularity": "96.5 km Behrmann equal-area grid vectorized to WGS84",
+        "citation": "Faurby, S., Davis, M., Pedersen, R. Ø., Schowanek, S. D., Antonelli, A., & Svenning, J.-C. (2018). PHYLACINE 1.2: The Phylogenetic Atlas of Mammal Macroecology. Ecology, 99(11), 2626. [Glirulus japonicus; key: Glirulus_japonicus]"
+      }
+    ],
+    "method": "96.5 km Behrmann equal-area grid vectorized to WGS84",
+    "updated": "2026-12-14"
+  },
+  "range": {
+    "type": "FeatureCollection",
+    "features": [
+      {
+        "type": "Feature",
+        "properties": {
+          "presence": "native",
+          "origin": "native",
+          "sourceId": "phylacine-1.2",
+          "geometryKind": "expert_polygon"
+        },
+        "geometry": {
+          "type": "Polygon",
+          "coordinates": [
+            [
+              [129, 32.62],
+              [130, 32.62],
+              [130, 29.99],
+              [131, 29.99],
+              [131, 30.86],
+              [132, 30.86],
+              [132, 31.74],
+              [134, 31.74],
+              [134, 32.62],
+              [137, 32.62],
+              [137, 34.42],
+              [138, 34.42],
+              [138, 33.52],
+              [139, 33.52],
+              [139, 34.42],
+              [140, 34.42],
+              [140, 35.34],
+              [141, 35.34],
+              [141, 36.26],
+              [142, 36.26],
+              [142, 38.15],
+              [143, 38.15],
+              [143, 40.09],
+              [142, 40.09],
+              [142, 42.08],
+              [140, 42.08],
+              [140, 41.07],
+              [139, 41.07],
+              [139, 38.15],
+              [138, 38.15],
+              [138, 37.2],
+              [136, 37.2],
+              [136, 36.26],
+              [133, 36.26],
+              [133, 35.34],
+              [131, 35.34],
+              [131, 33.52],
+              [129, 33.52],
+              [129, 32.62]
+            ]
+          ]
+        }
+      }
+    ]
+  }
+}

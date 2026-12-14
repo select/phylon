@@ -1,0 +1,133 @@
+{
+  "schemaVersion": 1,
+  "taxid": 9419,
+  "scientificName": "Macrotus californicus",
+  "primarySource": "phylacine-1.2",
+  "geometryKind": "expert_polygon",
+  "bbox": [-118, 21.64, -99, 37.2],
+  "centroid": [-112, 29.86],
+  "summary": {
+    "areaKm2": 1095366,
+    "bbox": [-118, 21.64, -99, 37.2],
+    "centroid": [-112, 29.86],
+    "realms": ["terrestrial"],
+    "realm": "terrestrial",
+    "iucnStatus": null,
+    "quality": "expert"
+  },
+  "provenance": {
+    "sources": [
+      {
+        "sourceId": "phylacine-1.2",
+        "role": "range",
+        "sourceName": "PHYLACINE 1.2.1 (Current Mammal Ranges)",
+        "shortLabel": "PHYLACINE 1.2",
+        "sourceUrl": "https://github.com/MegaPast2Future/PHYLACINE_1.2/blob/master/Data/Ranges/Current/Macrotus_californicus.tif",
+        "license": "CC-BY-4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+        "datasetVersion": "1.2.1",
+        "fetchedAt": "2026-12-14",
+        "matchMethod": "exact_binomial",
+        "externalTaxonKey": "Macrotus_californicus",
+        "matchedName": "Macrotus californicus",
+        "granularity": "96.5 km Behrmann equal-area grid vectorized to WGS84",
+        "citation": "Faurby, S., Davis, M., Pedersen, R. Ø., Schowanek, S. D., Antonelli, A., & Svenning, J.-C. (2018). PHYLACINE 1.2: The Phylogenetic Atlas of Mammal Macroecology. Ecology, 99(11), 2626. [Macrotus californicus; key: Macrotus_californicus]"
+      }
+    ],
+    "method": "96.5 km Behrmann equal-area grid vectorized to WGS84",
+    "updated": "2026-12-14"
+  },
+  "range": {
+    "type": "FeatureCollection",
+    "features": [
+      {
+        "type": "Feature",
+        "properties": {
+          "presence": "native",
+          "origin": "native",
+          "sourceId": "phylacine-1.2",
+          "geometryKind": "expert_polygon"
+        },
+        "geometry": {
+          "type": "MultiPolygon",
+          "coordinates": [
+            [
+              [
+                [-118, 31.74],
+                [-117, 31.74],
+                [-117, 29.99],
+                [-116, 29.99],
+                [-116, 29.12],
+                [-115, 29.12],
+                [-115, 28.27],
+                [-116, 28.27],
+                [-116, 27.42],
+                [-115, 27.42],
+                [-115, 26.57],
+                [-114, 26.57],
+                [-114, 25.74],
+                [-113, 25.74],
+                [-113, 24.08],
+                [-112, 24.08],
+                [-112, 23.26],
+                [-111, 23.26],
+                [-111, 22.45],
+                [-109, 22.45],
+                [-109, 24.08],
+                [-108, 24.08],
+                [-108, 23.26],
+                [-107, 23.26],
+                [-107, 24.08],
+                [-106, 24.08],
+                [-106, 25.74],
+                [-107, 25.74],
+                [-107, 28.27],
+                [-108, 28.27],
+                [-108, 30.86],
+                [-109, 30.86],
+                [-109, 33.52],
+                [-110, 33.52],
+                [-110, 34.42],
+                [-111, 34.42],
+                [-111, 36.26],
+                [-112, 36.26],
+                [-112, 37.2],
+                [-115, 37.2],
+                [-115, 36.26],
+                [-116, 36.26],
+                [-116, 34.42],
+                [-117, 34.42],
+                [-117, 33.52],
+                [-118, 33.52],
+                [-118, 31.74]
+              ],
+              [
+                [-109, 24.08],
+                [-110, 24.08],
+                [-110, 24.91],
+                [-109, 24.91],
+                [-109, 24.08]
+              ],
+              [
+                [-111, 25.74],
+                [-111, 26.57],
+                [-110, 26.57],
+                [-110, 25.74],
+                [-111, 25.74]
+              ]
+            ],
+            [
+              [
+                [-101, 21.64],
+                [-99, 21.64],
+                [-99, 24.08],
+                [-101, 24.08],
+                [-101, 21.64]
+              ]
+            ]
+          ]
+        }
+      }
+    ]
+  }
+}

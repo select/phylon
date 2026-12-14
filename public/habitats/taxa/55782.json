@@ -1,0 +1,90 @@
+{
+  "schemaVersion": 1,
+  "taxid": 55782,
+  "scientificName": "Myrmecobius fasciatus",
+  "primarySource": "phylacine-1.2",
+  "geometryKind": "expert_polygon",
+  "bbox": [116, -35.09, 142, -31.49],
+  "centroid": [117.5, -32.7],
+  "summary": {
+    "areaKm2": 92784,
+    "bbox": [116, -35.09, 142, -31.49],
+    "centroid": [117.5, -32.7],
+    "realms": ["terrestrial"],
+    "realm": "terrestrial",
+    "iucnStatus": null,
+    "quality": "expert"
+  },
+  "provenance": {
+    "sources": [
+      {
+        "sourceId": "phylacine-1.2",
+        "role": "range",
+        "sourceName": "PHYLACINE 1.2.1 (Current Mammal Ranges)",
+        "shortLabel": "PHYLACINE 1.2",
+        "sourceUrl": "https://github.com/MegaPast2Future/PHYLACINE_1.2/blob/master/Data/Ranges/Current/Myrmecobius_fasciatus.tif",
+        "license": "CC-BY-4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+        "datasetVersion": "1.2.1",
+        "fetchedAt": "2026-12-14",
+        "matchMethod": "exact_binomial",
+        "externalTaxonKey": "Myrmecobius_fasciatus",
+        "matchedName": "Myrmecobius fasciatus",
+        "granularity": "96.5 km Behrmann equal-area grid vectorized to WGS84",
+        "citation": "Faurby, S., Davis, M., Pedersen, R. Ø., Schowanek, S. D., Antonelli, A., & Svenning, J.-C. (2018). PHYLACINE 1.2: The Phylogenetic Atlas of Mammal Macroecology. Ecology, 99(11), 2626. [Myrmecobius fasciatus; key: Myrmecobius_fasciatus]"
+      }
+    ],
+    "method": "96.5 km Behrmann equal-area grid vectorized to WGS84",
+    "updated": "2026-12-14"
+  },
+  "range": {
+    "type": "FeatureCollection",
+    "features": [
+      {
+        "type": "Feature",
+        "properties": {
+          "presence": "native",
+          "origin": "native",
+          "sourceId": "phylacine-1.2",
+          "geometryKind": "expert_polygon"
+        },
+        "geometry": {
+          "type": "MultiPolygon",
+          "coordinates": [
+            [
+              [
+                [116, -34.17],
+                [117, -34.17],
+                [117, -33.27],
+                [120, -33.27],
+                [120, -32.38],
+                [118, -32.38],
+                [118, -31.49],
+                [116, -31.49],
+                [116, -34.17]
+              ]
+            ],
+            [
+              [
+                [139, -35.09],
+                [140, -35.09],
+                [140, -33.27],
+                [139, -33.27],
+                [139, -35.09]
+              ]
+            ],
+            [
+              [
+                [141, -33.27],
+                [142, -33.27],
+                [142, -32.38],
+                [141, -32.38],
+                [141, -33.27]
+              ]
+            ]
+          ]
+        }
+      }
+    ]
+  }
+}

@@ -1,0 +1,178 @@
+{
+  "schemaVersion": 1,
+  "taxid": 69083,
+  "scientificName": "Niviventer cremoriventer",
+  "primarySource": "phylacine-1.2",
+  "geometryKind": "expert_polygon",
+  "bbox": [97, -8.94, 120, 10.68],
+  "centroid": [104.77, -0.58],
+  "summary": {
+    "areaKm2": 2079078,
+    "bbox": [97, -8.94, 120, 10.68],
+    "centroid": [104.77, -0.58],
+    "realms": ["terrestrial"],
+    "realm": "terrestrial",
+    "iucnStatus": null,
+    "quality": "expert"
+  },
+  "provenance": {
+    "sources": [
+      {
+        "sourceId": "phylacine-1.2",
+        "role": "range",
+        "sourceName": "PHYLACINE 1.2.1 (Current Mammal Ranges)",
+        "shortLabel": "PHYLACINE 1.2",
+        "sourceUrl": "https://github.com/MegaPast2Future/PHYLACINE_1.2/blob/master/Data/Ranges/Current/Niviventer_cremoriventer.tif",
+        "license": "CC-BY-4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+        "datasetVersion": "1.2.1",
+        "fetchedAt": "2026-12-14",
+        "matchMethod": "exact_binomial",
+        "externalTaxonKey": "Niviventer_cremoriventer",
+        "matchedName": "Niviventer cremoriventer",
+        "granularity": "96.5 km Behrmann equal-area grid vectorized to WGS84",
+        "citation": "Faurby, S., Davis, M., Pedersen, R. Ø., Schowanek, S. D., Antonelli, A., & Svenning, J.-C. (2018). PHYLACINE 1.2: The Phylogenetic Atlas of Mammal Macroecology. Ecology, 99(11), 2626. [Niviventer cremoriventer; key: Niviventer_cremoriventer]"
+      }
+    ],
+    "method": "96.5 km Behrmann equal-area grid vectorized to WGS84",
+    "updated": "2026-12-14"
+  },
+  "range": {
+    "type": "FeatureCollection",
+    "features": [
+      {
+        "type": "Feature",
+        "properties": {
+          "presence": "native",
+          "origin": "native",
+          "sourceId": "phylacine-1.2",
+          "geometryKind": "expert_polygon"
+        },
+        "geometry": {
+          "type": "MultiPolygon",
+          "coordinates": [
+            [
+              [
+                [97, 0.1],
+                [98, 0.1],
+                [98, 1.6],
+                [97, 1.6],
+                [97, 0.1]
+              ]
+            ],
+            [
+              [
+                [98, 2.36],
+                [99, 2.36],
+                [99, 3.11],
+                [101, 3.11],
+                [101, 1.6],
+                [103, 1.6],
+                [103, 0.85],
+                [102, 0.85],
+                [102, -4.41],
+                [104, -4.41],
+                [104, -5.91],
+                [105, -5.91],
+                [105, -7.43],
+                [107, -7.43],
+                [107, -8.18],
+                [110, -8.18],
+                [110, -8.94],
+                [116, -8.94],
+                [116, -7.43],
+                [113, -7.43],
+                [113, -6.67],
+                [112, -6.67],
+                [112, -5.91],
+                [110, -5.91],
+                [110, -6.67],
+                [109, -6.67],
+                [109, -5.91],
+                [108, -5.91],
+                [108, -5.16],
+                [106, -5.16],
+                [106, -3.65],
+                [109, -3.65],
+                [109, -2.15],
+                [107, -2.15],
+                [107, -1.4],
+                [105, -1.4],
+                [105, -0.65],
+                [104, -0.65],
+                [104, 0.85],
+                [105, 0.85],
+                [105, 2.36],
+                [106, 2.36],
+                [106, 3.11],
+                [104, 3.11],
+                [104, 6.12],
+                [103, 6.12],
+                [103, 6.88],
+                [102, 6.88],
+                [102, 7.63],
+                [101, 7.63],
+                [101, 9.15],
+                [100, 9.15],
+                [100, 10.68],
+                [98, 10.68],
+                [98, 7.63],
+                [99, 7.63],
+                [99, 6.12],
+                [100, 6.12],
+                [100, 3.86],
+                [99, 3.86],
+                [99, 4.61],
+                [98, 4.61],
+                [98, 2.36]
+              ]
+            ],
+            [
+              [
+                [108, 0.1],
+                [109, 0.1],
+                [109, -2.15],
+                [110, -2.15],
+                [110, -3.65],
+                [114, -3.65],
+                [114, -4.41],
+                [116, -4.41],
+                [116, -3.65],
+                [117, -3.65],
+                [117, -1.4],
+                [118, -1.4],
+                [118, 0.1],
+                [119, 0.1],
+                [119, 3.11],
+                [118, 3.11],
+                [118, 3.86],
+                [119, 3.86],
+                [119, 4.61],
+                [120, 4.61],
+                [120, 6.12],
+                [118, 6.12],
+                [118, 7.63],
+                [116, 7.63],
+                [116, 6.12],
+                [115, 6.12],
+                [115, 5.37],
+                [114, 5.37],
+                [114, 4.61],
+                [113, 4.61],
+                [113, 3.86],
+                [112, 3.86],
+                [112, 3.11],
+                [111, 3.11],
+                [111, 2.36],
+                [109, 2.36],
+                [109, 1.6],
+                [108, 1.6],
+                [108, 0.1]
+              ]
+            ]
+          ]
+        }
+      }
+    ]
+  }
+}

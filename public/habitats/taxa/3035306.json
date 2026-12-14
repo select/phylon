@@ -1,0 +1,70 @@
+{
+  "schemaVersion": 1,
+  "taxid": 3035306,
+  "scientificName": "Ctenomys coludo",
+  "primarySource": "phylacine-1.2",
+  "geometryKind": "expert_polygon",
+  "bbox": [-67, -29.75, -65, -27.19],
+  "centroid": [-65.75, -28.47],
+  "summary": {
+    "areaKm2": 37171,
+    "bbox": [-67, -29.75, -65, -27.19],
+    "centroid": [-65.75, -28.47],
+    "realms": ["terrestrial"],
+    "realm": "terrestrial",
+    "iucnStatus": null,
+    "quality": "expert"
+  },
+  "provenance": {
+    "sources": [
+      {
+        "sourceId": "phylacine-1.2",
+        "role": "range",
+        "sourceName": "PHYLACINE 1.2.1 (Current Mammal Ranges)",
+        "shortLabel": "PHYLACINE 1.2",
+        "sourceUrl": "https://github.com/MegaPast2Future/PHYLACINE_1.2/blob/master/Data/Ranges/Current/Ctenomys_coludo.tif",
+        "license": "CC-BY-4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+        "datasetVersion": "1.2.1",
+        "fetchedAt": "2026-12-14",
+        "matchMethod": "exact_binomial",
+        "externalTaxonKey": "Ctenomys_coludo",
+        "matchedName": "Ctenomys coludo",
+        "granularity": "96.5 km Behrmann equal-area grid vectorized to WGS84",
+        "citation": "Faurby, S., Davis, M., Pedersen, R. Ø., Schowanek, S. D., Antonelli, A., & Svenning, J.-C. (2018). PHYLACINE 1.2: The Phylogenetic Atlas of Mammal Macroecology. Ecology, 99(11), 2626. [Ctenomys coludo; key: Ctenomys_coludo]"
+      }
+    ],
+    "method": "96.5 km Behrmann equal-area grid vectorized to WGS84",
+    "updated": "2026-12-14"
+  },
+  "range": {
+    "type": "FeatureCollection",
+    "features": [
+      {
+        "type": "Feature",
+        "properties": {
+          "presence": "native",
+          "origin": "native",
+          "sourceId": "phylacine-1.2",
+          "geometryKind": "expert_polygon"
+        },
+        "geometry": {
+          "type": "Polygon",
+          "coordinates": [
+            [
+              [-67, -28.89],
+              [-66, -28.89],
+              [-66, -29.75],
+              [-65, -29.75],
+              [-65, -27.19],
+              [-66, -27.19],
+              [-66, -28.03],
+              [-67, -28.03],
+              [-67, -28.89]
+            ]
+          ]
+        }
+      }
+    ]
+  }
+}

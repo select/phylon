@@ -1,0 +1,96 @@
+{
+  "schemaVersion": 1,
+  "taxid": 218787,
+  "scientificName": "Holochilus chacarius",
+  "primarySource": "phylacine-1.2",
+  "geometryKind": "expert_polygon",
+  "bbox": [-66, -34.17, -56, -19.02],
+  "centroid": [-60.73, -25.72],
+  "summary": {
+    "areaKm2": 1011793,
+    "bbox": [-66, -34.17, -56, -19.02],
+    "centroid": [-60.73, -25.72],
+    "realms": ["terrestrial"],
+    "realm": "terrestrial",
+    "iucnStatus": null,
+    "quality": "expert"
+  },
+  "provenance": {
+    "sources": [
+      {
+        "sourceId": "phylacine-1.2",
+        "role": "range",
+        "sourceName": "PHYLACINE 1.2.1 (Current Mammal Ranges)",
+        "shortLabel": "PHYLACINE 1.2",
+        "sourceUrl": "https://github.com/MegaPast2Future/PHYLACINE_1.2/blob/master/Data/Ranges/Current/Holochilus_chacarius.tif",
+        "license": "CC-BY-4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+        "datasetVersion": "1.2.1",
+        "fetchedAt": "2026-12-14",
+        "matchMethod": "exact_binomial",
+        "externalTaxonKey": "Holochilus_chacarius",
+        "matchedName": "Holochilus chacarius",
+        "granularity": "96.5 km Behrmann equal-area grid vectorized to WGS84",
+        "citation": "Faurby, S., Davis, M., Pedersen, R. Ø., Schowanek, S. D., Antonelli, A., & Svenning, J.-C. (2018). PHYLACINE 1.2: The Phylogenetic Atlas of Mammal Macroecology. Ecology, 99(11), 2626. [Holochilus chacarius; key: Holochilus_chacarius]"
+      }
+    ],
+    "method": "96.5 km Behrmann equal-area grid vectorized to WGS84",
+    "updated": "2026-12-14"
+  },
+  "range": {
+    "type": "FeatureCollection",
+    "features": [
+      {
+        "type": "Feature",
+        "properties": {
+          "presence": "native",
+          "origin": "native",
+          "sourceId": "phylacine-1.2",
+          "geometryKind": "expert_polygon"
+        },
+        "geometry": {
+          "type": "Polygon",
+          "coordinates": [
+            [
+              [-66, -27.19],
+              [-64, -27.19],
+              [-64, -28.03],
+              [-63, -28.03],
+              [-63, -31.49],
+              [-62, -31.49],
+              [-62, -33.27],
+              [-61, -33.27],
+              [-61, -34.17],
+              [-59, -34.17],
+              [-59, -32.38],
+              [-60, -32.38],
+              [-60, -31.49],
+              [-59, -31.49],
+              [-59, -30.62],
+              [-58, -30.62],
+              [-58, -29.75],
+              [-57, -29.75],
+              [-57, -26.34],
+              [-56, -26.34],
+              [-56, -23.04],
+              [-57, -23.04],
+              [-57, -22.22],
+              [-58, -22.22],
+              [-58, -20.61],
+              [-59, -20.61],
+              [-59, -19.81],
+              [-60, -19.81],
+              [-60, -19.02],
+              [-64, -19.02],
+              [-64, -22.22],
+              [-65, -22.22],
+              [-65, -26.34],
+              [-66, -26.34],
+              [-66, -27.19]
+            ]
+          ]
+        }
+      }
+    ]
+  }
+}

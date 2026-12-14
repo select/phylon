@@ -1,0 +1,82 @@
+{
+  "schemaVersion": 1,
+  "taxid": 466163,
+  "scientificName": "Phyllomys nigrispinus",
+  "primarySource": "phylacine-1.2",
+  "geometryKind": "expert_polygon",
+  "bbox": [-51, -26.34, -42, -20.61],
+  "centroid": [-47.68, -23.2],
+  "summary": {
+    "areaKm2": 315743,
+    "bbox": [-51, -26.34, -42, -20.61],
+    "centroid": [-47.68, -23.2],
+    "realms": ["terrestrial"],
+    "realm": "terrestrial",
+    "iucnStatus": null,
+    "quality": "expert"
+  },
+  "provenance": {
+    "sources": [
+      {
+        "sourceId": "phylacine-1.2",
+        "role": "range",
+        "sourceName": "PHYLACINE 1.2.1 (Current Mammal Ranges)",
+        "shortLabel": "PHYLACINE 1.2",
+        "sourceUrl": "https://github.com/MegaPast2Future/PHYLACINE_1.2/blob/master/Data/Ranges/Current/Phyllomys_nigrispinus.tif",
+        "license": "CC-BY-4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+        "datasetVersion": "1.2.1",
+        "fetchedAt": "2026-12-14",
+        "matchMethod": "exact_binomial",
+        "externalTaxonKey": "Phyllomys_nigrispinus",
+        "matchedName": "Phyllomys nigrispinus",
+        "granularity": "96.5 km Behrmann equal-area grid vectorized to WGS84",
+        "citation": "Faurby, S., Davis, M., Pedersen, R. Ø., Schowanek, S. D., Antonelli, A., & Svenning, J.-C. (2018). PHYLACINE 1.2: The Phylogenetic Atlas of Mammal Macroecology. Ecology, 99(11), 2626. [Phyllomys nigrispinus; key: Phyllomys_nigrispinus]"
+      }
+    ],
+    "method": "96.5 km Behrmann equal-area grid vectorized to WGS84",
+    "updated": "2026-12-14"
+  },
+  "range": {
+    "type": "FeatureCollection",
+    "features": [
+      {
+        "type": "Feature",
+        "properties": {
+          "presence": "native",
+          "origin": "native",
+          "sourceId": "phylacine-1.2",
+          "geometryKind": "expert_polygon"
+        },
+        "geometry": {
+          "type": "Polygon",
+          "coordinates": [
+            [
+              [-51, -25.51],
+              [-50, -25.51],
+              [-50, -26.34],
+              [-49, -26.34],
+              [-49, -25.51],
+              [-47, -25.51],
+              [-47, -24.68],
+              [-46, -24.68],
+              [-46, -23.86],
+              [-44, -23.86],
+              [-44, -23.04],
+              [-42, -23.04],
+              [-42, -21.42],
+              [-44, -21.42],
+              [-44, -22.22],
+              [-47, -22.22],
+              [-47, -21.42],
+              [-49, -21.42],
+              [-49, -20.61],
+              [-51, -20.61],
+              [-51, -25.51]
+            ]
+          ]
+        }
+      }
+    ]
+  }
+}

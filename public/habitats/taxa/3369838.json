@@ -1,0 +1,97 @@
+{
+  "schemaVersion": 1,
+  "taxid": 3369838,
+  "scientificName": "Crocidura smithii",
+  "primarySource": "phylacine-1.2",
+  "geometryKind": "expert_polygon",
+  "bbox": [-15, 5.37, 45, 16.86],
+  "centroid": [42.35, 8.62],
+  "summary": {
+    "areaKm2": 371091,
+    "bbox": [-15, 5.37, 45, 16.86],
+    "centroid": [42.35, 8.62],
+    "realms": ["terrestrial"],
+    "realm": "terrestrial",
+    "iucnStatus": null,
+    "quality": "expert"
+  },
+  "provenance": {
+    "sources": [
+      {
+        "sourceId": "phylacine-1.2",
+        "role": "range",
+        "sourceName": "PHYLACINE 1.2.1 (Current Mammal Ranges)",
+        "shortLabel": "PHYLACINE 1.2",
+        "sourceUrl": "https://github.com/MegaPast2Future/PHYLACINE_1.2/blob/master/Data/Ranges/Current/Crocidura_smithii.tif",
+        "license": "CC-BY-4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+        "datasetVersion": "1.2.1",
+        "fetchedAt": "2026-12-14",
+        "matchMethod": "exact_binomial",
+        "externalTaxonKey": "Crocidura_smithii",
+        "matchedName": "Crocidura smithii",
+        "granularity": "96.5 km Behrmann equal-area grid vectorized to WGS84",
+        "citation": "Faurby, S., Davis, M., Pedersen, R. Ø., Schowanek, S. D., Antonelli, A., & Svenning, J.-C. (2018). PHYLACINE 1.2: The Phylogenetic Atlas of Mammal Macroecology. Ecology, 99(11), 2626. [Crocidura smithii; key: Crocidura_smithii]"
+      }
+    ],
+    "method": "96.5 km Behrmann equal-area grid vectorized to WGS84",
+    "updated": "2026-12-14"
+  },
+  "range": {
+    "type": "FeatureCollection",
+    "features": [
+      {
+        "type": "Feature",
+        "properties": {
+          "presence": "native",
+          "origin": "native",
+          "sourceId": "phylacine-1.2",
+          "geometryKind": "expert_polygon"
+        },
+        "geometry": {
+          "type": "MultiPolygon",
+          "coordinates": [
+            [
+              [
+                [-15, 13.75],
+                [-14, 13.75],
+                [-14, 12.21],
+                [-12, 12.21],
+                [-12, 15.3],
+                [-13, 15.3],
+                [-13, 16.08],
+                [-14, 16.08],
+                [-14, 16.86],
+                [-15, 16.86],
+                [-15, 13.75]
+              ]
+            ],
+            [
+              [
+                [40, 8.39],
+                [41, 8.39],
+                [41, 6.88],
+                [42, 6.88],
+                [42, 5.37],
+                [44, 5.37],
+                [44, 6.88],
+                [45, 6.88],
+                [45, 9.15],
+                [44, 9.15],
+                [44, 9.91],
+                [43, 9.91],
+                [43, 10.68],
+                [42, 10.68],
+                [42, 11.44],
+                [41, 11.44],
+                [41, 12.21],
+                [40, 12.21],
+                [40, 8.39]
+              ]
+            ]
+          ]
+        }
+      }
+    ]
+  }
+}

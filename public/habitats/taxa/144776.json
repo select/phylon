@@ -1,0 +1,110 @@
+{
+  "schemaVersion": 1,
+  "taxid": 144776,
+  "scientificName": "Sorex longirostris",
+  "primarySource": "phylacine-1.2",
+  "geometryKind": "expert_polygon",
+  "bbox": [-96, 26.57, -75, 42.08],
+  "centroid": [-85.9, 35.08],
+  "summary": {
+    "areaKm2": 2023760,
+    "bbox": [-96, 26.57, -75, 42.08],
+    "centroid": [-85.9, 35.08],
+    "realms": ["terrestrial"],
+    "realm": "terrestrial",
+    "iucnStatus": null,
+    "quality": "expert"
+  },
+  "provenance": {
+    "sources": [
+      {
+        "sourceId": "phylacine-1.2",
+        "role": "range",
+        "sourceName": "PHYLACINE 1.2.1 (Current Mammal Ranges)",
+        "shortLabel": "PHYLACINE 1.2",
+        "sourceUrl": "https://github.com/MegaPast2Future/PHYLACINE_1.2/blob/master/Data/Ranges/Current/Sorex_longirostris.tif",
+        "license": "CC-BY-4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+        "datasetVersion": "1.2.1",
+        "fetchedAt": "2026-12-14",
+        "matchMethod": "exact_binomial",
+        "externalTaxonKey": "Sorex_longirostris",
+        "matchedName": "Sorex longirostris",
+        "granularity": "96.5 km Behrmann equal-area grid vectorized to WGS84",
+        "citation": "Faurby, S., Davis, M., Pedersen, R. Ø., Schowanek, S. D., Antonelli, A., & Svenning, J.-C. (2018). PHYLACINE 1.2: The Phylogenetic Atlas of Mammal Macroecology. Ecology, 99(11), 2626. [Sorex longirostris; key: Sorex_longirostris]"
+      }
+    ],
+    "method": "96.5 km Behrmann equal-area grid vectorized to WGS84",
+    "updated": "2026-12-14"
+  },
+  "range": {
+    "type": "FeatureCollection",
+    "features": [
+      {
+        "type": "Feature",
+        "properties": {
+          "presence": "native",
+          "origin": "native",
+          "sourceId": "phylacine-1.2",
+          "geometryKind": "expert_polygon"
+        },
+        "geometry": {
+          "type": "Polygon",
+          "coordinates": [
+            [
+              [-96, 33.52],
+              [-95, 33.52],
+              [-95, 32.62],
+              [-94, 32.62],
+              [-94, 31.74],
+              [-93, 31.74],
+              [-93, 30.86],
+              [-92, 30.86],
+              [-92, 29.12],
+              [-89, 29.12],
+              [-89, 29.99],
+              [-86, 29.99],
+              [-86, 29.12],
+              [-84, 29.12],
+              [-84, 28.27],
+              [-83, 28.27],
+              [-83, 26.57],
+              [-80, 26.57],
+              [-80, 29.12],
+              [-81, 29.12],
+              [-81, 30.86],
+              [-80, 30.86],
+              [-80, 31.74],
+              [-79, 31.74],
+              [-79, 32.62],
+              [-78, 32.62],
+              [-78, 33.52],
+              [-77, 33.52],
+              [-77, 34.42],
+              [-75, 34.42],
+              [-75, 37.2],
+              [-76, 37.2],
+              [-76, 40.09],
+              [-80, 40.09],
+              [-80, 39.11],
+              [-85, 39.11],
+              [-85, 41.07],
+              [-87, 41.07],
+              [-87, 42.08],
+              [-90, 42.08],
+              [-90, 41.07],
+              [-93, 41.07],
+              [-93, 40.09],
+              [-94, 40.09],
+              [-94, 39.11],
+              [-95, 39.11],
+              [-95, 37.2],
+              [-96, 37.2],
+              [-96, 33.52]
+            ]
+          ]
+        }
+      }
+    ]
+  }
+}

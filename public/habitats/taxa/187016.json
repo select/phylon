@@ -1,0 +1,217 @@
+{
+  "schemaVersion": 1,
+  "taxid": 187016,
+  "scientificName": "Murina florium",
+  "primarySource": "phylacine-1.2",
+  "geometryKind": "expert_polygon",
+  "bbox": [116, -19.81, 153, 1.6],
+  "centroid": [145.44, -17.11],
+  "summary": {
+    "areaKm2": 779618,
+    "bbox": [116, -19.81, 153, 1.6],
+    "centroid": [145.44, -17.11],
+    "realms": ["terrestrial"],
+    "realm": "terrestrial",
+    "iucnStatus": null,
+    "quality": "expert"
+  },
+  "provenance": {
+    "sources": [
+      {
+        "sourceId": "phylacine-1.2",
+        "role": "range",
+        "sourceName": "PHYLACINE 1.2.1 (Current Mammal Ranges)",
+        "shortLabel": "PHYLACINE 1.2",
+        "sourceUrl": "https://github.com/MegaPast2Future/PHYLACINE_1.2/blob/master/Data/Ranges/Current/Murina_florium.tif",
+        "license": "CC-BY-4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+        "datasetVersion": "1.2.1",
+        "fetchedAt": "2026-12-14",
+        "matchMethod": "exact_binomial",
+        "externalTaxonKey": "Murina_florium",
+        "matchedName": "Murina florium",
+        "granularity": "96.5 km Behrmann equal-area grid vectorized to WGS84",
+        "citation": "Faurby, S., Davis, M., Pedersen, R. Ø., Schowanek, S. D., Antonelli, A., & Svenning, J.-C. (2018). PHYLACINE 1.2: The Phylogenetic Atlas of Mammal Macroecology. Ecology, 99(11), 2626. [Murina florium; key: Murina_florium]"
+      }
+    ],
+    "method": "96.5 km Behrmann equal-area grid vectorized to WGS84",
+    "updated": "2026-12-14"
+  },
+  "range": {
+    "type": "FeatureCollection",
+    "features": [
+      {
+        "type": "Feature",
+        "properties": {
+          "presence": "native",
+          "origin": "native",
+          "sourceId": "phylacine-1.2",
+          "geometryKind": "expert_polygon"
+        },
+        "geometry": {
+          "type": "MultiPolygon",
+          "coordinates": [
+            [
+              [
+                [116, -9.7],
+                [118, -9.7],
+                [118, -8.94],
+                [124, -8.94],
+                [124, -8.18],
+                [123, -8.18],
+                [123, -7.43],
+                [122, -7.43],
+                [122, -8.18],
+                [121, -8.18],
+                [121, -7.43],
+                [120, -7.43],
+                [120, -8.18],
+                [119, -8.18],
+                [119, -7.43],
+                [117, -7.43],
+                [117, -8.18],
+                [116, -8.18],
+                [116, -9.7]
+              ]
+            ],
+            [
+              [
+                [121, -5.91],
+                [124, -5.91],
+                [124, -3.65],
+                [122, -3.65],
+                [122, -4.41],
+                [121, -4.41],
+                [121, -5.91]
+              ]
+            ],
+            [
+              [
+                [122, 0.1],
+                [124, 0.1],
+                [124, 0.85],
+                [123, 0.85],
+                [123, 1.6],
+                [122, 1.6],
+                [122, 0.1]
+              ]
+            ],
+            [
+              [
+                [125, -3.65],
+                [126, -3.65],
+                [126, -4.41],
+                [129, -4.41],
+                [129, -3.65],
+                [130, -3.65],
+                [130, -4.41],
+                [132, -4.41],
+                [132, -3.65],
+                [131, -3.65],
+                [131, -2.9],
+                [130, -2.9],
+                [130, -2.15],
+                [128, -2.15],
+                [128, -2.9],
+                [125, -2.9],
+                [125, -3.65]
+              ]
+            ],
+            [
+              [
+                [127, -1.4],
+                [128, -1.4],
+                [128, 0.1],
+                [127, 0.1],
+                [127, -1.4]
+              ]
+            ],
+            [
+              [
+                [138, -4.41],
+                [139, -4.41],
+                [139, -3.65],
+                [138, -3.65],
+                [138, -4.41]
+              ]
+            ],
+            [
+              [
+                [141, -3.65],
+                [143, -3.65],
+                [143, -2.9],
+                [141, -2.9],
+                [141, -3.65]
+              ]
+            ],
+            [
+              [
+                [142, -13.54],
+                [143, -13.54],
+                [143, -14.31],
+                [144, -14.31],
+                [144, -12],
+                [143, -12],
+                [143, -12.77],
+                [142, -12.77],
+                [142, -13.54]
+              ]
+            ],
+            [
+              [
+                [144, -18.22],
+                [145, -18.22],
+                [145, -19.81],
+                [147, -19.81],
+                [147, -16.65],
+                [146, -16.65],
+                [146, -14.31],
+                [144, -14.31],
+                [144, -18.22]
+              ]
+            ],
+            [
+              [
+                [145, -6.67],
+                [146, -6.67],
+                [146, -7.43],
+                [148, -7.43],
+                [148, -6.67],
+                [147, -6.67],
+                [147, -5.91],
+                [145, -5.91],
+                [145, -6.67]
+              ]
+            ],
+            [
+              [
+                [147, -9.7],
+                [148, -9.7],
+                [148, -8.94],
+                [147, -8.94],
+                [147, -9.7]
+              ]
+            ],
+            [
+              [
+                [147, -5.91],
+                [148, -5.91],
+                [148, -6.67],
+                [152, -6.67],
+                [152, -5.91],
+                [153, -5.91],
+                [153, -3.65],
+                [151, -3.65],
+                [151, -4.41],
+                [149, -4.41],
+                [149, -5.16],
+                [147, -5.16],
+                [147, -5.91]
+              ]
+            ]
+          ]
+        }
+      }
+    ]
+  }
+}

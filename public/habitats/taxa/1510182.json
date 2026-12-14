@@ -1,0 +1,102 @@
+{
+  "schemaVersion": 1,
+  "taxid": 1510182,
+  "scientificName": "Sicista strandi",
+  "primarySource": "phylacine-1.2",
+  "geometryKind": "expert_polygon",
+  "bbox": [29, 41.07, 48, 53.24],
+  "centroid": [40.29, 48.1],
+  "summary": {
+    "areaKm2": 1021525,
+    "bbox": [29, 41.07, 48, 53.24],
+    "centroid": [40.29, 48.1],
+    "realms": ["terrestrial"],
+    "realm": "terrestrial",
+    "iucnStatus": null,
+    "quality": "expert"
+  },
+  "provenance": {
+    "sources": [
+      {
+        "sourceId": "phylacine-1.2",
+        "role": "range",
+        "sourceName": "PHYLACINE 1.2.1 (Current Mammal Ranges)",
+        "shortLabel": "PHYLACINE 1.2",
+        "sourceUrl": "https://github.com/MegaPast2Future/PHYLACINE_1.2/blob/master/Data/Ranges/Current/Sicista_strandi.tif",
+        "license": "CC-BY-4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+        "datasetVersion": "1.2.1",
+        "fetchedAt": "2026-12-14",
+        "matchMethod": "exact_binomial",
+        "externalTaxonKey": "Sicista_strandi",
+        "matchedName": "Sicista strandi",
+        "granularity": "96.5 km Behrmann equal-area grid vectorized to WGS84",
+        "citation": "Faurby, S., Davis, M., Pedersen, R. Ø., Schowanek, S. D., Antonelli, A., & Svenning, J.-C. (2018). PHYLACINE 1.2: The Phylogenetic Atlas of Mammal Macroecology. Ecology, 99(11), 2626. [Sicista strandi; key: Sicista_strandi]"
+      }
+    ],
+    "method": "96.5 km Behrmann equal-area grid vectorized to WGS84",
+    "updated": "2026-12-14"
+  },
+  "range": {
+    "type": "FeatureCollection",
+    "features": [
+      {
+        "type": "Feature",
+        "properties": {
+          "presence": "native",
+          "origin": "native",
+          "sourceId": "phylacine-1.2",
+          "geometryKind": "expert_polygon"
+        },
+        "geometry": {
+          "type": "Polygon",
+          "coordinates": [
+            [
+              [29, 49.63],
+              [30, 49.63],
+              [30, 48.48],
+              [34, 48.48],
+              [34, 47.36],
+              [36, 47.36],
+              [36, 48.48],
+              [39, 48.48],
+              [39, 47.36],
+              [38, 47.36],
+              [38, 46.27],
+              [37, 46.27],
+              [37, 45.19],
+              [36, 45.19],
+              [36, 44.14],
+              [40, 44.14],
+              [40, 43.1],
+              [41, 43.1],
+              [41, 42.08],
+              [46, 42.08],
+              [46, 41.07],
+              [48, 41.07],
+              [48, 44.14],
+              [47, 44.14],
+              [47, 45.19],
+              [46, 45.19],
+              [46, 46.27],
+              [45, 46.27],
+              [45, 48.48],
+              [46, 48.48],
+              [46, 49.63],
+              [48, 49.63],
+              [48, 52.01],
+              [43, 52.01],
+              [43, 53.24],
+              [38, 53.24],
+              [38, 52.01],
+              [30, 52.01],
+              [30, 50.8],
+              [29, 50.8],
+              [29, 49.63]
+            ]
+          ]
+        }
+      }
+    ]
+  }
+}

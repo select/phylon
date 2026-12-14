@@ -1,0 +1,184 @@
+{
+  "schemaVersion": 1,
+  "taxid": 37176,
+  "scientificName": "Ovibos moschatus",
+  "primarySource": "phylacine-1.2",
+  "geometryKind": "expert_polygon",
+  "bbox": [-150, 60.08, -12, 86.17],
+  "centroid": [-100.08, 74.07],
+  "summary": {
+    "areaKm2": 4010750,
+    "bbox": [-150, 60.08, -12, 86.17],
+    "centroid": [-100.08, 74.07],
+    "realms": ["terrestrial"],
+    "realm": "terrestrial",
+    "iucnStatus": null,
+    "quality": "expert"
+  },
+  "provenance": {
+    "sources": [
+      {
+        "sourceId": "phylacine-1.2",
+        "role": "range",
+        "sourceName": "PHYLACINE 1.2.1 (Current Mammal Ranges)",
+        "shortLabel": "PHYLACINE 1.2",
+        "sourceUrl": "https://github.com/MegaPast2Future/PHYLACINE_1.2/blob/master/Data/Ranges/Current/Ovibos_moschatus.tif",
+        "license": "CC-BY-4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+        "datasetVersion": "1.2.1",
+        "fetchedAt": "2026-12-14",
+        "matchMethod": "exact_binomial",
+        "externalTaxonKey": "Ovibos_moschatus",
+        "matchedName": "Ovibos moschatus",
+        "granularity": "96.5 km Behrmann equal-area grid vectorized to WGS84",
+        "citation": "Faurby, S., Davis, M., Pedersen, R. Ø., Schowanek, S. D., Antonelli, A., & Svenning, J.-C. (2018). PHYLACINE 1.2: The Phylogenetic Atlas of Mammal Macroecology. Ecology, 99(11), 2626. [Ovibos moschatus; key: Ovibos_moschatus]"
+      }
+    ],
+    "method": "96.5 km Behrmann equal-area grid vectorized to WGS84",
+    "updated": "2026-12-14"
+  },
+  "range": {
+    "type": "FeatureCollection",
+    "features": [
+      {
+        "type": "Feature",
+        "properties": {
+          "presence": "native",
+          "origin": "native",
+          "sourceId": "phylacine-1.2",
+          "geometryKind": "expert_polygon"
+        },
+        "geometry": {
+          "type": "MultiPolygon",
+          "coordinates": [
+            [
+              [
+                [-150, 66.8],
+                [-141, 66.8],
+                [-141, 70.97],
+                [-150, 70.97],
+                [-150, 66.8]
+              ]
+            ],
+            [
+              [
+                [-133, 66.8],
+                [-129, 66.8],
+                [-129, 64.96],
+                [-113, 64.96],
+                [-113, 63.24],
+                [-111, 63.24],
+                [-111, 61.62],
+                [-96, 61.62],
+                [-96, 63.24],
+                [-95, 63.24],
+                [-95, 68.79],
+                [-93, 68.79],
+                [-93, 70.97],
+                [-90, 70.97],
+                [-90, 73.43],
+                [-77, 73.43],
+                [-77, 76.3],
+                [-74, 76.3],
+                [-74, 79.95],
+                [-73, 79.95],
+                [-73, 76.3],
+                [-70, 76.3],
+                [-70, 73.43],
+                [-67, 73.43],
+                [-67, 76.3],
+                [-66, 76.3],
+                [-66, 79.95],
+                [-72, 79.95],
+                [-72, 86.17],
+                [-95, 86.17],
+                [-95, 79.95],
+                [-101, 79.95],
+                [-101, 76.3],
+                [-104, 76.3],
+                [-104, 79.95],
+                [-107, 79.95],
+                [-107, 76.3],
+                [-109, 76.3],
+                [-109, 79.95],
+                [-120, 79.95],
+                [-120, 76.3],
+                [-125, 76.3],
+                [-125, 73.43],
+                [-127, 73.43],
+                [-127, 70.97],
+                [-133, 70.97],
+                [-133, 66.8]
+              ],
+              [
+                [-104, 70.97],
+                [-104, 73.43],
+                [-103, 73.43],
+                [-103, 70.97],
+                [-104, 70.97]
+              ]
+            ],
+            [
+              [
+                [-58, 79.95],
+                [-30, 79.95],
+                [-30, 76.3],
+                [-29, 76.3],
+                [-29, 73.43],
+                [-31, 73.43],
+                [-31, 68.79],
+                [-21, 68.79],
+                [-21, 70.97],
+                [-20, 70.97],
+                [-20, 73.43],
+                [-18, 73.43],
+                [-18, 76.3],
+                [-13, 76.3],
+                [-13, 79.95],
+                [-12, 79.95],
+                [-12, 86.17],
+                [-19, 86.17],
+                [-19, 79.95],
+                [-20, 79.95],
+                [-20, 86.17],
+                [-58, 86.17],
+                [-58, 79.95]
+              ]
+            ],
+            [
+              [
+                [-56, 68.79],
+                [-53, 68.79],
+                [-53, 73.43],
+                [-56, 73.43],
+                [-56, 68.79]
+              ]
+            ],
+            [
+              [
+                [-53, 64.96],
+                [-48, 64.96],
+                [-48, 66.8],
+                [-49, 66.8],
+                [-49, 68.79],
+                [-52, 68.79],
+                [-52, 66.8],
+                [-53, 66.8],
+                [-53, 64.96]
+              ]
+            ],
+            [
+              [
+                [-50, 60.08],
+                [-47, 60.08],
+                [-47, 61.62],
+                [-50, 61.62],
+                [-50, 60.08]
+              ]
+            ]
+          ]
+        }
+      }
+    ]
+  }
+}

@@ -1,0 +1,86 @@
+{
+  "schemaVersion": 1,
+  "taxid": 3370713,
+  "scientificName": "Rhinolophus guineensis",
+  "primarySource": "phylacine-1.2",
+  "geometryKind": "expert_polygon",
+  "bbox": [-16, 6.88, -7, 12.98],
+  "centroid": [-11.57, 9.97],
+  "summary": {
+    "areaKm2": 315742,
+    "bbox": [-16, 6.88, -7, 12.98],
+    "centroid": [-11.57, 9.97],
+    "realms": ["terrestrial"],
+    "realm": "terrestrial",
+    "iucnStatus": null,
+    "quality": "expert"
+  },
+  "provenance": {
+    "sources": [
+      {
+        "sourceId": "phylacine-1.2",
+        "role": "range",
+        "sourceName": "PHYLACINE 1.2.1 (Current Mammal Ranges)",
+        "shortLabel": "PHYLACINE 1.2",
+        "sourceUrl": "https://github.com/MegaPast2Future/PHYLACINE_1.2/blob/master/Data/Ranges/Current/Rhinolophus_guineensis.tif",
+        "license": "CC-BY-4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+        "datasetVersion": "1.2.1",
+        "fetchedAt": "2026-12-14",
+        "matchMethod": "exact_binomial",
+        "externalTaxonKey": "Rhinolophus_guineensis",
+        "matchedName": "Rhinolophus guineensis",
+        "granularity": "96.5 km Behrmann equal-area grid vectorized to WGS84",
+        "citation": "Faurby, S., Davis, M., Pedersen, R. Ø., Schowanek, S. D., Antonelli, A., & Svenning, J.-C. (2018). PHYLACINE 1.2: The Phylogenetic Atlas of Mammal Macroecology. Ecology, 99(11), 2626. [Rhinolophus guineensis; key: Rhinolophus_guineensis]"
+      }
+    ],
+    "method": "96.5 km Behrmann equal-area grid vectorized to WGS84",
+    "updated": "2026-12-14"
+  },
+  "range": {
+    "type": "FeatureCollection",
+    "features": [
+      {
+        "type": "Feature",
+        "properties": {
+          "presence": "native",
+          "origin": "native",
+          "sourceId": "phylacine-1.2",
+          "geometryKind": "expert_polygon"
+        },
+        "geometry": {
+          "type": "Polygon",
+          "coordinates": [
+            [
+              [-16, 11.44],
+              [-15, 11.44],
+              [-15, 10.68],
+              [-14, 10.68],
+              [-14, 9.91],
+              [-13, 9.91],
+              [-13, 8.39],
+              [-12, 8.39],
+              [-12, 7.63],
+              [-10, 7.63],
+              [-10, 6.88],
+              [-7, 6.88],
+              [-7, 8.39],
+              [-8, 8.39],
+              [-8, 9.15],
+              [-9, 9.15],
+              [-9, 9.91],
+              [-10, 9.91],
+              [-10, 10.68],
+              [-11, 10.68],
+              [-11, 12.21],
+              [-12, 12.21],
+              [-12, 12.98],
+              [-16, 12.98],
+              [-16, 11.44]
+            ]
+          ]
+        }
+      }
+    ]
+  }
+}

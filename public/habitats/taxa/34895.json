@@ -1,0 +1,144 @@
+{
+  "schemaVersion": 1,
+  "taxid": 34895,
+  "scientificName": "Planigale ingrami",
+  "primarySource": "phylacine-1.2",
+  "geometryKind": "expert_polygon",
+  "bbox": [117, -28.03, 146, -15.09],
+  "centroid": [134.91, -19.18],
+  "summary": {
+    "areaKm2": 1113946,
+    "bbox": [117, -28.03, 146, -15.09],
+    "centroid": [134.91, -19.18],
+    "realms": ["terrestrial"],
+    "realm": "terrestrial",
+    "iucnStatus": null,
+    "quality": "expert"
+  },
+  "provenance": {
+    "sources": [
+      {
+        "sourceId": "phylacine-1.2",
+        "role": "range",
+        "sourceName": "PHYLACINE 1.2.1 (Current Mammal Ranges)",
+        "shortLabel": "PHYLACINE 1.2",
+        "sourceUrl": "https://github.com/MegaPast2Future/PHYLACINE_1.2/blob/master/Data/Ranges/Current/Planigale_ingrami.tif",
+        "license": "CC-BY-4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+        "datasetVersion": "1.2.1",
+        "fetchedAt": "2026-12-14",
+        "matchMethod": "exact_binomial",
+        "externalTaxonKey": "Planigale_ingrami",
+        "matchedName": "Planigale ingrami",
+        "granularity": "96.5 km Behrmann equal-area grid vectorized to WGS84",
+        "citation": "Faurby, S., Davis, M., Pedersen, R. Ø., Schowanek, S. D., Antonelli, A., & Svenning, J.-C. (2018). PHYLACINE 1.2: The Phylogenetic Atlas of Mammal Macroecology. Ecology, 99(11), 2626. [Planigale ingrami; key: Planigale_ingrami]"
+      }
+    ],
+    "method": "96.5 km Behrmann equal-area grid vectorized to WGS84",
+    "updated": "2026-12-14"
+  },
+  "range": {
+    "type": "FeatureCollection",
+    "features": [
+      {
+        "type": "Feature",
+        "properties": {
+          "presence": "native",
+          "origin": "native",
+          "sourceId": "phylacine-1.2",
+          "geometryKind": "expert_polygon"
+        },
+        "geometry": {
+          "type": "MultiPolygon",
+          "coordinates": [
+            [
+              [
+                [117, -22.22],
+                [119, -22.22],
+                [119, -20.61],
+                [117, -20.61],
+                [117, -22.22]
+              ]
+            ],
+            [
+              [
+                [118, -23.86],
+                [120, -23.86],
+                [120, -23.04],
+                [118, -23.04],
+                [118, -23.86]
+              ]
+            ],
+            [
+              [
+                [121, -20.61],
+                [123, -20.61],
+                [123, -19.02],
+                [121, -19.02],
+                [121, -20.61]
+              ]
+            ],
+            [
+              [
+                [123, -18.22],
+                [128, -18.22],
+                [128, -20.61],
+                [131, -20.61],
+                [131, -19.81],
+                [133, -19.81],
+                [133, -20.61],
+                [135, -20.61],
+                [135, -21.42],
+                [140, -21.42],
+                [140, -22.22],
+                [142, -22.22],
+                [142, -23.04],
+                [143, -23.04],
+                [143, -23.86],
+                [146, -23.86],
+                [146, -22.22],
+                [145, -22.22],
+                [145, -20.61],
+                [144, -20.61],
+                [144, -19.81],
+                [143, -19.81],
+                [143, -19.02],
+                [142, -19.02],
+                [142, -18.22],
+                [140, -18.22],
+                [140, -17.43],
+                [138, -17.43],
+                [138, -18.22],
+                [137, -18.22],
+                [137, -17.43],
+                [135, -17.43],
+                [135, -16.65],
+                [130, -16.65],
+                [130, -17.43],
+                [129, -17.43],
+                [129, -15.09],
+                [127, -15.09],
+                [127, -15.87],
+                [123, -15.87],
+                [123, -18.22]
+              ]
+            ],
+            [
+              [
+                [138, -28.03],
+                [141, -28.03],
+                [141, -27.19],
+                [142, -27.19],
+                [142, -25.51],
+                [139, -25.51],
+                [139, -26.34],
+                [138, -26.34],
+                [138, -28.03]
+              ]
+            ]
+          ]
+        }
+      }
+    ]
+  }
+}

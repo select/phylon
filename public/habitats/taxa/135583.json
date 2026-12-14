@@ -1,0 +1,72 @@
+{
+  "schemaVersion": 1,
+  "taxid": 135583,
+  "scientificName": "Octomys mimax",
+  "primarySource": "phylacine-1.2",
+  "geometryKind": "expert_polygon",
+  "bbox": [-70, -32.38, -65, -27.19],
+  "centroid": [-67.82, -30.14],
+  "summary": {
+    "areaKm2": 204283,
+    "bbox": [-70, -32.38, -65, -27.19],
+    "centroid": [-67.82, -30.14],
+    "realms": ["terrestrial"],
+    "realm": "terrestrial",
+    "iucnStatus": null,
+    "quality": "expert"
+  },
+  "provenance": {
+    "sources": [
+      {
+        "sourceId": "phylacine-1.2",
+        "role": "range",
+        "sourceName": "PHYLACINE 1.2.1 (Current Mammal Ranges)",
+        "shortLabel": "PHYLACINE 1.2",
+        "sourceUrl": "https://github.com/MegaPast2Future/PHYLACINE_1.2/blob/master/Data/Ranges/Current/Octomys_mimax.tif",
+        "license": "CC-BY-4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+        "datasetVersion": "1.2.1",
+        "fetchedAt": "2026-12-14",
+        "matchMethod": "exact_binomial",
+        "externalTaxonKey": "Octomys_mimax",
+        "matchedName": "Octomys mimax",
+        "granularity": "96.5 km Behrmann equal-area grid vectorized to WGS84",
+        "citation": "Faurby, S., Davis, M., Pedersen, R. Ø., Schowanek, S. D., Antonelli, A., & Svenning, J.-C. (2018). PHYLACINE 1.2: The Phylogenetic Atlas of Mammal Macroecology. Ecology, 99(11), 2626. [Octomys mimax; key: Octomys_mimax]"
+      }
+    ],
+    "method": "96.5 km Behrmann equal-area grid vectorized to WGS84",
+    "updated": "2026-12-14"
+  },
+  "range": {
+    "type": "FeatureCollection",
+    "features": [
+      {
+        "type": "Feature",
+        "properties": {
+          "presence": "native",
+          "origin": "native",
+          "sourceId": "phylacine-1.2",
+          "geometryKind": "expert_polygon"
+        },
+        "geometry": {
+          "type": "Polygon",
+          "coordinates": [
+            [
+              [-70, -32.38],
+              [-65, -32.38],
+              [-65, -31.49],
+              [-66, -31.49],
+              [-66, -28.03],
+              [-67, -28.03],
+              [-67, -27.19],
+              [-69, -27.19],
+              [-69, -28.89],
+              [-70, -28.89],
+              [-70, -32.38]
+            ]
+          ]
+        }
+      }
+    ]
+  }
+}

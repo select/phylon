@@ -1,0 +1,92 @@
+{
+  "schemaVersion": 1,
+  "taxid": 38632,
+  "scientificName": "Tarsipes rostratus",
+  "primarySource": "phylacine-1.2",
+  "geometryKind": "expert_polygon",
+  "bbox": [113, -35.09, 127, -26.34],
+  "centroid": [118.35, -31.95],
+  "summary": {
+    "areaKm2": 464222,
+    "bbox": [113, -35.09, 127, -26.34],
+    "centroid": [118.35, -31.95],
+    "realms": ["terrestrial"],
+    "realm": "terrestrial",
+    "iucnStatus": null,
+    "quality": "expert"
+  },
+  "provenance": {
+    "sources": [
+      {
+        "sourceId": "phylacine-1.2",
+        "role": "range",
+        "sourceName": "PHYLACINE 1.2.1 (Current Mammal Ranges)",
+        "shortLabel": "PHYLACINE 1.2",
+        "sourceUrl": "https://github.com/MegaPast2Future/PHYLACINE_1.2/blob/master/Data/Ranges/Current/Tarsipes_rostratus.tif",
+        "license": "CC-BY-4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+        "datasetVersion": "1.2.1",
+        "fetchedAt": "2026-12-14",
+        "matchMethod": "exact_binomial",
+        "externalTaxonKey": "Tarsipes_rostratus",
+        "matchedName": "Tarsipes rostratus",
+        "granularity": "96.5 km Behrmann equal-area grid vectorized to WGS84",
+        "citation": "Faurby, S., Davis, M., Pedersen, R. Ø., Schowanek, S. D., Antonelli, A., & Svenning, J.-C. (2018). PHYLACINE 1.2: The Phylogenetic Atlas of Mammal Macroecology. Ecology, 99(11), 2626. [Tarsipes rostratus; key: Tarsipes_rostratus]"
+      }
+    ],
+    "method": "96.5 km Behrmann equal-area grid vectorized to WGS84",
+    "updated": "2026-12-14"
+  },
+  "range": {
+    "type": "FeatureCollection",
+    "features": [
+      {
+        "type": "Feature",
+        "properties": {
+          "presence": "native",
+          "origin": "native",
+          "sourceId": "phylacine-1.2",
+          "geometryKind": "expert_polygon"
+        },
+        "geometry": {
+          "type": "Polygon",
+          "coordinates": [
+            [
+              [113, -27.19],
+              [114, -27.19],
+              [114, -30.62],
+              [115, -30.62],
+              [115, -33.27],
+              [114, -33.27],
+              [114, -34.17],
+              [115, -34.17],
+              [115, -35.09],
+              [120, -35.09],
+              [120, -34.17],
+              [124, -34.17],
+              [124, -33.27],
+              [126, -33.27],
+              [126, -32.38],
+              [127, -32.38],
+              [127, -31.49],
+              [124, -31.49],
+              [124, -32.38],
+              [120, -32.38],
+              [120, -31.49],
+              [119, -31.49],
+              [119, -30.62],
+              [117, -30.62],
+              [117, -28.89],
+              [116, -28.89],
+              [116, -27.19],
+              [115, -27.19],
+              [115, -26.34],
+              [113, -26.34],
+              [113, -27.19]
+            ]
+          ]
+        }
+      }
+    ]
+  }
+}

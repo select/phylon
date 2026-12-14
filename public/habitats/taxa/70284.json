@@ -1,0 +1,93 @@
+{
+  "schemaVersion": 1,
+  "taxid": 70284,
+  "scientificName": "Microtus cabrerae",
+  "primarySource": "phylacine-1.2",
+  "geometryKind": "expert_polygon",
+  "bbox": [-10, 36.26, 0, 43.1],
+  "centroid": [-5.37, 39.53],
+  "summary": {
+    "areaKm2": 315947,
+    "bbox": [-10, 36.26, 0, 43.1],
+    "centroid": [-5.37, 39.53],
+    "realms": ["terrestrial"],
+    "realm": "terrestrial",
+    "iucnStatus": null,
+    "quality": "expert"
+  },
+  "provenance": {
+    "sources": [
+      {
+        "sourceId": "phylacine-1.2",
+        "role": "range",
+        "sourceName": "PHYLACINE 1.2.1 (Current Mammal Ranges)",
+        "shortLabel": "PHYLACINE 1.2",
+        "sourceUrl": "https://github.com/MegaPast2Future/PHYLACINE_1.2/blob/master/Data/Ranges/Current/Microtus_cabrerae.tif",
+        "license": "CC-BY-4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+        "datasetVersion": "1.2.1",
+        "fetchedAt": "2026-12-14",
+        "matchMethod": "exact_binomial",
+        "externalTaxonKey": "Microtus_cabrerae",
+        "matchedName": "Microtus cabrerae",
+        "granularity": "96.5 km Behrmann equal-area grid vectorized to WGS84",
+        "citation": "Faurby, S., Davis, M., Pedersen, R. Ø., Schowanek, S. D., Antonelli, A., & Svenning, J.-C. (2018). PHYLACINE 1.2: The Phylogenetic Atlas of Mammal Macroecology. Ecology, 99(11), 2626. [Microtus cabrerae; key: Microtus_cabrerae]"
+      }
+    ],
+    "method": "96.5 km Behrmann equal-area grid vectorized to WGS84",
+    "updated": "2026-12-14"
+  },
+  "range": {
+    "type": "FeatureCollection",
+    "features": [
+      {
+        "type": "Feature",
+        "properties": {
+          "presence": "native",
+          "origin": "native",
+          "sourceId": "phylacine-1.2",
+          "geometryKind": "expert_polygon"
+        },
+        "geometry": {
+          "type": "MultiPolygon",
+          "coordinates": [
+            [
+              [
+                [-10, 38.15],
+                [-9, 38.15],
+                [-9, 36.26],
+                [-8, 36.26],
+                [-8, 38.15],
+                [-5, 38.15],
+                [-5, 39.11],
+                [-3, 39.11],
+                [-3, 37.2],
+                [-2, 37.2],
+                [-2, 38.15],
+                [0, 38.15],
+                [0, 40.09],
+                [-2, 40.09],
+                [-2, 41.07],
+                [-5, 41.07],
+                [-5, 42.08],
+                [-8, 42.08],
+                [-8, 40.09],
+                [-10, 40.09],
+                [-10, 38.15]
+              ]
+            ],
+            [
+              [
+                [-2, 41.07],
+                [0, 41.07],
+                [0, 43.1],
+                [-2, 43.1],
+                [-2, 41.07]
+              ]
+            ]
+          ]
+        }
+      }
+    ]
+  }
+}

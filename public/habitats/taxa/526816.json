@@ -1,0 +1,108 @@
+{
+  "schemaVersion": 1,
+  "taxid": 526816,
+  "scientificName": "Arielulus cuprosus",
+  "primarySource": "phylacine-1.2",
+  "geometryKind": "expert_polygon",
+  "bbox": [109, 0.85, 119, 6.12],
+  "centroid": [115.75, 4.43],
+  "summary": {
+    "areaKm2": 111530,
+    "bbox": [109, 0.85, 119, 6.12],
+    "centroid": [115.75, 4.43],
+    "realms": ["terrestrial"],
+    "realm": "terrestrial",
+    "iucnStatus": null,
+    "quality": "expert"
+  },
+  "provenance": {
+    "sources": [
+      {
+        "sourceId": "phylacine-1.2",
+        "role": "range",
+        "sourceName": "PHYLACINE 1.2.1 (Current Mammal Ranges)",
+        "shortLabel": "PHYLACINE 1.2",
+        "sourceUrl": "https://github.com/MegaPast2Future/PHYLACINE_1.2/blob/master/Data/Ranges/Current/Arielulus_cuprosus.tif",
+        "license": "CC-BY-4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+        "datasetVersion": "1.2.1",
+        "fetchedAt": "2026-12-14",
+        "matchMethod": "exact_binomial",
+        "externalTaxonKey": "Arielulus_cuprosus",
+        "matchedName": "Arielulus cuprosus",
+        "granularity": "96.5 km Behrmann equal-area grid vectorized to WGS84",
+        "citation": "Faurby, S., Davis, M., Pedersen, R. Ø., Schowanek, S. D., Antonelli, A., & Svenning, J.-C. (2018). PHYLACINE 1.2: The Phylogenetic Atlas of Mammal Macroecology. Ecology, 99(11), 2626. [Arielulus cuprosus; key: Arielulus_cuprosus]"
+      }
+    ],
+    "method": "96.5 km Behrmann equal-area grid vectorized to WGS84",
+    "updated": "2026-12-14"
+  },
+  "range": {
+    "type": "FeatureCollection",
+    "features": [
+      {
+        "type": "Feature",
+        "properties": {
+          "presence": "native",
+          "origin": "native",
+          "sourceId": "phylacine-1.2",
+          "geometryKind": "expert_polygon"
+        },
+        "geometry": {
+          "type": "MultiPolygon",
+          "coordinates": [
+            [
+              [
+                [109, 1.6],
+                [110, 1.6],
+                [110, 0.85],
+                [111, 0.85],
+                [111, 2.36],
+                [109, 2.36],
+                [109, 1.6]
+              ]
+            ],
+            [
+              [
+                [112, 0.85],
+                [113, 0.85],
+                [113, 2.36],
+                [112, 2.36],
+                [112, 0.85]
+              ]
+            ],
+            [
+              [
+                [113, 3.11],
+                [114, 3.11],
+                [114, 3.86],
+                [113, 3.86],
+                [113, 3.11]
+              ]
+            ],
+            [
+              [
+                [114, 3.86],
+                [117, 3.86],
+                [117, 5.37],
+                [116, 5.37],
+                [116, 4.61],
+                [114, 4.61],
+                [114, 3.86]
+              ]
+            ],
+            [
+              [
+                [117, 5.37],
+                [119, 5.37],
+                [119, 6.12],
+                [117, 6.12],
+                [117, 5.37]
+              ]
+            ]
+          ]
+        }
+      }
+    ]
+  }
+}

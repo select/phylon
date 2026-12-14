@@ -1,0 +1,135 @@
+{
+  "schemaVersion": 1,
+  "taxid": 9301,
+  "scientificName": "Sminthopsis crassicaudata",
+  "primarySource": "phylacine-1.2",
+  "geometryKind": "expert_polygon",
+  "bbox": [113, -38.85, 151, -19.81],
+  "centroid": [134.65, -28.6],
+  "summary": {
+    "areaKm2": 4781641,
+    "bbox": [113, -38.85, 151, -19.81],
+    "centroid": [134.65, -28.6],
+    "realms": ["terrestrial"],
+    "realm": "terrestrial",
+    "iucnStatus": null,
+    "quality": "expert"
+  },
+  "provenance": {
+    "sources": [
+      {
+        "sourceId": "phylacine-1.2",
+        "role": "range",
+        "sourceName": "PHYLACINE 1.2.1 (Current Mammal Ranges)",
+        "shortLabel": "PHYLACINE 1.2",
+        "sourceUrl": "https://github.com/MegaPast2Future/PHYLACINE_1.2/blob/master/Data/Ranges/Current/Sminthopsis_crassicaudata.tif",
+        "license": "CC-BY-4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+        "datasetVersion": "1.2.1",
+        "fetchedAt": "2026-12-14",
+        "matchMethod": "exact_binomial",
+        "externalTaxonKey": "Sminthopsis_crassicaudata",
+        "matchedName": "Sminthopsis crassicaudata",
+        "granularity": "96.5 km Behrmann equal-area grid vectorized to WGS84",
+        "citation": "Faurby, S., Davis, M., Pedersen, R. Ø., Schowanek, S. D., Antonelli, A., & Svenning, J.-C. (2018). PHYLACINE 1.2: The Phylogenetic Atlas of Mammal Macroecology. Ecology, 99(11), 2626. [Sminthopsis crassicaudata; key: Sminthopsis_crassicaudata]"
+      }
+    ],
+    "method": "96.5 km Behrmann equal-area grid vectorized to WGS84",
+    "updated": "2026-12-14"
+  },
+  "range": {
+    "type": "FeatureCollection",
+    "features": [
+      {
+        "type": "Feature",
+        "properties": {
+          "presence": "native",
+          "origin": "native",
+          "sourceId": "phylacine-1.2",
+          "geometryKind": "expert_polygon"
+        },
+        "geometry": {
+          "type": "Polygon",
+          "coordinates": [
+            [
+              [113, -27.19],
+              [114, -27.19],
+              [114, -30.62],
+              [115, -30.62],
+              [115, -31.49],
+              [116, -31.49],
+              [116, -34.17],
+              [117, -34.17],
+              [117, -35.09],
+              [120, -35.09],
+              [120, -34.17],
+              [124, -34.17],
+              [124, -33.27],
+              [126, -33.27],
+              [126, -32.38],
+              [129, -32.38],
+              [129, -31.49],
+              [131, -31.49],
+              [131, -32.38],
+              [134, -32.38],
+              [134, -34.17],
+              [135, -34.17],
+              [135, -35.09],
+              [138, -35.09],
+              [138, -36.01],
+              [139, -36.01],
+              [139, -37.89],
+              [141, -37.89],
+              [141, -38.85],
+              [145, -38.85],
+              [145, -37.89],
+              [146, -37.89],
+              [146, -36.94],
+              [147, -36.94],
+              [147, -36.01],
+              [148, -36.01],
+              [148, -35.09],
+              [149, -35.09],
+              [149, -33.27],
+              [150, -33.27],
+              [150, -30.62],
+              [151, -30.62],
+              [151, -25.51],
+              [150, -25.51],
+              [150, -24.68],
+              [149, -24.68],
+              [149, -23.04],
+              [148, -23.04],
+              [148, -20.61],
+              [142, -20.61],
+              [142, -19.81],
+              [137, -19.81],
+              [137, -20.61],
+              [130, -20.61],
+              [130, -21.42],
+              [129, -21.42],
+              [129, -25.51],
+              [124, -25.51],
+              [124, -24.68],
+              [123, -24.68],
+              [123, -25.51],
+              [118, -25.51],
+              [118, -24.68],
+              [115, -24.68],
+              [115, -23.86],
+              [113, -23.86],
+              [113, -27.19]
+            ],
+            [
+              [129, -25.51],
+              [130, -25.51],
+              [130, -26.34],
+              [129, -26.34],
+              [129, -25.51]
+            ]
+          ]
+        }
+      }
+    ]
+  }
+}

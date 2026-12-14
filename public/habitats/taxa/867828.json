@@ -1,0 +1,145 @@
+{
+  "schemaVersion": 1,
+  "taxid": 867828,
+  "scientificName": "Hipposideros lankadiva",
+  "primarySource": "phylacine-1.2",
+  "geometryKind": "expert_polygon",
+  "bbox": [72, 5.37, 92, 27.42],
+  "centroid": [77.39, 17.42],
+  "summary": {
+    "areaKm2": 1179068,
+    "bbox": [72, 5.37, 92, 27.42],
+    "centroid": [77.39, 17.42],
+    "realms": ["terrestrial"],
+    "realm": "terrestrial",
+    "iucnStatus": null,
+    "quality": "expert"
+  },
+  "provenance": {
+    "sources": [
+      {
+        "sourceId": "phylacine-1.2",
+        "role": "range",
+        "sourceName": "PHYLACINE 1.2.1 (Current Mammal Ranges)",
+        "shortLabel": "PHYLACINE 1.2",
+        "sourceUrl": "https://github.com/MegaPast2Future/PHYLACINE_1.2/blob/master/Data/Ranges/Current/Hipposideros_lankadiva.tif",
+        "license": "CC-BY-4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+        "datasetVersion": "1.2.1",
+        "fetchedAt": "2026-12-14",
+        "matchMethod": "exact_binomial",
+        "externalTaxonKey": "Hipposideros_lankadiva",
+        "matchedName": "Hipposideros lankadiva",
+        "granularity": "96.5 km Behrmann equal-area grid vectorized to WGS84",
+        "citation": "Faurby, S., Davis, M., Pedersen, R. Ø., Schowanek, S. D., Antonelli, A., & Svenning, J.-C. (2018). PHYLACINE 1.2: The Phylogenetic Atlas of Mammal Macroecology. Ecology, 99(11), 2626. [Hipposideros lankadiva; key: Hipposideros_lankadiva]"
+      }
+    ],
+    "method": "96.5 km Behrmann equal-area grid vectorized to WGS84",
+    "updated": "2026-12-14"
+  },
+  "range": {
+    "type": "FeatureCollection",
+    "features": [
+      {
+        "type": "Feature",
+        "properties": {
+          "presence": "native",
+          "origin": "native",
+          "sourceId": "phylacine-1.2",
+          "geometryKind": "expert_polygon"
+        },
+        "geometry": {
+          "type": "MultiPolygon",
+          "coordinates": [
+            [
+              [
+                [72, 25.74],
+                [74, 25.74],
+                [74, 26.57],
+                [73, 26.57],
+                [73, 27.42],
+                [72, 27.42],
+                [72, 25.74]
+              ]
+            ],
+            [
+              [
+                [73, 14.52],
+                [74, 14.52],
+                [74, 12.21],
+                [75, 12.21],
+                [75, 11.44],
+                [76, 11.44],
+                [76, 10.68],
+                [78, 10.68],
+                [78, 11.44],
+                [79, 11.44],
+                [79, 14.52],
+                [78, 14.52],
+                [78, 15.3],
+                [79, 15.3],
+                [79, 16.08],
+                [80, 16.08],
+                [80, 16.86],
+                [81, 16.86],
+                [81, 17.65],
+                [82, 17.65],
+                [82, 22.45],
+                [74, 22.45],
+                [74, 20.03],
+                [75, 20.03],
+                [75, 17.65],
+                [74, 17.65],
+                [74, 16.86],
+                [73, 16.86],
+                [73, 14.52]
+              ]
+            ],
+            [
+              [
+                [79, 6.12],
+                [80, 6.12],
+                [80, 5.37],
+                [82, 5.37],
+                [82, 9.15],
+                [79, 9.15],
+                [79, 6.12]
+              ]
+            ],
+            [
+              [
+                [85, 19.23],
+                [87, 19.23],
+                [87, 20.83],
+                [85, 20.83],
+                [85, 19.23]
+              ]
+            ],
+            [
+              [
+                [87, 20.83],
+                [91, 20.83],
+                [91, 21.64],
+                [92, 21.64],
+                [92, 23.26],
+                [88, 23.26],
+                [88, 22.45],
+                [87, 22.45],
+                [87, 20.83]
+              ]
+            ],
+            [
+              [
+                [88, 25.74],
+                [89, 25.74],
+                [89, 27.42],
+                [88, 27.42],
+                [88, 25.74]
+              ]
+            ]
+          ]
+        }
+      }
+    ]
+  }
+}

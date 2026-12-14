@@ -1,0 +1,124 @@
+{
+  "schemaVersion": 1,
+  "taxid": 218793,
+  "scientificName": "Melanomys caliginosus",
+  "primarySource": "phylacine-1.2",
+  "geometryKind": "expert_polygon",
+  "bbox": [-87, -3.65, -69, 16.08],
+  "centroid": [-78.43, 6.73],
+  "summary": {
+    "areaKm2": 1336586,
+    "bbox": [-87, -3.65, -69, 16.08],
+    "centroid": [-78.43, 6.73],
+    "realms": ["terrestrial"],
+    "realm": "terrestrial",
+    "iucnStatus": null,
+    "quality": "expert"
+  },
+  "provenance": {
+    "sources": [
+      {
+        "sourceId": "phylacine-1.2",
+        "role": "range",
+        "sourceName": "PHYLACINE 1.2.1 (Current Mammal Ranges)",
+        "shortLabel": "PHYLACINE 1.2",
+        "sourceUrl": "https://github.com/MegaPast2Future/PHYLACINE_1.2/blob/master/Data/Ranges/Current/Melanomys_caliginosus.tif",
+        "license": "CC-BY-4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+        "datasetVersion": "1.2.1",
+        "fetchedAt": "2026-12-14",
+        "matchMethod": "exact_binomial",
+        "externalTaxonKey": "Melanomys_caliginosus",
+        "matchedName": "Melanomys caliginosus",
+        "granularity": "96.5 km Behrmann equal-area grid vectorized to WGS84",
+        "citation": "Faurby, S., Davis, M., Pedersen, R. Ø., Schowanek, S. D., Antonelli, A., & Svenning, J.-C. (2018). PHYLACINE 1.2: The Phylogenetic Atlas of Mammal Macroecology. Ecology, 99(11), 2626. [Melanomys caliginosus; key: Melanomys_caliginosus]"
+      }
+    ],
+    "method": "96.5 km Behrmann equal-area grid vectorized to WGS84",
+    "updated": "2026-12-14"
+  },
+  "range": {
+    "type": "FeatureCollection",
+    "features": [
+      {
+        "type": "Feature",
+        "properties": {
+          "presence": "native",
+          "origin": "native",
+          "sourceId": "phylacine-1.2",
+          "geometryKind": "expert_polygon"
+        },
+        "geometry": {
+          "type": "Polygon",
+          "coordinates": [
+            [
+              [-87, 12.21],
+              [-86, 12.21],
+              [-86, 11.44],
+              [-85, 11.44],
+              [-85, 10.68],
+              [-86, 10.68],
+              [-86, 9.91],
+              [-85, 9.91],
+              [-85, 9.15],
+              [-84, 9.15],
+              [-84, 7.63],
+              [-82, 7.63],
+              [-82, 6.88],
+              [-78, 6.88],
+              [-78, 3.11],
+              [-79, 3.11],
+              [-79, 2.36],
+              [-80, 2.36],
+              [-80, 0.85],
+              [-81, 0.85],
+              [-81, -2.15],
+              [-82, -2.15],
+              [-82, -2.9],
+              [-81, -2.9],
+              [-81, -3.65],
+              [-78, -3.65],
+              [-78, 0.1],
+              [-77, 0.1],
+              [-77, 0.85],
+              [-75, 0.85],
+              [-75, 2.36],
+              [-74, 2.36],
+              [-74, 3.11],
+              [-73, 3.11],
+              [-73, 4.61],
+              [-72, 4.61],
+              [-72, 5.37],
+              [-71, 5.37],
+              [-71, 6.88],
+              [-72, 6.88],
+              [-72, 7.63],
+              [-70, 7.63],
+              [-70, 9.15],
+              [-69, 9.15],
+              [-69, 9.91],
+              [-71, 9.91],
+              [-71, 9.15],
+              [-72, 9.15],
+              [-72, 11.44],
+              [-73, 11.44],
+              [-73, 10.68],
+              [-74, 10.68],
+              [-74, 9.15],
+              [-78, 9.15],
+              [-78, 9.91],
+              [-81, 9.91],
+              [-81, 9.15],
+              [-82, 9.15],
+              [-82, 9.91],
+              [-83, 9.91],
+              [-83, 16.08],
+              [-87, 16.08],
+              [-87, 12.21]
+            ]
+          ]
+        }
+      }
+    ]
+  }
+}

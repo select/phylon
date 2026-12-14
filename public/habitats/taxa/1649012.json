@@ -1,0 +1,161 @@
+{
+  "schemaVersion": 1,
+  "taxid": 1649012,
+  "scientificName": "Nycteris nana",
+  "primarySource": "phylacine-1.2",
+  "geometryKind": "expert_polygon",
+  "bbox": [-8, -9.7, 37, 9.15],
+  "centroid": [19.66, -1.43],
+  "summary": {
+    "areaKm2": 3546051,
+    "bbox": [-8, -9.7, 37, 9.15],
+    "centroid": [19.66, -1.43],
+    "realms": ["terrestrial"],
+    "realm": "terrestrial",
+    "iucnStatus": null,
+    "quality": "expert"
+  },
+  "provenance": {
+    "sources": [
+      {
+        "sourceId": "phylacine-1.2",
+        "role": "range",
+        "sourceName": "PHYLACINE 1.2.1 (Current Mammal Ranges)",
+        "shortLabel": "PHYLACINE 1.2",
+        "sourceUrl": "https://github.com/MegaPast2Future/PHYLACINE_1.2/blob/master/Data/Ranges/Current/Nycteris_nana.tif",
+        "license": "CC-BY-4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+        "datasetVersion": "1.2.1",
+        "fetchedAt": "2026-12-14",
+        "matchMethod": "exact_binomial",
+        "externalTaxonKey": "Nycteris_nana",
+        "matchedName": "Nycteris nana",
+        "granularity": "96.5 km Behrmann equal-area grid vectorized to WGS84",
+        "citation": "Faurby, S., Davis, M., Pedersen, R. Ø., Schowanek, S. D., Antonelli, A., & Svenning, J.-C. (2018). PHYLACINE 1.2: The Phylogenetic Atlas of Mammal Macroecology. Ecology, 99(11), 2626. [Nycteris nana; key: Nycteris_nana]"
+      }
+    ],
+    "method": "96.5 km Behrmann equal-area grid vectorized to WGS84",
+    "updated": "2026-12-14"
+  },
+  "range": {
+    "type": "FeatureCollection",
+    "features": [
+      {
+        "type": "Feature",
+        "properties": {
+          "presence": "native",
+          "origin": "native",
+          "sourceId": "phylacine-1.2",
+          "geometryKind": "expert_polygon"
+        },
+        "geometry": {
+          "type": "MultiPolygon",
+          "coordinates": [
+            [
+              [
+                [-8, 6.12],
+                [-7, 6.12],
+                [-7, 5.37],
+                [-6, 5.37],
+                [-6, 4.61],
+                [0, 4.61],
+                [0, 5.37],
+                [1, 5.37],
+                [1, 8.39],
+                [0, 8.39],
+                [0, 9.15],
+                [-5, 9.15],
+                [-5, 8.39],
+                [-7, 8.39],
+                [-7, 7.63],
+                [-8, 7.63],
+                [-8, 6.12]
+              ]
+            ],
+            [
+              [
+                [8, -1.4],
+                [9, -1.4],
+                [9, -2.9],
+                [10, -2.9],
+                [10, -4.41],
+                [11, -4.41],
+                [11, -5.16],
+                [12, -5.16],
+                [12, -5.91],
+                [13, -5.91],
+                [13, -6.67],
+                [14, -6.67],
+                [14, -7.43],
+                [15, -7.43],
+                [15, -8.94],
+                [16, -8.94],
+                [16, -9.7],
+                [22, -9.7],
+                [22, -7.43],
+                [23, -7.43],
+                [23, -6.67],
+                [26, -6.67],
+                [26, -5.91],
+                [27, -5.91],
+                [27, -5.16],
+                [28, -5.16],
+                [28, -4.41],
+                [30, -4.41],
+                [30, -0.65],
+                [31, -0.65],
+                [31, 0.85],
+                [32, 0.85],
+                [32, 2.36],
+                [31, 2.36],
+                [31, 4.61],
+                [30, 4.61],
+                [30, 5.37],
+                [28, 5.37],
+                [28, 4.61],
+                [27, 4.61],
+                [27, 3.86],
+                [25, 3.86],
+                [25, 3.11],
+                [22, 3.11],
+                [22, 3.86],
+                [18, 3.86],
+                [18, 4.61],
+                [14, 4.61],
+                [14, 5.37],
+                [11, 5.37],
+                [11, 3.86],
+                [9, 3.86],
+                [9, 0.1],
+                [8, 0.1],
+                [8, -1.4]
+              ]
+            ],
+            [
+              [
+                [33, -0.65],
+                [34, -0.65],
+                [34, -1.4],
+                [37, -1.4],
+                [37, 0.1],
+                [36, 0.1],
+                [36, 0.85],
+                [33, 0.85],
+                [33, -0.65]
+              ]
+            ],
+            [
+              [
+                [34, 2.36],
+                [35, 2.36],
+                [35, 3.11],
+                [34, 3.11],
+                [34, 2.36]
+              ]
+            ]
+          ]
+        }
+      }
+    ]
+  }
+}

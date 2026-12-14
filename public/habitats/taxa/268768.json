@@ -1,0 +1,92 @@
+{
+  "schemaVersion": 1,
+  "taxid": 268768,
+  "scientificName": "Sorex antinorii",
+  "primarySource": "phylacine-1.2",
+  "geometryKind": "expert_polygon",
+  "bbox": [5, 37.2, 18, 47.36],
+  "centroid": [11.85, 43.19],
+  "summary": {
+    "areaKm2": 538226,
+    "bbox": [5, 37.2, 18, 47.36],
+    "centroid": [11.85, 43.19],
+    "realms": ["terrestrial"],
+    "realm": "terrestrial",
+    "iucnStatus": null,
+    "quality": "expert"
+  },
+  "provenance": {
+    "sources": [
+      {
+        "sourceId": "phylacine-1.2",
+        "role": "range",
+        "sourceName": "PHYLACINE 1.2.1 (Current Mammal Ranges)",
+        "shortLabel": "PHYLACINE 1.2",
+        "sourceUrl": "https://github.com/MegaPast2Future/PHYLACINE_1.2/blob/master/Data/Ranges/Current/Sorex_antinorii.tif",
+        "license": "CC-BY-4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+        "datasetVersion": "1.2.1",
+        "fetchedAt": "2026-12-14",
+        "matchMethod": "exact_binomial",
+        "externalTaxonKey": "Sorex_antinorii",
+        "matchedName": "Sorex antinorii",
+        "granularity": "96.5 km Behrmann equal-area grid vectorized to WGS84",
+        "citation": "Faurby, S., Davis, M., Pedersen, R. Ø., Schowanek, S. D., Antonelli, A., & Svenning, J.-C. (2018). PHYLACINE 1.2: The Phylogenetic Atlas of Mammal Macroecology. Ecology, 99(11), 2626. [Sorex antinorii; key: Sorex_antinorii]"
+      }
+    ],
+    "method": "96.5 km Behrmann equal-area grid vectorized to WGS84",
+    "updated": "2026-12-14"
+  },
+  "range": {
+    "type": "FeatureCollection",
+    "features": [
+      {
+        "type": "Feature",
+        "properties": {
+          "presence": "native",
+          "origin": "native",
+          "sourceId": "phylacine-1.2",
+          "geometryKind": "expert_polygon"
+        },
+        "geometry": {
+          "type": "Polygon",
+          "coordinates": [
+            [
+              [5, 43.1],
+              [10, 43.1],
+              [10, 42.08],
+              [11, 42.08],
+              [11, 41.07],
+              [12, 41.07],
+              [12, 40.09],
+              [14, 40.09],
+              [14, 39.11],
+              [15, 39.11],
+              [15, 37.2],
+              [17, 37.2],
+              [17, 38.15],
+              [18, 38.15],
+              [18, 41.07],
+              [17, 41.07],
+              [17, 42.08],
+              [15, 42.08],
+              [15, 43.1],
+              [14, 43.1],
+              [14, 44.14],
+              [13, 44.14],
+              [13, 45.19],
+              [14, 45.19],
+              [14, 47.36],
+              [7, 47.36],
+              [7, 46.27],
+              [6, 46.27],
+              [6, 45.19],
+              [5, 45.19],
+              [5, 43.1]
+            ]
+          ]
+        }
+      }
+    ]
+  }
+}

@@ -1,0 +1,102 @@
+{
+  "schemaVersion": 1,
+  "taxid": 442605,
+  "scientificName": "Pseudomys bolami",
+  "primarySource": "phylacine-1.2",
+  "geometryKind": "expert_polygon",
+  "bbox": [117, -34.17, 143, -27.19],
+  "centroid": [129.94, -30.09],
+  "summary": {
+    "areaKm2": 1094639,
+    "bbox": [117, -34.17, 143, -27.19],
+    "centroid": [129.94, -30.09],
+    "realms": ["terrestrial"],
+    "realm": "terrestrial",
+    "iucnStatus": null,
+    "quality": "expert"
+  },
+  "provenance": {
+    "sources": [
+      {
+        "sourceId": "phylacine-1.2",
+        "role": "range",
+        "sourceName": "PHYLACINE 1.2.1 (Current Mammal Ranges)",
+        "shortLabel": "PHYLACINE 1.2",
+        "sourceUrl": "https://github.com/MegaPast2Future/PHYLACINE_1.2/blob/master/Data/Ranges/Current/Pseudomys_bolami.tif",
+        "license": "CC-BY-4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+        "datasetVersion": "1.2.1",
+        "fetchedAt": "2026-12-14",
+        "matchMethod": "exact_binomial",
+        "externalTaxonKey": "Pseudomys_bolami",
+        "matchedName": "Pseudomys bolami",
+        "granularity": "96.5 km Behrmann equal-area grid vectorized to WGS84",
+        "citation": "Faurby, S., Davis, M., Pedersen, R. Ø., Schowanek, S. D., Antonelli, A., & Svenning, J.-C. (2018). PHYLACINE 1.2: The Phylogenetic Atlas of Mammal Macroecology. Ecology, 99(11), 2626. [Pseudomys bolami; key: Pseudomys_bolami]"
+      }
+    ],
+    "method": "96.5 km Behrmann equal-area grid vectorized to WGS84",
+    "updated": "2026-12-14"
+  },
+  "range": {
+    "type": "FeatureCollection",
+    "features": [
+      {
+        "type": "Feature",
+        "properties": {
+          "presence": "native",
+          "origin": "native",
+          "sourceId": "phylacine-1.2",
+          "geometryKind": "expert_polygon"
+        },
+        "geometry": {
+          "type": "Polygon",
+          "coordinates": [
+            [
+              [117, -31.49],
+              [119, -31.49],
+              [119, -32.38],
+              [123, -32.38],
+              [123, -31.49],
+              [125, -31.49],
+              [125, -30.62],
+              [126, -30.62],
+              [126, -29.75],
+              [128, -29.75],
+              [128, -28.89],
+              [129, -28.89],
+              [129, -29.75],
+              [130, -29.75],
+              [130, -30.62],
+              [132, -30.62],
+              [132, -31.49],
+              [133, -31.49],
+              [133, -32.38],
+              [134, -32.38],
+              [134, -33.27],
+              [138, -33.27],
+              [138, -34.17],
+              [143, -34.17],
+              [143, -33.27],
+              [142, -33.27],
+              [142, -32.38],
+              [141, -32.38],
+              [141, -28.89],
+              [137, -28.89],
+              [137, -28.03],
+              [134, -28.03],
+              [134, -27.19],
+              [124, -27.19],
+              [124, -28.03],
+              [122, -28.03],
+              [122, -27.19],
+              [118, -27.19],
+              [118, -28.89],
+              [117, -28.89],
+              [117, -31.49]
+            ]
+          ]
+        }
+      }
+    ]
+  }
+}

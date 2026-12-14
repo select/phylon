@@ -1,0 +1,100 @@
+{
+  "schemaVersion": 1,
+  "taxid": 89117,
+  "scientificName": "Chilomys instans",
+  "primarySource": "phylacine-1.2",
+  "geometryKind": "expert_polygon",
+  "bbox": [-80, -3.65, -70, 9.91],
+  "centroid": [-75.35, 3.22],
+  "summary": {
+    "areaKm2": 519947,
+    "bbox": [-80, -3.65, -70, 9.91],
+    "centroid": [-75.35, 3.22],
+    "realms": ["terrestrial"],
+    "realm": "terrestrial",
+    "iucnStatus": null,
+    "quality": "expert"
+  },
+  "provenance": {
+    "sources": [
+      {
+        "sourceId": "phylacine-1.2",
+        "role": "range",
+        "sourceName": "PHYLACINE 1.2.1 (Current Mammal Ranges)",
+        "shortLabel": "PHYLACINE 1.2",
+        "sourceUrl": "https://github.com/MegaPast2Future/PHYLACINE_1.2/blob/master/Data/Ranges/Current/Chilomys_instans.tif",
+        "license": "CC-BY-4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+        "datasetVersion": "1.2.1",
+        "fetchedAt": "2026-12-14",
+        "matchMethod": "exact_binomial",
+        "externalTaxonKey": "Chilomys_instans",
+        "matchedName": "Chilomys instans",
+        "granularity": "96.5 km Behrmann equal-area grid vectorized to WGS84",
+        "citation": "Faurby, S., Davis, M., Pedersen, R. Ø., Schowanek, S. D., Antonelli, A., & Svenning, J.-C. (2018). PHYLACINE 1.2: The Phylogenetic Atlas of Mammal Macroecology. Ecology, 99(11), 2626. [Chilomys instans; key: Chilomys_instans]"
+      }
+    ],
+    "method": "96.5 km Behrmann equal-area grid vectorized to WGS84",
+    "updated": "2026-12-14"
+  },
+  "range": {
+    "type": "FeatureCollection",
+    "features": [
+      {
+        "type": "Feature",
+        "properties": {
+          "presence": "native",
+          "origin": "native",
+          "sourceId": "phylacine-1.2",
+          "geometryKind": "expert_polygon"
+        },
+        "geometry": {
+          "type": "Polygon",
+          "coordinates": [
+            [
+              [-80, -3.65],
+              [-78, -3.65],
+              [-78, -1.4],
+              [-77, -1.4],
+              [-77, 0.1],
+              [-76, 0.1],
+              [-76, 0.85],
+              [-75, 0.85],
+              [-75, 1.6],
+              [-74, 1.6],
+              [-74, 3.11],
+              [-73, 3.11],
+              [-73, 4.61],
+              [-72, 4.61],
+              [-72, 5.37],
+              [-71, 5.37],
+              [-71, 7.63],
+              [-70, 7.63],
+              [-70, 9.91],
+              [-71, 9.91],
+              [-71, 9.15],
+              [-72, 9.15],
+              [-72, 8.39],
+              [-73, 8.39],
+              [-73, 6.88],
+              [-74, 6.88],
+              [-74, 6.12],
+              [-75, 6.12],
+              [-75, 6.88],
+              [-76, 6.88],
+              [-76, 4.61],
+              [-77, 4.61],
+              [-77, 3.11],
+              [-78, 3.11],
+              [-78, 2.36],
+              [-79, 2.36],
+              [-79, -0.65],
+              [-80, -0.65],
+              [-80, -3.65]
+            ]
+          ]
+        }
+      }
+    ]
+  }
+}

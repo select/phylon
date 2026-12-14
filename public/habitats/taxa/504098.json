@@ -1,0 +1,70 @@
+{
+  "schemaVersion": 1,
+  "taxid": 504098,
+  "scientificName": "Meriones chengi",
+  "primarySource": "phylacine-1.2",
+  "geometryKind": "expert_polygon",
+  "bbox": [87, 41.07, 94, 44.14],
+  "centroid": [90.43, 42.54],
+  "summary": {
+    "areaKm2": 148939,
+    "bbox": [87, 41.07, 94, 44.14],
+    "centroid": [90.43, 42.54],
+    "realms": ["terrestrial"],
+    "realm": "terrestrial",
+    "iucnStatus": null,
+    "quality": "expert"
+  },
+  "provenance": {
+    "sources": [
+      {
+        "sourceId": "phylacine-1.2",
+        "role": "range",
+        "sourceName": "PHYLACINE 1.2.1 (Current Mammal Ranges)",
+        "shortLabel": "PHYLACINE 1.2",
+        "sourceUrl": "https://github.com/MegaPast2Future/PHYLACINE_1.2/blob/master/Data/Ranges/Current/Meriones_chengi.tif",
+        "license": "CC-BY-4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+        "datasetVersion": "1.2.1",
+        "fetchedAt": "2026-12-14",
+        "matchMethod": "exact_binomial",
+        "externalTaxonKey": "Meriones_chengi",
+        "matchedName": "Meriones chengi",
+        "granularity": "96.5 km Behrmann equal-area grid vectorized to WGS84",
+        "citation": "Faurby, S., Davis, M., Pedersen, R. Ø., Schowanek, S. D., Antonelli, A., & Svenning, J.-C. (2018). PHYLACINE 1.2: The Phylogenetic Atlas of Mammal Macroecology. Ecology, 99(11), 2626. [Meriones chengi; key: Meriones_chengi]"
+      }
+    ],
+    "method": "96.5 km Behrmann equal-area grid vectorized to WGS84",
+    "updated": "2026-12-14"
+  },
+  "range": {
+    "type": "FeatureCollection",
+    "features": [
+      {
+        "type": "Feature",
+        "properties": {
+          "presence": "native",
+          "origin": "native",
+          "sourceId": "phylacine-1.2",
+          "geometryKind": "expert_polygon"
+        },
+        "geometry": {
+          "type": "Polygon",
+          "coordinates": [
+            [
+              [87, 42.08],
+              [89, 42.08],
+              [89, 41.07],
+              [94, 41.07],
+              [94, 43.1],
+              [91, 43.1],
+              [91, 44.14],
+              [87, 44.14],
+              [87, 42.08]
+            ]
+          ]
+        }
+      }
+    ]
+  }
+}

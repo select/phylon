@@ -1,0 +1,80 @@
+{
+  "schemaVersion": 1,
+  "taxid": 1890064,
+  "scientificName": "Dendromus lovati",
+  "primarySource": "phylacine-1.2",
+  "geometryKind": "expert_polygon",
+  "bbox": [36, 6.88, 40, 13.75],
+  "centroid": [38.46, 10.38],
+  "summary": {
+    "areaKm2": 213330,
+    "bbox": [36, 6.88, 40, 13.75],
+    "centroid": [38.46, 10.38],
+    "realms": ["terrestrial"],
+    "realm": "terrestrial",
+    "iucnStatus": null,
+    "quality": "expert"
+  },
+  "provenance": {
+    "sources": [
+      {
+        "sourceId": "phylacine-1.2",
+        "role": "range",
+        "sourceName": "PHYLACINE 1.2.1 (Current Mammal Ranges)",
+        "shortLabel": "PHYLACINE 1.2",
+        "sourceUrl": "https://github.com/MegaPast2Future/PHYLACINE_1.2/blob/master/Data/Ranges/Current/Dendromus_lovati.tif",
+        "license": "CC-BY-4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+        "datasetVersion": "1.2.1",
+        "fetchedAt": "2026-12-14",
+        "matchMethod": "exact_binomial",
+        "externalTaxonKey": "Dendromus_lovati",
+        "matchedName": "Dendromus lovati",
+        "granularity": "96.5 km Behrmann equal-area grid vectorized to WGS84",
+        "citation": "Faurby, S., Davis, M., Pedersen, R. Ø., Schowanek, S. D., Antonelli, A., & Svenning, J.-C. (2018). PHYLACINE 1.2: The Phylogenetic Atlas of Mammal Macroecology. Ecology, 99(11), 2626. [Dendromus lovati; key: Dendromus_lovati]"
+      }
+    ],
+    "method": "96.5 km Behrmann equal-area grid vectorized to WGS84",
+    "updated": "2026-12-14"
+  },
+  "range": {
+    "type": "FeatureCollection",
+    "features": [
+      {
+        "type": "Feature",
+        "properties": {
+          "presence": "native",
+          "origin": "native",
+          "sourceId": "phylacine-1.2",
+          "geometryKind": "expert_polygon"
+        },
+        "geometry": {
+          "type": "Polygon",
+          "coordinates": [
+            [
+              [36, 10.68],
+              [37, 10.68],
+              [37, 8.39],
+              [38, 8.39],
+              [38, 6.88],
+              [40, 6.88],
+              [40, 9.91],
+              [39, 9.91],
+              [39, 10.68],
+              [40, 10.68],
+              [40, 12.98],
+              [39, 12.98],
+              [39, 13.75],
+              [37, 13.75],
+              [37, 12.21],
+              [38, 12.21],
+              [38, 11.44],
+              [36, 11.44],
+              [36, 10.68]
+            ]
+          ]
+        }
+      }
+    ]
+  }
+}

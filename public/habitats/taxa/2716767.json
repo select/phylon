@@ -1,0 +1,74 @@
+{
+  "schemaVersion": 1,
+  "taxid": 2716767,
+  "scientificName": "Margaretamys beccarii",
+  "primarySource": "phylacine-1.2",
+  "geometryKind": "expert_polygon",
+  "bbox": [119, -2.15, 126, 2.36],
+  "centroid": [122, 0.4],
+  "summary": {
+    "areaKm2": 185673,
+    "bbox": [119, -2.15, 126, 2.36],
+    "centroid": [122, 0.4],
+    "realms": ["terrestrial"],
+    "realm": "terrestrial",
+    "iucnStatus": null,
+    "quality": "expert"
+  },
+  "provenance": {
+    "sources": [
+      {
+        "sourceId": "phylacine-1.2",
+        "role": "range",
+        "sourceName": "PHYLACINE 1.2.1 (Current Mammal Ranges)",
+        "shortLabel": "PHYLACINE 1.2",
+        "sourceUrl": "https://github.com/MegaPast2Future/PHYLACINE_1.2/blob/master/Data/Ranges/Current/Margaretamys_beccarii.tif",
+        "license": "CC-BY-4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+        "datasetVersion": "1.2.1",
+        "fetchedAt": "2026-12-14",
+        "matchMethod": "exact_binomial",
+        "externalTaxonKey": "Margaretamys_beccarii",
+        "matchedName": "Margaretamys beccarii",
+        "granularity": "96.5 km Behrmann equal-area grid vectorized to WGS84",
+        "citation": "Faurby, S., Davis, M., Pedersen, R. Ø., Schowanek, S. D., Antonelli, A., & Svenning, J.-C. (2018). PHYLACINE 1.2: The Phylogenetic Atlas of Mammal Macroecology. Ecology, 99(11), 2626. [Margaretamys beccarii; key: Margaretamys_beccarii]"
+      }
+    ],
+    "method": "96.5 km Behrmann equal-area grid vectorized to WGS84",
+    "updated": "2026-12-14"
+  },
+  "range": {
+    "type": "FeatureCollection",
+    "features": [
+      {
+        "type": "Feature",
+        "properties": {
+          "presence": "native",
+          "origin": "native",
+          "sourceId": "phylacine-1.2",
+          "geometryKind": "expert_polygon"
+        },
+        "geometry": {
+          "type": "Polygon",
+          "coordinates": [
+            [
+              [119, -2.15],
+              [121, -2.15],
+              [121, 0.1],
+              [125, 0.1],
+              [125, 0.85],
+              [126, 0.85],
+              [126, 2.36],
+              [124, 2.36],
+              [124, 1.6],
+              [120, 1.6],
+              [120, 0.85],
+              [119, 0.85],
+              [119, -2.15]
+            ]
+          ]
+        }
+      }
+    ]
+  }
+}

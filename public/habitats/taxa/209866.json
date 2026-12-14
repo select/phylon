@@ -1,0 +1,175 @@
+{
+  "schemaVersion": 1,
+  "taxid": 209866,
+  "scientificName": "Praomys jacksoni",
+  "primarySource": "phylacine-1.2",
+  "geometryKind": "expert_polygon",
+  "bbox": [-12, -13.54, 38, 11.44],
+  "centroid": [21.67, -1.96],
+  "summary": {
+    "areaKm2": 4660353,
+    "bbox": [-12, -13.54, 38, 11.44],
+    "centroid": [21.67, -1.96],
+    "realms": ["terrestrial"],
+    "realm": "terrestrial",
+    "iucnStatus": null,
+    "quality": "expert"
+  },
+  "provenance": {
+    "sources": [
+      {
+        "sourceId": "phylacine-1.2",
+        "role": "range",
+        "sourceName": "PHYLACINE 1.2.1 (Current Mammal Ranges)",
+        "shortLabel": "PHYLACINE 1.2",
+        "sourceUrl": "https://github.com/MegaPast2Future/PHYLACINE_1.2/blob/master/Data/Ranges/Current/Praomys_jacksoni.tif",
+        "license": "CC-BY-4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+        "datasetVersion": "1.2.1",
+        "fetchedAt": "2026-12-14",
+        "matchMethod": "exact_binomial",
+        "externalTaxonKey": "Praomys_jacksoni",
+        "matchedName": "Praomys jacksoni",
+        "granularity": "96.5 km Behrmann equal-area grid vectorized to WGS84",
+        "citation": "Faurby, S., Davis, M., Pedersen, R. Ø., Schowanek, S. D., Antonelli, A., & Svenning, J.-C. (2018). PHYLACINE 1.2: The Phylogenetic Atlas of Mammal Macroecology. Ecology, 99(11), 2626. [Praomys jacksoni; key: Praomys_jacksoni]"
+      }
+    ],
+    "method": "96.5 km Behrmann equal-area grid vectorized to WGS84",
+    "updated": "2026-12-14"
+  },
+  "range": {
+    "type": "FeatureCollection",
+    "features": [
+      {
+        "type": "Feature",
+        "properties": {
+          "presence": "native",
+          "origin": "native",
+          "sourceId": "phylacine-1.2",
+          "geometryKind": "expert_polygon"
+        },
+        "geometry": {
+          "type": "MultiPolygon",
+          "coordinates": [
+            [
+              [
+                [-12, 9.91],
+                [-10, 9.91],
+                [-10, 11.44],
+                [-12, 11.44],
+                [-12, 9.91]
+              ]
+            ],
+            [
+              [
+                [7, 8.39],
+                [10, 8.39],
+                [10, 9.91],
+                [7, 9.91],
+                [7, 8.39]
+              ]
+            ],
+            [
+              [
+                [8, -1.4],
+                [9, -1.4],
+                [9, -2.9],
+                [10, -2.9],
+                [10, -4.41],
+                [11, -4.41],
+                [11, -5.16],
+                [12, -5.16],
+                [12, -8.18],
+                [13, -8.18],
+                [13, -8.94],
+                [17, -8.94],
+                [17, -8.18],
+                [18, -8.18],
+                [18, -8.94],
+                [20, -8.94],
+                [20, -9.7],
+                [22, -9.7],
+                [22, -11.23],
+                [23, -11.23],
+                [23, -13.54],
+                [30, -13.54],
+                [30, -12.77],
+                [31, -12.77],
+                [31, -9.7],
+                [32, -9.7],
+                [32, -8.94],
+                [31, -8.94],
+                [31, -2.15],
+                [32, -2.15],
+                [32, -0.65],
+                [33, -0.65],
+                [33, 0.1],
+                [35, 0.1],
+                [35, -0.65],
+                [36, -0.65],
+                [36, -2.15],
+                [38, -2.15],
+                [38, 0.85],
+                [37, 0.85],
+                [37, 1.6],
+                [36, 1.6],
+                [36, 2.36],
+                [33, 2.36],
+                [33, 3.11],
+                [34, 3.11],
+                [34, 4.61],
+                [29, 4.61],
+                [29, 5.37],
+                [22, 5.37],
+                [22, 6.12],
+                [18, 6.12],
+                [18, 5.37],
+                [16, 5.37],
+                [16, 4.61],
+                [12, 4.61],
+                [12, 3.86],
+                [10, 3.86],
+                [10, 4.61],
+                [11, 4.61],
+                [11, 6.12],
+                [13, 6.12],
+                [13, 6.88],
+                [14, 6.88],
+                [14, 10.68],
+                [12, 10.68],
+                [12, 9.15],
+                [11, 9.15],
+                [11, 7.63],
+                [9, 7.63],
+                [9, 6.88],
+                [8, 6.88],
+                [8, 3.86],
+                [9, 3.86],
+                [9, 0.1],
+                [8, 0.1],
+                [8, -1.4]
+              ],
+              [
+                [22, -9.7],
+                [22, -8.94],
+                [23, -8.94],
+                [23, -7.43],
+                [22, -7.43],
+                [22, -6.67],
+                [23, -6.67],
+                [23, -5.91],
+                [25, -5.91],
+                [25, -7.43],
+                [26, -7.43],
+                [26, -8.18],
+                [27, -8.18],
+                [27, -9.7],
+                [22, -9.7]
+              ]
+            ]
+          ]
+        }
+      }
+    ]
+  }
+}

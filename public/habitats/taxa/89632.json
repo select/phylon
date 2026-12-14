@@ -1,0 +1,122 @@
+{
+  "schemaVersion": 1,
+  "taxid": 89632,
+  "scientificName": "Dicerorhinus sumatrensis",
+  "primarySource": "phylacine-1.2",
+  "geometryKind": "expert_polygon",
+  "bbox": [97, -5.91, 119, 6.12],
+  "centroid": [118, 4.99],
+  "summary": {
+    "areaKm2": 92812,
+    "bbox": [97, -5.91, 119, 6.12],
+    "centroid": [118, 4.99],
+    "realms": ["terrestrial"],
+    "realm": "terrestrial",
+    "iucnStatus": null,
+    "quality": "expert"
+  },
+  "provenance": {
+    "sources": [
+      {
+        "sourceId": "phylacine-1.2",
+        "role": "range",
+        "sourceName": "PHYLACINE 1.2.1 (Current Mammal Ranges)",
+        "shortLabel": "PHYLACINE 1.2",
+        "sourceUrl": "https://github.com/MegaPast2Future/PHYLACINE_1.2/blob/master/Data/Ranges/Current/Dicerorhinus_sumatrensis.tif",
+        "license": "CC-BY-4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+        "datasetVersion": "1.2.1",
+        "fetchedAt": "2026-12-14",
+        "matchMethod": "exact_binomial",
+        "externalTaxonKey": "Dicerorhinus_sumatrensis",
+        "matchedName": "Dicerorhinus sumatrensis",
+        "granularity": "96.5 km Behrmann equal-area grid vectorized to WGS84",
+        "citation": "Faurby, S., Davis, M., Pedersen, R. Ø., Schowanek, S. D., Antonelli, A., & Svenning, J.-C. (2018). PHYLACINE 1.2: The Phylogenetic Atlas of Mammal Macroecology. Ecology, 99(11), 2626. [Dicerorhinus sumatrensis; key: Dicerorhinus_sumatrensis]"
+      }
+    ],
+    "method": "96.5 km Behrmann equal-area grid vectorized to WGS84",
+    "updated": "2026-12-14"
+  },
+  "range": {
+    "type": "FeatureCollection",
+    "features": [
+      {
+        "type": "Feature",
+        "properties": {
+          "presence": "native",
+          "origin": "native",
+          "sourceId": "phylacine-1.2",
+          "geometryKind": "expert_polygon"
+        },
+        "geometry": {
+          "type": "MultiPolygon",
+          "coordinates": [
+            [
+              [
+                [97, 2.36],
+                [98, 2.36],
+                [98, 3.86],
+                [97, 3.86],
+                [97, 2.36]
+              ]
+            ],
+            [
+              [
+                [101, -2.9],
+                [102, -2.9],
+                [102, -2.15],
+                [101, -2.15],
+                [101, -2.9]
+              ]
+            ],
+            [
+              [
+                [101, 5.37],
+                [102, 5.37],
+                [102, 6.12],
+                [101, 6.12],
+                [101, 5.37]
+              ]
+            ],
+            [
+              [
+                [102, 3.86],
+                [103, 3.86],
+                [103, 5.37],
+                [102, 5.37],
+                [102, 3.86]
+              ]
+            ],
+            [
+              [
+                [104, -5.91],
+                [105, -5.91],
+                [105, -5.16],
+                [104, -5.16],
+                [104, -5.91]
+              ]
+            ],
+            [
+              [
+                [105, -5.16],
+                [106, -5.16],
+                [106, -4.41],
+                [105, -4.41],
+                [105, -5.16]
+              ]
+            ],
+            [
+              [
+                [117, 4.61],
+                [119, 4.61],
+                [119, 5.37],
+                [117, 5.37],
+                [117, 4.61]
+              ]
+            ]
+          ]
+        }
+      }
+    ]
+  }
+}

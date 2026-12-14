@@ -1,0 +1,102 @@
+{
+  "schemaVersion": 1,
+  "taxid": 1046090,
+  "scientificName": "Presbytis chrysomelas",
+  "primarySource": "phylacine-1.2",
+  "geometryKind": "expert_polygon",
+  "bbox": [109, -0.65, 117, 5.37],
+  "centroid": [112.02, 2.06],
+  "summary": {
+    "areaKm2": 204277,
+    "bbox": [109, -0.65, 117, 5.37],
+    "centroid": [112.02, 2.06],
+    "realms": ["terrestrial"],
+    "realm": "terrestrial",
+    "iucnStatus": null,
+    "quality": "expert"
+  },
+  "provenance": {
+    "sources": [
+      {
+        "sourceId": "phylacine-1.2",
+        "role": "range",
+        "sourceName": "PHYLACINE 1.2.1 (Current Mammal Ranges)",
+        "shortLabel": "PHYLACINE 1.2",
+        "sourceUrl": "https://github.com/MegaPast2Future/PHYLACINE_1.2/blob/master/Data/Ranges/Current/Presbytis_chrysomelas.tif",
+        "license": "CC-BY-4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+        "datasetVersion": "1.2.1",
+        "fetchedAt": "2026-12-14",
+        "matchMethod": "exact_binomial",
+        "externalTaxonKey": "Presbytis_chrysomelas",
+        "matchedName": "Presbytis chrysomelas",
+        "granularity": "96.5 km Behrmann equal-area grid vectorized to WGS84",
+        "citation": "Faurby, S., Davis, M., Pedersen, R. Ø., Schowanek, S. D., Antonelli, A., & Svenning, J.-C. (2018). PHYLACINE 1.2: The Phylogenetic Atlas of Mammal Macroecology. Ecology, 99(11), 2626. [Presbytis chrysomelas; key: Presbytis_chrysomelas]"
+      }
+    ],
+    "method": "96.5 km Behrmann equal-area grid vectorized to WGS84",
+    "updated": "2026-12-14"
+  },
+  "range": {
+    "type": "FeatureCollection",
+    "features": [
+      {
+        "type": "Feature",
+        "properties": {
+          "presence": "native",
+          "origin": "native",
+          "sourceId": "phylacine-1.2",
+          "geometryKind": "expert_polygon"
+        },
+        "geometry": {
+          "type": "MultiPolygon",
+          "coordinates": [
+            [
+              [
+                [109, 0.1],
+                [113, 0.1],
+                [113, 0.85],
+                [114, 0.85],
+                [114, 1.6],
+                [112, 1.6],
+                [112, 2.36],
+                [114, 2.36],
+                [114, 3.11],
+                [115, 3.11],
+                [115, 4.61],
+                [113, 4.61],
+                [113, 3.86],
+                [112, 3.86],
+                [112, 3.11],
+                [111, 3.11],
+                [111, 1.6],
+                [110, 1.6],
+                [110, 2.36],
+                [109, 2.36],
+                [109, 0.1]
+              ]
+            ],
+            [
+              [
+                [113, -0.65],
+                [114, -0.65],
+                [114, 0.1],
+                [113, 0.1],
+                [113, -0.65]
+              ]
+            ],
+            [
+              [
+                [115, 4.61],
+                [117, 4.61],
+                [117, 5.37],
+                [115, 5.37],
+                [115, 4.61]
+              ]
+            ]
+          ]
+        }
+      }
+    ]
+  }
+}

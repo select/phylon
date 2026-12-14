@@ -1,0 +1,131 @@
+{
+  "schemaVersion": 1,
+  "taxid": 182682,
+  "scientificName": "Desmana moschata",
+  "primarySource": "phylacine-1.2",
+  "geometryKind": "expert_polygon",
+  "bbox": [32, 45.19, 85, 58.61],
+  "centroid": [43.82, 53.05],
+  "summary": {
+    "areaKm2": 1745480,
+    "bbox": [32, 45.19, 85, 58.61],
+    "centroid": [43.82, 53.05],
+    "realms": ["terrestrial"],
+    "realm": "terrestrial",
+    "iucnStatus": null,
+    "quality": "expert"
+  },
+  "provenance": {
+    "sources": [
+      {
+        "sourceId": "phylacine-1.2",
+        "role": "range",
+        "sourceName": "PHYLACINE 1.2.1 (Current Mammal Ranges)",
+        "shortLabel": "PHYLACINE 1.2",
+        "sourceUrl": "https://github.com/MegaPast2Future/PHYLACINE_1.2/blob/master/Data/Ranges/Current/Desmana_moschata.tif",
+        "license": "CC-BY-4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+        "datasetVersion": "1.2.1",
+        "fetchedAt": "2026-12-14",
+        "matchMethod": "exact_binomial",
+        "externalTaxonKey": "Desmana_moschata",
+        "matchedName": "Desmana moschata",
+        "granularity": "96.5 km Behrmann equal-area grid vectorized to WGS84",
+        "citation": "Faurby, S., Davis, M., Pedersen, R. Ø., Schowanek, S. D., Antonelli, A., & Svenning, J.-C. (2018). PHYLACINE 1.2: The Phylogenetic Atlas of Mammal Macroecology. Ecology, 99(11), 2626. [Desmana moschata; key: Desmana_moschata]"
+      }
+    ],
+    "method": "96.5 km Behrmann equal-area grid vectorized to WGS84",
+    "updated": "2026-12-14"
+  },
+  "range": {
+    "type": "FeatureCollection",
+    "features": [
+      {
+        "type": "Feature",
+        "properties": {
+          "presence": "native",
+          "origin": "native",
+          "sourceId": "phylacine-1.2",
+          "geometryKind": "expert_polygon"
+        },
+        "geometry": {
+          "type": "MultiPolygon",
+          "coordinates": [
+            [
+              [
+                [32, 53.24],
+                [34, 53.24],
+                [34, 52.01],
+                [33, 52.01],
+                [33, 48.48],
+                [37, 48.48],
+                [37, 47.36],
+                [46, 47.36],
+                [46, 46.27],
+                [47, 46.27],
+                [47, 45.19],
+                [50, 45.19],
+                [50, 46.27],
+                [49, 46.27],
+                [49, 47.36],
+                [48, 47.36],
+                [48, 48.48],
+                [46, 48.48],
+                [46, 49.63],
+                [45, 49.63],
+                [45, 50.8],
+                [50, 50.8],
+                [50, 49.63],
+                [55, 49.63],
+                [55, 53.24],
+                [52, 53.24],
+                [52, 54.52],
+                [56, 54.52],
+                [56, 55.83],
+                [57, 55.83],
+                [57, 57.19],
+                [52, 57.19],
+                [52, 58.61],
+                [40, 58.61],
+                [40, 57.19],
+                [34, 57.19],
+                [34, 55.83],
+                [32, 55.83],
+                [32, 53.24]
+              ]
+            ],
+            [
+              [
+                [63, 52.01],
+                [65, 52.01],
+                [65, 53.24],
+                [66, 53.24],
+                [66, 54.52],
+                [63, 54.52],
+                [63, 52.01]
+              ]
+            ],
+            [
+              [
+                [76, 54.52],
+                [80, 54.52],
+                [80, 57.19],
+                [76, 57.19],
+                [76, 54.52]
+              ]
+            ],
+            [
+              [
+                [82, 54.52],
+                [85, 54.52],
+                [85, 57.19],
+                [82, 57.19],
+                [82, 54.52]
+              ]
+            ]
+          ]
+        }
+      }
+    ]
+  }
+}

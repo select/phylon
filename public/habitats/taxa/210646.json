@@ -1,0 +1,121 @@
+{
+  "schemaVersion": 1,
+  "taxid": 210646,
+  "scientificName": "Helogale hirtula",
+  "primarySource": "phylacine-1.2",
+  "geometryKind": "expert_polygon",
+  "bbox": [35, -5.16, 49, 12.21],
+  "centroid": [42.11, 3.34],
+  "summary": {
+    "areaKm2": 1244105,
+    "bbox": [35, -5.16, 49, 12.21],
+    "centroid": [42.11, 3.34],
+    "realms": ["terrestrial"],
+    "realm": "terrestrial",
+    "iucnStatus": null,
+    "quality": "expert"
+  },
+  "provenance": {
+    "sources": [
+      {
+        "sourceId": "phylacine-1.2",
+        "role": "range",
+        "sourceName": "PHYLACINE 1.2.1 (Current Mammal Ranges)",
+        "shortLabel": "PHYLACINE 1.2",
+        "sourceUrl": "https://github.com/MegaPast2Future/PHYLACINE_1.2/blob/master/Data/Ranges/Current/Helogale_hirtula.tif",
+        "license": "CC-BY-4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+        "datasetVersion": "1.2.1",
+        "fetchedAt": "2026-12-14",
+        "matchMethod": "exact_binomial",
+        "externalTaxonKey": "Helogale_hirtula",
+        "matchedName": "Helogale hirtula",
+        "granularity": "96.5 km Behrmann equal-area grid vectorized to WGS84",
+        "citation": "Faurby, S., Davis, M., Pedersen, R. Ø., Schowanek, S. D., Antonelli, A., & Svenning, J.-C. (2018). PHYLACINE 1.2: The Phylogenetic Atlas of Mammal Macroecology. Ecology, 99(11), 2626. [Helogale hirtula; key: Helogale_hirtula]"
+      }
+    ],
+    "method": "96.5 km Behrmann equal-area grid vectorized to WGS84",
+    "updated": "2026-12-14"
+  },
+  "range": {
+    "type": "FeatureCollection",
+    "features": [
+      {
+        "type": "Feature",
+        "properties": {
+          "presence": "native",
+          "origin": "native",
+          "sourceId": "phylacine-1.2",
+          "geometryKind": "expert_polygon"
+        },
+        "geometry": {
+          "type": "MultiPolygon",
+          "coordinates": [
+            [
+              [
+                [35, 2.36],
+                [36, 2.36],
+                [36, 1.6],
+                [37, 1.6],
+                [37, 0.85],
+                [38, 0.85],
+                [38, -1.4],
+                [37, -1.4],
+                [37, -2.9],
+                [38, -2.9],
+                [38, -5.16],
+                [39, -5.16],
+                [39, -4.41],
+                [40, -4.41],
+                [40, -2.9],
+                [41, -2.9],
+                [41, -1.4],
+                [42, -1.4],
+                [42, -0.65],
+                [43, -0.65],
+                [43, 0.1],
+                [44, 0.1],
+                [44, 0.85],
+                [45, 0.85],
+                [45, 1.6],
+                [46, 1.6],
+                [46, 2.36],
+                [47, 2.36],
+                [47, 3.11],
+                [48, 3.11],
+                [48, 4.61],
+                [49, 4.61],
+                [49, 8.39],
+                [48, 8.39],
+                [48, 9.15],
+                [44, 9.15],
+                [44, 8.39],
+                [42, 8.39],
+                [42, 7.63],
+                [41, 7.63],
+                [41, 6.88],
+                [40, 6.88],
+                [40, 5.37],
+                [39, 5.37],
+                [39, 4.61],
+                [37, 4.61],
+                [37, 5.37],
+                [35, 5.37],
+                [35, 2.36]
+              ]
+            ],
+            [
+              [
+                [42, 11.44],
+                [43, 11.44],
+                [43, 12.21],
+                [42, 12.21],
+                [42, 11.44]
+              ]
+            ]
+          ]
+        }
+      }
+    ]
+  }
+}

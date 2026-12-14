@@ -1,0 +1,81 @@
+{
+  "schemaVersion": 1,
+  "taxid": 1408244,
+  "scientificName": "Caenolestes convelatus",
+  "primarySource": "phylacine-1.2",
+  "geometryKind": "expert_polygon",
+  "bbox": [-79, -1.4, -75, 7.63],
+  "centroid": [-76.13, 6.03],
+  "summary": {
+    "areaKm2": 129766,
+    "bbox": [-79, -1.4, -75, 7.63],
+    "centroid": [-76.13, 6.03],
+    "realms": ["terrestrial"],
+    "realm": "terrestrial",
+    "iucnStatus": null,
+    "quality": "expert"
+  },
+  "provenance": {
+    "sources": [
+      {
+        "sourceId": "phylacine-1.2",
+        "role": "range",
+        "sourceName": "PHYLACINE 1.2.1 (Current Mammal Ranges)",
+        "shortLabel": "PHYLACINE 1.2",
+        "sourceUrl": "https://github.com/MegaPast2Future/PHYLACINE_1.2/blob/master/Data/Ranges/Current/Caenolestes_convelatus.tif",
+        "license": "CC-BY-4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+        "datasetVersion": "1.2.1",
+        "fetchedAt": "2026-12-14",
+        "matchMethod": "exact_binomial",
+        "externalTaxonKey": "Caenolestes_convelatus",
+        "matchedName": "Caenolestes convelatus",
+        "granularity": "96.5 km Behrmann equal-area grid vectorized to WGS84",
+        "citation": "Faurby, S., Davis, M., Pedersen, R. Ø., Schowanek, S. D., Antonelli, A., & Svenning, J.-C. (2018). PHYLACINE 1.2: The Phylogenetic Atlas of Mammal Macroecology. Ecology, 99(11), 2626. [Caenolestes convelatus; key: Caenolestes_convelatus]"
+      }
+    ],
+    "method": "96.5 km Behrmann equal-area grid vectorized to WGS84",
+    "updated": "2026-12-14"
+  },
+  "range": {
+    "type": "FeatureCollection",
+    "features": [
+      {
+        "type": "Feature",
+        "properties": {
+          "presence": "native",
+          "origin": "native",
+          "sourceId": "phylacine-1.2",
+          "geometryKind": "expert_polygon"
+        },
+        "geometry": {
+          "type": "MultiPolygon",
+          "coordinates": [
+            [
+              [
+                [-79, -1.4],
+                [-78, -1.4],
+                [-78, 0.1],
+                [-77, 0.1],
+                [-77, 1.6],
+                [-79, 1.6],
+                [-79, -1.4]
+              ]
+            ],
+            [
+              [
+                [-77, 3.86],
+                [-76, 3.86],
+                [-76, 5.37],
+                [-75, 5.37],
+                [-75, 7.63],
+                [-77, 7.63],
+                [-77, 3.86]
+              ]
+            ]
+          ]
+        }
+      }
+    ]
+  }
+}

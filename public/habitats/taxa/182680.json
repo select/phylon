@@ -1,0 +1,112 @@
+{
+  "schemaVersion": 1,
+  "taxid": 182680,
+  "scientificName": "Dymecodon pilirostris",
+  "primarySource": "phylacine-1.2",
+  "geometryKind": "expert_polygon",
+  "bbox": [130, 31.74, 142, 42.08],
+  "centroid": [139.63, 38.04],
+  "summary": {
+    "areaKm2": 287545,
+    "bbox": [130, 31.74, 142, 42.08],
+    "centroid": [139.63, 38.04],
+    "realms": ["terrestrial"],
+    "realm": "terrestrial",
+    "iucnStatus": null,
+    "quality": "expert"
+  },
+  "provenance": {
+    "sources": [
+      {
+        "sourceId": "phylacine-1.2",
+        "role": "range",
+        "sourceName": "PHYLACINE 1.2.1 (Current Mammal Ranges)",
+        "shortLabel": "PHYLACINE 1.2",
+        "sourceUrl": "https://github.com/MegaPast2Future/PHYLACINE_1.2/blob/master/Data/Ranges/Current/Dymecodon_pilirostris.tif",
+        "license": "CC-BY-4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+        "datasetVersion": "1.2.1",
+        "fetchedAt": "2026-12-14",
+        "matchMethod": "exact_binomial",
+        "externalTaxonKey": "Dymecodon_pilirostris",
+        "matchedName": "Dymecodon pilirostris",
+        "granularity": "96.5 km Behrmann equal-area grid vectorized to WGS84",
+        "citation": "Faurby, S., Davis, M., Pedersen, R. Ø., Schowanek, S. D., Antonelli, A., & Svenning, J.-C. (2018). PHYLACINE 1.2: The Phylogenetic Atlas of Mammal Macroecology. Ecology, 99(11), 2626. [Dymecodon pilirostris; key: Dymecodon_pilirostris]"
+      }
+    ],
+    "method": "96.5 km Behrmann equal-area grid vectorized to WGS84",
+    "updated": "2026-12-14"
+  },
+  "range": {
+    "type": "FeatureCollection",
+    "features": [
+      {
+        "type": "Feature",
+        "properties": {
+          "presence": "native",
+          "origin": "native",
+          "sourceId": "phylacine-1.2",
+          "geometryKind": "expert_polygon"
+        },
+        "geometry": {
+          "type": "MultiPolygon",
+          "coordinates": [
+            [
+              [
+                [130, 31.74],
+                [132, 31.74],
+                [132, 33.52],
+                [131, 33.52],
+                [131, 32.62],
+                [130, 32.62],
+                [130, 31.74]
+              ]
+            ],
+            [
+              [
+                [133, 32.62],
+                [135, 32.62],
+                [135, 33.52],
+                [137, 33.52],
+                [137, 34.42],
+                [134, 34.42],
+                [134, 35.34],
+                [133, 35.34],
+                [133, 32.62]
+              ]
+            ],
+            [
+              [
+                [136, 35.34],
+                [137, 35.34],
+                [137, 34.42],
+                [139, 34.42],
+                [139, 35.34],
+                [140, 35.34],
+                [140, 36.26],
+                [141, 36.26],
+                [141, 38.15],
+                [142, 38.15],
+                [142, 42.08],
+                [140, 42.08],
+                [140, 41.07],
+                [139, 41.07],
+                [139, 40.09],
+                [140, 40.09],
+                [140, 39.11],
+                [139, 39.11],
+                [139, 38.15],
+                [140, 38.15],
+                [140, 37.2],
+                [137, 37.2],
+                [137, 36.26],
+                [136, 36.26],
+                [136, 35.34]
+              ]
+            ]
+          ]
+        }
+      }
+    ]
+  }
+}

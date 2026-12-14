@@ -1,0 +1,92 @@
+{
+  "schemaVersion": 1,
+  "taxid": 202792,
+  "scientificName": "Oecomys rex",
+  "primarySource": "phylacine-1.2",
+  "geometryKind": "expert_polygon",
+  "bbox": [-62, -1.4, -49, 9.15],
+  "centroid": [-55.55, 3.8],
+  "summary": {
+    "areaKm2": 780300,
+    "bbox": [-62, -1.4, -49, 9.15],
+    "centroid": [-55.55, 3.8],
+    "realms": ["terrestrial"],
+    "realm": "terrestrial",
+    "iucnStatus": null,
+    "quality": "expert"
+  },
+  "provenance": {
+    "sources": [
+      {
+        "sourceId": "phylacine-1.2",
+        "role": "range",
+        "sourceName": "PHYLACINE 1.2.1 (Current Mammal Ranges)",
+        "shortLabel": "PHYLACINE 1.2",
+        "sourceUrl": "https://github.com/MegaPast2Future/PHYLACINE_1.2/blob/master/Data/Ranges/Current/Oecomys_rex.tif",
+        "license": "CC-BY-4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+        "datasetVersion": "1.2.1",
+        "fetchedAt": "2026-12-14",
+        "matchMethod": "exact_binomial",
+        "externalTaxonKey": "Oecomys_rex",
+        "matchedName": "Oecomys rex",
+        "granularity": "96.5 km Behrmann equal-area grid vectorized to WGS84",
+        "citation": "Faurby, S., Davis, M., Pedersen, R. Ø., Schowanek, S. D., Antonelli, A., & Svenning, J.-C. (2018). PHYLACINE 1.2: The Phylogenetic Atlas of Mammal Macroecology. Ecology, 99(11), 2626. [Oecomys rex; key: Oecomys_rex]"
+      }
+    ],
+    "method": "96.5 km Behrmann equal-area grid vectorized to WGS84",
+    "updated": "2026-12-14"
+  },
+  "range": {
+    "type": "FeatureCollection",
+    "features": [
+      {
+        "type": "Feature",
+        "properties": {
+          "presence": "native",
+          "origin": "native",
+          "sourceId": "phylacine-1.2",
+          "geometryKind": "expert_polygon"
+        },
+        "geometry": {
+          "type": "Polygon",
+          "coordinates": [
+            [
+              [-62, 7.63],
+              [-61, 7.63],
+              [-61, 5.37],
+              [-60, 5.37],
+              [-60, 0.85],
+              [-58, 0.85],
+              [-58, 1.6],
+              [-53, 1.6],
+              [-53, -1.4],
+              [-51, -1.4],
+              [-51, -0.65],
+              [-50, -0.65],
+              [-50, 0.85],
+              [-49, 0.85],
+              [-49, 2.36],
+              [-50, 2.36],
+              [-50, 3.11],
+              [-51, 3.11],
+              [-51, 5.37],
+              [-52, 5.37],
+              [-52, 6.12],
+              [-57, 6.12],
+              [-57, 6.88],
+              [-58, 6.88],
+              [-58, 8.39],
+              [-59, 8.39],
+              [-59, 9.15],
+              [-61, 9.15],
+              [-61, 8.39],
+              [-62, 8.39],
+              [-62, 7.63]
+            ]
+          ]
+        }
+      }
+    ]
+  }
+}

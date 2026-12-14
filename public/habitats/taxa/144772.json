@@ -1,0 +1,103 @@
+{
+  "schemaVersion": 1,
+  "taxid": 144772,
+  "scientificName": "Sorex camtschatica",
+  "primarySource": "phylacine-1.2",
+  "geometryKind": "expert_polygon",
+  "bbox": [146, 49.63, 168, 64.96],
+  "centroid": [159.32, 58.68],
+  "summary": {
+    "areaKm2": 900268,
+    "bbox": [146, 49.63, 168, 64.96],
+    "centroid": [159.32, 58.68],
+    "realms": ["terrestrial"],
+    "realm": "terrestrial",
+    "iucnStatus": null,
+    "quality": "expert"
+  },
+  "provenance": {
+    "sources": [
+      {
+        "sourceId": "phylacine-1.2",
+        "role": "range",
+        "sourceName": "PHYLACINE 1.2.1 (Current Mammal Ranges)",
+        "shortLabel": "PHYLACINE 1.2",
+        "sourceUrl": "https://github.com/MegaPast2Future/PHYLACINE_1.2/blob/master/Data/Ranges/Current/Sorex_camtschatica.tif",
+        "license": "CC-BY-4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+        "datasetVersion": "1.2.1",
+        "fetchedAt": "2026-12-14",
+        "matchMethod": "exact_binomial",
+        "externalTaxonKey": "Sorex_camtschatica",
+        "matchedName": "Sorex camtschatica",
+        "granularity": "96.5 km Behrmann equal-area grid vectorized to WGS84",
+        "citation": "Faurby, S., Davis, M., Pedersen, R. Ø., Schowanek, S. D., Antonelli, A., & Svenning, J.-C. (2018). PHYLACINE 1.2: The Phylogenetic Atlas of Mammal Macroecology. Ecology, 99(11), 2626. [Sorex camtschatica; key: Sorex_camtschatica]"
+      }
+    ],
+    "method": "96.5 km Behrmann equal-area grid vectorized to WGS84",
+    "updated": "2026-12-14"
+  },
+  "range": {
+    "type": "FeatureCollection",
+    "features": [
+      {
+        "type": "Feature",
+        "properties": {
+          "presence": "native",
+          "origin": "native",
+          "sourceId": "phylacine-1.2",
+          "geometryKind": "expert_polygon"
+        },
+        "geometry": {
+          "type": "Polygon",
+          "coordinates": [
+            [
+              [146, 58.61],
+              [151, 58.61],
+              [151, 57.19],
+              [153, 57.19],
+              [153, 58.61],
+              [156, 58.61],
+              [156, 57.19],
+              [155, 57.19],
+              [155, 52.01],
+              [156, 52.01],
+              [156, 49.63],
+              [158, 49.63],
+              [158, 50.8],
+              [159, 50.8],
+              [159, 52.01],
+              [161, 52.01],
+              [161, 53.24],
+              [163, 53.24],
+              [163, 54.52],
+              [164, 54.52],
+              [164, 58.61],
+              [165, 58.61],
+              [165, 60.08],
+              [167, 60.08],
+              [167, 61.62],
+              [168, 61.62],
+              [168, 64.96],
+              [159, 64.96],
+              [159, 63.24],
+              [156, 63.24],
+              [156, 61.62],
+              [154, 61.62],
+              [154, 60.08],
+              [146, 60.08],
+              [146, 58.61]
+            ],
+            [
+              [156, 58.61],
+              [156, 60.08],
+              [159, 60.08],
+              [159, 58.61],
+              [156, 58.61]
+            ]
+          ]
+        }
+      }
+    ]
+  }
+}

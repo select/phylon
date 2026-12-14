@@ -1,0 +1,94 @@
+{
+  "schemaVersion": 1,
+  "taxid": 273921,
+  "scientificName": "Mus indutus",
+  "primarySource": "phylacine-1.2",
+  "geometryKind": "expert_polygon",
+  "bbox": [14, -27.19, 30, -14.31],
+  "centroid": [21.44, -20.89],
+  "summary": {
+    "areaKm2": 1800679,
+    "bbox": [14, -27.19, 30, -14.31],
+    "centroid": [21.44, -20.89],
+    "realms": ["terrestrial"],
+    "realm": "terrestrial",
+    "iucnStatus": null,
+    "quality": "expert"
+  },
+  "provenance": {
+    "sources": [
+      {
+        "sourceId": "phylacine-1.2",
+        "role": "range",
+        "sourceName": "PHYLACINE 1.2.1 (Current Mammal Ranges)",
+        "shortLabel": "PHYLACINE 1.2",
+        "sourceUrl": "https://github.com/MegaPast2Future/PHYLACINE_1.2/blob/master/Data/Ranges/Current/Mus_indutus.tif",
+        "license": "CC-BY-4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+        "datasetVersion": "1.2.1",
+        "fetchedAt": "2026-12-14",
+        "matchMethod": "exact_binomial",
+        "externalTaxonKey": "Mus_indutus",
+        "matchedName": "Mus indutus",
+        "granularity": "96.5 km Behrmann equal-area grid vectorized to WGS84",
+        "citation": "Faurby, S., Davis, M., Pedersen, R. Ø., Schowanek, S. D., Antonelli, A., & Svenning, J.-C. (2018). PHYLACINE 1.2: The Phylogenetic Atlas of Mammal Macroecology. Ecology, 99(11), 2626. [Mus indutus; key: Mus_indutus]"
+      }
+    ],
+    "method": "96.5 km Behrmann equal-area grid vectorized to WGS84",
+    "updated": "2026-12-14"
+  },
+  "range": {
+    "type": "FeatureCollection",
+    "features": [
+      {
+        "type": "Feature",
+        "properties": {
+          "presence": "native",
+          "origin": "native",
+          "sourceId": "phylacine-1.2",
+          "geometryKind": "expert_polygon"
+        },
+        "geometry": {
+          "type": "Polygon",
+          "coordinates": [
+            [
+              [14, -23.04],
+              [15, -23.04],
+              [15, -24.68],
+              [17, -24.68],
+              [17, -25.51],
+              [19, -25.51],
+              [19, -26.34],
+              [20, -26.34],
+              [20, -27.19],
+              [23, -27.19],
+              [23, -26.34],
+              [29, -26.34],
+              [29, -25.51],
+              [30, -25.51],
+              [30, -21.42],
+              [29, -21.42],
+              [29, -19.81],
+              [28, -19.81],
+              [28, -19.02],
+              [27, -19.02],
+              [27, -17.43],
+              [26, -17.43],
+              [26, -16.65],
+              [25, -16.65],
+              [25, -15.87],
+              [24, -15.87],
+              [24, -15.09],
+              [18, -15.09],
+              [18, -14.31],
+              [15, -14.31],
+              [15, -15.09],
+              [14, -15.09],
+              [14, -23.04]
+            ]
+          ]
+        }
+      }
+    ]
+  }
+}

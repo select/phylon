@@ -1,0 +1,97 @@
+{
+  "schemaVersion": 1,
+  "taxid": 9883,
+  "scientificName": "Hydropotes inermis",
+  "primarySource": "phylacine-1.2",
+  "geometryKind": "expert_polygon",
+  "bbox": [117, 28.27, 128, 40.09],
+  "centroid": [119.77, 30.94],
+  "summary": {
+    "areaKm2": 380632,
+    "bbox": [117, 28.27, 128, 40.09],
+    "centroid": [119.77, 30.94],
+    "realms": ["terrestrial"],
+    "realm": "terrestrial",
+    "iucnStatus": null,
+    "quality": "expert"
+  },
+  "provenance": {
+    "sources": [
+      {
+        "sourceId": "phylacine-1.2",
+        "role": "range",
+        "sourceName": "PHYLACINE 1.2.1 (Current Mammal Ranges)",
+        "shortLabel": "PHYLACINE 1.2",
+        "sourceUrl": "https://github.com/MegaPast2Future/PHYLACINE_1.2/blob/master/Data/Ranges/Current/Hydropotes_inermis.tif",
+        "license": "CC-BY-4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+        "datasetVersion": "1.2.1",
+        "fetchedAt": "2026-12-14",
+        "matchMethod": "exact_binomial",
+        "externalTaxonKey": "Hydropotes_inermis",
+        "matchedName": "Hydropotes inermis",
+        "granularity": "96.5 km Behrmann equal-area grid vectorized to WGS84",
+        "citation": "Faurby, S., Davis, M., Pedersen, R. Ø., Schowanek, S. D., Antonelli, A., & Svenning, J.-C. (2018). PHYLACINE 1.2: The Phylogenetic Atlas of Mammal Macroecology. Ecology, 99(11), 2626. [Hydropotes inermis; key: Hydropotes_inermis]"
+      }
+    ],
+    "method": "96.5 km Behrmann equal-area grid vectorized to WGS84",
+    "updated": "2026-12-14"
+  },
+  "range": {
+    "type": "FeatureCollection",
+    "features": [
+      {
+        "type": "Feature",
+        "properties": {
+          "presence": "native",
+          "origin": "native",
+          "sourceId": "phylacine-1.2",
+          "geometryKind": "expert_polygon"
+        },
+        "geometry": {
+          "type": "MultiPolygon",
+          "coordinates": [
+            [
+              [
+                [117, 29.12],
+                [118, 29.12],
+                [118, 28.27],
+                [122, 28.27],
+                [122, 29.12],
+                [123, 29.12],
+                [123, 29.99],
+                [122, 29.99],
+                [122, 32.62],
+                [121, 32.62],
+                [121, 34.42],
+                [119, 34.42],
+                [119, 33.52],
+                [118, 33.52],
+                [118, 31.74],
+                [117, 31.74],
+                [117, 29.12]
+              ]
+            ],
+            [
+              [
+                [124, 37.2],
+                [126, 37.2],
+                [126, 34.42],
+                [127, 34.42],
+                [127, 35.34],
+                [128, 35.34],
+                [128, 38.15],
+                [126, 38.15],
+                [126, 40.09],
+                [125, 40.09],
+                [125, 39.11],
+                [124, 39.11],
+                [124, 37.2]
+              ]
+            ]
+          ]
+        }
+      }
+    ]
+  }
+}

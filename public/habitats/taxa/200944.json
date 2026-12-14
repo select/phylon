@@ -1,0 +1,86 @@
+{
+  "schemaVersion": 1,
+  "taxid": 200944,
+  "scientificName": "Oecomys paricola",
+  "primarySource": "phylacine-1.2",
+  "geometryKind": "expert_polygon",
+  "bbox": [-58, -6.67, -46, 0.1],
+  "centroid": [-51.36, -3.57],
+  "summary": {
+    "areaKm2": 593867,
+    "bbox": [-58, -6.67, -46, 0.1],
+    "centroid": [-51.36, -3.57],
+    "realms": ["terrestrial"],
+    "realm": "terrestrial",
+    "iucnStatus": null,
+    "quality": "expert"
+  },
+  "provenance": {
+    "sources": [
+      {
+        "sourceId": "phylacine-1.2",
+        "role": "range",
+        "sourceName": "PHYLACINE 1.2.1 (Current Mammal Ranges)",
+        "shortLabel": "PHYLACINE 1.2",
+        "sourceUrl": "https://github.com/MegaPast2Future/PHYLACINE_1.2/blob/master/Data/Ranges/Current/Oecomys_paricola.tif",
+        "license": "CC-BY-4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+        "datasetVersion": "1.2.1",
+        "fetchedAt": "2026-12-14",
+        "matchMethod": "exact_binomial",
+        "externalTaxonKey": "Oecomys_paricola",
+        "matchedName": "Oecomys paricola",
+        "granularity": "96.5 km Behrmann equal-area grid vectorized to WGS84",
+        "citation": "Faurby, S., Davis, M., Pedersen, R. Ø., Schowanek, S. D., Antonelli, A., & Svenning, J.-C. (2018). PHYLACINE 1.2: The Phylogenetic Atlas of Mammal Macroecology. Ecology, 99(11), 2626. [Oecomys paricola; key: Oecomys_paricola]"
+      }
+    ],
+    "method": "96.5 km Behrmann equal-area grid vectorized to WGS84",
+    "updated": "2026-12-14"
+  },
+  "range": {
+    "type": "FeatureCollection",
+    "features": [
+      {
+        "type": "Feature",
+        "properties": {
+          "presence": "native",
+          "origin": "native",
+          "sourceId": "phylacine-1.2",
+          "geometryKind": "expert_polygon"
+        },
+        "geometry": {
+          "type": "Polygon",
+          "coordinates": [
+            [
+              [-58, -4.41],
+              [-57, -4.41],
+              [-57, -5.16],
+              [-54, -5.16],
+              [-54, -5.91],
+              [-51, -5.91],
+              [-51, -6.67],
+              [-48, -6.67],
+              [-48, -5.91],
+              [-47, -5.91],
+              [-47, -2.15],
+              [-46, -2.15],
+              [-46, -0.65],
+              [-47, -0.65],
+              [-47, 0.1],
+              [-48, 0.1],
+              [-48, -0.65],
+              [-49, -0.65],
+              [-49, -1.4],
+              [-54, -1.4],
+              [-54, -2.15],
+              [-57, -2.15],
+              [-57, -2.9],
+              [-58, -2.9],
+              [-58, -4.41]
+            ]
+          ]
+        }
+      }
+    ]
+  }
+}

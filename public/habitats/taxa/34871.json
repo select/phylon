@@ -1,0 +1,113 @@
+{
+  "schemaVersion": 1,
+  "taxid": 34871,
+  "scientificName": "Naemorhedus goral",
+  "primarySource": "phylacine-1.2",
+  "geometryKind": "expert_polygon",
+  "bbox": [71, 25.74, 95, 36.26],
+  "centroid": [84.63, 28.83],
+  "summary": {
+    "areaKm2": 604006,
+    "bbox": [71, 25.74, 95, 36.26],
+    "centroid": [84.63, 28.83],
+    "realms": ["terrestrial"],
+    "realm": "terrestrial",
+    "iucnStatus": null,
+    "quality": "expert"
+  },
+  "provenance": {
+    "sources": [
+      {
+        "sourceId": "phylacine-1.2",
+        "role": "range",
+        "sourceName": "PHYLACINE 1.2.1 (Current Mammal Ranges)",
+        "shortLabel": "PHYLACINE 1.2",
+        "sourceUrl": "https://github.com/MegaPast2Future/PHYLACINE_1.2/blob/master/Data/Ranges/Current/Naemorhedus_goral.tif",
+        "license": "CC-BY-4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+        "datasetVersion": "1.2.1",
+        "fetchedAt": "2026-12-14",
+        "matchMethod": "exact_binomial",
+        "externalTaxonKey": "Naemorhedus_goral",
+        "matchedName": "Naemorhedus goral",
+        "granularity": "96.5 km Behrmann equal-area grid vectorized to WGS84",
+        "citation": "Faurby, S., Davis, M., Pedersen, R. Ø., Schowanek, S. D., Antonelli, A., & Svenning, J.-C. (2018). PHYLACINE 1.2: The Phylogenetic Atlas of Mammal Macroecology. Ecology, 99(11), 2626. [Naemorhedus goral; key: Naemorhedus_goral]"
+      }
+    ],
+    "method": "96.5 km Behrmann equal-area grid vectorized to WGS84",
+    "updated": "2026-12-14"
+  },
+  "range": {
+    "type": "FeatureCollection",
+    "features": [
+      {
+        "type": "Feature",
+        "properties": {
+          "presence": "native",
+          "origin": "native",
+          "sourceId": "phylacine-1.2",
+          "geometryKind": "expert_polygon"
+        },
+        "geometry": {
+          "type": "MultiPolygon",
+          "coordinates": [
+            [
+              [
+                [71, 34.42],
+                [72, 34.42],
+                [72, 33.52],
+                [73, 33.52],
+                [73, 32.62],
+                [74, 32.62],
+                [74, 34.42],
+                [75, 34.42],
+                [75, 35.34],
+                [73, 35.34],
+                [73, 36.26],
+                [71, 36.26],
+                [71, 34.42]
+              ]
+            ],
+            [
+              [
+                [75, 31.74],
+                [76, 31.74],
+                [76, 30.86],
+                [77, 30.86],
+                [77, 29.99],
+                [79, 29.99],
+                [79, 28.27],
+                [81, 28.27],
+                [81, 27.42],
+                [83, 27.42],
+                [83, 26.57],
+                [86, 26.57],
+                [86, 25.74],
+                [87, 25.74],
+                [87, 26.57],
+                [95, 26.57],
+                [95, 29.12],
+                [93, 29.12],
+                [93, 28.27],
+                [88, 28.27],
+                [88, 29.12],
+                [84, 29.12],
+                [84, 29.99],
+                [81, 29.99],
+                [81, 30.86],
+                [80, 30.86],
+                [80, 31.74],
+                [78, 31.74],
+                [78, 32.62],
+                [77, 32.62],
+                [77, 33.52],
+                [75, 33.52],
+                [75, 31.74]
+              ]
+            ]
+          ]
+        }
+      }
+    ]
+  }
+}

@@ -1,0 +1,126 @@
+{
+  "schemaVersion": 1,
+  "taxid": 9426,
+  "scientificName": "Tonatia bidens",
+  "primarySource": "phylacine-1.2",
+  "geometryKind": "expert_polygon",
+  "bbox": [-65, -28.03, -38, -4.41],
+  "centroid": [-49.94, -19.5],
+  "summary": {
+    "areaKm2": 2609092,
+    "bbox": [-65, -28.03, -38, -4.41],
+    "centroid": [-49.94, -19.5],
+    "realms": ["terrestrial"],
+    "realm": "terrestrial",
+    "iucnStatus": null,
+    "quality": "expert"
+  },
+  "provenance": {
+    "sources": [
+      {
+        "sourceId": "phylacine-1.2",
+        "role": "range",
+        "sourceName": "PHYLACINE 1.2.1 (Current Mammal Ranges)",
+        "shortLabel": "PHYLACINE 1.2",
+        "sourceUrl": "https://github.com/MegaPast2Future/PHYLACINE_1.2/blob/master/Data/Ranges/Current/Tonatia_bidens.tif",
+        "license": "CC-BY-4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+        "datasetVersion": "1.2.1",
+        "fetchedAt": "2026-12-14",
+        "matchMethod": "exact_binomial",
+        "externalTaxonKey": "Tonatia_bidens",
+        "matchedName": "Tonatia bidens",
+        "granularity": "96.5 km Behrmann equal-area grid vectorized to WGS84",
+        "citation": "Faurby, S., Davis, M., Pedersen, R. Ø., Schowanek, S. D., Antonelli, A., & Svenning, J.-C. (2018). PHYLACINE 1.2: The Phylogenetic Atlas of Mammal Macroecology. Ecology, 99(11), 2626. [Tonatia bidens; key: Tonatia_bidens]"
+      }
+    ],
+    "method": "96.5 km Behrmann equal-area grid vectorized to WGS84",
+    "updated": "2026-12-14"
+  },
+  "range": {
+    "type": "FeatureCollection",
+    "features": [
+      {
+        "type": "Feature",
+        "properties": {
+          "presence": "native",
+          "origin": "native",
+          "sourceId": "phylacine-1.2",
+          "geometryKind": "expert_polygon"
+        },
+        "geometry": {
+          "type": "Polygon",
+          "coordinates": [
+            [
+              [-65, -24.68],
+              [-64, -24.68],
+              [-64, -25.51],
+              [-61, -25.51],
+              [-61, -26.34],
+              [-59, -26.34],
+              [-59, -27.19],
+              [-58, -27.19],
+              [-58, -28.03],
+              [-57, -28.03],
+              [-57, -27.19],
+              [-54, -27.19],
+              [-54, -26.34],
+              [-50, -26.34],
+              [-50, -27.19],
+              [-48, -27.19],
+              [-48, -25.51],
+              [-47, -25.51],
+              [-47, -24.68],
+              [-46, -24.68],
+              [-46, -23.86],
+              [-44, -23.86],
+              [-44, -23.04],
+              [-42, -23.04],
+              [-42, -21.42],
+              [-41, -21.42],
+              [-41, -19.02],
+              [-40, -19.02],
+              [-40, -17.43],
+              [-39, -17.43],
+              [-39, -16.65],
+              [-38, -16.65],
+              [-38, -15.09],
+              [-39, -15.09],
+              [-39, -14.31],
+              [-38, -14.31],
+              [-38, -6.67],
+              [-39, -6.67],
+              [-39, -4.41],
+              [-42, -4.41],
+              [-42, -15.09],
+              [-43, -15.09],
+              [-43, -16.65],
+              [-44, -16.65],
+              [-44, -17.43],
+              [-45, -17.43],
+              [-45, -18.22],
+              [-57, -18.22],
+              [-57, -17.43],
+              [-58, -17.43],
+              [-58, -15.87],
+              [-59, -15.87],
+              [-59, -15.09],
+              [-61, -15.09],
+              [-61, -18.22],
+              [-60, -18.22],
+              [-60, -20.61],
+              [-61, -20.61],
+              [-61, -21.42],
+              [-62, -21.42],
+              [-62, -22.22],
+              [-63, -22.22],
+              [-63, -23.04],
+              [-65, -23.04],
+              [-65, -24.68]
+            ]
+          ]
+        }
+      }
+    ]
+  }
+}

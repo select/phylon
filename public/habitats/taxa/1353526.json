@@ -1,0 +1,106 @@
+{
+  "schemaVersion": 1,
+  "taxid": 1353526,
+  "scientificName": "Cryptonanus agricolai",
+  "primarySource": "phylacine-1.2",
+  "geometryKind": "expert_polygon",
+  "bbox": [-49, -20.61, -34, -5.91],
+  "centroid": [-42.43, -13.06],
+  "summary": {
+    "areaKm2": 1448315,
+    "bbox": [-49, -20.61, -34, -5.91],
+    "centroid": [-42.43, -13.06],
+    "realms": ["terrestrial"],
+    "realm": "terrestrial",
+    "iucnStatus": null,
+    "quality": "expert"
+  },
+  "provenance": {
+    "sources": [
+      {
+        "sourceId": "phylacine-1.2",
+        "role": "range",
+        "sourceName": "PHYLACINE 1.2.1 (Current Mammal Ranges)",
+        "shortLabel": "PHYLACINE 1.2",
+        "sourceUrl": "https://github.com/MegaPast2Future/PHYLACINE_1.2/blob/master/Data/Ranges/Current/Cryptonanus_agricolai.tif",
+        "license": "CC-BY-4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+        "datasetVersion": "1.2.1",
+        "fetchedAt": "2026-12-14",
+        "matchMethod": "exact_binomial",
+        "externalTaxonKey": "Cryptonanus_agricolai",
+        "matchedName": "Cryptonanus agricolai",
+        "granularity": "96.5 km Behrmann equal-area grid vectorized to WGS84",
+        "citation": "Faurby, S., Davis, M., Pedersen, R. Ø., Schowanek, S. D., Antonelli, A., & Svenning, J.-C. (2018). PHYLACINE 1.2: The Phylogenetic Atlas of Mammal Macroecology. Ecology, 99(11), 2626. [Cryptonanus agricolai; key: Cryptonanus_agricolai]"
+      }
+    ],
+    "method": "96.5 km Behrmann equal-area grid vectorized to WGS84",
+    "updated": "2026-12-14"
+  },
+  "range": {
+    "type": "FeatureCollection",
+    "features": [
+      {
+        "type": "Feature",
+        "properties": {
+          "presence": "native",
+          "origin": "native",
+          "sourceId": "phylacine-1.2",
+          "geometryKind": "expert_polygon"
+        },
+        "geometry": {
+          "type": "Polygon",
+          "coordinates": [
+            [
+              [-49, -18.22],
+              [-48, -18.22],
+              [-48, -19.81],
+              [-47, -19.81],
+              [-47, -20.61],
+              [-42, -20.61],
+              [-42, -19.02],
+              [-41, -19.02],
+              [-41, -16.65],
+              [-40, -16.65],
+              [-40, -14.31],
+              [-39, -14.31],
+              [-39, -12.77],
+              [-38, -12.77],
+              [-38, -11.23],
+              [-37, -11.23],
+              [-37, -10.47],
+              [-36, -10.47],
+              [-36, -9.7],
+              [-35, -9.7],
+              [-35, -8.94],
+              [-34, -8.94],
+              [-34, -7.43],
+              [-35, -7.43],
+              [-35, -6.67],
+              [-36, -6.67],
+              [-36, -5.91],
+              [-41, -5.91],
+              [-41, -6.67],
+              [-42, -6.67],
+              [-42, -7.43],
+              [-43, -7.43],
+              [-43, -8.18],
+              [-44, -8.18],
+              [-44, -9.7],
+              [-45, -9.7],
+              [-45, -10.47],
+              [-46, -10.47],
+              [-46, -11.23],
+              [-47, -11.23],
+              [-47, -12.77],
+              [-48, -12.77],
+              [-48, -13.54],
+              [-49, -13.54],
+              [-49, -18.22]
+            ]
+          ]
+        }
+      }
+    ]
+  }
+}

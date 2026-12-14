@@ -1,0 +1,158 @@
+{
+  "schemaVersion": 1,
+  "taxid": 10097,
+  "scientificName": "Mus cervicolor",
+  "primarySource": "phylacine-1.2",
+  "geometryKind": "expert_polygon",
+  "bbox": [73, -8.94, 115, 34.42],
+  "centroid": [87.35, 26.77],
+  "summary": {
+    "areaKm2": 742656,
+    "bbox": [73, -8.94, 115, 34.42],
+    "centroid": [87.35, 26.77],
+    "realms": ["terrestrial"],
+    "realm": "terrestrial",
+    "iucnStatus": null,
+    "quality": "expert"
+  },
+  "provenance": {
+    "sources": [
+      {
+        "sourceId": "phylacine-1.2",
+        "role": "range",
+        "sourceName": "PHYLACINE 1.2.1 (Current Mammal Ranges)",
+        "shortLabel": "PHYLACINE 1.2",
+        "sourceUrl": "https://github.com/MegaPast2Future/PHYLACINE_1.2/blob/master/Data/Ranges/Current/Mus_cervicolor.tif",
+        "license": "CC-BY-4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+        "datasetVersion": "1.2.1",
+        "fetchedAt": "2026-12-14",
+        "matchMethod": "exact_binomial",
+        "externalTaxonKey": "Mus_cervicolor",
+        "matchedName": "Mus cervicolor",
+        "granularity": "96.5 km Behrmann equal-area grid vectorized to WGS84",
+        "citation": "Faurby, S., Davis, M., Pedersen, R. Ø., Schowanek, S. D., Antonelli, A., & Svenning, J.-C. (2018). PHYLACINE 1.2: The Phylogenetic Atlas of Mammal Macroecology. Ecology, 99(11), 2626. [Mus cervicolor; key: Mus_cervicolor]"
+      }
+    ],
+    "method": "96.5 km Behrmann equal-area grid vectorized to WGS84",
+    "updated": "2026-12-14"
+  },
+  "range": {
+    "type": "FeatureCollection",
+    "features": [
+      {
+        "type": "Feature",
+        "properties": {
+          "presence": "native",
+          "origin": "native",
+          "sourceId": "phylacine-1.2",
+          "geometryKind": "expert_polygon"
+        },
+        "geometry": {
+          "type": "MultiPolygon",
+          "coordinates": [
+            [
+              [
+                [73, 30.86],
+                [75, 30.86],
+                [75, 34.42],
+                [74, 34.42],
+                [74, 32.62],
+                [73, 32.62],
+                [73, 30.86]
+              ]
+            ],
+            [
+              [
+                [79, 28.27],
+                [81, 28.27],
+                [81, 27.42],
+                [84, 27.42],
+                [84, 26.57],
+                [87, 26.57],
+                [87, 25.74],
+                [89, 25.74],
+                [89, 24.91],
+                [92, 24.91],
+                [92, 24.08],
+                [93, 24.08],
+                [93, 23.26],
+                [95, 23.26],
+                [95, 25.74],
+                [93, 25.74],
+                [93, 26.57],
+                [89, 26.57],
+                [89, 27.42],
+                [86, 27.42],
+                [86, 28.27],
+                [84, 28.27],
+                [84, 29.12],
+                [82, 29.12],
+                [82, 29.99],
+                [79, 29.99],
+                [79, 28.27]
+              ]
+            ],
+            [
+              [
+                [87, 20.83],
+                [90, 20.83],
+                [90, 22.45],
+                [89, 22.45],
+                [89, 23.26],
+                [87, 23.26],
+                [87, 20.83]
+              ]
+            ],
+            [
+              [
+                [97, 23.26],
+                [99, 23.26],
+                [99, 24.91],
+                [97, 24.91],
+                [97, 23.26]
+              ]
+            ],
+            [
+              [
+                [100, 0.1],
+                [102, 0.1],
+                [102, -0.65],
+                [104, -0.65],
+                [104, 0.85],
+                [103, 0.85],
+                [103, 1.6],
+                [102, 1.6],
+                [102, 2.36],
+                [100, 2.36],
+                [100, 0.1]
+              ]
+            ],
+            [
+              [
+                [102, 24.91],
+                [103, 24.91],
+                [103, 25.74],
+                [102, 25.74],
+                [102, 24.91]
+              ]
+            ],
+            [
+              [
+                [110, -8.94],
+                [115, -8.94],
+                [115, -7.43],
+                [113, -7.43],
+                [113, -6.67],
+                [112, -6.67],
+                [112, -5.91],
+                [110, -5.91],
+                [110, -8.94]
+              ]
+            ]
+          ]
+        }
+      }
+    ]
+  }
+}

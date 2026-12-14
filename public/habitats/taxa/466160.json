@@ -1,0 +1,84 @@
+{
+  "schemaVersion": 1,
+  "taxid": 466160,
+  "scientificName": "Phyllomys dasythrix",
+  "primarySource": "phylacine-1.2",
+  "geometryKind": "expert_polygon",
+  "bbox": [-55, -34.17, -49, -23.04],
+  "centroid": [-52.14, -28.26],
+  "summary": {
+    "areaKm2": 436228,
+    "bbox": [-55, -34.17, -49, -23.04],
+    "centroid": [-52.14, -28.26],
+    "realms": ["terrestrial"],
+    "realm": "terrestrial",
+    "iucnStatus": null,
+    "quality": "expert"
+  },
+  "provenance": {
+    "sources": [
+      {
+        "sourceId": "phylacine-1.2",
+        "role": "range",
+        "sourceName": "PHYLACINE 1.2.1 (Current Mammal Ranges)",
+        "shortLabel": "PHYLACINE 1.2",
+        "sourceUrl": "https://github.com/MegaPast2Future/PHYLACINE_1.2/blob/master/Data/Ranges/Current/Phyllomys_dasythrix.tif",
+        "license": "CC-BY-4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+        "datasetVersion": "1.2.1",
+        "fetchedAt": "2026-12-14",
+        "matchMethod": "exact_binomial",
+        "externalTaxonKey": "Phyllomys_dasythrix",
+        "matchedName": "Phyllomys dasythrix",
+        "granularity": "96.5 km Behrmann equal-area grid vectorized to WGS84",
+        "citation": "Faurby, S., Davis, M., Pedersen, R. Ø., Schowanek, S. D., Antonelli, A., & Svenning, J.-C. (2018). PHYLACINE 1.2: The Phylogenetic Atlas of Mammal Macroecology. Ecology, 99(11), 2626. [Phyllomys dasythrix; key: Phyllomys_dasythrix]"
+      }
+    ],
+    "method": "96.5 km Behrmann equal-area grid vectorized to WGS84",
+    "updated": "2026-12-14"
+  },
+  "range": {
+    "type": "FeatureCollection",
+    "features": [
+      {
+        "type": "Feature",
+        "properties": {
+          "presence": "native",
+          "origin": "native",
+          "sourceId": "phylacine-1.2",
+          "geometryKind": "expert_polygon"
+        },
+        "geometry": {
+          "type": "Polygon",
+          "coordinates": [
+            [
+              [-55, -32.38],
+              [-54, -32.38],
+              [-54, -34.17],
+              [-53, -34.17],
+              [-53, -33.27],
+              [-52, -33.27],
+              [-52, -31.49],
+              [-51, -31.49],
+              [-51, -30.62],
+              [-50, -30.62],
+              [-50, -26.34],
+              [-49, -26.34],
+              [-49, -23.86],
+              [-50, -23.86],
+              [-50, -23.04],
+              [-52, -23.04],
+              [-52, -23.86],
+              [-53, -23.86],
+              [-53, -26.34],
+              [-54, -26.34],
+              [-54, -28.03],
+              [-55, -28.03],
+              [-55, -32.38]
+            ]
+          ]
+        }
+      }
+    ]
+  }
+}

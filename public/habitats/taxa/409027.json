@@ -1,0 +1,203 @@
+{
+  "schemaVersion": 1,
+  "taxid": 409027,
+  "scientificName": "Eumops hansae",
+  "primarySource": "phylacine-1.2",
+  "geometryKind": "expert_polygon",
+  "bbox": [-94, -15.87, -51, 18.44],
+  "centroid": [-66.01, -1.84],
+  "summary": {
+    "areaKm2": 7270075,
+    "bbox": [-94, -15.87, -51, 18.44],
+    "centroid": [-66.01, -1.84],
+    "realms": ["terrestrial"],
+    "realm": "terrestrial",
+    "iucnStatus": null,
+    "quality": "expert"
+  },
+  "provenance": {
+    "sources": [
+      {
+        "sourceId": "phylacine-1.2",
+        "role": "range",
+        "sourceName": "PHYLACINE 1.2.1 (Current Mammal Ranges)",
+        "shortLabel": "PHYLACINE 1.2",
+        "sourceUrl": "https://github.com/MegaPast2Future/PHYLACINE_1.2/blob/master/Data/Ranges/Current/Eumops_hansae.tif",
+        "license": "CC-BY-4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+        "datasetVersion": "1.2.1",
+        "fetchedAt": "2026-12-14",
+        "matchMethod": "exact_binomial",
+        "externalTaxonKey": "Eumops_hansae",
+        "matchedName": "Eumops hansae",
+        "granularity": "96.5 km Behrmann equal-area grid vectorized to WGS84",
+        "citation": "Faurby, S., Davis, M., Pedersen, R. Ø., Schowanek, S. D., Antonelli, A., & Svenning, J.-C. (2018). PHYLACINE 1.2: The Phylogenetic Atlas of Mammal Macroecology. Ecology, 99(11), 2626. [Eumops hansae; key: Eumops_hansae]"
+      }
+    ],
+    "method": "96.5 km Behrmann equal-area grid vectorized to WGS84",
+    "updated": "2026-12-14"
+  },
+  "range": {
+    "type": "FeatureCollection",
+    "features": [
+      {
+        "type": "Feature",
+        "properties": {
+          "presence": "native",
+          "origin": "native",
+          "sourceId": "phylacine-1.2",
+          "geometryKind": "expert_polygon"
+        },
+        "geometry": {
+          "type": "MultiPolygon",
+          "coordinates": [
+            [
+              [
+                [-94, 14.52],
+                [-93, 14.52],
+                [-93, 13.75],
+                [-92, 13.75],
+                [-92, 15.3],
+                [-90, 15.3],
+                [-90, 16.86],
+                [-91, 16.86],
+                [-91, 17.65],
+                [-92, 17.65],
+                [-92, 16.08],
+                [-94, 16.08],
+                [-94, 14.52]
+              ]
+            ],
+            [
+              [
+                [-90, 16.86],
+                [-88, 16.86],
+                [-88, 18.44],
+                [-90, 18.44],
+                [-90, 16.86]
+              ]
+            ],
+            [
+              [
+                [-89, 14.52],
+                [-87, 14.52],
+                [-87, 16.08],
+                [-89, 16.08],
+                [-89, 14.52]
+              ]
+            ],
+            [
+              [
+                [-86, 9.15],
+                [-84, 9.15],
+                [-84, 9.91],
+                [-85, 9.91],
+                [-85, 11.44],
+                [-86, 11.44],
+                [-86, 9.15]
+              ]
+            ],
+            [
+              [
+                [-84, 8.39],
+                [-82, 8.39],
+                [-82, 9.15],
+                [-84, 9.15],
+                [-84, 8.39]
+              ]
+            ],
+            [
+              [
+                [-79, -6.67],
+                [-78, -6.67],
+                [-78, -8.94],
+                [-77, -8.94],
+                [-77, -10.47],
+                [-76, -10.47],
+                [-76, -12],
+                [-74, -12],
+                [-74, -12.77],
+                [-72, -12.77],
+                [-72, -13.54],
+                [-71, -13.54],
+                [-71, -14.31],
+                [-70, -14.31],
+                [-70, -15.09],
+                [-69, -15.09],
+                [-69, -15.87],
+                [-60, -15.87],
+                [-60, -15.09],
+                [-59, -15.09],
+                [-59, -14.31],
+                [-58, -14.31],
+                [-58, -13.54],
+                [-57, -13.54],
+                [-57, -12.77],
+                [-56, -12.77],
+                [-56, -10.47],
+                [-55, -10.47],
+                [-55, -5.16],
+                [-54, -5.16],
+                [-54, -0.65],
+                [-53, -0.65],
+                [-53, 1.6],
+                [-52, 1.6],
+                [-52, 4.61],
+                [-51, 4.61],
+                [-51, 5.37],
+                [-52, 5.37],
+                [-52, 6.12],
+                [-57, 6.12],
+                [-57, 6.88],
+                [-58, 6.88],
+                [-58, 8.39],
+                [-59, 8.39],
+                [-59, 9.15],
+                [-60, 9.15],
+                [-60, 9.91],
+                [-61, 9.91],
+                [-61, 10.68],
+                [-62, 10.68],
+                [-62, 11.44],
+                [-63, 11.44],
+                [-63, 10.68],
+                [-68, 10.68],
+                [-68, 11.44],
+                [-69, 11.44],
+                [-69, 12.21],
+                [-71, 12.21],
+                [-71, 12.98],
+                [-72, 12.98],
+                [-72, 12.21],
+                [-73, 12.21],
+                [-73, 11.44],
+                [-76, 11.44],
+                [-76, 9.91],
+                [-77, 9.91],
+                [-77, 9.15],
+                [-78, 9.15],
+                [-78, 5.37],
+                [-76, 5.37],
+                [-76, 6.12],
+                [-73, 6.12],
+                [-73, 5.37],
+                [-74, 5.37],
+                [-74, 4.61],
+                [-75, 4.61],
+                [-75, 3.11],
+                [-76, 3.11],
+                [-76, 2.36],
+                [-77, 2.36],
+                [-77, 1.6],
+                [-78, 1.6],
+                [-78, -0.65],
+                [-79, -0.65],
+                [-79, -6.67]
+              ]
+            ]
+          ]
+        }
+      }
+    ]
+  }
+}

@@ -1,0 +1,110 @@
+{
+  "schemaVersion": 1,
+  "taxid": 364258,
+  "scientificName": "Ochotona turuchanensis",
+  "primarySource": "phylacine-1.2",
+  "geometryKind": "expert_polygon",
+  "bbox": [88, 52.01, 131, 70.97],
+  "centroid": [103.7, 61.96],
+  "summary": {
+    "areaKm2": 2135118,
+    "bbox": [88, 52.01, 131, 70.97],
+    "centroid": [103.7, 61.96],
+    "realms": ["terrestrial"],
+    "realm": "terrestrial",
+    "iucnStatus": null,
+    "quality": "expert"
+  },
+  "provenance": {
+    "sources": [
+      {
+        "sourceId": "phylacine-1.2",
+        "role": "range",
+        "sourceName": "PHYLACINE 1.2.1 (Current Mammal Ranges)",
+        "shortLabel": "PHYLACINE 1.2",
+        "sourceUrl": "https://github.com/MegaPast2Future/PHYLACINE_1.2/blob/master/Data/Ranges/Current/Ochotona_turuchanensis.tif",
+        "license": "CC-BY-4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+        "datasetVersion": "1.2.1",
+        "fetchedAt": "2026-12-14",
+        "matchMethod": "exact_binomial",
+        "externalTaxonKey": "Ochotona_turuchanensis",
+        "matchedName": "Ochotona turuchanensis",
+        "granularity": "96.5 km Behrmann equal-area grid vectorized to WGS84",
+        "citation": "Faurby, S., Davis, M., Pedersen, R. Ø., Schowanek, S. D., Antonelli, A., & Svenning, J.-C. (2018). PHYLACINE 1.2: The Phylogenetic Atlas of Mammal Macroecology. Ecology, 99(11), 2626. [Ochotona turuchanensis; key: Ochotona_turuchanensis]"
+      }
+    ],
+    "method": "96.5 km Behrmann equal-area grid vectorized to WGS84",
+    "updated": "2026-12-14"
+  },
+  "range": {
+    "type": "FeatureCollection",
+    "features": [
+      {
+        "type": "Feature",
+        "properties": {
+          "presence": "native",
+          "origin": "native",
+          "sourceId": "phylacine-1.2",
+          "geometryKind": "expert_polygon"
+        },
+        "geometry": {
+          "type": "Polygon",
+          "coordinates": [
+            [
+              [88, 61.62],
+              [89, 61.62],
+              [89, 60.08],
+              [90, 60.08],
+              [90, 58.61],
+              [91, 58.61],
+              [91, 57.19],
+              [97, 57.19],
+              [97, 55.83],
+              [101, 55.83],
+              [101, 54.52],
+              [102, 54.52],
+              [102, 53.24],
+              [104, 53.24],
+              [104, 52.01],
+              [106, 52.01],
+              [106, 53.24],
+              [108, 53.24],
+              [108, 54.52],
+              [109, 54.52],
+              [109, 55.83],
+              [110, 55.83],
+              [110, 57.19],
+              [112, 57.19],
+              [112, 58.61],
+              [115, 58.61],
+              [115, 60.08],
+              [116, 60.08],
+              [116, 58.61],
+              [125, 58.61],
+              [125, 60.08],
+              [131, 60.08],
+              [131, 63.24],
+              [128, 63.24],
+              [128, 61.62],
+              [121, 61.62],
+              [121, 63.24],
+              [113, 63.24],
+              [113, 64.96],
+              [109, 64.96],
+              [109, 66.8],
+              [104, 66.8],
+              [104, 68.79],
+              [97, 68.79],
+              [97, 70.97],
+              [89, 70.97],
+              [89, 64.96],
+              [88, 64.96],
+              [88, 61.62]
+            ]
+          ]
+        }
+      }
+    ]
+  }
+}

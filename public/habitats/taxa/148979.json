@@ -1,0 +1,95 @@
+{
+  "schemaVersion": 1,
+  "taxid": 148979,
+  "scientificName": "Paracrocidura schoutedeni",
+  "primarySource": "phylacine-1.2",
+  "geometryKind": "expert_polygon",
+  "bbox": [8, -7.43, 24, 6.12],
+  "centroid": [13.16, 1.25],
+  "summary": {
+    "areaKm2": 965148,
+    "bbox": [8, -7.43, 24, 6.12],
+    "centroid": [13.16, 1.25],
+    "realms": ["terrestrial"],
+    "realm": "terrestrial",
+    "iucnStatus": null,
+    "quality": "expert"
+  },
+  "provenance": {
+    "sources": [
+      {
+        "sourceId": "phylacine-1.2",
+        "role": "range",
+        "sourceName": "PHYLACINE 1.2.1 (Current Mammal Ranges)",
+        "shortLabel": "PHYLACINE 1.2",
+        "sourceUrl": "https://github.com/MegaPast2Future/PHYLACINE_1.2/blob/master/Data/Ranges/Current/Paracrocidura_schoutedeni.tif",
+        "license": "CC-BY-4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+        "datasetVersion": "1.2.1",
+        "fetchedAt": "2026-12-14",
+        "matchMethod": "exact_binomial",
+        "externalTaxonKey": "Paracrocidura_schoutedeni",
+        "matchedName": "Paracrocidura schoutedeni",
+        "granularity": "96.5 km Behrmann equal-area grid vectorized to WGS84",
+        "citation": "Faurby, S., Davis, M., Pedersen, R. Ø., Schowanek, S. D., Antonelli, A., & Svenning, J.-C. (2018). PHYLACINE 1.2: The Phylogenetic Atlas of Mammal Macroecology. Ecology, 99(11), 2626. [Paracrocidura schoutedeni; key: Paracrocidura_schoutedeni]"
+      }
+    ],
+    "method": "96.5 km Behrmann equal-area grid vectorized to WGS84",
+    "updated": "2026-12-14"
+  },
+  "range": {
+    "type": "FeatureCollection",
+    "features": [
+      {
+        "type": "Feature",
+        "properties": {
+          "presence": "native",
+          "origin": "native",
+          "sourceId": "phylacine-1.2",
+          "geometryKind": "expert_polygon"
+        },
+        "geometry": {
+          "type": "MultiPolygon",
+          "coordinates": [
+            [
+              [
+                [8, 3.86],
+                [9, 3.86],
+                [9, -2.9],
+                [10, -2.9],
+                [10, -3.65],
+                [13, -3.65],
+                [13, -2.9],
+                [15, -2.9],
+                [15, -2.15],
+                [17, -2.15],
+                [17, 0.1],
+                [18, 0.1],
+                [18, 1.6],
+                [19, 1.6],
+                [19, 4.61],
+                [11, 4.61],
+                [11, 5.37],
+                [10, 5.37],
+                [10, 6.12],
+                [8, 6.12],
+                [8, 3.86]
+              ]
+            ],
+            [
+              [
+                [21, -5.91],
+                [22, -5.91],
+                [22, -7.43],
+                [24, -7.43],
+                [24, -5.16],
+                [21, -5.16],
+                [21, -5.91]
+              ]
+            ]
+          ]
+        }
+      }
+    ]
+  }
+}

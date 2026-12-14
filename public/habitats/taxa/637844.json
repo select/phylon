@@ -1,0 +1,80 @@
+{
+  "schemaVersion": 1,
+  "taxid": 637844,
+  "scientificName": "Trichosurus cunninghami",
+  "primarySource": "phylacine-1.2",
+  "geometryKind": "expert_polygon",
+  "bbox": [143, -38.85, 152, -32.38],
+  "centroid": [148.22, -35.84],
+  "summary": {
+    "areaKm2": 287842,
+    "bbox": [143, -38.85, 152, -32.38],
+    "centroid": [148.22, -35.84],
+    "realms": ["terrestrial"],
+    "realm": "terrestrial",
+    "iucnStatus": null,
+    "quality": "expert"
+  },
+  "provenance": {
+    "sources": [
+      {
+        "sourceId": "phylacine-1.2",
+        "role": "range",
+        "sourceName": "PHYLACINE 1.2.1 (Current Mammal Ranges)",
+        "shortLabel": "PHYLACINE 1.2",
+        "sourceUrl": "https://github.com/MegaPast2Future/PHYLACINE_1.2/blob/master/Data/Ranges/Current/Trichosurus_cunninghami.tif",
+        "license": "CC-BY-4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+        "datasetVersion": "1.2.1",
+        "fetchedAt": "2026-12-14",
+        "matchMethod": "exact_binomial",
+        "externalTaxonKey": "Trichosurus_cunninghami",
+        "matchedName": "Trichosurus cunninghami",
+        "granularity": "96.5 km Behrmann equal-area grid vectorized to WGS84",
+        "citation": "Faurby, S., Davis, M., Pedersen, R. Ø., Schowanek, S. D., Antonelli, A., & Svenning, J.-C. (2018). PHYLACINE 1.2: The Phylogenetic Atlas of Mammal Macroecology. Ecology, 99(11), 2626. [Trichosurus cunninghami; key: Trichosurus_cunninghami]"
+      }
+    ],
+    "method": "96.5 km Behrmann equal-area grid vectorized to WGS84",
+    "updated": "2026-12-14"
+  },
+  "range": {
+    "type": "FeatureCollection",
+    "features": [
+      {
+        "type": "Feature",
+        "properties": {
+          "presence": "native",
+          "origin": "native",
+          "sourceId": "phylacine-1.2",
+          "geometryKind": "expert_polygon"
+        },
+        "geometry": {
+          "type": "Polygon",
+          "coordinates": [
+            [
+              [143, -37.89],
+              [145, -37.89],
+              [145, -38.85],
+              [147, -38.85],
+              [147, -37.89],
+              [151, -37.89],
+              [151, -34.17],
+              [152, -34.17],
+              [152, -33.27],
+              [151, -33.27],
+              [151, -32.38],
+              [148, -32.38],
+              [148, -35.09],
+              [146, -35.09],
+              [146, -36.01],
+              [145, -36.01],
+              [145, -36.94],
+              [143, -36.94],
+              [143, -37.89]
+            ]
+          ]
+        }
+      }
+    ]
+  }
+}

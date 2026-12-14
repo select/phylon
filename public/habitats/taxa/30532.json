@@ -1,0 +1,124 @@
+{
+  "schemaVersion": 1,
+  "taxid": 30532,
+  "scientificName": "Dama dama",
+  "primarySource": "phylacine-1.2",
+  "geometryKind": "expert_polygon",
+  "bbox": [10, 35.34, 31, 44.14],
+  "centroid": [23.29, 42.39],
+  "summary": {
+    "areaKm2": 493193,
+    "bbox": [10, 35.34, 31, 44.14],
+    "centroid": [23.29, 42.39],
+    "realms": ["terrestrial"],
+    "realm": "terrestrial",
+    "iucnStatus": null,
+    "quality": "expert"
+  },
+  "provenance": {
+    "sources": [
+      {
+        "sourceId": "phylacine-1.2",
+        "role": "range",
+        "sourceName": "PHYLACINE 1.2.1 (Current Mammal Ranges)",
+        "shortLabel": "PHYLACINE 1.2",
+        "sourceUrl": "https://github.com/MegaPast2Future/PHYLACINE_1.2/blob/master/Data/Ranges/Current/Dama_dama.tif",
+        "license": "CC-BY-4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+        "datasetVersion": "1.2.1",
+        "fetchedAt": "2026-12-14",
+        "matchMethod": "exact_binomial",
+        "externalTaxonKey": "Dama_dama",
+        "matchedName": "Dama dama",
+        "granularity": "96.5 km Behrmann equal-area grid vectorized to WGS84",
+        "citation": "Faurby, S., Davis, M., Pedersen, R. Ø., Schowanek, S. D., Antonelli, A., & Svenning, J.-C. (2018). PHYLACINE 1.2: The Phylogenetic Atlas of Mammal Macroecology. Ecology, 99(11), 2626. [Dama dama; key: Dama_dama]"
+      }
+    ],
+    "method": "96.5 km Behrmann equal-area grid vectorized to WGS84",
+    "updated": "2026-12-14"
+  },
+  "range": {
+    "type": "FeatureCollection",
+    "features": [
+      {
+        "type": "Feature",
+        "properties": {
+          "presence": "native",
+          "origin": "native",
+          "sourceId": "phylacine-1.2",
+          "geometryKind": "expert_polygon"
+        },
+        "geometry": {
+          "type": "MultiPolygon",
+          "coordinates": [
+            [
+              [
+                [10, 42.08],
+                [11, 42.08],
+                [11, 41.07],
+                [17, 41.07],
+                [17, 42.08],
+                [15, 42.08],
+                [15, 43.1],
+                [14, 43.1],
+                [14, 44.14],
+                [10, 44.14],
+                [10, 42.08]
+              ]
+            ],
+            [
+              [
+                [15, 39.11],
+                [16, 39.11],
+                [16, 38.15],
+                [17, 38.15],
+                [17, 40.09],
+                [15, 40.09],
+                [15, 39.11]
+              ]
+            ],
+            [
+              [
+                [17, 43.1],
+                [18, 43.1],
+                [18, 41.07],
+                [20, 41.07],
+                [20, 40.09],
+                [22, 40.09],
+                [22, 41.07],
+                [29, 41.07],
+                [29, 43.1],
+                [28, 43.1],
+                [28, 44.14],
+                [22, 44.14],
+                [22, 43.1],
+                [19, 43.1],
+                [19, 44.14],
+                [17, 44.14],
+                [17, 43.1]
+              ]
+            ],
+            [
+              [
+                [27, 35.34],
+                [29, 35.34],
+                [29, 36.26],
+                [27, 36.26],
+                [27, 35.34]
+              ]
+            ],
+            [
+              [
+                [30, 36.26],
+                [31, 36.26],
+                [31, 37.2],
+                [30, 37.2],
+                [30, 36.26]
+              ]
+            ]
+          ]
+        }
+      }
+    ]
+  }
+}

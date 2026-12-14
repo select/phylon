@@ -1,0 +1,198 @@
+{
+  "schemaVersion": 1,
+  "taxid": 85953,
+  "scientificName": "Dicrostonyx groenlandicus",
+  "primarySource": "phylacine-1.2",
+  "geometryKind": "expert_polygon",
+  "bbox": [-167, 60.08, -11, 86.17],
+  "centroid": [-107.96, 67.14],
+  "summary": {
+    "areaKm2": 5247014,
+    "bbox": [-167, 60.08, -11, 86.17],
+    "centroid": [-107.96, 67.14],
+    "realms": ["terrestrial"],
+    "realm": "terrestrial",
+    "iucnStatus": null,
+    "quality": "expert"
+  },
+  "provenance": {
+    "sources": [
+      {
+        "sourceId": "phylacine-1.2",
+        "role": "range",
+        "sourceName": "PHYLACINE 1.2.1 (Current Mammal Ranges)",
+        "shortLabel": "PHYLACINE 1.2",
+        "sourceUrl": "https://github.com/MegaPast2Future/PHYLACINE_1.2/blob/master/Data/Ranges/Current/Dicrostonyx_groenlandicus.tif",
+        "license": "CC-BY-4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+        "datasetVersion": "1.2.1",
+        "fetchedAt": "2026-12-14",
+        "matchMethod": "exact_binomial",
+        "externalTaxonKey": "Dicrostonyx_groenlandicus",
+        "matchedName": "Dicrostonyx groenlandicus",
+        "granularity": "96.5 km Behrmann equal-area grid vectorized to WGS84",
+        "citation": "Faurby, S., Davis, M., Pedersen, R. Ø., Schowanek, S. D., Antonelli, A., & Svenning, J.-C. (2018). PHYLACINE 1.2: The Phylogenetic Atlas of Mammal Macroecology. Ecology, 99(11), 2626. [Dicrostonyx groenlandicus; key: Dicrostonyx_groenlandicus]"
+      }
+    ],
+    "method": "96.5 km Behrmann equal-area grid vectorized to WGS84",
+    "updated": "2026-12-14"
+  },
+  "range": {
+    "type": "FeatureCollection",
+    "features": [
+      {
+        "type": "Feature",
+        "properties": {
+          "presence": "native",
+          "origin": "native",
+          "sourceId": "phylacine-1.2",
+          "geometryKind": "expert_polygon"
+        },
+        "geometry": {
+          "type": "MultiPolygon",
+          "coordinates": [
+            [
+              [
+                [-167, 66.8],
+                [-164, 66.8],
+                [-164, 64.96],
+                [-159, 64.96],
+                [-159, 63.24],
+                [-157, 63.24],
+                [-157, 64.96],
+                [-147, 64.96],
+                [-147, 63.24],
+                [-144, 63.24],
+                [-144, 64.96],
+                [-141, 64.96],
+                [-141, 66.8],
+                [-138, 66.8],
+                [-138, 64.96],
+                [-120, 64.96],
+                [-120, 63.24],
+                [-113, 63.24],
+                [-113, 61.62],
+                [-102, 61.62],
+                [-102, 63.24],
+                [-99, 63.24],
+                [-99, 61.62],
+                [-90, 61.62],
+                [-90, 63.24],
+                [-88, 63.24],
+                [-88, 61.62],
+                [-80, 61.62],
+                [-80, 64.96],
+                [-81, 64.96],
+                [-81, 68.79],
+                [-77, 68.79],
+                [-77, 66.8],
+                [-78, 66.8],
+                [-78, 64.96],
+                [-79, 64.96],
+                [-79, 63.24],
+                [-73, 63.24],
+                [-73, 61.62],
+                [-68, 61.62],
+                [-68, 60.08],
+                [-65, 60.08],
+                [-65, 61.62],
+                [-64, 61.62],
+                [-64, 63.24],
+                [-63, 63.24],
+                [-63, 64.96],
+                [-61, 64.96],
+                [-61, 66.8],
+                [-63, 66.8],
+                [-63, 68.79],
+                [-66, 68.79],
+                [-66, 70.97],
+                [-71, 70.97],
+                [-71, 73.43],
+                [-91, 73.43],
+                [-91, 70.97],
+                [-93, 70.97],
+                [-93, 73.43],
+                [-96, 73.43],
+                [-96, 70.97],
+                [-97, 70.97],
+                [-97, 68.79],
+                [-119, 68.79],
+                [-119, 70.97],
+                [-136, 70.97],
+                [-136, 68.79],
+                [-138, 68.79],
+                [-138, 70.97],
+                [-164, 70.97],
+                [-164, 68.79],
+                [-167, 68.79],
+                [-167, 66.8]
+              ],
+              [
+                [-77, 66.8],
+                [-75, 66.8],
+                [-75, 64.96],
+                [-77, 64.96],
+                [-77, 66.8]
+              ]
+            ],
+            [
+              [
+                [-124, 73.43],
+                [-105, 73.43],
+                [-105, 76.3],
+                [-115, 76.3],
+                [-115, 79.95],
+                [-120, 79.95],
+                [-120, 76.3],
+                [-124, 76.3],
+                [-124, 73.43]
+              ]
+            ],
+            [
+              [
+                [-97, 76.3],
+                [-84, 76.3],
+                [-84, 79.95],
+                [-91, 79.95],
+                [-91, 86.17],
+                [-95, 86.17],
+                [-95, 79.95],
+                [-97, 79.95],
+                [-97, 76.3]
+              ]
+            ],
+            [
+              [
+                [-73, 76.3],
+                [-42, 76.3],
+                [-42, 79.95],
+                [-34, 79.95],
+                [-34, 76.3],
+                [-28, 76.3],
+                [-28, 73.43],
+                [-30, 73.43],
+                [-30, 70.97],
+                [-27, 70.97],
+                [-27, 68.79],
+                [-21, 68.79],
+                [-21, 70.97],
+                [-20, 70.97],
+                [-20, 73.43],
+                [-18, 73.43],
+                [-18, 76.3],
+                [-13, 76.3],
+                [-13, 79.95],
+                [-11, 79.95],
+                [-11, 86.17],
+                [-64, 86.17],
+                [-64, 79.95],
+                [-73, 79.95],
+                [-73, 76.3]
+              ]
+            ]
+          ]
+        }
+      }
+    ]
+  }
+}

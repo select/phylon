@@ -1,0 +1,159 @@
+{
+  "schemaVersion": 1,
+  "taxid": 9666,
+  "scientificName": "Mustela lutreola",
+  "primarySource": "phylacine-1.2",
+  "geometryKind": "expert_polygon",
+  "bbox": [-4, 41.07, 58, 66.8],
+  "centroid": [44.44, 61.57],
+  "summary": {
+    "areaKm2": 1235256,
+    "bbox": [-4, 41.07, 58, 66.8],
+    "centroid": [44.44, 61.57],
+    "realms": ["terrestrial"],
+    "realm": "terrestrial",
+    "iucnStatus": null,
+    "quality": "expert"
+  },
+  "provenance": {
+    "sources": [
+      {
+        "sourceId": "phylacine-1.2",
+        "role": "range",
+        "sourceName": "PHYLACINE 1.2.1 (Current Mammal Ranges)",
+        "shortLabel": "PHYLACINE 1.2",
+        "sourceUrl": "https://github.com/MegaPast2Future/PHYLACINE_1.2/blob/master/Data/Ranges/Current/Mustela_lutreola.tif",
+        "license": "CC-BY-4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+        "datasetVersion": "1.2.1",
+        "fetchedAt": "2026-12-14",
+        "matchMethod": "exact_binomial",
+        "externalTaxonKey": "Mustela_lutreola",
+        "matchedName": "Mustela lutreola",
+        "granularity": "96.5 km Behrmann equal-area grid vectorized to WGS84",
+        "citation": "Faurby, S., Davis, M., Pedersen, R. Ø., Schowanek, S. D., Antonelli, A., & Svenning, J.-C. (2018). PHYLACINE 1.2: The Phylogenetic Atlas of Mammal Macroecology. Ecology, 99(11), 2626. [Mustela lutreola; key: Mustela_lutreola]"
+      }
+    ],
+    "method": "96.5 km Behrmann equal-area grid vectorized to WGS84",
+    "updated": "2026-12-14"
+  },
+  "range": {
+    "type": "FeatureCollection",
+    "features": [
+      {
+        "type": "Feature",
+        "properties": {
+          "presence": "native",
+          "origin": "native",
+          "sourceId": "phylacine-1.2",
+          "geometryKind": "expert_polygon"
+        },
+        "geometry": {
+          "type": "MultiPolygon",
+          "coordinates": [
+            [
+              [
+                [-4, 41.07],
+                [-1, 41.07],
+                [-1, 43.1],
+                [1, 43.1],
+                [1, 46.27],
+                [-2, 46.27],
+                [-2, 44.14],
+                [-3, 44.14],
+                [-3, 43.1],
+                [-4, 43.1],
+                [-4, 41.07]
+              ]
+            ],
+            [
+              [
+                [22, 57.19],
+                [24, 57.19],
+                [24, 58.61],
+                [23, 58.61],
+                [23, 60.08],
+                [22, 60.08],
+                [22, 57.19]
+              ]
+            ],
+            [
+              [
+                [28, 44.14],
+                [30, 44.14],
+                [30, 45.19],
+                [31, 45.19],
+                [31, 47.36],
+                [29, 47.36],
+                [29, 45.19],
+                [28, 45.19],
+                [28, 44.14]
+              ]
+            ],
+            [
+              [
+                [33, 55.83],
+                [43, 55.83],
+                [43, 57.19],
+                [44, 57.19],
+                [44, 55.83],
+                [45, 55.83],
+                [45, 58.61],
+                [44, 58.61],
+                [44, 60.08],
+                [48, 60.08],
+                [48, 61.62],
+                [54, 61.62],
+                [54, 63.24],
+                [58, 63.24],
+                [58, 64.96],
+                [52, 64.96],
+                [52, 66.8],
+                [41, 66.8],
+                [41, 63.24],
+                [42, 63.24],
+                [42, 61.62],
+                [39, 61.62],
+                [39, 60.08],
+                [35, 60.08],
+                [35, 58.61],
+                [33, 58.61],
+                [33, 55.83]
+              ]
+            ],
+            [
+              [
+                [38, 43.1],
+                [39, 43.1],
+                [39, 42.08],
+                [41, 42.08],
+                [41, 43.1],
+                [43, 43.1],
+                [43, 44.14],
+                [44, 44.14],
+                [44, 46.27],
+                [39, 46.27],
+                [39, 45.19],
+                [38, 45.19],
+                [38, 43.1]
+              ]
+            ],
+            [
+              [
+                [42, 49.63],
+                [45, 49.63],
+                [45, 50.8],
+                [46, 50.8],
+                [46, 52.01],
+                [44, 52.01],
+                [44, 53.24],
+                [42, 53.24],
+                [42, 49.63]
+              ]
+            ]
+          ]
+        }
+      }
+    ]
+  }
+}

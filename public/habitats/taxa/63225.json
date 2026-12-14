@@ -1,0 +1,126 @@
+{
+  "schemaVersion": 1,
+  "taxid": 63225,
+  "scientificName": "Lepus townsendii",
+  "primarySource": "phylacine-1.2",
+  "geometryKind": "expert_polygon",
+  "bbox": [-123, 35.34, -88, 54.52],
+  "centroid": [-106.9, 45.07],
+  "summary": {
+    "areaKm2": 4057396,
+    "bbox": [-123, 35.34, -88, 54.52],
+    "centroid": [-106.9, 45.07],
+    "realms": ["terrestrial"],
+    "realm": "terrestrial",
+    "iucnStatus": null,
+    "quality": "expert"
+  },
+  "provenance": {
+    "sources": [
+      {
+        "sourceId": "phylacine-1.2",
+        "role": "range",
+        "sourceName": "PHYLACINE 1.2.1 (Current Mammal Ranges)",
+        "shortLabel": "PHYLACINE 1.2",
+        "sourceUrl": "https://github.com/MegaPast2Future/PHYLACINE_1.2/blob/master/Data/Ranges/Current/Lepus_townsendii.tif",
+        "license": "CC-BY-4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+        "datasetVersion": "1.2.1",
+        "fetchedAt": "2026-12-14",
+        "matchMethod": "exact_binomial",
+        "externalTaxonKey": "Lepus_townsendii",
+        "matchedName": "Lepus townsendii",
+        "granularity": "96.5 km Behrmann equal-area grid vectorized to WGS84",
+        "citation": "Faurby, S., Davis, M., Pedersen, R. Ø., Schowanek, S. D., Antonelli, A., & Svenning, J.-C. (2018). PHYLACINE 1.2: The Phylogenetic Atlas of Mammal Macroecology. Ecology, 99(11), 2626. [Lepus townsendii; key: Lepus_townsendii]"
+      }
+    ],
+    "method": "96.5 km Behrmann equal-area grid vectorized to WGS84",
+    "updated": "2026-12-14"
+  },
+  "range": {
+    "type": "FeatureCollection",
+    "features": [
+      {
+        "type": "Feature",
+        "properties": {
+          "presence": "native",
+          "origin": "native",
+          "sourceId": "phylacine-1.2",
+          "geometryKind": "expert_polygon"
+        },
+        "geometry": {
+          "type": "Polygon",
+          "coordinates": [
+            [
+              [-123, 42.08],
+              [-122, 42.08],
+              [-122, 38.15],
+              [-121, 38.15],
+              [-121, 37.2],
+              [-120, 37.2],
+              [-120, 36.26],
+              [-117, 36.26],
+              [-117, 38.15],
+              [-114, 38.15],
+              [-114, 36.26],
+              [-111, 36.26],
+              [-111, 37.2],
+              [-108, 37.2],
+              [-108, 35.34],
+              [-105, 35.34],
+              [-105, 36.26],
+              [-104, 36.26],
+              [-104, 37.2],
+              [-103, 37.2],
+              [-103, 38.15],
+              [-100, 38.15],
+              [-100, 40.09],
+              [-98, 40.09],
+              [-98, 41.07],
+              [-96, 41.07],
+              [-96, 39.11],
+              [-95, 39.11],
+              [-95, 38.15],
+              [-93, 38.15],
+              [-93, 39.11],
+              [-92, 39.11],
+              [-92, 40.09],
+              [-91, 40.09],
+              [-91, 41.07],
+              [-89, 41.07],
+              [-89, 42.08],
+              [-88, 42.08],
+              [-88, 46.27],
+              [-91, 46.27],
+              [-91, 47.36],
+              [-94, 47.36],
+              [-94, 49.63],
+              [-95, 49.63],
+              [-95, 50.8],
+              [-98, 50.8],
+              [-98, 52.01],
+              [-99, 52.01],
+              [-99, 53.24],
+              [-100, 53.24],
+              [-100, 54.52],
+              [-115, 54.52],
+              [-115, 53.24],
+              [-116, 53.24],
+              [-116, 48.48],
+              [-118, 48.48],
+              [-118, 49.63],
+              [-119, 49.63],
+              [-119, 50.8],
+              [-121, 50.8],
+              [-121, 49.63],
+              [-122, 49.63],
+              [-122, 45.19],
+              [-123, 45.19],
+              [-123, 42.08]
+            ]
+          ]
+        }
+      }
+    ]
+  }
+}

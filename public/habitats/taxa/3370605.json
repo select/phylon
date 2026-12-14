@@ -1,0 +1,76 @@
+{
+  "schemaVersion": 1,
+  "taxid": 3370605,
+  "scientificName": "Pogonomelomys brassi",
+  "primarySource": "phylacine-1.2",
+  "geometryKind": "expert_polygon",
+  "bbox": [138, -9.7, 144, -5.16],
+  "centroid": [141.38, -7.4],
+  "summary": {
+    "areaKm2": 222503,
+    "bbox": [138, -9.7, 144, -5.16],
+    "centroid": [141.38, -7.4],
+    "realms": ["terrestrial"],
+    "realm": "terrestrial",
+    "iucnStatus": null,
+    "quality": "expert"
+  },
+  "provenance": {
+    "sources": [
+      {
+        "sourceId": "phylacine-1.2",
+        "role": "range",
+        "sourceName": "PHYLACINE 1.2.1 (Current Mammal Ranges)",
+        "shortLabel": "PHYLACINE 1.2",
+        "sourceUrl": "https://github.com/MegaPast2Future/PHYLACINE_1.2/blob/master/Data/Ranges/Current/Pogonomelomys_brassi.tif",
+        "license": "CC-BY-4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+        "datasetVersion": "1.2.1",
+        "fetchedAt": "2026-12-14",
+        "matchMethod": "exact_binomial",
+        "externalTaxonKey": "Pogonomelomys_brassi",
+        "matchedName": "Pogonomelomys brassi",
+        "granularity": "96.5 km Behrmann equal-area grid vectorized to WGS84",
+        "citation": "Faurby, S., Davis, M., Pedersen, R. Ø., Schowanek, S. D., Antonelli, A., & Svenning, J.-C. (2018). PHYLACINE 1.2: The Phylogenetic Atlas of Mammal Macroecology. Ecology, 99(11), 2626. [Pogonomelomys brassi; key: Pogonomelomys_brassi]"
+      }
+    ],
+    "method": "96.5 km Behrmann equal-area grid vectorized to WGS84",
+    "updated": "2026-12-14"
+  },
+  "range": {
+    "type": "FeatureCollection",
+    "features": [
+      {
+        "type": "Feature",
+        "properties": {
+          "presence": "native",
+          "origin": "native",
+          "sourceId": "phylacine-1.2",
+          "geometryKind": "expert_polygon"
+        },
+        "geometry": {
+          "type": "Polygon",
+          "coordinates": [
+            [
+              [138, -8.94],
+              [139, -8.94],
+              [139, -8.18],
+              [141, -8.18],
+              [141, -8.94],
+              [142, -8.94],
+              [142, -9.7],
+              [144, -9.7],
+              [144, -6.67],
+              [143, -6.67],
+              [143, -5.16],
+              [140, -5.16],
+              [140, -6.67],
+              [138, -6.67],
+              [138, -8.94]
+            ]
+          ]
+        }
+      }
+    ]
+  }
+}

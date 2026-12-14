@@ -1,0 +1,95 @@
+{
+  "schemaVersion": 1,
+  "taxid": 337222,
+  "scientificName": "Mastacomys fuscus",
+  "primarySource": "phylacine-1.2",
+  "geometryKind": "expert_polygon",
+  "bbox": [144, -43.85, 152, -31.49],
+  "centroid": [146.48, -39.55],
+  "summary": {
+    "areaKm2": 213450,
+    "bbox": [144, -43.85, 152, -31.49],
+    "centroid": [146.48, -39.55],
+    "realms": ["terrestrial"],
+    "realm": "terrestrial",
+    "iucnStatus": null,
+    "quality": "expert"
+  },
+  "provenance": {
+    "sources": [
+      {
+        "sourceId": "phylacine-1.2",
+        "role": "range",
+        "sourceName": "PHYLACINE 1.2.1 (Current Mammal Ranges)",
+        "shortLabel": "PHYLACINE 1.2",
+        "sourceUrl": "https://github.com/MegaPast2Future/PHYLACINE_1.2/blob/master/Data/Ranges/Current/Mastacomys_fuscus.tif",
+        "license": "CC-BY-4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+        "datasetVersion": "1.2.1",
+        "fetchedAt": "2026-12-14",
+        "matchMethod": "exact_binomial",
+        "externalTaxonKey": "Mastacomys_fuscus",
+        "matchedName": "Mastacomys fuscus",
+        "granularity": "96.5 km Behrmann equal-area grid vectorized to WGS84",
+        "citation": "Faurby, S., Davis, M., Pedersen, R. Ø., Schowanek, S. D., Antonelli, A., & Svenning, J.-C. (2018). PHYLACINE 1.2: The Phylogenetic Atlas of Mammal Macroecology. Ecology, 99(11), 2626. [Mastacomys fuscus; key: Mastacomys_fuscus]"
+      }
+    ],
+    "method": "96.5 km Behrmann equal-area grid vectorized to WGS84",
+    "updated": "2026-12-14"
+  },
+  "range": {
+    "type": "FeatureCollection",
+    "features": [
+      {
+        "type": "Feature",
+        "properties": {
+          "presence": "native",
+          "origin": "native",
+          "sourceId": "phylacine-1.2",
+          "geometryKind": "expert_polygon"
+        },
+        "geometry": {
+          "type": "MultiPolygon",
+          "coordinates": [
+            [
+              [
+                [144, -41.8],
+                [145, -41.8],
+                [145, -43.85],
+                [147, -43.85],
+                [147, -41.8],
+                [148, -41.8],
+                [148, -39.82],
+                [147, -39.82],
+                [147, -37.89],
+                [148, -37.89],
+                [148, -36.94],
+                [149, -36.94],
+                [149, -35.09],
+                [147, -35.09],
+                [147, -36.01],
+                [146, -36.01],
+                [146, -36.94],
+                [145, -36.94],
+                [145, -37.89],
+                [146, -37.89],
+                [146, -39.82],
+                [144, -39.82],
+                [144, -41.8]
+              ]
+            ],
+            [
+              [
+                [151, -32.38],
+                [152, -32.38],
+                [152, -31.49],
+                [151, -31.49],
+                [151, -32.38]
+              ]
+            ]
+          ]
+        }
+      }
+    ]
+  }
+}

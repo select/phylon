@@ -1,0 +1,84 @@
+{
+  "schemaVersion": 1,
+  "taxid": 137714,
+  "scientificName": "Microtus liechtensteini",
+  "primarySource": "phylacine-1.2",
+  "geometryKind": "expert_polygon",
+  "bbox": [10, 42.08, 20, 48.48],
+  "centroid": [15.17, 45.13],
+  "summary": {
+    "areaKm2": 278179,
+    "bbox": [10, 42.08, 20, 48.48],
+    "centroid": [15.17, 45.13],
+    "realms": ["terrestrial"],
+    "realm": "terrestrial",
+    "iucnStatus": null,
+    "quality": "expert"
+  },
+  "provenance": {
+    "sources": [
+      {
+        "sourceId": "phylacine-1.2",
+        "role": "range",
+        "sourceName": "PHYLACINE 1.2.1 (Current Mammal Ranges)",
+        "shortLabel": "PHYLACINE 1.2",
+        "sourceUrl": "https://github.com/MegaPast2Future/PHYLACINE_1.2/blob/master/Data/Ranges/Current/Microtus_liechtensteini.tif",
+        "license": "CC-BY-4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+        "datasetVersion": "1.2.1",
+        "fetchedAt": "2026-12-14",
+        "matchMethod": "exact_binomial",
+        "externalTaxonKey": "Microtus_liechtensteini",
+        "matchedName": "Microtus liechtensteini",
+        "granularity": "96.5 km Behrmann equal-area grid vectorized to WGS84",
+        "citation": "Faurby, S., Davis, M., Pedersen, R. Ø., Schowanek, S. D., Antonelli, A., & Svenning, J.-C. (2018). PHYLACINE 1.2: The Phylogenetic Atlas of Mammal Macroecology. Ecology, 99(11), 2626. [Microtus liechtensteini; key: Microtus_liechtensteini]"
+      }
+    ],
+    "method": "96.5 km Behrmann equal-area grid vectorized to WGS84",
+    "updated": "2026-12-14"
+  },
+  "range": {
+    "type": "FeatureCollection",
+    "features": [
+      {
+        "type": "Feature",
+        "properties": {
+          "presence": "native",
+          "origin": "native",
+          "sourceId": "phylacine-1.2",
+          "geometryKind": "expert_polygon"
+        },
+        "geometry": {
+          "type": "Polygon",
+          "coordinates": [
+            [
+              [10, 44.14],
+              [12, 44.14],
+              [12, 45.19],
+              [13, 45.19],
+              [13, 44.14],
+              [15, 44.14],
+              [15, 43.1],
+              [18, 43.1],
+              [18, 42.08],
+              [20, 42.08],
+              [20, 45.19],
+              [18, 45.19],
+              [18, 46.27],
+              [16, 46.27],
+              [16, 47.36],
+              [14, 47.36],
+              [14, 48.48],
+              [13, 48.48],
+              [13, 47.36],
+              [11, 47.36],
+              [11, 46.27],
+              [10, 46.27],
+              [10, 44.14]
+            ]
+          ]
+        }
+      }
+    ]
+  }
+}

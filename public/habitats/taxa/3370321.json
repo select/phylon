@@ -1,0 +1,136 @@
+{
+  "schemaVersion": 1,
+  "taxid": 3370321,
+  "scientificName": "Myopterus whitleyi",
+  "primarySource": "phylacine-1.2",
+  "geometryKind": "expert_polygon",
+  "bbox": [-2, -6.67, 33, 6.88],
+  "centroid": [18.77, -0.02],
+  "summary": {
+    "areaKm2": 2366949,
+    "bbox": [-2, -6.67, 33, 6.88],
+    "centroid": [18.77, -0.02],
+    "realms": ["terrestrial"],
+    "realm": "terrestrial",
+    "iucnStatus": null,
+    "quality": "expert"
+  },
+  "provenance": {
+    "sources": [
+      {
+        "sourceId": "phylacine-1.2",
+        "role": "range",
+        "sourceName": "PHYLACINE 1.2.1 (Current Mammal Ranges)",
+        "shortLabel": "PHYLACINE 1.2",
+        "sourceUrl": "https://github.com/MegaPast2Future/PHYLACINE_1.2/blob/master/Data/Ranges/Current/Myopterus_whitleyi.tif",
+        "license": "CC-BY-4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+        "datasetVersion": "1.2.1",
+        "fetchedAt": "2026-12-14",
+        "matchMethod": "exact_binomial",
+        "externalTaxonKey": "Myopterus_whitleyi",
+        "matchedName": "Myopterus whitleyi",
+        "granularity": "96.5 km Behrmann equal-area grid vectorized to WGS84",
+        "citation": "Faurby, S., Davis, M., Pedersen, R. Ø., Schowanek, S. D., Antonelli, A., & Svenning, J.-C. (2018). PHYLACINE 1.2: The Phylogenetic Atlas of Mammal Macroecology. Ecology, 99(11), 2626. [Myopterus whitleyi; key: Myopterus_whitleyi]"
+      }
+    ],
+    "method": "96.5 km Behrmann equal-area grid vectorized to WGS84",
+    "updated": "2026-12-14"
+  },
+  "range": {
+    "type": "FeatureCollection",
+    "features": [
+      {
+        "type": "Feature",
+        "properties": {
+          "presence": "native",
+          "origin": "native",
+          "sourceId": "phylacine-1.2",
+          "geometryKind": "expert_polygon"
+        },
+        "geometry": {
+          "type": "MultiPolygon",
+          "coordinates": [
+            [
+              [
+                [-2, 5.37],
+                [0, 5.37],
+                [0, 6.12],
+                [-2, 6.12],
+                [-2, 5.37]
+              ]
+            ],
+            [
+              [
+                [4, 5.37],
+                [5, 5.37],
+                [5, 4.61],
+                [6, 4.61],
+                [6, 3.86],
+                [9, 3.86],
+                [9, -0.65],
+                [10, -0.65],
+                [10, -1.4],
+                [11, -1.4],
+                [11, -2.15],
+                [12, -2.15],
+                [12, -2.9],
+                [13, -2.9],
+                [13, -3.65],
+                [14, -3.65],
+                [14, -4.41],
+                [15, -4.41],
+                [15, -5.16],
+                [16, -5.16],
+                [16, -5.91],
+                [21, -5.91],
+                [21, -6.67],
+                [24, -6.67],
+                [24, -5.91],
+                [25, -5.91],
+                [25, -5.16],
+                [26, -5.16],
+                [26, -4.41],
+                [27, -4.41],
+                [27, -2.9],
+                [28, -2.9],
+                [28, -2.15],
+                [29, -2.15],
+                [29, -0.65],
+                [30, -0.65],
+                [30, 0.1],
+                [31, 0.1],
+                [31, 2.36],
+                [29, 2.36],
+                [29, 3.11],
+                [25, 3.11],
+                [25, 3.86],
+                [20, 3.86],
+                [20, 4.61],
+                [10, 4.61],
+                [10, 5.37],
+                [8, 5.37],
+                [8, 6.12],
+                [7, 6.12],
+                [7, 6.88],
+                [5, 6.88],
+                [5, 6.12],
+                [4, 6.12],
+                [4, 5.37]
+              ]
+            ],
+            [
+              [
+                [32, -0.65],
+                [33, -0.65],
+                [33, 0.85],
+                [32, 0.85],
+                [32, -0.65]
+              ]
+            ]
+          ]
+        }
+      }
+    ]
+  }
+}

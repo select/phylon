@@ -1,0 +1,150 @@
+{
+  "schemaVersion": 1,
+  "taxid": 326576,
+  "scientificName": "Bdeogale crassicauda",
+  "primarySource": "phylacine-1.2",
+  "geometryKind": "expert_polygon",
+  "bbox": [25, -20.61, 41, -0.65],
+  "centroid": [34.92, -11.41],
+  "summary": {
+    "areaKm2": 2227406,
+    "bbox": [25, -20.61, 41, -0.65],
+    "centroid": [34.92, -11.41],
+    "realms": ["terrestrial"],
+    "realm": "terrestrial",
+    "iucnStatus": null,
+    "quality": "expert"
+  },
+  "provenance": {
+    "sources": [
+      {
+        "sourceId": "phylacine-1.2",
+        "role": "range",
+        "sourceName": "PHYLACINE 1.2.1 (Current Mammal Ranges)",
+        "shortLabel": "PHYLACINE 1.2",
+        "sourceUrl": "https://github.com/MegaPast2Future/PHYLACINE_1.2/blob/master/Data/Ranges/Current/Bdeogale_crassicauda.tif",
+        "license": "CC-BY-4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+        "datasetVersion": "1.2.1",
+        "fetchedAt": "2026-12-14",
+        "matchMethod": "exact_binomial",
+        "externalTaxonKey": "Bdeogale_crassicauda",
+        "matchedName": "Bdeogale crassicauda",
+        "granularity": "96.5 km Behrmann equal-area grid vectorized to WGS84",
+        "citation": "Faurby, S., Davis, M., Pedersen, R. Ø., Schowanek, S. D., Antonelli, A., & Svenning, J.-C. (2018). PHYLACINE 1.2: The Phylogenetic Atlas of Mammal Macroecology. Ecology, 99(11), 2626. [Bdeogale crassicauda; key: Bdeogale_crassicauda]"
+      }
+    ],
+    "method": "96.5 km Behrmann equal-area grid vectorized to WGS84",
+    "updated": "2026-12-14"
+  },
+  "range": {
+    "type": "FeatureCollection",
+    "features": [
+      {
+        "type": "Feature",
+        "properties": {
+          "presence": "native",
+          "origin": "native",
+          "sourceId": "phylacine-1.2",
+          "geometryKind": "expert_polygon"
+        },
+        "geometry": {
+          "type": "MultiPolygon",
+          "coordinates": [
+            [
+              [
+                [25, -11.23],
+                [27, -11.23],
+                [27, -9.7],
+                [25, -9.7],
+                [25, -11.23]
+              ]
+            ],
+            [
+              [
+                [26, -18.22],
+                [29, -18.22],
+                [29, -17.43],
+                [31, -17.43],
+                [31, -19.81],
+                [32, -19.81],
+                [32, -20.61],
+                [35, -20.61],
+                [35, -19.81],
+                [36, -19.81],
+                [36, -19.02],
+                [37, -19.02],
+                [37, -18.22],
+                [38, -18.22],
+                [38, -17.43],
+                [40, -17.43],
+                [40, -16.65],
+                [41, -16.65],
+                [41, -9.7],
+                [40, -9.7],
+                [40, -4.41],
+                [39, -4.41],
+                [39, -3.65],
+                [38, -3.65],
+                [38, -0.65],
+                [35, -0.65],
+                [35, -2.9],
+                [34, -2.9],
+                [34, -3.65],
+                [33, -3.65],
+                [33, -4.41],
+                [29, -4.41],
+                [29, -6.67],
+                [30, -6.67],
+                [30, -7.43],
+                [31, -7.43],
+                [31, -8.18],
+                [32, -8.18],
+                [32, -10.47],
+                [31, -10.47],
+                [31, -12],
+                [30, -12],
+                [30, -14.31],
+                [29, -14.31],
+                [29, -15.09],
+                [28, -15.09],
+                [28, -15.87],
+                [27, -15.87],
+                [27, -16.65],
+                [26, -16.65],
+                [26, -18.22]
+              ],
+              [
+                [33, -4.41],
+                [34, -4.41],
+                [34, -5.16],
+                [33, -5.16],
+                [33, -4.41]
+              ]
+            ],
+            [
+              [
+                [29, -8.94],
+                [30, -8.94],
+                [30, -8.18],
+                [29, -8.18],
+                [29, -8.94]
+              ]
+            ],
+            [
+              [
+                [30, -3.65],
+                [33, -3.65],
+                [33, -2.15],
+                [32, -2.15],
+                [32, -0.65],
+                [30, -0.65],
+                [30, -3.65]
+              ]
+            ]
+          ]
+        }
+      }
+    ]
+  }
+}

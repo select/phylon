@@ -1,0 +1,131 @@
+{
+  "schemaVersion": 1,
+  "taxid": 3370042,
+  "scientificName": "Graphiurus nagtglasii",
+  "primarySource": "phylacine-1.2",
+  "geometryKind": "expert_polygon",
+  "bbox": [-12, -0.65, 19, 9.91],
+  "centroid": [9.75, 4.78],
+  "summary": {
+    "areaKm2": 1410749,
+    "bbox": [-12, -0.65, 19, 9.91],
+    "centroid": [9.75, 4.78],
+    "realms": ["terrestrial"],
+    "realm": "terrestrial",
+    "iucnStatus": null,
+    "quality": "expert"
+  },
+  "provenance": {
+    "sources": [
+      {
+        "sourceId": "phylacine-1.2",
+        "role": "range",
+        "sourceName": "PHYLACINE 1.2.1 (Current Mammal Ranges)",
+        "shortLabel": "PHYLACINE 1.2",
+        "sourceUrl": "https://github.com/MegaPast2Future/PHYLACINE_1.2/blob/master/Data/Ranges/Current/Graphiurus_nagtglasii.tif",
+        "license": "CC-BY-4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+        "datasetVersion": "1.2.1",
+        "fetchedAt": "2026-12-14",
+        "matchMethod": "exact_binomial",
+        "externalTaxonKey": "Graphiurus_nagtglasii",
+        "matchedName": "Graphiurus nagtglasii",
+        "granularity": "96.5 km Behrmann equal-area grid vectorized to WGS84",
+        "citation": "Faurby, S., Davis, M., Pedersen, R. Ø., Schowanek, S. D., Antonelli, A., & Svenning, J.-C. (2018). PHYLACINE 1.2: The Phylogenetic Atlas of Mammal Macroecology. Ecology, 99(11), 2626. [Graphiurus nagtglasii; key: Graphiurus_nagtglasii]"
+      }
+    ],
+    "method": "96.5 km Behrmann equal-area grid vectorized to WGS84",
+    "updated": "2026-12-14"
+  },
+  "range": {
+    "type": "FeatureCollection",
+    "features": [
+      {
+        "type": "Feature",
+        "properties": {
+          "presence": "native",
+          "origin": "native",
+          "sourceId": "phylacine-1.2",
+          "geometryKind": "expert_polygon"
+        },
+        "geometry": {
+          "type": "MultiPolygon",
+          "coordinates": [
+            [
+              [
+                [-12, 6.12],
+                [-11, 6.12],
+                [-11, 5.37],
+                [-10, 5.37],
+                [-10, 4.61],
+                [-9, 4.61],
+                [-9, 3.86],
+                [-6, 3.86],
+                [-6, 4.61],
+                [0, 4.61],
+                [0, 5.37],
+                [2, 5.37],
+                [2, 9.15],
+                [-1, 9.15],
+                [-1, 8.39],
+                [-4, 8.39],
+                [-4, 7.63],
+                [-5, 7.63],
+                [-5, 6.88],
+                [-6, 6.88],
+                [-6, 7.63],
+                [-7, 7.63],
+                [-7, 8.39],
+                [-8, 8.39],
+                [-8, 9.15],
+                [-12, 9.15],
+                [-12, 6.12]
+              ]
+            ],
+            [
+              [
+                [3, 6.12],
+                [4, 6.12],
+                [4, 5.37],
+                [5, 5.37],
+                [5, 3.86],
+                [9, 3.86],
+                [9, -0.65],
+                [11, -0.65],
+                [11, 0.1],
+                [12, 0.1],
+                [12, 2.36],
+                [13, 2.36],
+                [13, 3.11],
+                [14, 3.11],
+                [14, 3.86],
+                [15, 3.86],
+                [15, 3.11],
+                [19, 3.11],
+                [19, 4.61],
+                [17, 4.61],
+                [17, 5.37],
+                [13, 5.37],
+                [13, 6.12],
+                [11, 6.12],
+                [11, 6.88],
+                [9, 6.88],
+                [9, 7.63],
+                [7, 7.63],
+                [7, 8.39],
+                [6, 8.39],
+                [6, 9.15],
+                [5, 9.15],
+                [5, 9.91],
+                [4, 9.91],
+                [4, 9.15],
+                [3, 9.15],
+                [3, 6.12]
+              ]
+            ]
+          ]
+        }
+      }
+    ]
+  }
+}

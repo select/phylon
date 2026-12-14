@@ -1,0 +1,87 @@
+{
+  "schemaVersion": 1,
+  "taxid": 61866,
+  "scientificName": "Ctenomys conoveri",
+  "primarySource": "phylacine-1.2",
+  "geometryKind": "expert_polygon",
+  "bbox": [-64, -23.86, -59, -17.43],
+  "centroid": [-61.75, -21.35],
+  "summary": {
+    "areaKm2": 194896,
+    "bbox": [-64, -23.86, -59, -17.43],
+    "centroid": [-61.75, -21.35],
+    "realms": ["terrestrial"],
+    "realm": "terrestrial",
+    "iucnStatus": null,
+    "quality": "expert"
+  },
+  "provenance": {
+    "sources": [
+      {
+        "sourceId": "phylacine-1.2",
+        "role": "range",
+        "sourceName": "PHYLACINE 1.2.1 (Current Mammal Ranges)",
+        "shortLabel": "PHYLACINE 1.2",
+        "sourceUrl": "https://github.com/MegaPast2Future/PHYLACINE_1.2/blob/master/Data/Ranges/Current/Ctenomys_conoveri.tif",
+        "license": "CC-BY-4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+        "datasetVersion": "1.2.1",
+        "fetchedAt": "2026-12-14",
+        "matchMethod": "exact_binomial",
+        "externalTaxonKey": "Ctenomys_conoveri",
+        "matchedName": "Ctenomys conoveri",
+        "granularity": "96.5 km Behrmann equal-area grid vectorized to WGS84",
+        "citation": "Faurby, S., Davis, M., Pedersen, R. Ø., Schowanek, S. D., Antonelli, A., & Svenning, J.-C. (2018). PHYLACINE 1.2: The Phylogenetic Atlas of Mammal Macroecology. Ecology, 99(11), 2626. [Ctenomys conoveri; key: Ctenomys_conoveri]"
+      }
+    ],
+    "method": "96.5 km Behrmann equal-area grid vectorized to WGS84",
+    "updated": "2026-12-14"
+  },
+  "range": {
+    "type": "FeatureCollection",
+    "features": [
+      {
+        "type": "Feature",
+        "properties": {
+          "presence": "native",
+          "origin": "native",
+          "sourceId": "phylacine-1.2",
+          "geometryKind": "expert_polygon"
+        },
+        "geometry": {
+          "type": "MultiPolygon",
+          "coordinates": [
+            [
+              [
+                [-64, -22.22],
+                [-63, -22.22],
+                [-63, -23.04],
+                [-62, -23.04],
+                [-62, -23.86],
+                [-61, -23.86],
+                [-61, -23.04],
+                [-59, -23.04],
+                [-59, -21.42],
+                [-60, -21.42],
+                [-60, -19.81],
+                [-62, -19.81],
+                [-62, -19.02],
+                [-64, -19.02],
+                [-64, -22.22]
+              ]
+            ],
+            [
+              [
+                [-63, -18.22],
+                [-62, -18.22],
+                [-62, -17.43],
+                [-63, -17.43],
+                [-63, -18.22]
+              ]
+            ]
+          ]
+        }
+      }
+    ]
+  }
+}

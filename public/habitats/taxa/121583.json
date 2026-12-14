@@ -1,0 +1,132 @@
+{
+  "schemaVersion": 1,
+  "taxid": 121583,
+  "scientificName": "Millardia meltada",
+  "primarySource": "phylacine-1.2",
+  "geometryKind": "expert_polygon",
+  "bbox": [67, 5.37, 87, 32.62],
+  "centroid": [77.35, 20.83],
+  "summary": {
+    "areaKm2": 2859632,
+    "bbox": [67, 5.37, 87, 32.62],
+    "centroid": [77.35, 20.83],
+    "realms": ["terrestrial"],
+    "realm": "terrestrial",
+    "iucnStatus": null,
+    "quality": "expert"
+  },
+  "provenance": {
+    "sources": [
+      {
+        "sourceId": "phylacine-1.2",
+        "role": "range",
+        "sourceName": "PHYLACINE 1.2.1 (Current Mammal Ranges)",
+        "shortLabel": "PHYLACINE 1.2",
+        "sourceUrl": "https://github.com/MegaPast2Future/PHYLACINE_1.2/blob/master/Data/Ranges/Current/Millardia_meltada.tif",
+        "license": "CC-BY-4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+        "datasetVersion": "1.2.1",
+        "fetchedAt": "2026-12-14",
+        "matchMethod": "exact_binomial",
+        "externalTaxonKey": "Millardia_meltada",
+        "matchedName": "Millardia meltada",
+        "granularity": "96.5 km Behrmann equal-area grid vectorized to WGS84",
+        "citation": "Faurby, S., Davis, M., Pedersen, R. Ø., Schowanek, S. D., Antonelli, A., & Svenning, J.-C. (2018). PHYLACINE 1.2: The Phylogenetic Atlas of Mammal Macroecology. Ecology, 99(11), 2626. [Millardia meltada; key: Millardia_meltada]"
+      }
+    ],
+    "method": "96.5 km Behrmann equal-area grid vectorized to WGS84",
+    "updated": "2026-12-14"
+  },
+  "range": {
+    "type": "FeatureCollection",
+    "features": [
+      {
+        "type": "Feature",
+        "properties": {
+          "presence": "native",
+          "origin": "native",
+          "sourceId": "phylacine-1.2",
+          "geometryKind": "expert_polygon"
+        },
+        "geometry": {
+          "type": "Polygon",
+          "coordinates": [
+            [
+              [67, 23.26],
+              [68, 23.26],
+              [68, 21.64],
+              [69, 21.64],
+              [69, 20.83],
+              [70, 20.83],
+              [70, 20.03],
+              [72, 20.03],
+              [72, 17.65],
+              [73, 17.65],
+              [73, 14.52],
+              [74, 14.52],
+              [74, 12.21],
+              [75, 12.21],
+              [75, 9.91],
+              [76, 9.91],
+              [76, 7.63],
+              [79, 7.63],
+              [79, 6.12],
+              [80, 6.12],
+              [80, 5.37],
+              [82, 5.37],
+              [82, 9.15],
+              [81, 9.15],
+              [81, 9.91],
+              [80, 9.91],
+              [80, 11.44],
+              [81, 11.44],
+              [81, 15.3],
+              [82, 15.3],
+              [82, 16.08],
+              [83, 16.08],
+              [83, 17.65],
+              [82, 17.65],
+              [82, 18.44],
+              [81, 18.44],
+              [81, 21.64],
+              [82, 21.64],
+              [82, 22.45],
+              [86, 22.45],
+              [86, 23.26],
+              [87, 23.26],
+              [87, 26.57],
+              [86, 26.57],
+              [86, 27.42],
+              [85, 27.42],
+              [85, 28.27],
+              [82, 28.27],
+              [82, 29.12],
+              [79, 29.12],
+              [79, 29.99],
+              [78, 29.99],
+              [78, 31.74],
+              [77, 31.74],
+              [77, 32.62],
+              [73, 32.62],
+              [73, 31.74],
+              [72, 31.74],
+              [72, 29.12],
+              [73, 29.12],
+              [73, 28.27],
+              [74, 28.27],
+              [74, 27.42],
+              [75, 27.42],
+              [75, 26.57],
+              [74, 26.57],
+              [74, 25.74],
+              [68, 25.74],
+              [68, 24.91],
+              [67, 24.91],
+              [67, 23.26]
+            ]
+          ]
+        }
+      }
+    ]
+  }
+}

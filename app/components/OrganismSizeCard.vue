@@ -2,6 +2,7 @@
 import { computed } from '#imports'
 import ScaleCube3D from '~/components/ScaleCube3D.vue'
 import { SIZE_SCALE_REFERENCES } from '~/utils/scaleReferences'
+import { computeTaxaModelBox, findTaxonModel } from '~/utils/taxaModels'
 import { formatPhysicalLength, formatPhysicalMass, formatPhysicalVolume } from '~/utils/format'
 import { getOrganismSizeReference, getOrganismSizeSourceLabel } from '~/utils/organismSizeSources'
 import type { GlossaryTermId } from '~/utils/glossary'
@@ -10,6 +11,8 @@ import type { SpeciesRow } from '#shared/types/genomes'
 const props = withDefaults(
   defineProps<{
     mode?: 'species' | 'clade'
+    taxid?: number | null
+    ancestorTaxids?: readonly number[]
     species?: SpeciesRow | null
     sizedSpecies?: number
     minBodyLengthM?: number | null
@@ -21,6 +24,8 @@ const props = withDefaults(
   }>(),
   {
     mode: 'species',
+    taxid: null,
+    ancestorTaxids: () => [],
     species: null,
     sizedSpecies: 0,
     minBodyLengthM: null,
@@ -115,9 +120,12 @@ const stats = computed<Stat[]>(() => {
   return items
 })
 
-// 3D scale comparison: a body-shaped box next to a landmark organism. With length and
-// volume it is a rectangular cuboid (length x cross-section holding the body volume;
-// width is used when measured); otherwise a cube from whichever value is known.
+const taxaModelMatch = computed(() =>
+  findTaxonModel(props.taxid ?? props.species?.species_taxid ?? null)
+)
+
+// 3D scale comparison: a taxon 3D model when available, otherwise a body-shaped box next to
+// a landmark organism. Scaled to match our known physical length / volume.
 const sizeCube = computed<{
   boxM: [number, number, number]
   name: string
@@ -130,6 +138,25 @@ const sizeCube = computed<{
   const subject = clade ? 'the median species in this clade' : 'this organism'
   const hasLength = length != null && length > 0
   const hasVolume = volume != null && volume > 0
+  if (!hasLength && !hasVolume) return null
+
+  const match = taxaModelMatch.value
+  if (match) {
+    const adapted = computeTaxaModelBox(match.model, length, volume)
+    const label =
+      match.matchKind === 'exact'
+        ? match.model.title
+        : `${match.model.title} (clade representative)`
+    const basis = hasLength
+      ? `scaled to ${formatPhysicalLength(length)} body length`
+      : `scaled to match ${formatPhysicalVolume(volume!)} body volume`
+    return {
+      boxM: adapted.boxM,
+      name: label,
+      note: `Low-poly 3D model ${basis}${hasVolume && hasLength ? ` (known volume ${formatPhysicalVolume(volume!)}; mesh volume ${formatPhysicalVolume(adapted.meshVolumeM3)})` : ''}.`,
+    }
+  }
+
   if (hasLength && hasVolume) {
     const hasWidth = width != null && width > 0 && width <= length * 4
     const w = hasWidth ? width : Math.sqrt(volume / length)
@@ -252,7 +279,9 @@ const sizeCube = computed<{
       :cube-name="sizeCube.name"
       :cube-note="sizeCube.note"
       :references="SIZE_SCALE_REFERENCES"
-      aria-label="Body size cube next to a reference organism"
+      :subject-model="taxaModelMatch?.model ?? null"
+      :subject-model-match="taxaModelMatch?.matchKind ?? null"
+      aria-label="Body size comparison next to a reference organism"
     />
 
     <!-- Footnote: provenance -->

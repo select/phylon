@@ -1,0 +1,80 @@
+{
+  "schemaVersion": 1,
+  "taxid": 91502,
+  "scientificName": "Thylamys venustus",
+  "primarySource": "phylacine-1.2",
+  "geometryKind": "expert_polygon",
+  "bbox": [-67, -27.19, -62, -15.09],
+  "centroid": [-64.62, -21.04],
+  "summary": {
+    "areaKm2": 492061,
+    "bbox": [-67, -27.19, -62, -15.09],
+    "centroid": [-64.62, -21.04],
+    "realms": ["terrestrial"],
+    "realm": "terrestrial",
+    "iucnStatus": null,
+    "quality": "expert"
+  },
+  "provenance": {
+    "sources": [
+      {
+        "sourceId": "phylacine-1.2",
+        "role": "range",
+        "sourceName": "PHYLACINE 1.2.1 (Current Mammal Ranges)",
+        "shortLabel": "PHYLACINE 1.2",
+        "sourceUrl": "https://github.com/MegaPast2Future/PHYLACINE_1.2/blob/master/Data/Ranges/Current/Thylamys_venustus.tif",
+        "license": "CC-BY-4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+        "datasetVersion": "1.2.1",
+        "fetchedAt": "2026-12-14",
+        "matchMethod": "exact_binomial",
+        "externalTaxonKey": "Thylamys_venustus",
+        "matchedName": "Thylamys venustus",
+        "granularity": "96.5 km Behrmann equal-area grid vectorized to WGS84",
+        "citation": "Faurby, S., Davis, M., Pedersen, R. Ø., Schowanek, S. D., Antonelli, A., & Svenning, J.-C. (2018). PHYLACINE 1.2: The Phylogenetic Atlas of Mammal Macroecology. Ecology, 99(11), 2626. [Thylamys venustus; key: Thylamys_venustus]"
+      }
+    ],
+    "method": "96.5 km Behrmann equal-area grid vectorized to WGS84",
+    "updated": "2026-12-14"
+  },
+  "range": {
+    "type": "FeatureCollection",
+    "features": [
+      {
+        "type": "Feature",
+        "properties": {
+          "presence": "native",
+          "origin": "native",
+          "sourceId": "phylacine-1.2",
+          "geometryKind": "expert_polygon"
+        },
+        "geometry": {
+          "type": "Polygon",
+          "coordinates": [
+            [
+              [-67, -27.19],
+              [-64, -27.19],
+              [-64, -25.51],
+              [-63, -25.51],
+              [-63, -22.22],
+              [-62, -22.22],
+              [-62, -17.43],
+              [-63, -17.43],
+              [-63, -16.65],
+              [-64, -16.65],
+              [-64, -15.87],
+              [-65, -15.87],
+              [-65, -15.09],
+              [-67, -15.09],
+              [-67, -18.22],
+              [-66, -18.22],
+              [-66, -24.68],
+              [-67, -24.68],
+              [-67, -27.19]
+            ]
+          ]
+        }
+      }
+    ]
+  }
+}

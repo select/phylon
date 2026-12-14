@@ -1,0 +1,118 @@
+{
+  "schemaVersion": 1,
+  "taxid": 3370882,
+  "scientificName": "Taphozous achates",
+  "primarySource": "phylacine-1.2",
+  "geometryKind": "expert_polygon",
+  "bbox": [115, -11.23, 134, -5.16],
+  "centroid": [124.6, -9.33],
+  "summary": {
+    "areaKm2": 231794,
+    "bbox": [115, -11.23, 134, -5.16],
+    "centroid": [124.6, -9.33],
+    "realms": ["terrestrial"],
+    "realm": "terrestrial",
+    "iucnStatus": null,
+    "quality": "expert"
+  },
+  "provenance": {
+    "sources": [
+      {
+        "sourceId": "phylacine-1.2",
+        "role": "range",
+        "sourceName": "PHYLACINE 1.2.1 (Current Mammal Ranges)",
+        "shortLabel": "PHYLACINE 1.2",
+        "sourceUrl": "https://github.com/MegaPast2Future/PHYLACINE_1.2/blob/master/Data/Ranges/Current/Taphozous_achates.tif",
+        "license": "CC-BY-4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+        "datasetVersion": "1.2.1",
+        "fetchedAt": "2026-12-14",
+        "matchMethod": "exact_binomial",
+        "externalTaxonKey": "Taphozous_achates",
+        "matchedName": "Taphozous achates",
+        "granularity": "96.5 km Behrmann equal-area grid vectorized to WGS84",
+        "citation": "Faurby, S., Davis, M., Pedersen, R. Ø., Schowanek, S. D., Antonelli, A., & Svenning, J.-C. (2018). PHYLACINE 1.2: The Phylogenetic Atlas of Mammal Macroecology. Ecology, 99(11), 2626. [Taphozous achates; key: Taphozous_achates]"
+      }
+    ],
+    "method": "96.5 km Behrmann equal-area grid vectorized to WGS84",
+    "updated": "2026-12-14"
+  },
+  "range": {
+    "type": "FeatureCollection",
+    "features": [
+      {
+        "type": "Feature",
+        "properties": {
+          "presence": "native",
+          "origin": "native",
+          "sourceId": "phylacine-1.2",
+          "geometryKind": "expert_polygon"
+        },
+        "geometry": {
+          "type": "MultiPolygon",
+          "coordinates": [
+            [
+              [
+                [115, -8.94],
+                [116, -8.94],
+                [116, -8.18],
+                [115, -8.18],
+                [115, -8.94]
+              ]
+            ],
+            [
+              [
+                [121, -11.23],
+                [124, -11.23],
+                [124, -10.47],
+                [125, -10.47],
+                [125, -9.7],
+                [127, -9.7],
+                [127, -8.94],
+                [128, -8.94],
+                [128, -7.43],
+                [125, -7.43],
+                [125, -8.18],
+                [124, -8.18],
+                [124, -8.94],
+                [123, -8.94],
+                [123, -9.7],
+                [121, -9.7],
+                [121, -11.23]
+              ]
+            ],
+            [
+              [
+                [129, -8.18],
+                [130, -8.18],
+                [130, -7.43],
+                [129, -7.43],
+                [129, -8.18]
+              ]
+            ],
+            [
+              [
+                [131, -8.18],
+                [132, -8.18],
+                [132, -6.67],
+                [131, -6.67],
+                [131, -8.18]
+              ]
+            ],
+            [
+              [
+                [132, -6.67],
+                [133, -6.67],
+                [133, -5.91],
+                [134, -5.91],
+                [134, -5.16],
+                [132, -5.16],
+                [132, -6.67]
+              ]
+            ]
+          ]
+        }
+      }
+    ]
+  }
+}

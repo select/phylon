@@ -1,0 +1,70 @@
+{
+  "schemaVersion": 1,
+  "taxid": 596260,
+  "scientificName": "Pseudochirulus herbertensis",
+  "primarySource": "phylacine-1.2",
+  "geometryKind": "expert_polygon",
+  "bbox": [145, -19.02, 147, -16.65],
+  "centroid": [145.75, -17.83],
+  "summary": {
+    "areaKm2": 37192,
+    "bbox": [145, -19.02, 147, -16.65],
+    "centroid": [145.75, -17.83],
+    "realms": ["terrestrial"],
+    "realm": "terrestrial",
+    "iucnStatus": null,
+    "quality": "expert"
+  },
+  "provenance": {
+    "sources": [
+      {
+        "sourceId": "phylacine-1.2",
+        "role": "range",
+        "sourceName": "PHYLACINE 1.2.1 (Current Mammal Ranges)",
+        "shortLabel": "PHYLACINE 1.2",
+        "sourceUrl": "https://github.com/MegaPast2Future/PHYLACINE_1.2/blob/master/Data/Ranges/Current/Pseudochirulus_herbertensis.tif",
+        "license": "CC-BY-4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+        "datasetVersion": "1.2.1",
+        "fetchedAt": "2026-12-14",
+        "matchMethod": "exact_binomial",
+        "externalTaxonKey": "Pseudochirulus_herbertensis",
+        "matchedName": "Pseudochirulus herbertensis",
+        "granularity": "96.5 km Behrmann equal-area grid vectorized to WGS84",
+        "citation": "Faurby, S., Davis, M., Pedersen, R. Ø., Schowanek, S. D., Antonelli, A., & Svenning, J.-C. (2018). PHYLACINE 1.2: The Phylogenetic Atlas of Mammal Macroecology. Ecology, 99(11), 2626. [Pseudochirulus herbertensis; key: Pseudochirulus_herbertensis]"
+      }
+    ],
+    "method": "96.5 km Behrmann equal-area grid vectorized to WGS84",
+    "updated": "2026-12-14"
+  },
+  "range": {
+    "type": "FeatureCollection",
+    "features": [
+      {
+        "type": "Feature",
+        "properties": {
+          "presence": "native",
+          "origin": "native",
+          "sourceId": "phylacine-1.2",
+          "geometryKind": "expert_polygon"
+        },
+        "geometry": {
+          "type": "Polygon",
+          "coordinates": [
+            [
+              [145, -19.02],
+              [146, -19.02],
+              [146, -18.22],
+              [147, -18.22],
+              [147, -17.43],
+              [146, -17.43],
+              [146, -16.65],
+              [145, -16.65],
+              [145, -19.02]
+            ]
+          ]
+        }
+      }
+    ]
+  }
+}

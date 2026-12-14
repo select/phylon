@@ -1,0 +1,88 @@
+{
+  "schemaVersion": 1,
+  "taxid": 62289,
+  "scientificName": "Sorex mirabilis",
+  "primarySource": "phylacine-1.2",
+  "geometryKind": "expert_polygon",
+  "bbox": [125, 37.2, 138, 47.36],
+  "centroid": [130.81, 43.62],
+  "summary": {
+    "areaKm2": 658732,
+    "bbox": [125, 37.2, 138, 47.36],
+    "centroid": [130.81, 43.62],
+    "realms": ["terrestrial"],
+    "realm": "terrestrial",
+    "iucnStatus": null,
+    "quality": "expert"
+  },
+  "provenance": {
+    "sources": [
+      {
+        "sourceId": "phylacine-1.2",
+        "role": "range",
+        "sourceName": "PHYLACINE 1.2.1 (Current Mammal Ranges)",
+        "shortLabel": "PHYLACINE 1.2",
+        "sourceUrl": "https://github.com/MegaPast2Future/PHYLACINE_1.2/blob/master/Data/Ranges/Current/Sorex_mirabilis.tif",
+        "license": "CC-BY-4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+        "datasetVersion": "1.2.1",
+        "fetchedAt": "2026-12-14",
+        "matchMethod": "exact_binomial",
+        "externalTaxonKey": "Sorex_mirabilis",
+        "matchedName": "Sorex mirabilis",
+        "granularity": "96.5 km Behrmann equal-area grid vectorized to WGS84",
+        "citation": "Faurby, S., Davis, M., Pedersen, R. Ø., Schowanek, S. D., Antonelli, A., & Svenning, J.-C. (2018). PHYLACINE 1.2: The Phylogenetic Atlas of Mammal Macroecology. Ecology, 99(11), 2626. [Sorex mirabilis; key: Sorex_mirabilis]"
+      }
+    ],
+    "method": "96.5 km Behrmann equal-area grid vectorized to WGS84",
+    "updated": "2026-12-14"
+  },
+  "range": {
+    "type": "FeatureCollection",
+    "features": [
+      {
+        "type": "Feature",
+        "properties": {
+          "presence": "native",
+          "origin": "native",
+          "sourceId": "phylacine-1.2",
+          "geometryKind": "expert_polygon"
+        },
+        "geometry": {
+          "type": "Polygon",
+          "coordinates": [
+            [
+              [125, 39.11],
+              [126, 39.11],
+              [126, 38.15],
+              [127, 38.15],
+              [127, 37.2],
+              [129, 37.2],
+              [129, 40.09],
+              [130, 40.09],
+              [130, 41.07],
+              [131, 41.07],
+              [131, 42.08],
+              [135, 42.08],
+              [135, 43.1],
+              [136, 43.1],
+              [136, 44.14],
+              [138, 44.14],
+              [138, 47.36],
+              [128, 47.36],
+              [128, 46.27],
+              [126, 46.27],
+              [126, 43.1],
+              [127, 43.1],
+              [127, 42.08],
+              [126, 42.08],
+              [126, 41.07],
+              [125, 41.07],
+              [125, 39.11]
+            ]
+          ]
+        }
+      }
+    ]
+  }
+}

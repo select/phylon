@@ -1,0 +1,106 @@
+{
+  "schemaVersion": 1,
+  "taxid": 241142,
+  "scientificName": "Abrothrix jelskii",
+  "primarySource": "phylacine-1.2",
+  "geometryKind": "expert_polygon",
+  "bbox": [-79, -23.86, -65, -7.43],
+  "centroid": [-70.79, -15.8],
+  "summary": {
+    "areaKm2": 826101,
+    "bbox": [-79, -23.86, -65, -7.43],
+    "centroid": [-70.79, -15.8],
+    "realms": ["terrestrial"],
+    "realm": "terrestrial",
+    "iucnStatus": null,
+    "quality": "expert"
+  },
+  "provenance": {
+    "sources": [
+      {
+        "sourceId": "phylacine-1.2",
+        "role": "range",
+        "sourceName": "PHYLACINE 1.2.1 (Current Mammal Ranges)",
+        "shortLabel": "PHYLACINE 1.2",
+        "sourceUrl": "https://github.com/MegaPast2Future/PHYLACINE_1.2/blob/master/Data/Ranges/Current/Abrothrix_jelskii.tif",
+        "license": "CC-BY-4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+        "datasetVersion": "1.2.1",
+        "fetchedAt": "2026-12-14",
+        "matchMethod": "exact_binomial",
+        "externalTaxonKey": "Abrothrix_jelskii",
+        "matchedName": "Abrothrix jelskii",
+        "granularity": "96.5 km Behrmann equal-area grid vectorized to WGS84",
+        "citation": "Faurby, S., Davis, M., Pedersen, R. Ø., Schowanek, S. D., Antonelli, A., & Svenning, J.-C. (2018). PHYLACINE 1.2: The Phylogenetic Atlas of Mammal Macroecology. Ecology, 99(11), 2626. [Abrothrix jelskii; key: Abrothrix_jelskii]"
+      }
+    ],
+    "method": "96.5 km Behrmann equal-area grid vectorized to WGS84",
+    "updated": "2026-12-14"
+  },
+  "range": {
+    "type": "FeatureCollection",
+    "features": [
+      {
+        "type": "Feature",
+        "properties": {
+          "presence": "native",
+          "origin": "native",
+          "sourceId": "phylacine-1.2",
+          "geometryKind": "expert_polygon"
+        },
+        "geometry": {
+          "type": "Polygon",
+          "coordinates": [
+            [
+              [-79, -8.94],
+              [-78, -8.94],
+              [-78, -11.23],
+              [-77, -11.23],
+              [-77, -12.77],
+              [-76, -12.77],
+              [-76, -14.31],
+              [-75, -14.31],
+              [-75, -15.87],
+              [-73, -15.87],
+              [-73, -16.65],
+              [-71, -16.65],
+              [-71, -17.43],
+              [-70, -17.43],
+              [-70, -18.22],
+              [-69, -18.22],
+              [-69, -21.42],
+              [-68, -21.42],
+              [-68, -23.04],
+              [-67, -23.04],
+              [-67, -23.86],
+              [-65, -23.86],
+              [-65, -16.65],
+              [-66, -16.65],
+              [-66, -15.87],
+              [-68, -15.87],
+              [-68, -14.31],
+              [-69, -14.31],
+              [-69, -13.54],
+              [-70, -13.54],
+              [-70, -12.77],
+              [-72, -12.77],
+              [-72, -12],
+              [-73, -12],
+              [-73, -12.77],
+              [-74, -12.77],
+              [-74, -10.47],
+              [-75, -10.47],
+              [-75, -9.7],
+              [-76, -9.7],
+              [-76, -8.94],
+              [-77, -8.94],
+              [-77, -7.43],
+              [-79, -7.43],
+              [-79, -8.94]
+            ]
+          ]
+        }
+      }
+    ]
+  }
+}

@@ -1,0 +1,119 @@
+{
+  "schemaVersion": 1,
+  "taxid": 2720888,
+  "scientificName": "Vespadelus darlingtoni",
+  "primarySource": "phylacine-1.2",
+  "geometryKind": "expert_polygon",
+  "bbox": [136, -43.85, 160, -26.34],
+  "centroid": [147.09, -35.63],
+  "summary": {
+    "areaKm2": 965402,
+    "bbox": [136, -43.85, 160, -26.34],
+    "centroid": [147.09, -35.63],
+    "realms": ["terrestrial"],
+    "realm": "terrestrial",
+    "iucnStatus": null,
+    "quality": "expert"
+  },
+  "provenance": {
+    "sources": [
+      {
+        "sourceId": "phylacine-1.2",
+        "role": "range",
+        "sourceName": "PHYLACINE 1.2.1 (Current Mammal Ranges)",
+        "shortLabel": "PHYLACINE 1.2",
+        "sourceUrl": "https://github.com/MegaPast2Future/PHYLACINE_1.2/blob/master/Data/Ranges/Current/Vespadelus_darlingtoni.tif",
+        "license": "CC-BY-4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+        "datasetVersion": "1.2.1",
+        "fetchedAt": "2026-12-14",
+        "matchMethod": "exact_binomial",
+        "externalTaxonKey": "Vespadelus_darlingtoni",
+        "matchedName": "Vespadelus darlingtoni",
+        "granularity": "96.5 km Behrmann equal-area grid vectorized to WGS84",
+        "citation": "Faurby, S., Davis, M., Pedersen, R. Ø., Schowanek, S. D., Antonelli, A., & Svenning, J.-C. (2018). PHYLACINE 1.2: The Phylogenetic Atlas of Mammal Macroecology. Ecology, 99(11), 2626. [Vespadelus darlingtoni; key: Vespadelus_darlingtoni]"
+      }
+    ],
+    "method": "96.5 km Behrmann equal-area grid vectorized to WGS84",
+    "updated": "2026-12-14"
+  },
+  "range": {
+    "type": "FeatureCollection",
+    "features": [
+      {
+        "type": "Feature",
+        "properties": {
+          "presence": "native",
+          "origin": "native",
+          "sourceId": "phylacine-1.2",
+          "geometryKind": "expert_polygon"
+        },
+        "geometry": {
+          "type": "MultiPolygon",
+          "coordinates": [
+            [
+              [
+                [136, -36.01],
+                [139, -36.01],
+                [139, -37.89],
+                [141, -37.89],
+                [141, -38.85],
+                [146, -38.85],
+                [146, -39.82],
+                [144, -39.82],
+                [144, -41.8],
+                [145, -41.8],
+                [145, -42.82],
+                [146, -42.82],
+                [146, -43.85],
+                [149, -43.85],
+                [149, -39.82],
+                [147, -39.82],
+                [147, -38.85],
+                [148, -38.85],
+                [148, -37.89],
+                [151, -37.89],
+                [151, -34.17],
+                [152, -34.17],
+                [152, -33.27],
+                [153, -33.27],
+                [153, -31.49],
+                [154, -31.49],
+                [154, -26.34],
+                [152, -26.34],
+                [152, -27.19],
+                [151, -27.19],
+                [151, -28.89],
+                [150, -28.89],
+                [150, -30.62],
+                [149, -30.62],
+                [149, -33.27],
+                [148, -33.27],
+                [148, -34.17],
+                [147, -34.17],
+                [147, -35.09],
+                [143, -35.09],
+                [143, -36.01],
+                [141, -36.01],
+                [141, -33.27],
+                [139, -33.27],
+                [139, -35.09],
+                [136, -35.09],
+                [136, -36.01]
+              ]
+            ],
+            [
+              [
+                [159, -31.49],
+                [160, -31.49],
+                [160, -30.62],
+                [159, -30.62],
+                [159, -31.49]
+              ]
+            ]
+          ]
+        }
+      }
+    ]
+  }
+}

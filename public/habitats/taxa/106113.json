@@ -1,0 +1,77 @@
+{
+  "schemaVersion": 1,
+  "taxid": 106113,
+  "scientificName": "Akodon mystax",
+  "primarySource": "phylacine-1.2",
+  "geometryKind": "expert_polygon",
+  "bbox": [-45, -23.04, -41, -19.81],
+  "centroid": [-44.5, -22.23],
+  "summary": {
+    "areaKm2": 27823,
+    "bbox": [-45, -23.04, -41, -19.81],
+    "centroid": [-44.5, -22.23],
+    "realms": ["terrestrial"],
+    "realm": "terrestrial",
+    "iucnStatus": null,
+    "quality": "expert"
+  },
+  "provenance": {
+    "sources": [
+      {
+        "sourceId": "phylacine-1.2",
+        "role": "range",
+        "sourceName": "PHYLACINE 1.2.1 (Current Mammal Ranges)",
+        "shortLabel": "PHYLACINE 1.2",
+        "sourceUrl": "https://github.com/MegaPast2Future/PHYLACINE_1.2/blob/master/Data/Ranges/Current/Akodon_mystax.tif",
+        "license": "CC-BY-4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+        "datasetVersion": "1.2.1",
+        "fetchedAt": "2026-12-14",
+        "matchMethod": "exact_binomial",
+        "externalTaxonKey": "Akodon_mystax",
+        "matchedName": "Akodon mystax",
+        "granularity": "96.5 km Behrmann equal-area grid vectorized to WGS84",
+        "citation": "Faurby, S., Davis, M., Pedersen, R. Ø., Schowanek, S. D., Antonelli, A., & Svenning, J.-C. (2018). PHYLACINE 1.2: The Phylogenetic Atlas of Mammal Macroecology. Ecology, 99(11), 2626. [Akodon mystax; key: Akodon_mystax]"
+      }
+    ],
+    "method": "96.5 km Behrmann equal-area grid vectorized to WGS84",
+    "updated": "2026-12-14"
+  },
+  "range": {
+    "type": "FeatureCollection",
+    "features": [
+      {
+        "type": "Feature",
+        "properties": {
+          "presence": "native",
+          "origin": "native",
+          "sourceId": "phylacine-1.2",
+          "geometryKind": "expert_polygon"
+        },
+        "geometry": {
+          "type": "MultiPolygon",
+          "coordinates": [
+            [
+              [
+                [-45, -23.04],
+                [-44, -23.04],
+                [-44, -21.42],
+                [-45, -21.42],
+                [-45, -23.04]
+              ]
+            ],
+            [
+              [
+                [-42, -20.61],
+                [-41, -20.61],
+                [-41, -19.81],
+                [-42, -19.81],
+                [-42, -20.61]
+              ]
+            ]
+          ]
+        }
+      }
+    ]
+  }
+}

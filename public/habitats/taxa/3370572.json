@@ -1,0 +1,95 @@
+{
+  "schemaVersion": 1,
+  "taxid": 3370572,
+  "scientificName": "Pipistrellus aero",
+  "primarySource": "phylacine-1.2",
+  "geometryKind": "expert_polygon",
+  "bbox": [36, -2.15, 38, 12.98],
+  "centroid": [36.5, -1.4],
+  "summary": {
+    "areaKm2": 46366,
+    "bbox": [36, -2.15, 38, 12.98],
+    "centroid": [36.5, -1.4],
+    "realms": ["terrestrial"],
+    "realm": "terrestrial",
+    "iucnStatus": null,
+    "quality": "expert"
+  },
+  "provenance": {
+    "sources": [
+      {
+        "sourceId": "phylacine-1.2",
+        "role": "range",
+        "sourceName": "PHYLACINE 1.2.1 (Current Mammal Ranges)",
+        "shortLabel": "PHYLACINE 1.2",
+        "sourceUrl": "https://github.com/MegaPast2Future/PHYLACINE_1.2/blob/master/Data/Ranges/Current/Pipistrellus_aero.tif",
+        "license": "CC-BY-4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+        "datasetVersion": "1.2.1",
+        "fetchedAt": "2026-12-14",
+        "matchMethod": "exact_binomial",
+        "externalTaxonKey": "Pipistrellus_aero",
+        "matchedName": "Pipistrellus aero",
+        "granularity": "96.5 km Behrmann equal-area grid vectorized to WGS84",
+        "citation": "Faurby, S., Davis, M., Pedersen, R. Ø., Schowanek, S. D., Antonelli, A., & Svenning, J.-C. (2018). PHYLACINE 1.2: The Phylogenetic Atlas of Mammal Macroecology. Ecology, 99(11), 2626. [Pipistrellus aero; key: Pipistrellus_aero]"
+      }
+    ],
+    "method": "96.5 km Behrmann equal-area grid vectorized to WGS84",
+    "updated": "2026-12-14"
+  },
+  "range": {
+    "type": "FeatureCollection",
+    "features": [
+      {
+        "type": "Feature",
+        "properties": {
+          "presence": "native",
+          "origin": "native",
+          "sourceId": "phylacine-1.2",
+          "geometryKind": "expert_polygon"
+        },
+        "geometry": {
+          "type": "MultiPolygon",
+          "coordinates": [
+            [
+              [
+                [36, -2.15],
+                [37, -2.15],
+                [37, -0.65],
+                [36, -0.65],
+                [36, -2.15]
+              ]
+            ],
+            [
+              [
+                [37, 0.85],
+                [38, 0.85],
+                [38, 1.6],
+                [37, 1.6],
+                [37, 0.85]
+              ]
+            ],
+            [
+              [
+                [37, 2.36],
+                [38, 2.36],
+                [38, 3.11],
+                [37, 3.11],
+                [37, 2.36]
+              ]
+            ],
+            [
+              [
+                [37, 12.21],
+                [38, 12.21],
+                [38, 12.98],
+                [37, 12.98],
+                [37, 12.21]
+              ]
+            ]
+          ]
+        }
+      }
+    ]
+  }
+}

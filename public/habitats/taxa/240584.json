@@ -1,0 +1,74 @@
+{
+  "schemaVersion": 1,
+  "taxid": 240584,
+  "scientificName": "Akodon dolores",
+  "primarySource": "phylacine-1.2",
+  "geometryKind": "expert_polygon",
+  "bbox": [-67, -34.17, -63, -28.03],
+  "centroid": [-64.79, -31.04],
+  "summary": {
+    "areaKm2": 157792,
+    "bbox": [-67, -34.17, -63, -28.03],
+    "centroid": [-64.79, -31.04],
+    "realms": ["terrestrial"],
+    "realm": "terrestrial",
+    "iucnStatus": null,
+    "quality": "expert"
+  },
+  "provenance": {
+    "sources": [
+      {
+        "sourceId": "phylacine-1.2",
+        "role": "range",
+        "sourceName": "PHYLACINE 1.2.1 (Current Mammal Ranges)",
+        "shortLabel": "PHYLACINE 1.2",
+        "sourceUrl": "https://github.com/MegaPast2Future/PHYLACINE_1.2/blob/master/Data/Ranges/Current/Akodon_dolores.tif",
+        "license": "CC-BY-4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+        "datasetVersion": "1.2.1",
+        "fetchedAt": "2026-12-14",
+        "matchMethod": "exact_binomial",
+        "externalTaxonKey": "Akodon_dolores",
+        "matchedName": "Akodon dolores",
+        "granularity": "96.5 km Behrmann equal-area grid vectorized to WGS84",
+        "citation": "Faurby, S., Davis, M., Pedersen, R. Ø., Schowanek, S. D., Antonelli, A., & Svenning, J.-C. (2018). PHYLACINE 1.2: The Phylogenetic Atlas of Mammal Macroecology. Ecology, 99(11), 2626. [Akodon dolores; key: Akodon_dolores]"
+      }
+    ],
+    "method": "96.5 km Behrmann equal-area grid vectorized to WGS84",
+    "updated": "2026-12-14"
+  },
+  "range": {
+    "type": "FeatureCollection",
+    "features": [
+      {
+        "type": "Feature",
+        "properties": {
+          "presence": "native",
+          "origin": "native",
+          "sourceId": "phylacine-1.2",
+          "geometryKind": "expert_polygon"
+        },
+        "geometry": {
+          "type": "Polygon",
+          "coordinates": [
+            [
+              [-67, -28.89],
+              [-66, -28.89],
+              [-66, -34.17],
+              [-65, -34.17],
+              [-65, -33.27],
+              [-63, -33.27],
+              [-63, -29.75],
+              [-64, -29.75],
+              [-64, -28.89],
+              [-65, -28.89],
+              [-65, -28.03],
+              [-67, -28.03],
+              [-67, -28.89]
+            ]
+          ]
+        }
+      }
+    ]
+  }
+}

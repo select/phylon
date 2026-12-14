@@ -1,0 +1,103 @@
+{
+  "schemaVersion": 1,
+  "taxid": 71802,
+  "scientificName": "Marmota caudata",
+  "primarySource": "phylacine-1.2",
+  "geometryKind": "expert_polygon",
+  "bbox": [64, 31.74, 77, 43.1],
+  "centroid": [71.08, 37.4],
+  "summary": {
+    "areaKm2": 835870,
+    "bbox": [64, 31.74, 77, 43.1],
+    "centroid": [71.08, 37.4],
+    "realms": ["terrestrial"],
+    "realm": "terrestrial",
+    "iucnStatus": null,
+    "quality": "expert"
+  },
+  "provenance": {
+    "sources": [
+      {
+        "sourceId": "phylacine-1.2",
+        "role": "range",
+        "sourceName": "PHYLACINE 1.2.1 (Current Mammal Ranges)",
+        "shortLabel": "PHYLACINE 1.2",
+        "sourceUrl": "https://github.com/MegaPast2Future/PHYLACINE_1.2/blob/master/Data/Ranges/Current/Marmota_caudata.tif",
+        "license": "CC-BY-4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+        "datasetVersion": "1.2.1",
+        "fetchedAt": "2026-12-14",
+        "matchMethod": "exact_binomial",
+        "externalTaxonKey": "Marmota_caudata",
+        "matchedName": "Marmota caudata",
+        "granularity": "96.5 km Behrmann equal-area grid vectorized to WGS84",
+        "citation": "Faurby, S., Davis, M., Pedersen, R. Ø., Schowanek, S. D., Antonelli, A., & Svenning, J.-C. (2018). PHYLACINE 1.2: The Phylogenetic Atlas of Mammal Macroecology. Ecology, 99(11), 2626. [Marmota caudata; key: Marmota_caudata]"
+      }
+    ],
+    "method": "96.5 km Behrmann equal-area grid vectorized to WGS84",
+    "updated": "2026-12-14"
+  },
+  "range": {
+    "type": "FeatureCollection",
+    "features": [
+      {
+        "type": "Feature",
+        "properties": {
+          "presence": "native",
+          "origin": "native",
+          "sourceId": "phylacine-1.2",
+          "geometryKind": "expert_polygon"
+        },
+        "geometry": {
+          "type": "Polygon",
+          "coordinates": [
+            [
+              [64, 32.62],
+              [69, 32.62],
+              [69, 31.74],
+              [71, 31.74],
+              [71, 32.62],
+              [72, 32.62],
+              [72, 34.42],
+              [73, 34.42],
+              [73, 35.34],
+              [74, 35.34],
+              [74, 34.42],
+              [76, 34.42],
+              [76, 39.11],
+              [77, 39.11],
+              [77, 41.07],
+              [76, 41.07],
+              [76, 42.08],
+              [75, 42.08],
+              [75, 43.1],
+              [70, 43.1],
+              [70, 41.07],
+              [71, 41.07],
+              [71, 40.09],
+              [67, 40.09],
+              [67, 39.11],
+              [66, 39.11],
+              [66, 37.2],
+              [68, 37.2],
+              [68, 36.26],
+              [67, 36.26],
+              [67, 35.34],
+              [65, 35.34],
+              [65, 34.42],
+              [64, 34.42],
+              [64, 32.62]
+            ],
+            [
+              [68, 37.2],
+              [68, 38.15],
+              [70, 38.15],
+              [70, 37.2],
+              [68, 37.2]
+            ]
+          ]
+        }
+      }
+    ]
+  }
+}

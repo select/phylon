@@ -1,0 +1,79 @@
+{
+  "schemaVersion": 1,
+  "taxid": 41806,
+  "scientificName": "Babyrousa babyrussa",
+  "primarySource": "phylacine-1.2",
+  "geometryKind": "expert_polygon",
+  "bbox": [124, -4.41, 128, -1.4],
+  "centroid": [126.7, -3.58],
+  "summary": {
+    "areaKm2": 74328,
+    "bbox": [124, -4.41, 128, -1.4],
+    "centroid": [126.7, -3.58],
+    "realms": ["terrestrial"],
+    "realm": "terrestrial",
+    "iucnStatus": null,
+    "quality": "expert"
+  },
+  "provenance": {
+    "sources": [
+      {
+        "sourceId": "phylacine-1.2",
+        "role": "range",
+        "sourceName": "PHYLACINE 1.2.1 (Current Mammal Ranges)",
+        "shortLabel": "PHYLACINE 1.2",
+        "sourceUrl": "https://github.com/MegaPast2Future/PHYLACINE_1.2/blob/master/Data/Ranges/Current/Babyrousa_babyrussa.tif",
+        "license": "CC-BY-4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+        "datasetVersion": "1.2.1",
+        "fetchedAt": "2026-12-14",
+        "matchMethod": "exact_binomial",
+        "externalTaxonKey": "Babyrousa_babyrussa",
+        "matchedName": "Babyrousa babyrussa",
+        "granularity": "96.5 km Behrmann equal-area grid vectorized to WGS84",
+        "citation": "Faurby, S., Davis, M., Pedersen, R. Ø., Schowanek, S. D., Antonelli, A., & Svenning, J.-C. (2018). PHYLACINE 1.2: The Phylogenetic Atlas of Mammal Macroecology. Ecology, 99(11), 2626. [Babyrousa babyrussa; key: Babyrousa_babyrussa]"
+      }
+    ],
+    "method": "96.5 km Behrmann equal-area grid vectorized to WGS84",
+    "updated": "2026-12-14"
+  },
+  "range": {
+    "type": "FeatureCollection",
+    "features": [
+      {
+        "type": "Feature",
+        "properties": {
+          "presence": "native",
+          "origin": "native",
+          "sourceId": "phylacine-1.2",
+          "geometryKind": "expert_polygon"
+        },
+        "geometry": {
+          "type": "MultiPolygon",
+          "coordinates": [
+            [
+              [
+                [124, -2.15],
+                [127, -2.15],
+                [127, -1.4],
+                [124, -1.4],
+                [124, -2.15]
+              ]
+            ],
+            [
+              [
+                [125, -3.65],
+                [126, -3.65],
+                [126, -4.41],
+                [128, -4.41],
+                [128, -2.9],
+                [125, -2.9],
+                [125, -3.65]
+              ]
+            ]
+          ]
+        }
+      }
+    ]
+  }
+}

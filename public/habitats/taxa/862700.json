@@ -1,0 +1,125 @@
+{
+  "schemaVersion": 1,
+  "taxid": 862700,
+  "scientificName": "Episoriculus leucops",
+  "primarySource": "phylacine-1.2",
+  "geometryKind": "expert_polygon",
+  "bbox": [81, 20.83, 105, 30.86],
+  "centroid": [98.26, 26.54],
+  "summary": {
+    "areaKm2": 622502,
+    "bbox": [81, 20.83, 105, 30.86],
+    "centroid": [98.26, 26.54],
+    "realms": ["terrestrial"],
+    "realm": "terrestrial",
+    "iucnStatus": null,
+    "quality": "expert"
+  },
+  "provenance": {
+    "sources": [
+      {
+        "sourceId": "phylacine-1.2",
+        "role": "range",
+        "sourceName": "PHYLACINE 1.2.1 (Current Mammal Ranges)",
+        "shortLabel": "PHYLACINE 1.2",
+        "sourceUrl": "https://github.com/MegaPast2Future/PHYLACINE_1.2/blob/master/Data/Ranges/Current/Episoriculus_leucops.tif",
+        "license": "CC-BY-4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+        "datasetVersion": "1.2.1",
+        "fetchedAt": "2026-12-14",
+        "matchMethod": "exact_binomial",
+        "externalTaxonKey": "Episoriculus_leucops",
+        "matchedName": "Episoriculus leucops",
+        "granularity": "96.5 km Behrmann equal-area grid vectorized to WGS84",
+        "citation": "Faurby, S., Davis, M., Pedersen, R. Ø., Schowanek, S. D., Antonelli, A., & Svenning, J.-C. (2018). PHYLACINE 1.2: The Phylogenetic Atlas of Mammal Macroecology. Ecology, 99(11), 2626. [Episoriculus leucops; key: Episoriculus_leucops]"
+      }
+    ],
+    "method": "96.5 km Behrmann equal-area grid vectorized to WGS84",
+    "updated": "2026-12-14"
+  },
+  "range": {
+    "type": "FeatureCollection",
+    "features": [
+      {
+        "type": "Feature",
+        "properties": {
+          "presence": "native",
+          "origin": "native",
+          "sourceId": "phylacine-1.2",
+          "geometryKind": "expert_polygon"
+        },
+        "geometry": {
+          "type": "MultiPolygon",
+          "coordinates": [
+            [
+              [
+                [81, 28.27],
+                [83, 28.27],
+                [83, 27.42],
+                [85, 27.42],
+                [85, 26.57],
+                [90, 26.57],
+                [90, 28.27],
+                [88, 28.27],
+                [88, 29.12],
+                [85, 29.12],
+                [85, 29.99],
+                [81, 29.99],
+                [81, 28.27]
+              ]
+            ],
+            [
+              [
+                [95, 29.12],
+                [96, 29.12],
+                [96, 27.42],
+                [97, 27.42],
+                [97, 23.26],
+                [98, 23.26],
+                [98, 22.45],
+                [101, 22.45],
+                [101, 23.26],
+                [102, 23.26],
+                [102, 24.91],
+                [100, 24.91],
+                [100, 24.08],
+                [99, 24.08],
+                [99, 25.74],
+                [100, 25.74],
+                [100, 27.42],
+                [99, 27.42],
+                [99, 29.99],
+                [98, 29.99],
+                [98, 30.86],
+                [95, 30.86],
+                [95, 29.12]
+              ]
+            ],
+            [
+              [
+                [102, 21.64],
+                [103, 21.64],
+                [103, 20.83],
+                [105, 20.83],
+                [105, 22.45],
+                [104, 22.45],
+                [104, 23.26],
+                [102, 23.26],
+                [102, 21.64]
+              ]
+            ],
+            [
+              [
+                [102, 28.27],
+                [104, 28.27],
+                [104, 29.99],
+                [102, 29.99],
+                [102, 28.27]
+              ]
+            ]
+          ]
+        }
+      }
+    ]
+  }
+}

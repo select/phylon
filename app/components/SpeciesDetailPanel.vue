@@ -3,6 +3,7 @@ import { computed, ref, watch } from '#imports'
 import AssemblyGauge from '~/components/AssemblyGauge.vue'
 import BiomassCard from '~/components/BiomassCard.vue'
 import EvolutionaryTimelineCard from '~/components/EvolutionaryTimelineCard.vue'
+import HabitatCard from '~/components/HabitatCard.vue'
 import HistogramChart from '~/components/HistogramChart.vue'
 import OrganismSizeCard from '~/components/OrganismSizeCard.vue'
 import RightDetailDrawer from '~/components/RightDetailDrawer.vue'
@@ -10,15 +11,26 @@ import StoryChapter from '~/components/StoryChapter.vue'
 import StoryProse from '~/components/StoryProse.vue'
 import WikipediaCard from '~/components/WikipediaCard.vue'
 import { useGenomesDb } from '~/composables/useGenomesDb'
-import { getBiomassByTaxid } from '~/utils/biomass'
+import { useSpeciesHabitat } from '~/composables/useSpeciesHabitat'
+import { formatGtC, getBiomassByTaxid } from '~/utils/biomass'
 import {
   DOMAIN_META,
   TAXON_ICON_BY_TAXID,
   formatEvolutionaryTime,
   formatGenomeSize,
   formatNumber,
+  formatPhysicalLength,
+  formatPhysicalMass,
+  formatPhysicalVolume,
 } from '~/utils/format'
-import { buildGenomeStory, buildSizeStory, buildTimeStory, formatPct } from '~/utils/speciesStory'
+import { formatAreaKm2 } from '~/utils/habitat'
+import {
+  buildGenomeStory,
+  buildHabitatStory,
+  buildSizeStory,
+  buildTimeStory,
+  formatPct,
+} from '~/utils/speciesStory'
 import type { GlossaryTermId } from '~/utils/glossary'
 import type {
   GeoSpanSelection,
@@ -152,6 +164,7 @@ const lineage = computed(() => {
 })
 
 const ancestorByRankAndName = ref(new Map<string, number>())
+const speciesAncestorTaxids = ref<number[]>([])
 const speciesTaxonNode = ref<TaxonDetailResponse['node'] | null>(null)
 const geneLenHistogram = ref<HistogramData | null>(null)
 const geneLenLoading = ref(false)
@@ -162,6 +175,7 @@ watch(
   async taxid => {
     const seq = ++lineageSeq
     ancestorByRankAndName.value = new Map()
+    speciesAncestorTaxids.value = []
     speciesTaxonNode.value = null
     geneLenHistogram.value = null
     if (!taxid) {
@@ -180,6 +194,7 @@ watch(
         map.set(anc.name.toLowerCase(), anc.taxid)
       }
       ancestorByRankAndName.value = map
+      speciesAncestorTaxids.value = res.ancestors.map(a => a.taxid)
       speciesTaxonNode.value = res.node
       geneLenHistogram.value = geneRes.histogram
     } catch {
@@ -254,6 +269,35 @@ const hasPhysicalSize = computed(() => {
 const sizeStory = computed(() =>
   props.species && hasPhysicalSize.value ? buildSizeStory(props.species) : []
 )
+
+const sizeMeta = computed<string | null>(() => {
+  const sp = props.species
+  if (!sp) return null
+  if (sp.body_length_m != null) return formatPhysicalLength(sp.body_length_m)
+  if (sp.body_mass_g != null) return formatPhysicalMass(sp.body_mass_g)
+  if (sp.body_volume_m3 != null) return formatPhysicalVolume(sp.body_volume_m3)
+  if (sp.body_width_m != null) return formatPhysicalLength(sp.body_width_m)
+  return null
+})
+
+const habitatEligible = computed(() => props.species?.domain === 'Eukaryota')
+const habitat = useSpeciesHabitat(() =>
+  habitatEligible.value ? (props.species?.species_taxid ?? null) : null
+)
+const habitatCardRef = ref<InstanceType<typeof HabitatCard> | null>(null)
+
+const habitatMeta = computed<string | null>(() => {
+  const s = habitat.summary
+  if (!s) return null
+  if (s.areaKm2 != null && s.areaKm2 > 0) return formatAreaKm2(s.areaKm2)
+  if (s.pointCount != null && s.pointCount > 0) return `${formatNumber(s.pointCount)} records`
+  return null
+})
+
+const habitatStory = computed(() => {
+  if (!habitat.summary || !habitat.data) return []
+  return buildHabitatStory({ summary: habitat.summary, sources: habitat.data.provenance.sources })
+})
 
 const codingPct = computed(() => {
   const sp = props.species
@@ -399,203 +443,237 @@ function getLineageTaxid(label: string, value: string | null): number | null {
 
       <!-- Chapter: Evolution -->
       <section v-if="timeLoading" aria-label="Evolution" aria-busy="true">
-        <StoryChapter title="Evolution" />
-        <div class="space-y-2">
-          <div class="skeleton h-4 w-full" />
-          <div class="skeleton h-4 w-4/5" />
-        </div>
-        <div class="mt-4 space-y-2.5">
-          <div class="skeleton h-8 w-36" />
-          <div class="skeleton h-12 w-full" />
-          <div class="skeleton h-3.5 w-2/3" />
-        </div>
+        <StoryChapter title="Evolution">
+          <div class="space-y-2">
+            <div class="skeleton h-4 w-full" />
+            <div class="skeleton h-4 w-4/5" />
+          </div>
+          <div class="mt-4 space-y-2.5">
+            <div class="skeleton h-8 w-36" />
+            <div class="skeleton h-12 w-full" />
+            <div class="skeleton h-3.5 w-2/3" />
+          </div>
+        </StoryChapter>
       </section>
       <section v-else-if="hasTimeline" aria-label="Evolution">
         <StoryChapter
           title="Evolution"
           :meta="timeStory ? formatEvolutionaryTime(timeStory.divergenceMya) : null"
-        />
-        <StoryProse
-          v-if="timeStory"
-          size="lead"
-          :tokens="timeStory.tokens"
-          @select-geo="emit('select-geo', $event)"
-          @select-glossary="emit('select-glossary', $event)"
-        />
-        <figure class="m-0 mt-4">
-          <EvolutionaryTimelineCard
-            variant="bare"
-            :age-mya="effectiveAgeMya"
-            :branch-length-mya="effectiveBranchMya"
+        >
+          <StoryProse
+            v-if="timeStory"
+            size="lead"
+            :tokens="timeStory.tokens"
             @select-geo="emit('select-geo', $event)"
             @select-glossary="emit('select-glossary', $event)"
           />
-        </figure>
+          <figure class="m-0 mt-4">
+            <EvolutionaryTimelineCard
+              variant="bare"
+              :age-mya="effectiveAgeMya"
+              :branch-length-mya="effectiveBranchMya"
+              @select-geo="emit('select-geo', $event)"
+              @select-glossary="emit('select-glossary', $event)"
+            />
+          </figure>
+        </StoryChapter>
       </section>
 
       <!-- Chapter: Size -->
       <section v-if="hasPhysicalSize" aria-label="Size">
-        <StoryChapter title="Size" />
-        <StoryProse
-          v-if="sizeStory.length"
-          class="mb-4"
-          size="lead"
-          :tokens="sizeStory"
-          @select-glossary="emit('select-glossary', $event)"
-        />
-        <OrganismSizeCard
-          mode="species"
-          :species="species"
-          @select-glossary="emit('select-glossary', $event)"
-        />
+        <StoryChapter title="Size" :meta="sizeMeta">
+          <StoryProse
+            v-if="sizeStory.length"
+            class="mb-4"
+            size="lead"
+            :tokens="sizeStory"
+            @select-glossary="emit('select-glossary', $event)"
+          />
+          <OrganismSizeCard
+            mode="species"
+            :species="species"
+            :ancestor-taxids="speciesAncestorTaxids"
+            @select-glossary="emit('select-glossary', $event)"
+          />
+        </StoryChapter>
+      </section>
+
+      <!-- Chapter: Habitat -->
+      <section
+        v-if="habitatEligible && habitat.status !== 'empty'"
+        aria-label="Habitat"
+        :aria-busy="habitat.status === 'loading'"
+      >
+        <StoryChapter title="Habitat" :meta="habitatMeta">
+          <StoryProse
+            v-if="habitatStory.length"
+            class="mb-4"
+            size="lead"
+            :tokens="habitatStory"
+            @select-glossary="emit('select-glossary', $event)"
+            @select-place="habitatCardRef?.focusPlace($event)"
+          />
+          <HabitatCard
+            ref="habitatCardRef"
+            :taxid="species.species_taxid"
+            :scientific-name="species.scientific_name"
+            :state="habitat"
+            @retry="habitat.retry()"
+            @select-glossary="emit('select-glossary', $event)"
+          />
+        </StoryChapter>
       </section>
 
       <!-- Chapter: Weight on Earth -->
       <section v-if="biomassNode" aria-label="Weight on Earth">
-        <StoryChapter title="Weight on Earth" />
-        <BiomassCard
-          variant="bare"
-          :taxid="species.species_taxid"
-          :species="species"
-          @select-glossary="emit('select-glossary', $event)"
-        />
+        <StoryChapter title="Weight on Earth" :meta="formatGtC(biomassNode.gtC)">
+          <BiomassCard
+            variant="bare"
+            :taxid="species.species_taxid"
+            :species="species"
+            @select-glossary="emit('select-glossary', $event)"
+          />
+        </StoryChapter>
       </section>
 
       <!-- Chapter: The genome -->
       <section v-if="hasGenome" aria-label="The genome">
-        <StoryChapter title="The genome">
-          <template v-if="hasGenome && species.assembly_name" #meta>
-            <span class="font-mono">{{ species.assembly_name }}</span>
-          </template>
-        </StoryChapter>
+        <StoryChapter
+          title="The genome"
+          :meta="
+            species.genome_size_bp != null
+              ? formatGenomeSize(species.genome_size_bp)
+              : species.assembly_name
+          "
+        >
+          <StoryProse
+            size="lead"
+            :tokens="genomeStory"
+            @select-glossary="emit('select-glossary', $event)"
+          />
 
-        <StoryProse
-          size="lead"
-          :tokens="genomeStory"
-          @select-glossary="emit('select-glossary', $event)"
-        />
+          <!-- Typographic stat strip -->
+          <dl class="mt-4 grid grid-cols-4 gap-x-3 border-y border-theme-border py-3">
+            <div v-for="stat in genomeStats" :key="stat.label" class="min-w-0">
+              <dt>
+                <button
+                  type="button"
+                  class="cursor-pointer text-[10px] font-medium uppercase tracking-[0.08em] text-theme-textmuted transition-colors hover:text-theme-text"
+                  :title="`About ${stat.label}`"
+                  @click="emit('select-glossary', stat.glossary)"
+                >
+                  {{ stat.label }}
+                </button>
+              </dt>
+              <dd
+                class="mt-0.5 truncate text-[15px] font-semibold tabular-nums leading-tight text-theme-text"
+              >
+                {{ stat.value }}
+              </dd>
+              <div
+                v-if="stat.gauge != null"
+                class="mt-1.5 h-0.5 w-full rounded-full bg-theme-hover"
+                aria-hidden="true"
+              >
+                <div
+                  class="h-full rounded-full bg-[#6366f1]"
+                  :style="{ width: `${Math.min(100, Math.max(0, stat.gauge))}%` }"
+                />
+              </div>
+            </div>
+          </dl>
 
-        <!-- Typographic stat strip -->
-        <dl class="mt-4 grid grid-cols-4 gap-x-3 border-y border-theme-border py-3">
-          <div v-for="stat in genomeStats" :key="stat.label" class="min-w-0">
-            <dt>
+          <!-- Figure: composition -->
+          <figure class="m-0 mt-6">
+            <div class="flex items-baseline justify-between gap-2">
               <button
                 type="button"
-                class="cursor-pointer text-[10px] font-medium uppercase tracking-[0.08em] text-theme-textmuted transition-colors hover:text-theme-text"
-                :title="`About ${stat.label}`"
-                @click="emit('select-glossary', stat.glossary)"
+                class="cursor-pointer text-xs font-medium text-theme-text hover:underline"
+                title="About genome composition"
+                @click="emit('select-glossary', 'genome-composition')"
               >
-                {{ stat.label }}
+                What the DNA is made of
               </button>
-            </dt>
-            <dd
-              class="mt-0.5 truncate text-[15px] font-semibold tabular-nums leading-tight text-theme-text"
-            >
-              {{ stat.value }}
-            </dd>
-            <div
-              v-if="stat.gauge != null"
-              class="mt-1.5 h-0.5 w-full rounded-full bg-theme-hover"
-              aria-hidden="true"
-            >
+              <span class="text-[10.5px] text-theme-textmuted">
+                {{ formatGenomeSize(species.genome_size_bp) }} · estimated
+              </span>
+            </div>
+
+            <div class="mt-2.5 flex h-3 w-full gap-px overflow-hidden rounded-sm bg-theme-hover">
               <div
-                class="h-full rounded-full bg-[#6366f1]"
-                :style="{ width: `${Math.min(100, Math.max(0, stat.gauge))}%` }"
+                v-for="seg in breakdown"
+                :key="seg.label"
+                class="h-full first:rounded-l-sm last:rounded-r-sm"
+                :class="seg.color"
+                :style="{ width: `${seg.pct}%` }"
+                :title="`${seg.label}: ${seg.pct.toFixed(1)}% (${formatGenomeSize(Math.round(seg.bp))})`"
               />
             </div>
-          </div>
-        </dl>
 
-        <!-- Figure: composition -->
-        <figure class="m-0 mt-6">
-          <div class="flex items-baseline justify-between gap-2">
-            <button
-              type="button"
-              class="cursor-pointer text-xs font-medium text-theme-text hover:underline"
-              title="About genome composition"
-              @click="emit('select-glossary', 'genome-composition')"
-            >
-              What the DNA is made of
-            </button>
-            <span class="text-[10.5px] text-theme-textmuted">
-              {{ formatGenomeSize(species.genome_size_bp) }} · estimated
-            </span>
-          </div>
+            <ul class="mt-3 grid grid-cols-2 gap-x-4 gap-y-1.5">
+              <li
+                v-for="seg in breakdown"
+                :key="seg.label"
+                class="flex min-w-0 items-baseline gap-1.5 text-[11.5px]"
+                :title="
+                  seg.note
+                    ? `${seg.label} (${seg.note}) · ${formatGenomeSize(Math.round(seg.bp))}`
+                    : `${seg.label} · ${formatGenomeSize(Math.round(seg.bp))}`
+                "
+              >
+                <span
+                  class="inline-block size-2 shrink-0 translate-y-px rounded-full"
+                  :class="seg.color"
+                />
+                <span class="min-w-0 flex-1 truncate text-theme-textmuted">{{ seg.label }}</span>
+                <span class="shrink-0 font-medium tabular-nums text-theme-text">
+                  {{ formatPct(seg.pct) }}
+                </span>
+              </li>
+            </ul>
+            <figcaption class="mt-2.5 text-[10.5px] leading-relaxed text-theme-textmuted">
+              Coding and ncRNA shares derive from RefSeq gene counts (~1 kb per gene); the split of
+              the remainder is a modeled estimate.
+            </figcaption>
+          </figure>
 
-          <div class="mt-2.5 flex h-3 w-full gap-px overflow-hidden rounded-sm bg-theme-hover">
-            <div
-              v-for="seg in breakdown"
-              :key="seg.label"
-              class="h-full first:rounded-l-sm last:rounded-r-sm"
-              :class="seg.color"
-              :style="{ width: `${seg.pct}%` }"
-              :title="`${seg.label}: ${seg.pct.toFixed(1)}% (${formatGenomeSize(Math.round(seg.bp))})`"
+          <!-- Figure: gene lengths -->
+          <figure v-if="geneLenLoading || geneLenHistogram" class="m-0 mt-6">
+            <HistogramChart
+              compact
+              bare
+              title="Gene length distribution"
+              glossary-term="gene-length"
+              description="Log10-spaced annotated gene lengths (RefSeq feature table)"
+              :data="geneLenHistogram"
+              :format-stat="v => (v != null ? formatGenomeSize(Math.round(v)) : '—')"
+              end-tick-label="10 Mb"
+              :loading="geneLenLoading"
             />
-          </div>
+          </figure>
 
-          <ul class="mt-3 grid grid-cols-2 gap-x-4 gap-y-1.5">
-            <li
-              v-for="seg in breakdown"
-              :key="seg.label"
-              class="flex min-w-0 items-baseline gap-1.5 text-[11.5px]"
-              :title="
-                seg.note
-                  ? `${seg.label} (${seg.note}) · ${formatGenomeSize(Math.round(seg.bp))}`
-                  : `${seg.label} · ${formatGenomeSize(Math.round(seg.bp))}`
-              "
-            >
+          <!-- Colophon: assembly provenance -->
+          <div class="mt-6 border-t border-theme-border pt-3 text-[11px] text-theme-textmuted">
+            <div class="flex items-center gap-2">
+              <AssemblyGauge :level="species.assembly_level" />
+              <button
+                type="button"
+                class="cursor-pointer font-medium text-theme-text hover:underline"
+                title="About assembly level"
+                @click="emit('select-glossary', 'assembly-level')"
+              >
+                {{ species.assembly_level ?? 'Unknown' }} assembly
+              </button>
               <span
-                class="inline-block size-2 shrink-0 translate-y-px rounded-full"
-                :class="seg.color"
-              />
-              <span class="min-w-0 flex-1 truncate text-theme-textmuted">{{ seg.label }}</span>
-              <span class="shrink-0 font-medium tabular-nums text-theme-text">
-                {{ formatPct(seg.pct) }}
+                v-if="species.refseq_category && species.refseq_category !== 'na'"
+                class="rounded-sm bg-theme-hover px-1.5 py-px text-[10px]"
+              >
+                {{ species.refseq_category }}
               </span>
-            </li>
-          </ul>
-          <figcaption class="mt-2.5 text-[10.5px] leading-relaxed text-theme-textmuted">
-            Coding and ncRNA shares derive from RefSeq gene counts (~1 kb per gene); the split of
-            the remainder is a modeled estimate.
-          </figcaption>
-        </figure>
-
-        <!-- Figure: gene lengths -->
-        <figure v-if="geneLenLoading || geneLenHistogram" class="m-0 mt-6">
-          <HistogramChart
-            compact
-            bare
-            title="Gene length distribution"
-            glossary-term="gene-length"
-            description="Log10-spaced annotated gene lengths (RefSeq feature table)"
-            :data="geneLenHistogram"
-            :format-stat="v => (v != null ? formatGenomeSize(Math.round(v)) : '—')"
-            end-tick-label="10 Mb"
-            :loading="geneLenLoading"
-          />
-        </figure>
-
-        <!-- Colophon: assembly provenance -->
-        <div class="mt-6 border-t border-theme-border pt-3 text-[11px] text-theme-textmuted">
-          <div class="flex items-center gap-2">
-            <AssemblyGauge :level="species.assembly_level" />
-            <button
-              type="button"
-              class="cursor-pointer font-medium text-theme-text hover:underline"
-              title="About assembly level"
-              @click="emit('select-glossary', 'assembly-level')"
-            >
-              {{ species.assembly_level ?? 'Unknown' }} assembly
-            </button>
-            <span
-              v-if="species.refseq_category && species.refseq_category !== 'na'"
-              class="rounded-sm bg-theme-hover px-1.5 py-px text-[10px]"
-            >
-              {{ species.refseq_category }}
-            </span>
+            </div>
+            <p class="mt-1 tabular-nums">{{ colophonDetails }}</p>
           </div>
-          <p class="mt-1 tabular-nums">{{ colophonDetails }}</p>
-        </div>
+        </StoryChapter>
       </section>
 
       <!-- Further reading -->
@@ -657,6 +735,17 @@ function getLineageTaxid(label: string, value: string | null): number | null {
             >
               <span class="i-carbon-chart-network text-theme-textmuted" aria-hidden="true" />
               GoaT
+            </a>
+          </li>
+          <li v-if="habitatEligible && habitat.status === 'empty'">
+            <a
+              :href="`https://www.gbif.org/species/search?q=${encodeURIComponent(species.scientific_name)}`"
+              target="_blank"
+              rel="noopener noreferrer"
+              class="inline-flex items-center gap-1 text-theme-text hover:underline"
+            >
+              <span class="i-carbon-location text-theme-textmuted" aria-hidden="true" />
+              GBIF occurrences
             </a>
           </li>
         </ul>

@@ -1,0 +1,76 @@
+{
+  "schemaVersion": 1,
+  "taxid": 82464,
+  "scientificName": "Myodes regulus",
+  "primarySource": "phylacine-1.2",
+  "geometryKind": "expert_polygon",
+  "bbox": [124, 33.52, 130, 41.07],
+  "centroid": [127.01, 37.45],
+  "summary": {
+    "areaKm2": 297043,
+    "bbox": [124, 33.52, 130, 41.07],
+    "centroid": [127.01, 37.45],
+    "realms": ["terrestrial"],
+    "realm": "terrestrial",
+    "iucnStatus": null,
+    "quality": "expert"
+  },
+  "provenance": {
+    "sources": [
+      {
+        "sourceId": "phylacine-1.2",
+        "role": "range",
+        "sourceName": "PHYLACINE 1.2.1 (Current Mammal Ranges)",
+        "shortLabel": "PHYLACINE 1.2",
+        "sourceUrl": "https://github.com/MegaPast2Future/PHYLACINE_1.2/blob/master/Data/Ranges/Current/Myodes_regulus.tif",
+        "license": "CC-BY-4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+        "datasetVersion": "1.2.1",
+        "fetchedAt": "2026-12-14",
+        "matchMethod": "exact_binomial",
+        "externalTaxonKey": "Myodes_regulus",
+        "matchedName": "Myodes regulus",
+        "granularity": "96.5 km Behrmann equal-area grid vectorized to WGS84",
+        "citation": "Faurby, S., Davis, M., Pedersen, R. Ø., Schowanek, S. D., Antonelli, A., & Svenning, J.-C. (2018). PHYLACINE 1.2: The Phylogenetic Atlas of Mammal Macroecology. Ecology, 99(11), 2626. [Myodes regulus; key: Myodes_regulus]"
+      }
+    ],
+    "method": "96.5 km Behrmann equal-area grid vectorized to WGS84",
+    "updated": "2026-12-14"
+  },
+  "range": {
+    "type": "FeatureCollection",
+    "features": [
+      {
+        "type": "Feature",
+        "properties": {
+          "presence": "native",
+          "origin": "native",
+          "sourceId": "phylacine-1.2",
+          "geometryKind": "expert_polygon"
+        },
+        "geometry": {
+          "type": "Polygon",
+          "coordinates": [
+            [
+              [124, 37.2],
+              [126, 37.2],
+              [126, 33.52],
+              [128, 33.52],
+              [128, 34.42],
+              [130, 34.42],
+              [130, 38.15],
+              [129, 38.15],
+              [129, 39.11],
+              [128, 39.11],
+              [128, 40.09],
+              [127, 40.09],
+              [127, 41.07],
+              [124, 41.07],
+              [124, 37.2]
+            ]
+          ]
+        }
+      }
+    ]
+  }
+}

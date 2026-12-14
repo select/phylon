@@ -1,0 +1,114 @@
+{
+  "schemaVersion": 1,
+  "taxid": 37022,
+  "scientificName": "Cerradomys subflavus",
+  "primarySource": "phylacine-1.2",
+  "geometryKind": "expert_polygon",
+  "bbox": [-52, -23.04, -34, -2.15],
+  "centroid": [-42.08, -13.02],
+  "summary": {
+    "areaKm2": 1903003,
+    "bbox": [-52, -23.04, -34, -2.15],
+    "centroid": [-42.08, -13.02],
+    "realms": ["terrestrial"],
+    "realm": "terrestrial",
+    "iucnStatus": null,
+    "quality": "expert"
+  },
+  "provenance": {
+    "sources": [
+      {
+        "sourceId": "phylacine-1.2",
+        "role": "range",
+        "sourceName": "PHYLACINE 1.2.1 (Current Mammal Ranges)",
+        "shortLabel": "PHYLACINE 1.2",
+        "sourceUrl": "https://github.com/MegaPast2Future/PHYLACINE_1.2/blob/master/Data/Ranges/Current/Cerradomys_subflavus.tif",
+        "license": "CC-BY-4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+        "datasetVersion": "1.2.1",
+        "fetchedAt": "2026-12-14",
+        "matchMethod": "exact_binomial",
+        "externalTaxonKey": "Cerradomys_subflavus",
+        "matchedName": "Cerradomys subflavus",
+        "granularity": "96.5 km Behrmann equal-area grid vectorized to WGS84",
+        "citation": "Faurby, S., Davis, M., Pedersen, R. Ø., Schowanek, S. D., Antonelli, A., & Svenning, J.-C. (2018). PHYLACINE 1.2: The Phylogenetic Atlas of Mammal Macroecology. Ecology, 99(11), 2626. [Cerradomys subflavus; key: Cerradomys_subflavus]"
+      }
+    ],
+    "method": "96.5 km Behrmann equal-area grid vectorized to WGS84",
+    "updated": "2026-12-14"
+  },
+  "range": {
+    "type": "FeatureCollection",
+    "features": [
+      {
+        "type": "Feature",
+        "properties": {
+          "presence": "native",
+          "origin": "native",
+          "sourceId": "phylacine-1.2",
+          "geometryKind": "expert_polygon"
+        },
+        "geometry": {
+          "type": "Polygon",
+          "coordinates": [
+            [
+              [-52, -22.22],
+              [-49, -22.22],
+              [-49, -23.04],
+              [-47, -23.04],
+              [-47, -22.22],
+              [-44, -22.22],
+              [-44, -21.42],
+              [-43, -21.42],
+              [-43, -19.81],
+              [-42, -19.81],
+              [-42, -19.02],
+              [-41, -19.02],
+              [-41, -18.22],
+              [-39, -18.22],
+              [-39, -16.65],
+              [-38, -16.65],
+              [-38, -15.09],
+              [-39, -15.09],
+              [-39, -14.31],
+              [-38, -14.31],
+              [-38, -12.77],
+              [-37, -12.77],
+              [-37, -11.23],
+              [-36, -11.23],
+              [-36, -10.47],
+              [-35, -10.47],
+              [-35, -8.94],
+              [-34, -8.94],
+              [-34, -5.91],
+              [-35, -5.91],
+              [-35, -4.41],
+              [-37, -4.41],
+              [-37, -3.65],
+              [-38, -3.65],
+              [-38, -2.9],
+              [-39, -2.9],
+              [-39, -2.15],
+              [-42, -2.15],
+              [-42, -5.16],
+              [-43, -5.16],
+              [-43, -8.94],
+              [-44, -8.94],
+              [-44, -14.31],
+              [-45, -14.31],
+              [-45, -15.87],
+              [-46, -15.87],
+              [-46, -16.65],
+              [-48, -16.65],
+              [-48, -17.43],
+              [-51, -17.43],
+              [-51, -19.02],
+              [-52, -19.02],
+              [-52, -22.22]
+            ]
+          ]
+        }
+      }
+    ]
+  }
+}

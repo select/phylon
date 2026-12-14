@@ -1,0 +1,91 @@
+{
+  "schemaVersion": 1,
+  "taxid": 209868,
+  "scientificName": "Praomys petteri",
+  "primarySource": "phylacine-1.2",
+  "geometryKind": "expert_polygon",
+  "bbox": [9, -5.16, 19, 5.37],
+  "centroid": [13.7, 3.66],
+  "summary": {
+    "areaKm2": 408618,
+    "bbox": [9, -5.16, 19, 5.37],
+    "centroid": [13.7, 3.66],
+    "realms": ["terrestrial"],
+    "realm": "terrestrial",
+    "iucnStatus": null,
+    "quality": "expert"
+  },
+  "provenance": {
+    "sources": [
+      {
+        "sourceId": "phylacine-1.2",
+        "role": "range",
+        "sourceName": "PHYLACINE 1.2.1 (Current Mammal Ranges)",
+        "shortLabel": "PHYLACINE 1.2",
+        "sourceUrl": "https://github.com/MegaPast2Future/PHYLACINE_1.2/blob/master/Data/Ranges/Current/Praomys_petteri.tif",
+        "license": "CC-BY-4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+        "datasetVersion": "1.2.1",
+        "fetchedAt": "2026-12-14",
+        "matchMethod": "exact_binomial",
+        "externalTaxonKey": "Praomys_petteri",
+        "matchedName": "Praomys petteri",
+        "granularity": "96.5 km Behrmann equal-area grid vectorized to WGS84",
+        "citation": "Faurby, S., Davis, M., Pedersen, R. Ø., Schowanek, S. D., Antonelli, A., & Svenning, J.-C. (2018). PHYLACINE 1.2: The Phylogenetic Atlas of Mammal Macroecology. Ecology, 99(11), 2626. [Praomys petteri; key: Praomys_petteri]"
+      }
+    ],
+    "method": "96.5 km Behrmann equal-area grid vectorized to WGS84",
+    "updated": "2026-12-14"
+  },
+  "range": {
+    "type": "FeatureCollection",
+    "features": [
+      {
+        "type": "Feature",
+        "properties": {
+          "presence": "native",
+          "origin": "native",
+          "sourceId": "phylacine-1.2",
+          "geometryKind": "expert_polygon"
+        },
+        "geometry": {
+          "type": "MultiPolygon",
+          "coordinates": [
+            [
+              [
+                [9, 1.6],
+                [12, 1.6],
+                [12, 2.36],
+                [16, 2.36],
+                [16, 3.11],
+                [19, 3.11],
+                [19, 4.61],
+                [18, 4.61],
+                [18, 5.37],
+                [12, 5.37],
+                [12, 4.61],
+                [10, 4.61],
+                [10, 3.86],
+                [9, 3.86],
+                [9, 1.6]
+              ]
+            ],
+            [
+              [
+                [11, -5.16],
+                [13, -5.16],
+                [13, -4.41],
+                [14, -4.41],
+                [14, -2.15],
+                [12, -2.15],
+                [12, -3.65],
+                [11, -3.65],
+                [11, -5.16]
+              ]
+            ]
+          ]
+        }
+      }
+    ]
+  }
+}

@@ -1,0 +1,148 @@
+{
+  "schemaVersion": 1,
+  "taxid": 205596,
+  "scientificName": "Genetta servalina",
+  "primarySource": "phylacine-1.2",
+  "geometryKind": "expert_polygon",
+  "bbox": [8, -8.94, 40, 7.63],
+  "centroid": [21.77, 0.33],
+  "summary": {
+    "areaKm2": 3768624,
+    "bbox": [8, -8.94, 40, 7.63],
+    "centroid": [21.77, 0.33],
+    "realms": ["terrestrial"],
+    "realm": "terrestrial",
+    "iucnStatus": null,
+    "quality": "expert"
+  },
+  "provenance": {
+    "sources": [
+      {
+        "sourceId": "phylacine-1.2",
+        "role": "range",
+        "sourceName": "PHYLACINE 1.2.1 (Current Mammal Ranges)",
+        "shortLabel": "PHYLACINE 1.2",
+        "sourceUrl": "https://github.com/MegaPast2Future/PHYLACINE_1.2/blob/master/Data/Ranges/Current/Genetta_servalina.tif",
+        "license": "CC-BY-4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+        "datasetVersion": "1.2.1",
+        "fetchedAt": "2026-12-14",
+        "matchMethod": "exact_binomial",
+        "externalTaxonKey": "Genetta_servalina",
+        "matchedName": "Genetta servalina",
+        "granularity": "96.5 km Behrmann equal-area grid vectorized to WGS84",
+        "citation": "Faurby, S., Davis, M., Pedersen, R. Ø., Schowanek, S. D., Antonelli, A., & Svenning, J.-C. (2018). PHYLACINE 1.2: The Phylogenetic Atlas of Mammal Macroecology. Ecology, 99(11), 2626. [Genetta servalina; key: Genetta_servalina]"
+      }
+    ],
+    "method": "96.5 km Behrmann equal-area grid vectorized to WGS84",
+    "updated": "2026-12-14"
+  },
+  "range": {
+    "type": "FeatureCollection",
+    "features": [
+      {
+        "type": "Feature",
+        "properties": {
+          "presence": "native",
+          "origin": "native",
+          "sourceId": "phylacine-1.2",
+          "geometryKind": "expert_polygon"
+        },
+        "geometry": {
+          "type": "MultiPolygon",
+          "coordinates": [
+            [
+              [
+                [8, -1.4],
+                [9, -1.4],
+                [9, -2.9],
+                [10, -2.9],
+                [10, -4.41],
+                [11, -4.41],
+                [11, -5.16],
+                [12, -5.16],
+                [12, -6.67],
+                [13, -6.67],
+                [13, -5.91],
+                [18, -5.91],
+                [18, -6.67],
+                [25, -6.67],
+                [25, -5.91],
+                [27, -5.91],
+                [27, -5.16],
+                [29, -5.16],
+                [29, -4.41],
+                [30, -4.41],
+                [30, -3.65],
+                [31, -3.65],
+                [31, -1.4],
+                [32, -1.4],
+                [32, -0.65],
+                [34, -0.65],
+                [34, -1.4],
+                [35, -1.4],
+                [35, -2.15],
+                [37, -2.15],
+                [37, -1.4],
+                [39, -1.4],
+                [39, 0.85],
+                [36, 0.85],
+                [36, 2.36],
+                [35, 2.36],
+                [35, 3.86],
+                [34, 3.86],
+                [34, 4.61],
+                [32, 4.61],
+                [32, 5.37],
+                [30, 5.37],
+                [30, 6.12],
+                [24, 6.12],
+                [24, 6.88],
+                [21, 6.88],
+                [21, 7.63],
+                [18, 7.63],
+                [18, 6.88],
+                [16, 6.88],
+                [16, 6.12],
+                [13, 6.12],
+                [13, 5.37],
+                [12, 5.37],
+                [12, 4.61],
+                [10, 4.61],
+                [10, 3.86],
+                [9, 3.86],
+                [9, 0.1],
+                [8, 0.1],
+                [8, -1.4]
+              ]
+            ],
+            [
+              [
+                [35, -8.94],
+                [37, -8.94],
+                [37, -7.43],
+                [38, -7.43],
+                [38, -5.16],
+                [37, -5.16],
+                [37, -6.67],
+                [36, -6.67],
+                [36, -7.43],
+                [35, -7.43],
+                [35, -8.94]
+              ]
+            ],
+            [
+              [
+                [39, -6.67],
+                [40, -6.67],
+                [40, -5.16],
+                [39, -5.16],
+                [39, -6.67]
+              ]
+            ]
+          ]
+        }
+      }
+    ]
+  }
+}

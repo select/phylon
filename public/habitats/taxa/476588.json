@@ -1,0 +1,107 @@
+{
+  "schemaVersion": 1,
+  "taxid": 476588,
+  "scientificName": "Rhinolophus marshalli",
+  "primarySource": "phylacine-1.2",
+  "geometryKind": "expert_polygon",
+  "bbox": [96, 4.61, 109, 23.26],
+  "centroid": [101.89, 18.92],
+  "summary": {
+    "areaKm2": 947286,
+    "bbox": [96, 4.61, 109, 23.26],
+    "centroid": [101.89, 18.92],
+    "realms": ["terrestrial"],
+    "realm": "terrestrial",
+    "iucnStatus": null,
+    "quality": "expert"
+  },
+  "provenance": {
+    "sources": [
+      {
+        "sourceId": "phylacine-1.2",
+        "role": "range",
+        "sourceName": "PHYLACINE 1.2.1 (Current Mammal Ranges)",
+        "shortLabel": "PHYLACINE 1.2",
+        "sourceUrl": "https://github.com/MegaPast2Future/PHYLACINE_1.2/blob/master/Data/Ranges/Current/Rhinolophus_marshalli.tif",
+        "license": "CC-BY-4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+        "datasetVersion": "1.2.1",
+        "fetchedAt": "2026-12-14",
+        "matchMethod": "exact_binomial",
+        "externalTaxonKey": "Rhinolophus_marshalli",
+        "matchedName": "Rhinolophus marshalli",
+        "granularity": "96.5 km Behrmann equal-area grid vectorized to WGS84",
+        "citation": "Faurby, S., Davis, M., Pedersen, R. Ø., Schowanek, S. D., Antonelli, A., & Svenning, J.-C. (2018). PHYLACINE 1.2: The Phylogenetic Atlas of Mammal Macroecology. Ecology, 99(11), 2626. [Rhinolophus marshalli; key: Rhinolophus_marshalli]"
+      }
+    ],
+    "method": "96.5 km Behrmann equal-area grid vectorized to WGS84",
+    "updated": "2026-12-14"
+  },
+  "range": {
+    "type": "FeatureCollection",
+    "features": [
+      {
+        "type": "Feature",
+        "properties": {
+          "presence": "native",
+          "origin": "native",
+          "sourceId": "phylacine-1.2",
+          "geometryKind": "expert_polygon"
+        },
+        "geometry": {
+          "type": "MultiPolygon",
+          "coordinates": [
+            [
+              [
+                [96, 16.86],
+                [97, 16.86],
+                [97, 16.08],
+                [100, 16.08],
+                [100, 14.52],
+                [101, 14.52],
+                [101, 12.21],
+                [103, 12.21],
+                [103, 15.3],
+                [104, 15.3],
+                [104, 17.65],
+                [106, 17.65],
+                [106, 19.23],
+                [107, 19.23],
+                [107, 20.03],
+                [108, 20.03],
+                [108, 20.83],
+                [109, 20.83],
+                [109, 21.64],
+                [108, 21.64],
+                [108, 22.45],
+                [107, 22.45],
+                [107, 23.26],
+                [102, 23.26],
+                [102, 22.45],
+                [101, 22.45],
+                [101, 21.64],
+                [97, 21.64],
+                [97, 20.83],
+                [96, 20.83],
+                [96, 16.86]
+              ]
+            ],
+            [
+              [
+                [100, 5.37],
+                [101, 5.37],
+                [101, 4.61],
+                [103, 4.61],
+                [103, 6.12],
+                [102, 6.12],
+                [102, 6.88],
+                [100, 6.88],
+                [100, 5.37]
+              ]
+            ]
+          ]
+        }
+      }
+    ]
+  }
+}

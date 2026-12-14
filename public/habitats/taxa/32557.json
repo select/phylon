@@ -1,0 +1,111 @@
+{
+  "schemaVersion": 1,
+  "taxid": 32557,
+  "scientificName": "Planigale tenuirostris",
+  "primarySource": "phylacine-1.2",
+  "geometryKind": "expert_polygon",
+  "bbox": [134, -36.01, 151, -19.81],
+  "centroid": [142.9, -27.6],
+  "summary": {
+    "areaKm2": 2051856,
+    "bbox": [134, -36.01, 151, -19.81],
+    "centroid": [142.9, -27.6],
+    "realms": ["terrestrial"],
+    "realm": "terrestrial",
+    "iucnStatus": null,
+    "quality": "expert"
+  },
+  "provenance": {
+    "sources": [
+      {
+        "sourceId": "phylacine-1.2",
+        "role": "range",
+        "sourceName": "PHYLACINE 1.2.1 (Current Mammal Ranges)",
+        "shortLabel": "PHYLACINE 1.2",
+        "sourceUrl": "https://github.com/MegaPast2Future/PHYLACINE_1.2/blob/master/Data/Ranges/Current/Planigale_tenuirostris.tif",
+        "license": "CC-BY-4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+        "datasetVersion": "1.2.1",
+        "fetchedAt": "2026-12-14",
+        "matchMethod": "exact_binomial",
+        "externalTaxonKey": "Planigale_tenuirostris",
+        "matchedName": "Planigale tenuirostris",
+        "granularity": "96.5 km Behrmann equal-area grid vectorized to WGS84",
+        "citation": "Faurby, S., Davis, M., Pedersen, R. Ø., Schowanek, S. D., Antonelli, A., & Svenning, J.-C. (2018). PHYLACINE 1.2: The Phylogenetic Atlas of Mammal Macroecology. Ecology, 99(11), 2626. [Planigale tenuirostris; key: Planigale_tenuirostris]"
+      }
+    ],
+    "method": "96.5 km Behrmann equal-area grid vectorized to WGS84",
+    "updated": "2026-12-14"
+  },
+  "range": {
+    "type": "FeatureCollection",
+    "features": [
+      {
+        "type": "Feature",
+        "properties": {
+          "presence": "native",
+          "origin": "native",
+          "sourceId": "phylacine-1.2",
+          "geometryKind": "expert_polygon"
+        },
+        "geometry": {
+          "type": "Polygon",
+          "coordinates": [
+            [
+              [134, -28.89],
+              [135, -28.89],
+              [135, -30.62],
+              [136, -30.62],
+              [136, -31.49],
+              [137, -31.49],
+              [137, -33.27],
+              [141, -33.27],
+              [141, -34.17],
+              [142, -34.17],
+              [142, -35.09],
+              [144, -35.09],
+              [144, -36.01],
+              [146, -36.01],
+              [146, -35.09],
+              [148, -35.09],
+              [148, -34.17],
+              [149, -34.17],
+              [149, -30.62],
+              [150, -30.62],
+              [150, -29.75],
+              [151, -29.75],
+              [151, -25.51],
+              [150, -25.51],
+              [150, -23.86],
+              [149, -23.86],
+              [149, -22.22],
+              [147, -22.22],
+              [147, -21.42],
+              [145, -21.42],
+              [145, -20.61],
+              [143, -20.61],
+              [143, -19.81],
+              [137, -19.81],
+              [137, -20.61],
+              [136, -20.61],
+              [136, -22.22],
+              [138, -22.22],
+              [138, -27.19],
+              [137, -27.19],
+              [137, -25.51],
+              [134, -25.51],
+              [134, -28.89]
+            ],
+            [
+              [146, -31.49],
+              [146, -30.62],
+              [147, -30.62],
+              [147, -31.49],
+              [146, -31.49]
+            ]
+          ]
+        }
+      }
+    ]
+  }
+}

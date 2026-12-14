@@ -1,0 +1,110 @@
+{
+  "schemaVersion": 1,
+  "taxid": 146129,
+  "scientificName": "Myospalax psilurus",
+  "primarySource": "phylacine-1.2",
+  "geometryKind": "expert_polygon",
+  "bbox": [102, 32.62, 134, 54.52],
+  "centroid": [118.86, 44.01],
+  "summary": {
+    "areaKm2": 3657689,
+    "bbox": [102, 32.62, 134, 54.52],
+    "centroid": [118.86, 44.01],
+    "realms": ["terrestrial"],
+    "realm": "terrestrial",
+    "iucnStatus": null,
+    "quality": "expert"
+  },
+  "provenance": {
+    "sources": [
+      {
+        "sourceId": "phylacine-1.2",
+        "role": "range",
+        "sourceName": "PHYLACINE 1.2.1 (Current Mammal Ranges)",
+        "shortLabel": "PHYLACINE 1.2",
+        "sourceUrl": "https://github.com/MegaPast2Future/PHYLACINE_1.2/blob/master/Data/Ranges/Current/Myospalax_psilurus.tif",
+        "license": "CC-BY-4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+        "datasetVersion": "1.2.1",
+        "fetchedAt": "2026-12-14",
+        "matchMethod": "exact_binomial",
+        "externalTaxonKey": "Myospalax_psilurus",
+        "matchedName": "Myospalax psilurus",
+        "granularity": "96.5 km Behrmann equal-area grid vectorized to WGS84",
+        "citation": "Faurby, S., Davis, M., Pedersen, R. Ø., Schowanek, S. D., Antonelli, A., & Svenning, J.-C. (2018). PHYLACINE 1.2: The Phylogenetic Atlas of Mammal Macroecology. Ecology, 99(11), 2626. [Myospalax psilurus; key: Myospalax_psilurus]"
+      }
+    ],
+    "method": "96.5 km Behrmann equal-area grid vectorized to WGS84",
+    "updated": "2026-12-14"
+  },
+  "range": {
+    "type": "FeatureCollection",
+    "features": [
+      {
+        "type": "Feature",
+        "properties": {
+          "presence": "native",
+          "origin": "native",
+          "sourceId": "phylacine-1.2",
+          "geometryKind": "expert_polygon"
+        },
+        "geometry": {
+          "type": "Polygon",
+          "coordinates": [
+            [
+              [102, 33.52],
+              [103, 33.52],
+              [103, 32.62],
+              [118, 32.62],
+              [118, 35.34],
+              [119, 35.34],
+              [119, 36.26],
+              [120, 36.26],
+              [120, 39.11],
+              [121, 39.11],
+              [121, 40.09],
+              [126, 40.09],
+              [126, 42.08],
+              [133, 42.08],
+              [133, 45.19],
+              [134, 45.19],
+              [134, 50.8],
+              [133, 50.8],
+              [133, 52.01],
+              [132, 52.01],
+              [132, 53.24],
+              [130, 53.24],
+              [130, 54.52],
+              [120, 54.52],
+              [120, 53.24],
+              [115, 53.24],
+              [115, 52.01],
+              [113, 52.01],
+              [113, 50.8],
+              [111, 50.8],
+              [111, 47.36],
+              [110, 47.36],
+              [110, 45.19],
+              [109, 45.19],
+              [109, 43.1],
+              [108, 43.1],
+              [108, 40.09],
+              [107, 40.09],
+              [107, 39.11],
+              [106, 39.11],
+              [106, 38.15],
+              [105, 38.15],
+              [105, 37.2],
+              [104, 37.2],
+              [104, 36.26],
+              [103, 36.26],
+              [103, 34.42],
+              [102, 34.42],
+              [102, 33.52]
+            ]
+          ]
+        }
+      }
+    ]
+  }
+}

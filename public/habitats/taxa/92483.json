@@ -1,0 +1,131 @@
+{
+  "schemaVersion": 1,
+  "taxid": 92483,
+  "scientificName": "Massoutiera mzabi",
+  "primarySource": "phylacine-1.2",
+  "geometryKind": "expert_polygon",
+  "bbox": [0, 16.08, 18, 33.52],
+  "centroid": [5.25, 25.77],
+  "summary": {
+    "areaKm2": 1067773,
+    "bbox": [0, 16.08, 18, 33.52],
+    "centroid": [5.25, 25.77],
+    "realms": ["terrestrial"],
+    "realm": "terrestrial",
+    "iucnStatus": null,
+    "quality": "expert"
+  },
+  "provenance": {
+    "sources": [
+      {
+        "sourceId": "phylacine-1.2",
+        "role": "range",
+        "sourceName": "PHYLACINE 1.2.1 (Current Mammal Ranges)",
+        "shortLabel": "PHYLACINE 1.2",
+        "sourceUrl": "https://github.com/MegaPast2Future/PHYLACINE_1.2/blob/master/Data/Ranges/Current/Massoutiera_mzabi.tif",
+        "license": "CC-BY-4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+        "datasetVersion": "1.2.1",
+        "fetchedAt": "2026-12-14",
+        "matchMethod": "exact_binomial",
+        "externalTaxonKey": "Massoutiera_mzabi",
+        "matchedName": "Massoutiera mzabi",
+        "granularity": "96.5 km Behrmann equal-area grid vectorized to WGS84",
+        "citation": "Faurby, S., Davis, M., Pedersen, R. Ø., Schowanek, S. D., Antonelli, A., & Svenning, J.-C. (2018). PHYLACINE 1.2: The Phylogenetic Atlas of Mammal Macroecology. Ecology, 99(11), 2626. [Massoutiera mzabi; key: Massoutiera_mzabi]"
+      }
+    ],
+    "method": "96.5 km Behrmann equal-area grid vectorized to WGS84",
+    "updated": "2026-12-14"
+  },
+  "range": {
+    "type": "FeatureCollection",
+    "features": [
+      {
+        "type": "Feature",
+        "properties": {
+          "presence": "native",
+          "origin": "native",
+          "sourceId": "phylacine-1.2",
+          "geometryKind": "expert_polygon"
+        },
+        "geometry": {
+          "type": "MultiPolygon",
+          "coordinates": [
+            [
+              [
+                [0, 17.65],
+                [3, 17.65],
+                [3, 20.03],
+                [2, 20.03],
+                [2, 20.83],
+                [1, 20.83],
+                [1, 20.03],
+                [0, 20.03],
+                [0, 17.65]
+              ]
+            ],
+            [
+              [
+                [1, 25.74],
+                [4, 25.74],
+                [4, 24.91],
+                [3, 24.91],
+                [3, 24.08],
+                [2, 24.08],
+                [2, 21.64],
+                [3, 21.64],
+                [3, 20.03],
+                [6, 20.03],
+                [6, 20.83],
+                [8, 20.83],
+                [8, 21.64],
+                [9, 21.64],
+                [9, 22.45],
+                [11, 22.45],
+                [11, 23.26],
+                [12, 23.26],
+                [12, 25.74],
+                [5, 25.74],
+                [5, 26.57],
+                [6, 26.57],
+                [6, 29.99],
+                [5, 29.99],
+                [5, 32.62],
+                [4, 32.62],
+                [4, 33.52],
+                [3, 33.52],
+                [3, 32.62],
+                [2, 32.62],
+                [2, 31.74],
+                [1, 31.74],
+                [1, 25.74]
+              ]
+            ],
+            [
+              [
+                [6, 16.08],
+                [8, 16.08],
+                [8, 19.23],
+                [6, 19.23],
+                [6, 16.08]
+              ]
+            ],
+            [
+              [
+                [15, 20.83],
+                [16, 20.83],
+                [16, 20.03],
+                [18, 20.03],
+                [18, 22.45],
+                [17, 22.45],
+                [17, 23.26],
+                [15, 23.26],
+                [15, 20.83]
+              ]
+            ]
+          ]
+        }
+      }
+    ]
+  }
+}

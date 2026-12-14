@@ -1,0 +1,84 @@
+{
+  "schemaVersion": 1,
+  "taxid": 243068,
+  "scientificName": "Petromyscus monticularis",
+  "primarySource": "phylacine-1.2",
+  "geometryKind": "expert_polygon",
+  "bbox": [15, -30.62, 23, -23.86],
+  "centroid": [18.76, -27.2],
+  "summary": {
+    "areaKm2": 315574,
+    "bbox": [15, -30.62, 23, -23.86],
+    "centroid": [18.76, -27.2],
+    "realms": ["terrestrial"],
+    "realm": "terrestrial",
+    "iucnStatus": null,
+    "quality": "expert"
+  },
+  "provenance": {
+    "sources": [
+      {
+        "sourceId": "phylacine-1.2",
+        "role": "range",
+        "sourceName": "PHYLACINE 1.2.1 (Current Mammal Ranges)",
+        "shortLabel": "PHYLACINE 1.2",
+        "sourceUrl": "https://github.com/MegaPast2Future/PHYLACINE_1.2/blob/master/Data/Ranges/Current/Petromyscus_monticularis.tif",
+        "license": "CC-BY-4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+        "datasetVersion": "1.2.1",
+        "fetchedAt": "2026-12-14",
+        "matchMethod": "exact_binomial",
+        "externalTaxonKey": "Petromyscus_monticularis",
+        "matchedName": "Petromyscus monticularis",
+        "granularity": "96.5 km Behrmann equal-area grid vectorized to WGS84",
+        "citation": "Faurby, S., Davis, M., Pedersen, R. Ø., Schowanek, S. D., Antonelli, A., & Svenning, J.-C. (2018). PHYLACINE 1.2: The Phylogenetic Atlas of Mammal Macroecology. Ecology, 99(11), 2626. [Petromyscus monticularis; key: Petromyscus_monticularis]"
+      }
+    ],
+    "method": "96.5 km Behrmann equal-area grid vectorized to WGS84",
+    "updated": "2026-12-14"
+  },
+  "range": {
+    "type": "FeatureCollection",
+    "features": [
+      {
+        "type": "Feature",
+        "properties": {
+          "presence": "native",
+          "origin": "native",
+          "sourceId": "phylacine-1.2",
+          "geometryKind": "expert_polygon"
+        },
+        "geometry": {
+          "type": "Polygon",
+          "coordinates": [
+            [
+              [15, -26.34],
+              [16, -26.34],
+              [16, -28.03],
+              [17, -28.03],
+              [17, -28.89],
+              [19, -28.89],
+              [19, -29.75],
+              [20, -29.75],
+              [20, -30.62],
+              [22, -30.62],
+              [22, -29.75],
+              [23, -29.75],
+              [23, -28.03],
+              [22, -28.03],
+              [22, -27.19],
+              [20, -27.19],
+              [20, -25.51],
+              [19, -25.51],
+              [19, -24.68],
+              [18, -24.68],
+              [18, -23.86],
+              [15, -23.86],
+              [15, -26.34]
+            ]
+          ]
+        }
+      }
+    ]
+  }
+}

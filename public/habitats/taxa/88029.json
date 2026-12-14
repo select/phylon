@@ -1,0 +1,92 @@
+{
+  "schemaVersion": 1,
+  "taxid": 88029,
+  "scientificName": "Semnopithecus entellus",
+  "primarySource": "phylacine-1.2",
+  "geometryKind": "expert_polygon",
+  "bbox": [79, 16.08, 90, 25.74],
+  "centroid": [84.03, 21.35],
+  "summary": {
+    "areaKm2": 789586,
+    "bbox": [79, 16.08, 90, 25.74],
+    "centroid": [84.03, 21.35],
+    "realms": ["terrestrial"],
+    "realm": "terrestrial",
+    "iucnStatus": null,
+    "quality": "expert"
+  },
+  "provenance": {
+    "sources": [
+      {
+        "sourceId": "phylacine-1.2",
+        "role": "range",
+        "sourceName": "PHYLACINE 1.2.1 (Current Mammal Ranges)",
+        "shortLabel": "PHYLACINE 1.2",
+        "sourceUrl": "https://github.com/MegaPast2Future/PHYLACINE_1.2/blob/master/Data/Ranges/Current/Semnopithecus_entellus.tif",
+        "license": "CC-BY-4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+        "datasetVersion": "1.2.1",
+        "fetchedAt": "2026-12-14",
+        "matchMethod": "exact_binomial",
+        "externalTaxonKey": "Semnopithecus_entellus",
+        "matchedName": "Semnopithecus entellus",
+        "granularity": "96.5 km Behrmann equal-area grid vectorized to WGS84",
+        "citation": "Faurby, S., Davis, M., Pedersen, R. Ø., Schowanek, S. D., Antonelli, A., & Svenning, J.-C. (2018). PHYLACINE 1.2: The Phylogenetic Atlas of Mammal Macroecology. Ecology, 99(11), 2626. [Semnopithecus entellus; key: Semnopithecus_entellus]"
+      }
+    ],
+    "method": "96.5 km Behrmann equal-area grid vectorized to WGS84",
+    "updated": "2026-12-14"
+  },
+  "range": {
+    "type": "FeatureCollection",
+    "features": [
+      {
+        "type": "Feature",
+        "properties": {
+          "presence": "native",
+          "origin": "native",
+          "sourceId": "phylacine-1.2",
+          "geometryKind": "expert_polygon"
+        },
+        "geometry": {
+          "type": "Polygon",
+          "coordinates": [
+            [
+              [79, 18.44],
+              [80, 18.44],
+              [80, 16.86],
+              [81, 16.86],
+              [81, 16.08],
+              [83, 16.08],
+              [83, 16.86],
+              [84, 16.86],
+              [84, 17.65],
+              [85, 17.65],
+              [85, 18.44],
+              [86, 18.44],
+              [86, 19.23],
+              [87, 19.23],
+              [87, 20.03],
+              [88, 20.03],
+              [88, 20.83],
+              [90, 20.83],
+              [90, 22.45],
+              [89, 22.45],
+              [89, 24.91],
+              [88, 24.91],
+              [88, 25.74],
+              [84, 25.74],
+              [84, 24.91],
+              [81, 24.91],
+              [81, 23.26],
+              [80, 23.26],
+              [80, 21.64],
+              [79, 21.64],
+              [79, 18.44]
+            ]
+          ]
+        }
+      }
+    ]
+  }
+}

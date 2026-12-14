@@ -1,0 +1,72 @@
+{
+  "schemaVersion": 1,
+  "taxid": 519040,
+  "scientificName": "Rhinolophus ruwenzorii",
+  "primarySource": "phylacine-1.2",
+  "geometryKind": "expert_polygon",
+  "bbox": [28, -2.15, 31, 1.6],
+  "centroid": [29.72, -0.03],
+  "summary": {
+    "areaKm2": 83448,
+    "bbox": [28, -2.15, 31, 1.6],
+    "centroid": [29.72, -0.03],
+    "realms": ["terrestrial"],
+    "realm": "terrestrial",
+    "iucnStatus": null,
+    "quality": "expert"
+  },
+  "provenance": {
+    "sources": [
+      {
+        "sourceId": "phylacine-1.2",
+        "role": "range",
+        "sourceName": "PHYLACINE 1.2.1 (Current Mammal Ranges)",
+        "shortLabel": "PHYLACINE 1.2",
+        "sourceUrl": "https://github.com/MegaPast2Future/PHYLACINE_1.2/blob/master/Data/Ranges/Current/Rhinolophus_ruwenzorii.tif",
+        "license": "CC-BY-4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+        "datasetVersion": "1.2.1",
+        "fetchedAt": "2026-12-14",
+        "matchMethod": "exact_binomial",
+        "externalTaxonKey": "Rhinolophus_ruwenzorii",
+        "matchedName": "Rhinolophus ruwenzorii",
+        "granularity": "96.5 km Behrmann equal-area grid vectorized to WGS84",
+        "citation": "Faurby, S., Davis, M., Pedersen, R. Ø., Schowanek, S. D., Antonelli, A., & Svenning, J.-C. (2018). PHYLACINE 1.2: The Phylogenetic Atlas of Mammal Macroecology. Ecology, 99(11), 2626. [Rhinolophus ruwenzorii; key: Rhinolophus_ruwenzorii]"
+      }
+    ],
+    "method": "96.5 km Behrmann equal-area grid vectorized to WGS84",
+    "updated": "2026-12-14"
+  },
+  "range": {
+    "type": "FeatureCollection",
+    "features": [
+      {
+        "type": "Feature",
+        "properties": {
+          "presence": "native",
+          "origin": "native",
+          "sourceId": "phylacine-1.2",
+          "geometryKind": "expert_polygon"
+        },
+        "geometry": {
+          "type": "Polygon",
+          "coordinates": [
+            [
+              [28, -0.65],
+              [29, -0.65],
+              [29, -2.15],
+              [30, -2.15],
+              [30, -0.65],
+              [31, -0.65],
+              [31, 1.6],
+              [29, 1.6],
+              [29, 0.1],
+              [28, 0.1],
+              [28, -0.65]
+            ]
+          ]
+        }
+      }
+    ]
+  }
+}

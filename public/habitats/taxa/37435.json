@@ -1,0 +1,112 @@
+{
+  "schemaVersion": 1,
+  "taxid": 37435,
+  "scientificName": "Meriones shawi",
+  "primarySource": "phylacine-1.2",
+  "geometryKind": "expert_polygon",
+  "bbox": [-4, 29.12, 30, 37.2],
+  "centroid": [11.02, 33.26],
+  "summary": {
+    "areaKm2": 1150918,
+    "bbox": [-4, 29.12, 30, 37.2],
+    "centroid": [11.02, 33.26],
+    "realms": ["terrestrial"],
+    "realm": "terrestrial",
+    "iucnStatus": null,
+    "quality": "expert"
+  },
+  "provenance": {
+    "sources": [
+      {
+        "sourceId": "phylacine-1.2",
+        "role": "range",
+        "sourceName": "PHYLACINE 1.2.1 (Current Mammal Ranges)",
+        "shortLabel": "PHYLACINE 1.2",
+        "sourceUrl": "https://github.com/MegaPast2Future/PHYLACINE_1.2/blob/master/Data/Ranges/Current/Meriones_shawi.tif",
+        "license": "CC-BY-4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+        "datasetVersion": "1.2.1",
+        "fetchedAt": "2026-12-14",
+        "matchMethod": "exact_binomial",
+        "externalTaxonKey": "Meriones_shawi",
+        "matchedName": "Meriones shawi",
+        "granularity": "96.5 km Behrmann equal-area grid vectorized to WGS84",
+        "citation": "Faurby, S., Davis, M., Pedersen, R. Ø., Schowanek, S. D., Antonelli, A., & Svenning, J.-C. (2018). PHYLACINE 1.2: The Phylogenetic Atlas of Mammal Macroecology. Ecology, 99(11), 2626. [Meriones shawi; key: Meriones_shawi]"
+      }
+    ],
+    "method": "96.5 km Behrmann equal-area grid vectorized to WGS84",
+    "updated": "2026-12-14"
+  },
+  "range": {
+    "type": "FeatureCollection",
+    "features": [
+      {
+        "type": "Feature",
+        "properties": {
+          "presence": "native",
+          "origin": "native",
+          "sourceId": "phylacine-1.2",
+          "geometryKind": "expert_polygon"
+        },
+        "geometry": {
+          "type": "Polygon",
+          "coordinates": [
+            [
+              [-4, 32.62],
+              [-3, 32.62],
+              [-3, 31.74],
+              [-1, 31.74],
+              [-1, 32.62],
+              [2, 32.62],
+              [2, 33.52],
+              [6, 33.52],
+              [6, 32.62],
+              [10, 32.62],
+              [10, 31.74],
+              [11, 31.74],
+              [11, 30.86],
+              [14, 30.86],
+              [14, 29.99],
+              [16, 29.99],
+              [16, 29.12],
+              [21, 29.12],
+              [21, 29.99],
+              [22, 29.99],
+              [22, 30.86],
+              [25, 30.86],
+              [25, 29.99],
+              [28, 29.99],
+              [28, 29.12],
+              [30, 29.12],
+              [30, 31.74],
+              [25, 31.74],
+              [25, 32.62],
+              [23, 32.62],
+              [23, 33.52],
+              [21, 33.52],
+              [21, 32.62],
+              [19, 32.62],
+              [19, 30.86],
+              [18, 30.86],
+              [18, 31.74],
+              [16, 31.74],
+              [16, 32.62],
+              [14, 32.62],
+              [14, 33.52],
+              [11, 33.52],
+              [11, 34.42],
+              [12, 34.42],
+              [12, 37.2],
+              [1, 37.2],
+              [1, 36.26],
+              [-2, 36.26],
+              [-2, 35.34],
+              [-4, 35.34],
+              [-4, 32.62]
+            ]
+          ]
+        }
+      }
+    ]
+  }
+}

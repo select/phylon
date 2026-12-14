@@ -1,0 +1,81 @@
+{
+  "schemaVersion": 1,
+  "taxid": 61867,
+  "scientificName": "Ctenomys frater",
+  "primarySource": "phylacine-1.2",
+  "geometryKind": "expert_polygon",
+  "bbox": [-67, -23.04, -63, -19.02],
+  "centroid": [-64.1, -21.66],
+  "summary": {
+    "areaKm2": 74128,
+    "bbox": [-67, -23.04, -63, -19.02],
+    "centroid": [-64.1, -21.66],
+    "realms": ["terrestrial"],
+    "realm": "terrestrial",
+    "iucnStatus": null,
+    "quality": "expert"
+  },
+  "provenance": {
+    "sources": [
+      {
+        "sourceId": "phylacine-1.2",
+        "role": "range",
+        "sourceName": "PHYLACINE 1.2.1 (Current Mammal Ranges)",
+        "shortLabel": "PHYLACINE 1.2",
+        "sourceUrl": "https://github.com/MegaPast2Future/PHYLACINE_1.2/blob/master/Data/Ranges/Current/Ctenomys_frater.tif",
+        "license": "CC-BY-4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+        "datasetVersion": "1.2.1",
+        "fetchedAt": "2026-12-14",
+        "matchMethod": "exact_binomial",
+        "externalTaxonKey": "Ctenomys_frater",
+        "matchedName": "Ctenomys frater",
+        "granularity": "96.5 km Behrmann equal-area grid vectorized to WGS84",
+        "citation": "Faurby, S., Davis, M., Pedersen, R. Ø., Schowanek, S. D., Antonelli, A., & Svenning, J.-C. (2018). PHYLACINE 1.2: The Phylogenetic Atlas of Mammal Macroecology. Ecology, 99(11), 2626. [Ctenomys frater; key: Ctenomys_frater]"
+      }
+    ],
+    "method": "96.5 km Behrmann equal-area grid vectorized to WGS84",
+    "updated": "2026-12-14"
+  },
+  "range": {
+    "type": "FeatureCollection",
+    "features": [
+      {
+        "type": "Feature",
+        "properties": {
+          "presence": "native",
+          "origin": "native",
+          "sourceId": "phylacine-1.2",
+          "geometryKind": "expert_polygon"
+        },
+        "geometry": {
+          "type": "MultiPolygon",
+          "coordinates": [
+            [
+              [
+                [-67, -19.81],
+                [-66, -19.81],
+                [-66, -20.61],
+                [-65, -20.61],
+                [-65, -19.02],
+                [-67, -19.02],
+                [-67, -19.81]
+              ]
+            ],
+            [
+              [
+                [-65, -23.04],
+                [-64, -23.04],
+                [-64, -22.22],
+                [-63, -22.22],
+                [-63, -20.61],
+                [-65, -20.61],
+                [-65, -23.04]
+              ]
+            ]
+          ]
+        }
+      }
+    ]
+  }
+}

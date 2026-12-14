@@ -1,0 +1,87 @@
+{
+  "schemaVersion": 1,
+  "taxid": 92481,
+  "scientificName": "Ctenodactylus vali",
+  "primarySource": "phylacine-1.2",
+  "geometryKind": "expert_polygon",
+  "bbox": [-4, 29.12, 14, 32.62],
+  "centroid": [-2, 31.16],
+  "summary": {
+    "areaKm2": 166874,
+    "bbox": [-4, 29.12, 14, 32.62],
+    "centroid": [-2, 31.16],
+    "realms": ["terrestrial"],
+    "realm": "terrestrial",
+    "iucnStatus": null,
+    "quality": "expert"
+  },
+  "provenance": {
+    "sources": [
+      {
+        "sourceId": "phylacine-1.2",
+        "role": "range",
+        "sourceName": "PHYLACINE 1.2.1 (Current Mammal Ranges)",
+        "shortLabel": "PHYLACINE 1.2",
+        "sourceUrl": "https://github.com/MegaPast2Future/PHYLACINE_1.2/blob/master/Data/Ranges/Current/Ctenodactylus_vali.tif",
+        "license": "CC-BY-4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+        "datasetVersion": "1.2.1",
+        "fetchedAt": "2026-12-14",
+        "matchMethod": "exact_binomial",
+        "externalTaxonKey": "Ctenodactylus_vali",
+        "matchedName": "Ctenodactylus vali",
+        "granularity": "96.5 km Behrmann equal-area grid vectorized to WGS84",
+        "citation": "Faurby, S., Davis, M., Pedersen, R. Ø., Schowanek, S. D., Antonelli, A., & Svenning, J.-C. (2018). PHYLACINE 1.2: The Phylogenetic Atlas of Mammal Macroecology. Ecology, 99(11), 2626. [Ctenodactylus vali; key: Ctenodactylus_vali]"
+      }
+    ],
+    "method": "96.5 km Behrmann equal-area grid vectorized to WGS84",
+    "updated": "2026-12-14"
+  },
+  "range": {
+    "type": "FeatureCollection",
+    "features": [
+      {
+        "type": "Feature",
+        "properties": {
+          "presence": "native",
+          "origin": "native",
+          "sourceId": "phylacine-1.2",
+          "geometryKind": "expert_polygon"
+        },
+        "geometry": {
+          "type": "MultiPolygon",
+          "coordinates": [
+            [
+              [
+                [-4, 30.86],
+                [-3, 30.86],
+                [-3, 29.12],
+                [-1, 29.12],
+                [-1, 30.86],
+                [0, 30.86],
+                [0, 32.62],
+                [-4, 32.62],
+                [-4, 30.86]
+              ]
+            ],
+            [
+              [
+                [11, 30.86],
+                [12, 30.86],
+                [12, 29.99],
+                [13, 29.99],
+                [13, 30.86],
+                [14, 30.86],
+                [14, 32.62],
+                [12, 32.62],
+                [12, 31.74],
+                [11, 31.74],
+                [11, 30.86]
+              ]
+            ]
+          ]
+        }
+      }
+    ]
+  }
+}

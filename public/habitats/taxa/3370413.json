@@ -1,0 +1,102 @@
+{
+  "schemaVersion": 1,
+  "taxid": 3370413,
+  "scientificName": "Nycteris aurita",
+  "primarySource": "phylacine-1.2",
+  "geometryKind": "expert_polygon",
+  "bbox": [31, -8.94, 47, 9.91],
+  "centroid": [38.66, 0.41],
+  "summary": {
+    "areaKm2": 2190521,
+    "bbox": [31, -8.94, 47, 9.91],
+    "centroid": [38.66, 0.41],
+    "realms": ["terrestrial"],
+    "realm": "terrestrial",
+    "iucnStatus": null,
+    "quality": "expert"
+  },
+  "provenance": {
+    "sources": [
+      {
+        "sourceId": "phylacine-1.2",
+        "role": "range",
+        "sourceName": "PHYLACINE 1.2.1 (Current Mammal Ranges)",
+        "shortLabel": "PHYLACINE 1.2",
+        "sourceUrl": "https://github.com/MegaPast2Future/PHYLACINE_1.2/blob/master/Data/Ranges/Current/Nycteris_aurita.tif",
+        "license": "CC-BY-4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+        "datasetVersion": "1.2.1",
+        "fetchedAt": "2026-12-14",
+        "matchMethod": "exact_binomial",
+        "externalTaxonKey": "Nycteris_aurita",
+        "matchedName": "Nycteris aurita",
+        "granularity": "96.5 km Behrmann equal-area grid vectorized to WGS84",
+        "citation": "Faurby, S., Davis, M., Pedersen, R. Ø., Schowanek, S. D., Antonelli, A., & Svenning, J.-C. (2018). PHYLACINE 1.2: The Phylogenetic Atlas of Mammal Macroecology. Ecology, 99(11), 2626. [Nycteris aurita; key: Nycteris_aurita]"
+      }
+    ],
+    "method": "96.5 km Behrmann equal-area grid vectorized to WGS84",
+    "updated": "2026-12-14"
+  },
+  "range": {
+    "type": "FeatureCollection",
+    "features": [
+      {
+        "type": "Feature",
+        "properties": {
+          "presence": "native",
+          "origin": "native",
+          "sourceId": "phylacine-1.2",
+          "geometryKind": "expert_polygon"
+        },
+        "geometry": {
+          "type": "Polygon",
+          "coordinates": [
+            [
+              [31, -8.18],
+              [32, -8.18],
+              [32, -8.94],
+              [37, -8.94],
+              [37, -8.18],
+              [39, -8.18],
+              [39, -8.94],
+              [40, -8.94],
+              [40, -3.65],
+              [41, -3.65],
+              [41, -2.15],
+              [42, -2.15],
+              [42, -1.4],
+              [43, -1.4],
+              [43, 0.1],
+              [44, 0.1],
+              [44, 0.85],
+              [45, 0.85],
+              [45, 1.6],
+              [46, 1.6],
+              [46, 3.86],
+              [47, 3.86],
+              [47, 9.91],
+              [44, 9.91],
+              [44, 9.15],
+              [43, 9.15],
+              [43, 8.39],
+              [42, 8.39],
+              [42, 7.63],
+              [40, 7.63],
+              [40, 6.88],
+              [38, 6.88],
+              [38, 6.12],
+              [35, 6.12],
+              [35, 5.37],
+              [33, 5.37],
+              [33, -0.65],
+              [32, -0.65],
+              [32, -5.91],
+              [31, -5.91],
+              [31, -8.18]
+            ]
+          ]
+        }
+      }
+    ]
+  }
+}

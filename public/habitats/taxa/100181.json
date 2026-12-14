@@ -1,0 +1,84 @@
+{
+  "schemaVersion": 1,
+  "taxid": 100181,
+  "scientificName": "Lepus corsicanus",
+  "primarySource": "phylacine-1.2",
+  "geometryKind": "expert_polygon",
+  "bbox": [12, 36.26, 17, 43.1],
+  "centroid": [14.54, 39.44],
+  "summary": {
+    "areaKm2": 185914,
+    "bbox": [12, 36.26, 17, 43.1],
+    "centroid": [14.54, 39.44],
+    "realms": ["terrestrial"],
+    "realm": "terrestrial",
+    "iucnStatus": null,
+    "quality": "expert"
+  },
+  "provenance": {
+    "sources": [
+      {
+        "sourceId": "phylacine-1.2",
+        "role": "range",
+        "sourceName": "PHYLACINE 1.2.1 (Current Mammal Ranges)",
+        "shortLabel": "PHYLACINE 1.2",
+        "sourceUrl": "https://github.com/MegaPast2Future/PHYLACINE_1.2/blob/master/Data/Ranges/Current/Lepus_corsicanus.tif",
+        "license": "CC-BY-4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+        "datasetVersion": "1.2.1",
+        "fetchedAt": "2026-12-14",
+        "matchMethod": "exact_binomial",
+        "externalTaxonKey": "Lepus_corsicanus",
+        "matchedName": "Lepus corsicanus",
+        "granularity": "96.5 km Behrmann equal-area grid vectorized to WGS84",
+        "citation": "Faurby, S., Davis, M., Pedersen, R. Ø., Schowanek, S. D., Antonelli, A., & Svenning, J.-C. (2018). PHYLACINE 1.2: The Phylogenetic Atlas of Mammal Macroecology. Ecology, 99(11), 2626. [Lepus corsicanus; key: Lepus_corsicanus]"
+      }
+    ],
+    "method": "96.5 km Behrmann equal-area grid vectorized to WGS84",
+    "updated": "2026-12-14"
+  },
+  "range": {
+    "type": "FeatureCollection",
+    "features": [
+      {
+        "type": "Feature",
+        "properties": {
+          "presence": "native",
+          "origin": "native",
+          "sourceId": "phylacine-1.2",
+          "geometryKind": "expert_polygon"
+        },
+        "geometry": {
+          "type": "Polygon",
+          "coordinates": [
+            [
+              [12, 37.2],
+              [13, 37.2],
+              [13, 36.26],
+              [16, 36.26],
+              [16, 37.2],
+              [17, 37.2],
+              [17, 40.09],
+              [16, 40.09],
+              [16, 41.07],
+              [15, 41.07],
+              [15, 43.1],
+              [13, 43.1],
+              [13, 42.08],
+              [12, 42.08],
+              [12, 41.07],
+              [13, 41.07],
+              [13, 40.09],
+              [14, 40.09],
+              [14, 39.11],
+              [16, 39.11],
+              [16, 38.15],
+              [12, 38.15],
+              [12, 37.2]
+            ]
+          ]
+        }
+      }
+    ]
+  }
+}

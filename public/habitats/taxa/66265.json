@@ -1,0 +1,94 @@
+{
+  "schemaVersion": 1,
+  "taxid": 66265,
+  "scientificName": "Saimiri ustus",
+  "primarySource": "phylacine-1.2",
+  "geometryKind": "expert_polygon",
+  "bbox": [-66, -15.87, -54, -1.4],
+  "centroid": [-60.72, -8.03],
+  "summary": {
+    "areaKm2": 1151635,
+    "bbox": [-66, -15.87, -54, -1.4],
+    "centroid": [-60.72, -8.03],
+    "realms": ["terrestrial"],
+    "realm": "terrestrial",
+    "iucnStatus": null,
+    "quality": "expert"
+  },
+  "provenance": {
+    "sources": [
+      {
+        "sourceId": "phylacine-1.2",
+        "role": "range",
+        "sourceName": "PHYLACINE 1.2.1 (Current Mammal Ranges)",
+        "shortLabel": "PHYLACINE 1.2",
+        "sourceUrl": "https://github.com/MegaPast2Future/PHYLACINE_1.2/blob/master/Data/Ranges/Current/Saimiri_ustus.tif",
+        "license": "CC-BY-4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+        "datasetVersion": "1.2.1",
+        "fetchedAt": "2026-12-14",
+        "matchMethod": "exact_binomial",
+        "externalTaxonKey": "Saimiri_ustus",
+        "matchedName": "Saimiri ustus",
+        "granularity": "96.5 km Behrmann equal-area grid vectorized to WGS84",
+        "citation": "Faurby, S., Davis, M., Pedersen, R. Ø., Schowanek, S. D., Antonelli, A., & Svenning, J.-C. (2018). PHYLACINE 1.2: The Phylogenetic Atlas of Mammal Macroecology. Ecology, 99(11), 2626. [Saimiri ustus; key: Saimiri_ustus]"
+      }
+    ],
+    "method": "96.5 km Behrmann equal-area grid vectorized to WGS84",
+    "updated": "2026-12-14"
+  },
+  "range": {
+    "type": "FeatureCollection",
+    "features": [
+      {
+        "type": "Feature",
+        "properties": {
+          "presence": "native",
+          "origin": "native",
+          "sourceId": "phylacine-1.2",
+          "geometryKind": "expert_polygon"
+        },
+        "geometry": {
+          "type": "Polygon",
+          "coordinates": [
+            [
+              [-66, -12],
+              [-65, -12],
+              [-65, -12.77],
+              [-63, -12.77],
+              [-63, -13.54],
+              [-61, -13.54],
+              [-61, -15.87],
+              [-59, -15.87],
+              [-59, -15.09],
+              [-58, -15.09],
+              [-58, -6.67],
+              [-57, -6.67],
+              [-57, -5.91],
+              [-56, -5.91],
+              [-56, -4.41],
+              [-55, -4.41],
+              [-55, -2.9],
+              [-54, -2.9],
+              [-54, -2.15],
+              [-55, -2.15],
+              [-55, -1.4],
+              [-57, -1.4],
+              [-57, -2.15],
+              [-59, -2.15],
+              [-59, -2.9],
+              [-65, -2.9],
+              [-65, -4.41],
+              [-63, -4.41],
+              [-63, -5.16],
+              [-65, -5.16],
+              [-65, -8.94],
+              [-66, -8.94],
+              [-66, -12]
+            ]
+          ]
+        }
+      }
+    ]
+  }
+}

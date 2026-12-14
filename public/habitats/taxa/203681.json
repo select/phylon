@@ -1,0 +1,125 @@
+{
+  "schemaVersion": 1,
+  "taxid": 203681,
+  "scientificName": "Monodelphis kunsi",
+  "primarySource": "phylacine-1.2",
+  "geometryKind": "expert_polygon",
+  "bbox": [-70, -24.68, -46, -12],
+  "centroid": [-63.34, -17.72],
+  "summary": {
+    "areaKm2": 1754398,
+    "bbox": [-70, -24.68, -46, -12],
+    "centroid": [-63.34, -17.72],
+    "realms": ["terrestrial"],
+    "realm": "terrestrial",
+    "iucnStatus": null,
+    "quality": "expert"
+  },
+  "provenance": {
+    "sources": [
+      {
+        "sourceId": "phylacine-1.2",
+        "role": "range",
+        "sourceName": "PHYLACINE 1.2.1 (Current Mammal Ranges)",
+        "shortLabel": "PHYLACINE 1.2",
+        "sourceUrl": "https://github.com/MegaPast2Future/PHYLACINE_1.2/blob/master/Data/Ranges/Current/Monodelphis_kunsi.tif",
+        "license": "CC-BY-4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+        "datasetVersion": "1.2.1",
+        "fetchedAt": "2026-12-14",
+        "matchMethod": "exact_binomial",
+        "externalTaxonKey": "Monodelphis_kunsi",
+        "matchedName": "Monodelphis kunsi",
+        "granularity": "96.5 km Behrmann equal-area grid vectorized to WGS84",
+        "citation": "Faurby, S., Davis, M., Pedersen, R. Ø., Schowanek, S. D., Antonelli, A., & Svenning, J.-C. (2018). PHYLACINE 1.2: The Phylogenetic Atlas of Mammal Macroecology. Ecology, 99(11), 2626. [Monodelphis kunsi; key: Monodelphis_kunsi]"
+      }
+    ],
+    "method": "96.5 km Behrmann equal-area grid vectorized to WGS84",
+    "updated": "2026-12-14"
+  },
+  "range": {
+    "type": "FeatureCollection",
+    "features": [
+      {
+        "type": "Feature",
+        "properties": {
+          "presence": "native",
+          "origin": "native",
+          "sourceId": "phylacine-1.2",
+          "geometryKind": "expert_polygon"
+        },
+        "geometry": {
+          "type": "MultiPolygon",
+          "coordinates": [
+            [
+              [
+                [-70, -14.31],
+                [-69, -14.31],
+                [-69, -15.09],
+                [-68, -15.09],
+                [-68, -17.43],
+                [-67, -17.43],
+                [-67, -19.02],
+                [-66, -19.02],
+                [-66, -22.22],
+                [-65, -22.22],
+                [-65, -23.86],
+                [-63, -23.86],
+                [-63, -23.04],
+                [-59, -23.04],
+                [-59, -22.22],
+                [-58, -22.22],
+                [-58, -18.22],
+                [-59, -18.22],
+                [-59, -16.65],
+                [-60, -16.65],
+                [-60, -13.54],
+                [-62, -13.54],
+                [-62, -12.77],
+                [-63, -12.77],
+                [-63, -12],
+                [-65, -12],
+                [-65, -12.77],
+                [-70, -12.77],
+                [-70, -14.31]
+              ]
+            ],
+            [
+              [
+                [-56, -24.68],
+                [-55, -24.68],
+                [-55, -23.86],
+                [-54, -23.86],
+                [-54, -21.42],
+                [-52, -21.42],
+                [-52, -19.02],
+                [-51, -19.02],
+                [-51, -15.87],
+                [-50, -15.87],
+                [-50, -15.09],
+                [-49, -15.09],
+                [-49, -23.04],
+                [-47, -23.04],
+                [-47, -17.43],
+                [-46, -17.43],
+                [-46, -13.54],
+                [-47, -13.54],
+                [-47, -12.77],
+                [-50, -12.77],
+                [-50, -13.54],
+                [-53, -13.54],
+                [-53, -14.31],
+                [-54, -14.31],
+                [-54, -15.87],
+                [-55, -15.87],
+                [-55, -20.61],
+                [-56, -20.61],
+                [-56, -24.68]
+              ]
+            ]
+          ]
+        }
+      }
+    ]
+  }
+}

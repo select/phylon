@@ -1,0 +1,106 @@
+{
+  "schemaVersion": 1,
+  "taxid": 134600,
+  "scientificName": "Ochotona collaris",
+  "primarySource": "phylacine-1.2",
+  "geometryKind": "expert_polygon",
+  "bbox": [-156, 55.83, -124, 68.79],
+  "centroid": [-138.68, 62.11],
+  "summary": {
+    "areaKm2": 1243765,
+    "bbox": [-156, 55.83, -124, 68.79],
+    "centroid": [-138.68, 62.11],
+    "realms": ["terrestrial"],
+    "realm": "terrestrial",
+    "iucnStatus": null,
+    "quality": "expert"
+  },
+  "provenance": {
+    "sources": [
+      {
+        "sourceId": "phylacine-1.2",
+        "role": "range",
+        "sourceName": "PHYLACINE 1.2.1 (Current Mammal Ranges)",
+        "shortLabel": "PHYLACINE 1.2",
+        "sourceUrl": "https://github.com/MegaPast2Future/PHYLACINE_1.2/blob/master/Data/Ranges/Current/Ochotona_collaris.tif",
+        "license": "CC-BY-4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+        "datasetVersion": "1.2.1",
+        "fetchedAt": "2026-12-14",
+        "matchMethod": "exact_binomial",
+        "externalTaxonKey": "Ochotona_collaris",
+        "matchedName": "Ochotona collaris",
+        "granularity": "96.5 km Behrmann equal-area grid vectorized to WGS84",
+        "citation": "Faurby, S., Davis, M., Pedersen, R. Ø., Schowanek, S. D., Antonelli, A., & Svenning, J.-C. (2018). PHYLACINE 1.2: The Phylogenetic Atlas of Mammal Macroecology. Ecology, 99(11), 2626. [Ochotona collaris; key: Ochotona_collaris]"
+      }
+    ],
+    "method": "96.5 km Behrmann equal-area grid vectorized to WGS84",
+    "updated": "2026-12-14"
+  },
+  "range": {
+    "type": "FeatureCollection",
+    "features": [
+      {
+        "type": "Feature",
+        "properties": {
+          "presence": "native",
+          "origin": "native",
+          "sourceId": "phylacine-1.2",
+          "geometryKind": "expert_polygon"
+        },
+        "geometry": {
+          "type": "Polygon",
+          "coordinates": [
+            [
+              [-156, 58.61],
+              [-152, 58.61],
+              [-152, 60.08],
+              [-151, 60.08],
+              [-151, 61.62],
+              [-150, 61.62],
+              [-150, 60.08],
+              [-142, 60.08],
+              [-142, 58.61],
+              [-140, 58.61],
+              [-140, 60.08],
+              [-139, 60.08],
+              [-139, 58.61],
+              [-135, 58.61],
+              [-135, 57.19],
+              [-129, 57.19],
+              [-129, 58.61],
+              [-128, 58.61],
+              [-128, 57.19],
+              [-126, 57.19],
+              [-126, 55.83],
+              [-124, 55.83],
+              [-124, 60.08],
+              [-125, 60.08],
+              [-125, 63.24],
+              [-126, 63.24],
+              [-126, 64.96],
+              [-135, 64.96],
+              [-135, 66.8],
+              [-136, 66.8],
+              [-136, 68.79],
+              [-139, 68.79],
+              [-139, 66.8],
+              [-141, 66.8],
+              [-141, 64.96],
+              [-144, 64.96],
+              [-144, 66.8],
+              [-149, 66.8],
+              [-149, 64.96],
+              [-153, 64.96],
+              [-153, 63.24],
+              [-155, 63.24],
+              [-155, 61.62],
+              [-156, 61.62],
+              [-156, 58.61]
+            ]
+          ]
+        }
+      }
+    ]
+  }
+}

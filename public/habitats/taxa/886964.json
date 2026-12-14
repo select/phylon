@@ -1,0 +1,70 @@
+{
+  "schemaVersion": 1,
+  "taxid": 886964,
+  "scientificName": "Lepilemur petteri",
+  "primarySource": "phylacine-1.2",
+  "geometryKind": "expert_polygon",
+  "bbox": [43, -25.51, 47, -23.04],
+  "centroid": [44.95, -24.37],
+  "summary": {
+    "areaKm2": 83454,
+    "bbox": [43, -25.51, 47, -23.04],
+    "centroid": [44.95, -24.37],
+    "realms": ["terrestrial"],
+    "realm": "terrestrial",
+    "iucnStatus": null,
+    "quality": "expert"
+  },
+  "provenance": {
+    "sources": [
+      {
+        "sourceId": "phylacine-1.2",
+        "role": "range",
+        "sourceName": "PHYLACINE 1.2.1 (Current Mammal Ranges)",
+        "shortLabel": "PHYLACINE 1.2",
+        "sourceUrl": "https://github.com/MegaPast2Future/PHYLACINE_1.2/blob/master/Data/Ranges/Current/Lepilemur_petteri.tif",
+        "license": "CC-BY-4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+        "datasetVersion": "1.2.1",
+        "fetchedAt": "2026-12-14",
+        "matchMethod": "exact_binomial",
+        "externalTaxonKey": "Lepilemur_petteri",
+        "matchedName": "Lepilemur petteri",
+        "granularity": "96.5 km Behrmann equal-area grid vectorized to WGS84",
+        "citation": "Faurby, S., Davis, M., Pedersen, R. Ø., Schowanek, S. D., Antonelli, A., & Svenning, J.-C. (2018). PHYLACINE 1.2: The Phylogenetic Atlas of Mammal Macroecology. Ecology, 99(11), 2626. [Lepilemur petteri; key: Lepilemur_petteri]"
+      }
+    ],
+    "method": "96.5 km Behrmann equal-area grid vectorized to WGS84",
+    "updated": "2026-12-14"
+  },
+  "range": {
+    "type": "FeatureCollection",
+    "features": [
+      {
+        "type": "Feature",
+        "properties": {
+          "presence": "native",
+          "origin": "native",
+          "sourceId": "phylacine-1.2",
+          "geometryKind": "expert_polygon"
+        },
+        "geometry": {
+          "type": "Polygon",
+          "coordinates": [
+            [
+              [43, -24.68],
+              [44, -24.68],
+              [44, -25.51],
+              [47, -25.51],
+              [47, -23.86],
+              [45, -23.86],
+              [45, -23.04],
+              [43, -23.04],
+              [43, -24.68]
+            ]
+          ]
+        }
+      }
+    ]
+  }
+}

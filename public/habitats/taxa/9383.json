@@ -1,0 +1,98 @@
+{
+  "schemaVersion": 1,
+  "taxid": 9383,
+  "scientificName": "Sorex haydeni",
+  "primarySource": "phylacine-1.2",
+  "geometryKind": "expert_polygon",
+  "bbox": [-110, 39.11, -90, 54.52],
+  "centroid": [-100.14, 45.73],
+  "summary": {
+    "areaKm2": 1429829,
+    "bbox": [-110, 39.11, -90, 54.52],
+    "centroid": [-100.14, 45.73],
+    "realms": ["terrestrial"],
+    "realm": "terrestrial",
+    "iucnStatus": null,
+    "quality": "expert"
+  },
+  "provenance": {
+    "sources": [
+      {
+        "sourceId": "phylacine-1.2",
+        "role": "range",
+        "sourceName": "PHYLACINE 1.2.1 (Current Mammal Ranges)",
+        "shortLabel": "PHYLACINE 1.2",
+        "sourceUrl": "https://github.com/MegaPast2Future/PHYLACINE_1.2/blob/master/Data/Ranges/Current/Sorex_haydeni.tif",
+        "license": "CC-BY-4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+        "datasetVersion": "1.2.1",
+        "fetchedAt": "2026-12-14",
+        "matchMethod": "exact_binomial",
+        "externalTaxonKey": "Sorex_haydeni",
+        "matchedName": "Sorex haydeni",
+        "granularity": "96.5 km Behrmann equal-area grid vectorized to WGS84",
+        "citation": "Faurby, S., Davis, M., Pedersen, R. Ø., Schowanek, S. D., Antonelli, A., & Svenning, J.-C. (2018). PHYLACINE 1.2: The Phylogenetic Atlas of Mammal Macroecology. Ecology, 99(11), 2626. [Sorex haydeni; key: Sorex_haydeni]"
+      }
+    ],
+    "method": "96.5 km Behrmann equal-area grid vectorized to WGS84",
+    "updated": "2026-12-14"
+  },
+  "range": {
+    "type": "FeatureCollection",
+    "features": [
+      {
+        "type": "Feature",
+        "properties": {
+          "presence": "native",
+          "origin": "native",
+          "sourceId": "phylacine-1.2",
+          "geometryKind": "expert_polygon"
+        },
+        "geometry": {
+          "type": "Polygon",
+          "coordinates": [
+            [
+              [-110, 52.01],
+              [-109, 52.01],
+              [-109, 50.8],
+              [-108, 50.8],
+              [-108, 49.63],
+              [-107, 49.63],
+              [-107, 47.36],
+              [-106, 47.36],
+              [-106, 44.14],
+              [-105, 44.14],
+              [-105, 43.1],
+              [-104, 43.1],
+              [-104, 40.09],
+              [-103, 40.09],
+              [-103, 39.11],
+              [-91, 39.11],
+              [-91, 40.09],
+              [-90, 40.09],
+              [-90, 43.1],
+              [-92, 43.1],
+              [-92, 44.14],
+              [-94, 44.14],
+              [-94, 47.36],
+              [-95, 47.36],
+              [-95, 49.63],
+              [-100, 49.63],
+              [-100, 50.8],
+              [-101, 50.8],
+              [-101, 52.01],
+              [-103, 52.01],
+              [-103, 53.24],
+              [-105, 53.24],
+              [-105, 54.52],
+              [-109, 54.52],
+              [-109, 53.24],
+              [-110, 53.24],
+              [-110, 52.01]
+            ]
+          ]
+        }
+      }
+    ]
+  }
+}

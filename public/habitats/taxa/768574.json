@@ -1,0 +1,110 @@
+{
+  "schemaVersion": 1,
+  "taxid": 768574,
+  "scientificName": "Lyncodon patagonicus",
+  "primarySource": "phylacine-1.2",
+  "geometryKind": "expert_polygon",
+  "bbox": [-73, -51.67, -60, -25.51],
+  "centroid": [-67.45, -37.96],
+  "summary": {
+    "areaKm2": 1736189,
+    "bbox": [-73, -51.67, -60, -25.51],
+    "centroid": [-67.45, -37.96],
+    "realms": ["terrestrial"],
+    "realm": "terrestrial",
+    "iucnStatus": null,
+    "quality": "expert"
+  },
+  "provenance": {
+    "sources": [
+      {
+        "sourceId": "phylacine-1.2",
+        "role": "range",
+        "sourceName": "PHYLACINE 1.2.1 (Current Mammal Ranges)",
+        "shortLabel": "PHYLACINE 1.2",
+        "sourceUrl": "https://github.com/MegaPast2Future/PHYLACINE_1.2/blob/master/Data/Ranges/Current/Lyncodon_patagonicus.tif",
+        "license": "CC-BY-4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+        "datasetVersion": "1.2.1",
+        "fetchedAt": "2026-12-14",
+        "matchMethod": "exact_binomial",
+        "externalTaxonKey": "Lyncodon_patagonicus",
+        "matchedName": "Lyncodon patagonicus",
+        "granularity": "96.5 km Behrmann equal-area grid vectorized to WGS84",
+        "citation": "Faurby, S., Davis, M., Pedersen, R. Ø., Schowanek, S. D., Antonelli, A., & Svenning, J.-C. (2018). PHYLACINE 1.2: The Phylogenetic Atlas of Mammal Macroecology. Ecology, 99(11), 2626. [Lyncodon patagonicus; key: Lyncodon_patagonicus]"
+      }
+    ],
+    "method": "96.5 km Behrmann equal-area grid vectorized to WGS84",
+    "updated": "2026-12-14"
+  },
+  "range": {
+    "type": "FeatureCollection",
+    "features": [
+      {
+        "type": "Feature",
+        "properties": {
+          "presence": "native",
+          "origin": "native",
+          "sourceId": "phylacine-1.2",
+          "geometryKind": "expert_polygon"
+        },
+        "geometry": {
+          "type": "Polygon",
+          "coordinates": [
+            [
+              [-73, -51.67],
+              [-69, -51.67],
+              [-69, -48.17],
+              [-68, -48.17],
+              [-68, -47.06],
+              [-67, -47.06],
+              [-67, -44.9],
+              [-65, -44.9],
+              [-65, -42.82],
+              [-64, -42.82],
+              [-64, -41.8],
+              [-65, -41.8],
+              [-65, -39.82],
+              [-64, -39.82],
+              [-64, -37.89],
+              [-63, -37.89],
+              [-63, -36.94],
+              [-62, -36.94],
+              [-62, -36.01],
+              [-60, -36.01],
+              [-60, -33.27],
+              [-61, -33.27],
+              [-61, -31.49],
+              [-62, -31.49],
+              [-62, -29.75],
+              [-63, -29.75],
+              [-63, -28.03],
+              [-64, -28.03],
+              [-64, -26.34],
+              [-65, -26.34],
+              [-65, -25.51],
+              [-67, -25.51],
+              [-67, -26.34],
+              [-68, -26.34],
+              [-68, -28.89],
+              [-69, -28.89],
+              [-69, -31.49],
+              [-70, -31.49],
+              [-70, -33.27],
+              [-71, -33.27],
+              [-71, -36.01],
+              [-72, -36.01],
+              [-72, -36.94],
+              [-73, -36.94],
+              [-73, -40.8],
+              [-72, -40.8],
+              [-72, -48.17],
+              [-73, -48.17],
+              [-73, -51.67]
+            ]
+          ]
+        }
+      }
+    ]
+  }
+}

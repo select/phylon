@@ -1,0 +1,90 @@
+{
+  "schemaVersion": 1,
+  "taxid": 2093328,
+  "scientificName": "Glauconycteris alboguttata",
+  "primarySource": "phylacine-1.2",
+  "geometryKind": "expert_polygon",
+  "bbox": [8, -1.4, 28, 5.37],
+  "centroid": [18.27, 1.54],
+  "summary": {
+    "areaKm2": 919989,
+    "bbox": [8, -1.4, 28, 5.37],
+    "centroid": [18.27, 1.54],
+    "realms": ["terrestrial"],
+    "realm": "terrestrial",
+    "iucnStatus": null,
+    "quality": "expert"
+  },
+  "provenance": {
+    "sources": [
+      {
+        "sourceId": "phylacine-1.2",
+        "role": "range",
+        "sourceName": "PHYLACINE 1.2.1 (Current Mammal Ranges)",
+        "shortLabel": "PHYLACINE 1.2",
+        "sourceUrl": "https://github.com/MegaPast2Future/PHYLACINE_1.2/blob/master/Data/Ranges/Current/Glauconycteris_alboguttata.tif",
+        "license": "CC-BY-4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+        "datasetVersion": "1.2.1",
+        "fetchedAt": "2026-12-14",
+        "matchMethod": "exact_binomial",
+        "externalTaxonKey": "Glauconycteris_alboguttata",
+        "matchedName": "Glauconycteris alboguttata",
+        "granularity": "96.5 km Behrmann equal-area grid vectorized to WGS84",
+        "citation": "Faurby, S., Davis, M., Pedersen, R. Ø., Schowanek, S. D., Antonelli, A., & Svenning, J.-C. (2018). PHYLACINE 1.2: The Phylogenetic Atlas of Mammal Macroecology. Ecology, 99(11), 2626. [Glauconycteris alboguttata; key: Glauconycteris_alboguttata]"
+      }
+    ],
+    "method": "96.5 km Behrmann equal-area grid vectorized to WGS84",
+    "updated": "2026-12-14"
+  },
+  "range": {
+    "type": "FeatureCollection",
+    "features": [
+      {
+        "type": "Feature",
+        "properties": {
+          "presence": "native",
+          "origin": "native",
+          "sourceId": "phylacine-1.2",
+          "geometryKind": "expert_polygon"
+        },
+        "geometry": {
+          "type": "Polygon",
+          "coordinates": [
+            [
+              [8, 3.86],
+              [9, 3.86],
+              [9, 3.11],
+              [10, 3.11],
+              [10, 1.6],
+              [11, 1.6],
+              [11, 0.85],
+              [13, 0.85],
+              [13, 0.1],
+              [14, 0.1],
+              [14, -0.65],
+              [16, -0.65],
+              [16, -1.4],
+              [24, -1.4],
+              [24, -0.65],
+              [26, -0.65],
+              [26, 0.1],
+              [27, 0.1],
+              [27, 1.6],
+              [28, 1.6],
+              [28, 3.11],
+              [15, 3.11],
+              [15, 3.86],
+              [12, 3.86],
+              [12, 4.61],
+              [11, 4.61],
+              [11, 5.37],
+              [8, 5.37],
+              [8, 3.86]
+            ]
+          ]
+        }
+      }
+    ]
+  }
+}

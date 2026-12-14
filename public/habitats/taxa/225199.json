@@ -1,0 +1,70 @@
+{
+  "schemaVersion": 1,
+  "taxid": 225199,
+  "scientificName": "Lagidium wolffsohni",
+  "primarySource": "phylacine-1.2",
+  "geometryKind": "expert_polygon",
+  "bbox": [-74, -51.67, -71, -45.97],
+  "centroid": [-72.57, -48.83],
+  "summary": {
+    "areaKm2": 129859,
+    "bbox": [-74, -51.67, -71, -45.97],
+    "centroid": [-72.57, -48.83],
+    "realms": ["terrestrial"],
+    "realm": "terrestrial",
+    "iucnStatus": null,
+    "quality": "expert"
+  },
+  "provenance": {
+    "sources": [
+      {
+        "sourceId": "phylacine-1.2",
+        "role": "range",
+        "sourceName": "PHYLACINE 1.2.1 (Current Mammal Ranges)",
+        "shortLabel": "PHYLACINE 1.2",
+        "sourceUrl": "https://github.com/MegaPast2Future/PHYLACINE_1.2/blob/master/Data/Ranges/Current/Lagidium_wolffsohni.tif",
+        "license": "CC-BY-4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+        "datasetVersion": "1.2.1",
+        "fetchedAt": "2026-12-14",
+        "matchMethod": "exact_binomial",
+        "externalTaxonKey": "Lagidium_wolffsohni",
+        "matchedName": "Lagidium wolffsohni",
+        "granularity": "96.5 km Behrmann equal-area grid vectorized to WGS84",
+        "citation": "Faurby, S., Davis, M., Pedersen, R. Ø., Schowanek, S. D., Antonelli, A., & Svenning, J.-C. (2018). PHYLACINE 1.2: The Phylogenetic Atlas of Mammal Macroecology. Ecology, 99(11), 2626. [Lagidium wolffsohni; key: Lagidium_wolffsohni]"
+      }
+    ],
+    "method": "96.5 km Behrmann equal-area grid vectorized to WGS84",
+    "updated": "2026-12-14"
+  },
+  "range": {
+    "type": "FeatureCollection",
+    "features": [
+      {
+        "type": "Feature",
+        "properties": {
+          "presence": "native",
+          "origin": "native",
+          "sourceId": "phylacine-1.2",
+          "geometryKind": "expert_polygon"
+        },
+        "geometry": {
+          "type": "Polygon",
+          "coordinates": [
+            [
+              [-74, -51.67],
+              [-71, -51.67],
+              [-71, -49.31],
+              [-72, -49.31],
+              [-72, -48.17],
+              [-71, -48.17],
+              [-71, -45.97],
+              [-74, -45.97],
+              [-74, -51.67]
+            ]
+          ]
+        }
+      }
+    ]
+  }
+}

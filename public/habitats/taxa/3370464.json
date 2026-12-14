@@ -1,0 +1,77 @@
+{
+  "schemaVersion": 1,
+  "taxid": 3370464,
+  "scientificName": "Otomops papuensis",
+  "primarySource": "phylacine-1.2",
+  "geometryKind": "expert_polygon",
+  "bbox": [145, -10.47, 149, -7.43],
+  "centroid": [148.5, -10.09],
+  "summary": {
+    "areaKm2": 18561,
+    "bbox": [145, -10.47, 149, -7.43],
+    "centroid": [148.5, -10.09],
+    "realms": ["terrestrial"],
+    "realm": "terrestrial",
+    "iucnStatus": null,
+    "quality": "expert"
+  },
+  "provenance": {
+    "sources": [
+      {
+        "sourceId": "phylacine-1.2",
+        "role": "range",
+        "sourceName": "PHYLACINE 1.2.1 (Current Mammal Ranges)",
+        "shortLabel": "PHYLACINE 1.2",
+        "sourceUrl": "https://github.com/MegaPast2Future/PHYLACINE_1.2/blob/master/Data/Ranges/Current/Otomops_papuensis.tif",
+        "license": "CC-BY-4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+        "datasetVersion": "1.2.1",
+        "fetchedAt": "2026-12-14",
+        "matchMethod": "exact_binomial",
+        "externalTaxonKey": "Otomops_papuensis",
+        "matchedName": "Otomops papuensis",
+        "granularity": "96.5 km Behrmann equal-area grid vectorized to WGS84",
+        "citation": "Faurby, S., Davis, M., Pedersen, R. Ø., Schowanek, S. D., Antonelli, A., & Svenning, J.-C. (2018). PHYLACINE 1.2: The Phylogenetic Atlas of Mammal Macroecology. Ecology, 99(11), 2626. [Otomops papuensis; key: Otomops_papuensis]"
+      }
+    ],
+    "method": "96.5 km Behrmann equal-area grid vectorized to WGS84",
+    "updated": "2026-12-14"
+  },
+  "range": {
+    "type": "FeatureCollection",
+    "features": [
+      {
+        "type": "Feature",
+        "properties": {
+          "presence": "native",
+          "origin": "native",
+          "sourceId": "phylacine-1.2",
+          "geometryKind": "expert_polygon"
+        },
+        "geometry": {
+          "type": "MultiPolygon",
+          "coordinates": [
+            [
+              [
+                [145, -8.18],
+                [146, -8.18],
+                [146, -7.43],
+                [145, -7.43],
+                [145, -8.18]
+              ]
+            ],
+            [
+              [
+                [148, -10.47],
+                [149, -10.47],
+                [149, -9.7],
+                [148, -9.7],
+                [148, -10.47]
+              ]
+            ]
+          ]
+        }
+      }
+    ]
+  }
+}

@@ -1,0 +1,74 @@
+{
+  "schemaVersion": 1,
+  "taxid": 1473541,
+  "scientificName": "Sciurus alleni",
+  "primarySource": "phylacine-1.2",
+  "geometryKind": "expert_polygon",
+  "bbox": [-102, 21.64, -98, 26.57],
+  "centroid": [-100.15, 24.57],
+  "summary": {
+    "areaKm2": 129848,
+    "bbox": [-102, 21.64, -98, 26.57],
+    "centroid": [-100.15, 24.57],
+    "realms": ["terrestrial"],
+    "realm": "terrestrial",
+    "iucnStatus": null,
+    "quality": "expert"
+  },
+  "provenance": {
+    "sources": [
+      {
+        "sourceId": "phylacine-1.2",
+        "role": "range",
+        "sourceName": "PHYLACINE 1.2.1 (Current Mammal Ranges)",
+        "shortLabel": "PHYLACINE 1.2",
+        "sourceUrl": "https://github.com/MegaPast2Future/PHYLACINE_1.2/blob/master/Data/Ranges/Current/Sciurus_alleni.tif",
+        "license": "CC-BY-4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+        "datasetVersion": "1.2.1",
+        "fetchedAt": "2026-12-14",
+        "matchMethod": "exact_binomial",
+        "externalTaxonKey": "Sciurus_alleni",
+        "matchedName": "Sciurus alleni",
+        "granularity": "96.5 km Behrmann equal-area grid vectorized to WGS84",
+        "citation": "Faurby, S., Davis, M., Pedersen, R. Ø., Schowanek, S. D., Antonelli, A., & Svenning, J.-C. (2018). PHYLACINE 1.2: The Phylogenetic Atlas of Mammal Macroecology. Ecology, 99(11), 2626. [Sciurus alleni; key: Sciurus_alleni]"
+      }
+    ],
+    "method": "96.5 km Behrmann equal-area grid vectorized to WGS84",
+    "updated": "2026-12-14"
+  },
+  "range": {
+    "type": "FeatureCollection",
+    "features": [
+      {
+        "type": "Feature",
+        "properties": {
+          "presence": "native",
+          "origin": "native",
+          "sourceId": "phylacine-1.2",
+          "geometryKind": "expert_polygon"
+        },
+        "geometry": {
+          "type": "Polygon",
+          "coordinates": [
+            [
+              [-102, 24.08],
+              [-101, 24.08],
+              [-101, 23.26],
+              [-100, 23.26],
+              [-100, 21.64],
+              [-99, 21.64],
+              [-99, 23.26],
+              [-98, 23.26],
+              [-98, 24.08],
+              [-99, 24.08],
+              [-99, 26.57],
+              [-102, 26.57],
+              [-102, 24.08]
+            ]
+          ]
+        }
+      }
+    ]
+  }
+}

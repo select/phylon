@@ -1,0 +1,76 @@
+{
+  "schemaVersion": 1,
+  "taxid": 387911,
+  "scientificName": "Crocidura sicula",
+  "primarySource": "phylacine-1.2",
+  "geometryKind": "expert_polygon",
+  "bbox": [12, 35.34, 16, 39.11],
+  "centroid": [14.16, 37.27],
+  "summary": {
+    "areaKm2": 83630,
+    "bbox": [12, 35.34, 16, 39.11],
+    "centroid": [14.16, 37.27],
+    "realms": ["terrestrial"],
+    "realm": "terrestrial",
+    "iucnStatus": null,
+    "quality": "expert"
+  },
+  "provenance": {
+    "sources": [
+      {
+        "sourceId": "phylacine-1.2",
+        "role": "range",
+        "sourceName": "PHYLACINE 1.2.1 (Current Mammal Ranges)",
+        "shortLabel": "PHYLACINE 1.2",
+        "sourceUrl": "https://github.com/MegaPast2Future/PHYLACINE_1.2/blob/master/Data/Ranges/Current/Crocidura_sicula.tif",
+        "license": "CC-BY-4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+        "datasetVersion": "1.2.1",
+        "fetchedAt": "2026-12-14",
+        "matchMethod": "exact_binomial",
+        "externalTaxonKey": "Crocidura_sicula",
+        "matchedName": "Crocidura sicula",
+        "granularity": "96.5 km Behrmann equal-area grid vectorized to WGS84",
+        "citation": "Faurby, S., Davis, M., Pedersen, R. Ø., Schowanek, S. D., Antonelli, A., & Svenning, J.-C. (2018). PHYLACINE 1.2: The Phylogenetic Atlas of Mammal Macroecology. Ecology, 99(11), 2626. [Crocidura sicula; key: Crocidura_sicula]"
+      }
+    ],
+    "method": "96.5 km Behrmann equal-area grid vectorized to WGS84",
+    "updated": "2026-12-14"
+  },
+  "range": {
+    "type": "FeatureCollection",
+    "features": [
+      {
+        "type": "Feature",
+        "properties": {
+          "presence": "native",
+          "origin": "native",
+          "sourceId": "phylacine-1.2",
+          "geometryKind": "expert_polygon"
+        },
+        "geometry": {
+          "type": "Polygon",
+          "coordinates": [
+            [
+              [12, 37.2],
+              [13, 37.2],
+              [13, 36.26],
+              [14, 36.26],
+              [14, 35.34],
+              [15, 35.34],
+              [15, 36.26],
+              [16, 36.26],
+              [16, 38.15],
+              [14, 38.15],
+              [14, 39.11],
+              [13, 39.11],
+              [13, 38.15],
+              [12, 38.15],
+              [12, 37.2]
+            ]
+          ]
+        }
+      }
+    ]
+  }
+}

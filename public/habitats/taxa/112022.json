@@ -1,0 +1,119 @@
+{
+  "schemaVersion": 1,
+  "taxid": 112022,
+  "scientificName": "Lepus sinensis",
+  "primarySource": "phylacine-1.2",
+  "geometryKind": "expert_polygon",
+  "bbox": [104, 20.83, 123, 32.62],
+  "centroid": [114.61, 25.83],
+  "summary": {
+    "areaKm2": 1411386,
+    "bbox": [104, 20.83, 123, 32.62],
+    "centroid": [114.61, 25.83],
+    "realms": ["terrestrial"],
+    "realm": "terrestrial",
+    "iucnStatus": null,
+    "quality": "expert"
+  },
+  "provenance": {
+    "sources": [
+      {
+        "sourceId": "phylacine-1.2",
+        "role": "range",
+        "sourceName": "PHYLACINE 1.2.1 (Current Mammal Ranges)",
+        "shortLabel": "PHYLACINE 1.2",
+        "sourceUrl": "https://github.com/MegaPast2Future/PHYLACINE_1.2/blob/master/Data/Ranges/Current/Lepus_sinensis.tif",
+        "license": "CC-BY-4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+        "datasetVersion": "1.2.1",
+        "fetchedAt": "2026-12-14",
+        "matchMethod": "exact_binomial",
+        "externalTaxonKey": "Lepus_sinensis",
+        "matchedName": "Lepus sinensis",
+        "granularity": "96.5 km Behrmann equal-area grid vectorized to WGS84",
+        "citation": "Faurby, S., Davis, M., Pedersen, R. Ø., Schowanek, S. D., Antonelli, A., & Svenning, J.-C. (2018). PHYLACINE 1.2: The Phylogenetic Atlas of Mammal Macroecology. Ecology, 99(11), 2626. [Lepus sinensis; key: Lepus_sinensis]"
+      }
+    ],
+    "method": "96.5 km Behrmann equal-area grid vectorized to WGS84",
+    "updated": "2026-12-14"
+  },
+  "range": {
+    "type": "FeatureCollection",
+    "features": [
+      {
+        "type": "Feature",
+        "properties": {
+          "presence": "native",
+          "origin": "native",
+          "sourceId": "phylacine-1.2",
+          "geometryKind": "expert_polygon"
+        },
+        "geometry": {
+          "type": "Polygon",
+          "coordinates": [
+            [
+              [104, 22.45],
+              [106, 22.45],
+              [106, 20.83],
+              [113, 20.83],
+              [113, 21.64],
+              [115, 21.64],
+              [115, 22.45],
+              [117, 22.45],
+              [117, 23.26],
+              [120, 23.26],
+              [120, 21.64],
+              [122, 21.64],
+              [122, 24.08],
+              [123, 24.08],
+              [123, 24.91],
+              [122, 24.91],
+              [122, 25.74],
+              [121, 25.74],
+              [121, 27.42],
+              [122, 27.42],
+              [122, 29.12],
+              [123, 29.12],
+              [123, 29.99],
+              [122, 29.99],
+              [122, 31.74],
+              [121, 31.74],
+              [121, 32.62],
+              [118, 32.62],
+              [118, 31.74],
+              [117, 31.74],
+              [117, 30.86],
+              [116, 30.86],
+              [116, 29.99],
+              [112, 29.99],
+              [112, 27.42],
+              [114, 27.42],
+              [114, 26.57],
+              [113, 26.57],
+              [113, 25.74],
+              [112, 25.74],
+              [112, 26.57],
+              [111, 26.57],
+              [111, 27.42],
+              [109, 27.42],
+              [109, 26.57],
+              [107, 26.57],
+              [107, 25.74],
+              [105, 25.74],
+              [105, 24.08],
+              [104, 24.08],
+              [104, 22.45]
+            ],
+            [
+              [121, 25.74],
+              [121, 24.91],
+              [120, 24.91],
+              [120, 25.74],
+              [121, 25.74]
+            ]
+          ]
+        }
+      }
+    ]
+  }
+}

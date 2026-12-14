@@ -1,0 +1,109 @@
+{
+  "schemaVersion": 1,
+  "taxid": 333388,
+  "scientificName": "Malacomys edwardsi",
+  "primarySource": "phylacine-1.2",
+  "geometryKind": "expert_polygon",
+  "bbox": [-14, 3.86, 7, 10.68],
+  "centroid": [-6.96, 6.77],
+  "summary": {
+    "areaKm2": 797922,
+    "bbox": [-14, 3.86, 7, 10.68],
+    "centroid": [-6.96, 6.77],
+    "realms": ["terrestrial"],
+    "realm": "terrestrial",
+    "iucnStatus": null,
+    "quality": "expert"
+  },
+  "provenance": {
+    "sources": [
+      {
+        "sourceId": "phylacine-1.2",
+        "role": "range",
+        "sourceName": "PHYLACINE 1.2.1 (Current Mammal Ranges)",
+        "shortLabel": "PHYLACINE 1.2",
+        "sourceUrl": "https://github.com/MegaPast2Future/PHYLACINE_1.2/blob/master/Data/Ranges/Current/Malacomys_edwardsi.tif",
+        "license": "CC-BY-4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+        "datasetVersion": "1.2.1",
+        "fetchedAt": "2026-12-14",
+        "matchMethod": "exact_binomial",
+        "externalTaxonKey": "Malacomys_edwardsi",
+        "matchedName": "Malacomys edwardsi",
+        "granularity": "96.5 km Behrmann equal-area grid vectorized to WGS84",
+        "citation": "Faurby, S., Davis, M., Pedersen, R. Ø., Schowanek, S. D., Antonelli, A., & Svenning, J.-C. (2018). PHYLACINE 1.2: The Phylogenetic Atlas of Mammal Macroecology. Ecology, 99(11), 2626. [Malacomys edwardsi; key: Malacomys_edwardsi]"
+      }
+    ],
+    "method": "96.5 km Behrmann equal-area grid vectorized to WGS84",
+    "updated": "2026-12-14"
+  },
+  "range": {
+    "type": "FeatureCollection",
+    "features": [
+      {
+        "type": "Feature",
+        "properties": {
+          "presence": "native",
+          "origin": "native",
+          "sourceId": "phylacine-1.2",
+          "geometryKind": "expert_polygon"
+        },
+        "geometry": {
+          "type": "MultiPolygon",
+          "coordinates": [
+            [
+              [
+                [-14, 7.63],
+                [-13, 7.63],
+                [-13, 6.88],
+                [-12, 6.88],
+                [-12, 6.12],
+                [-11, 6.12],
+                [-11, 5.37],
+                [-10, 5.37],
+                [-10, 4.61],
+                [-9, 4.61],
+                [-9, 3.86],
+                [-6, 3.86],
+                [-6, 4.61],
+                [0, 4.61],
+                [0, 5.37],
+                [1, 5.37],
+                [1, 6.88],
+                [0, 6.88],
+                [0, 7.63],
+                [-2, 7.63],
+                [-2, 8.39],
+                [-4, 8.39],
+                [-4, 7.63],
+                [-8, 7.63],
+                [-8, 8.39],
+                [-9, 8.39],
+                [-9, 9.15],
+                [-10, 9.15],
+                [-10, 9.91],
+                [-13, 9.91],
+                [-13, 10.68],
+                [-14, 10.68],
+                [-14, 7.63]
+              ]
+            ],
+            [
+              [
+                [2, 6.12],
+                [4, 6.12],
+                [4, 5.37],
+                [5, 5.37],
+                [5, 3.86],
+                [7, 3.86],
+                [7, 7.63],
+                [2, 7.63],
+                [2, 6.12]
+              ]
+            ]
+          ]
+        }
+      }
+    ]
+  }
+}

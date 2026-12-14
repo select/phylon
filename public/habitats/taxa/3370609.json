@@ -1,0 +1,87 @@
+{
+  "schemaVersion": 1,
+  "taxid": 3370609,
+  "scientificName": "Poiana leightoni",
+  "primarySource": "phylacine-1.2",
+  "geometryKind": "expert_polygon",
+  "bbox": [-10, 4.61, -4, 8.39],
+  "centroid": [-7.69, 5.98],
+  "summary": {
+    "areaKm2": 157963,
+    "bbox": [-10, 4.61, -4, 8.39],
+    "centroid": [-7.69, 5.98],
+    "realms": ["terrestrial"],
+    "realm": "terrestrial",
+    "iucnStatus": null,
+    "quality": "expert"
+  },
+  "provenance": {
+    "sources": [
+      {
+        "sourceId": "phylacine-1.2",
+        "role": "range",
+        "sourceName": "PHYLACINE 1.2.1 (Current Mammal Ranges)",
+        "shortLabel": "PHYLACINE 1.2",
+        "sourceUrl": "https://github.com/MegaPast2Future/PHYLACINE_1.2/blob/master/Data/Ranges/Current/Poiana_leightoni.tif",
+        "license": "CC-BY-4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+        "datasetVersion": "1.2.1",
+        "fetchedAt": "2026-12-14",
+        "matchMethod": "exact_binomial",
+        "externalTaxonKey": "Poiana_leightoni",
+        "matchedName": "Poiana leightoni",
+        "granularity": "96.5 km Behrmann equal-area grid vectorized to WGS84",
+        "citation": "Faurby, S., Davis, M., Pedersen, R. Ø., Schowanek, S. D., Antonelli, A., & Svenning, J.-C. (2018). PHYLACINE 1.2: The Phylogenetic Atlas of Mammal Macroecology. Ecology, 99(11), 2626. [Poiana leightoni; key: Poiana_leightoni]"
+      }
+    ],
+    "method": "96.5 km Behrmann equal-area grid vectorized to WGS84",
+    "updated": "2026-12-14"
+  },
+  "range": {
+    "type": "FeatureCollection",
+    "features": [
+      {
+        "type": "Feature",
+        "properties": {
+          "presence": "native",
+          "origin": "native",
+          "sourceId": "phylacine-1.2",
+          "geometryKind": "expert_polygon"
+        },
+        "geometry": {
+          "type": "MultiPolygon",
+          "coordinates": [
+            [
+              [
+                [-10, 4.61],
+                [-6, 4.61],
+                [-6, 5.37],
+                [-5, 5.37],
+                [-5, 6.12],
+                [-4, 6.12],
+                [-4, 6.88],
+                [-6, 6.88],
+                [-6, 6.12],
+                [-7, 6.12],
+                [-7, 6.88],
+                [-8, 6.88],
+                [-8, 7.63],
+                [-10, 7.63],
+                [-10, 4.61]
+              ]
+            ],
+            [
+              [
+                [-8, 7.63],
+                [-7, 7.63],
+                [-7, 8.39],
+                [-8, 8.39],
+                [-8, 7.63]
+              ]
+            ]
+          ]
+        }
+      }
+    ]
+  }
+}

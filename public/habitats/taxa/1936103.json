@@ -1,0 +1,115 @@
+{
+  "schemaVersion": 1,
+  "taxid": 1936103,
+  "scientificName": "Sundamys infraluteus",
+  "primarySource": "phylacine-1.2",
+  "geometryKind": "expert_polygon",
+  "bbox": [96, -5.91, 118, 6.88],
+  "centroid": [115.78, 3.94],
+  "summary": {
+    "areaKm2": 324995,
+    "bbox": [96, -5.91, 118, 6.88],
+    "centroid": [115.78, 3.94],
+    "realms": ["terrestrial"],
+    "realm": "terrestrial",
+    "iucnStatus": null,
+    "quality": "expert"
+  },
+  "provenance": {
+    "sources": [
+      {
+        "sourceId": "phylacine-1.2",
+        "role": "range",
+        "sourceName": "PHYLACINE 1.2.1 (Current Mammal Ranges)",
+        "shortLabel": "PHYLACINE 1.2",
+        "sourceUrl": "https://github.com/MegaPast2Future/PHYLACINE_1.2/blob/master/Data/Ranges/Current/Sundamys_infraluteus.tif",
+        "license": "CC-BY-4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+        "datasetVersion": "1.2.1",
+        "fetchedAt": "2026-12-14",
+        "matchMethod": "exact_binomial",
+        "externalTaxonKey": "Sundamys_infraluteus",
+        "matchedName": "Sundamys infraluteus",
+        "granularity": "96.5 km Behrmann equal-area grid vectorized to WGS84",
+        "citation": "Faurby, S., Davis, M., Pedersen, R. Ø., Schowanek, S. D., Antonelli, A., & Svenning, J.-C. (2018). PHYLACINE 1.2: The Phylogenetic Atlas of Mammal Macroecology. Ecology, 99(11), 2626. [Sundamys infraluteus; key: Sundamys_infraluteus]"
+      }
+    ],
+    "method": "96.5 km Behrmann equal-area grid vectorized to WGS84",
+    "updated": "2026-12-14"
+  },
+  "range": {
+    "type": "FeatureCollection",
+    "features": [
+      {
+        "type": "Feature",
+        "properties": {
+          "presence": "native",
+          "origin": "native",
+          "sourceId": "phylacine-1.2",
+          "geometryKind": "expert_polygon"
+        },
+        "geometry": {
+          "type": "MultiPolygon",
+          "coordinates": [
+            [
+              [
+                [96, 3.11],
+                [97, 3.11],
+                [97, 2.36],
+                [99, 2.36],
+                [99, 3.86],
+                [98, 3.86],
+                [98, 5.37],
+                [96, 5.37],
+                [96, 3.11]
+              ]
+            ],
+            [
+              [
+                [100, -2.15],
+                [101, -2.15],
+                [101, -1.4],
+                [102, -1.4],
+                [102, -0.65],
+                [100, -0.65],
+                [100, -2.15]
+              ]
+            ],
+            [
+              [
+                [102, -4.41],
+                [103, -4.41],
+                [103, -5.16],
+                [104, -5.16],
+                [104, -5.91],
+                [105, -5.91],
+                [105, -4.41],
+                [104, -4.41],
+                [104, -3.65],
+                [102, -3.65],
+                [102, -4.41]
+              ]
+            ],
+            [
+              [
+                [114, 1.6],
+                [117, 1.6],
+                [117, 5.37],
+                [118, 5.37],
+                [118, 6.12],
+                [117, 6.12],
+                [117, 6.88],
+                [116, 6.88],
+                [116, 6.12],
+                [115, 6.12],
+                [115, 4.61],
+                [114, 4.61],
+                [114, 1.6]
+              ]
+            ]
+          ]
+        }
+      }
+    ]
+  }
+}

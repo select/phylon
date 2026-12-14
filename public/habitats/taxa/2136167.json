@@ -1,0 +1,95 @@
+{
+  "schemaVersion": 1,
+  "taxid": 2136167,
+  "scientificName": "Genetta abyssinica",
+  "primarySource": "phylacine-1.2",
+  "geometryKind": "expert_polygon",
+  "bbox": [33, 7.63, 45, 16.86],
+  "centroid": [39.51, 12.02],
+  "summary": {
+    "areaKm2": 705676,
+    "bbox": [33, 7.63, 45, 16.86],
+    "centroid": [39.51, 12.02],
+    "realms": ["terrestrial"],
+    "realm": "terrestrial",
+    "iucnStatus": null,
+    "quality": "expert"
+  },
+  "provenance": {
+    "sources": [
+      {
+        "sourceId": "phylacine-1.2",
+        "role": "range",
+        "sourceName": "PHYLACINE 1.2.1 (Current Mammal Ranges)",
+        "shortLabel": "PHYLACINE 1.2",
+        "sourceUrl": "https://github.com/MegaPast2Future/PHYLACINE_1.2/blob/master/Data/Ranges/Current/Genetta_abyssinica.tif",
+        "license": "CC-BY-4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+        "datasetVersion": "1.2.1",
+        "fetchedAt": "2026-12-14",
+        "matchMethod": "exact_binomial",
+        "externalTaxonKey": "Genetta_abyssinica",
+        "matchedName": "Genetta abyssinica",
+        "granularity": "96.5 km Behrmann equal-area grid vectorized to WGS84",
+        "citation": "Faurby, S., Davis, M., Pedersen, R. Ø., Schowanek, S. D., Antonelli, A., & Svenning, J.-C. (2018). PHYLACINE 1.2: The Phylogenetic Atlas of Mammal Macroecology. Ecology, 99(11), 2626. [Genetta abyssinica; key: Genetta_abyssinica]"
+      }
+    ],
+    "method": "96.5 km Behrmann equal-area grid vectorized to WGS84",
+    "updated": "2026-12-14"
+  },
+  "range": {
+    "type": "FeatureCollection",
+    "features": [
+      {
+        "type": "Feature",
+        "properties": {
+          "presence": "native",
+          "origin": "native",
+          "sourceId": "phylacine-1.2",
+          "geometryKind": "expert_polygon"
+        },
+        "geometry": {
+          "type": "MultiPolygon",
+          "coordinates": [
+            [
+              [
+                [33, 12.98],
+                [34, 12.98],
+                [34, 14.52],
+                [33, 14.52],
+                [33, 12.98]
+              ]
+            ],
+            [
+              [
+                [36, 7.63],
+                [40, 7.63],
+                [40, 9.15],
+                [44, 9.15],
+                [44, 9.91],
+                [45, 9.91],
+                [45, 10.68],
+                [44, 10.68],
+                [44, 12.98],
+                [43, 12.98],
+                [43, 13.75],
+                [42, 13.75],
+                [42, 15.3],
+                [40, 15.3],
+                [40, 16.86],
+                [37, 16.86],
+                [37, 16.08],
+                [36, 16.08],
+                [36, 12.21],
+                [37, 12.21],
+                [37, 11.44],
+                [36, 11.44],
+                [36, 7.63]
+              ]
+            ]
+          ]
+        }
+      }
+    ]
+  }
+}

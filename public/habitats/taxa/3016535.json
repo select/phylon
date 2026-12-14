@@ -1,0 +1,142 @@
+{
+  "schemaVersion": 1,
+  "taxid": 3016535,
+  "scientificName": "Gerbillus pusillus",
+  "primarySource": "phylacine-1.2",
+  "geometryKind": "expert_polygon",
+  "bbox": [33, -5.91, 47, 10.68],
+  "centroid": [42.54, 6.44],
+  "summary": {
+    "areaKm2": 1049127,
+    "bbox": [33, -5.91, 47, 10.68],
+    "centroid": [42.54, 6.44],
+    "realms": ["terrestrial"],
+    "realm": "terrestrial",
+    "iucnStatus": null,
+    "quality": "expert"
+  },
+  "provenance": {
+    "sources": [
+      {
+        "sourceId": "phylacine-1.2",
+        "role": "range",
+        "sourceName": "PHYLACINE 1.2.1 (Current Mammal Ranges)",
+        "shortLabel": "PHYLACINE 1.2",
+        "sourceUrl": "https://github.com/MegaPast2Future/PHYLACINE_1.2/blob/master/Data/Ranges/Current/Gerbillus_pusillus.tif",
+        "license": "CC-BY-4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+        "datasetVersion": "1.2.1",
+        "fetchedAt": "2026-12-14",
+        "matchMethod": "exact_binomial",
+        "externalTaxonKey": "Gerbillus_pusillus",
+        "matchedName": "Gerbillus pusillus",
+        "granularity": "96.5 km Behrmann equal-area grid vectorized to WGS84",
+        "citation": "Faurby, S., Davis, M., Pedersen, R. Ø., Schowanek, S. D., Antonelli, A., & Svenning, J.-C. (2018). PHYLACINE 1.2: The Phylogenetic Atlas of Mammal Macroecology. Ecology, 99(11), 2626. [Gerbillus pusillus; key: Gerbillus_pusillus]"
+      }
+    ],
+    "method": "96.5 km Behrmann equal-area grid vectorized to WGS84",
+    "updated": "2026-12-14"
+  },
+  "range": {
+    "type": "FeatureCollection",
+    "features": [
+      {
+        "type": "Feature",
+        "properties": {
+          "presence": "native",
+          "origin": "native",
+          "sourceId": "phylacine-1.2",
+          "geometryKind": "expert_polygon"
+        },
+        "geometry": {
+          "type": "MultiPolygon",
+          "coordinates": [
+            [
+              [
+                [33, -2.9],
+                [34, -2.9],
+                [34, -3.65],
+                [36, -3.65],
+                [36, -1.4],
+                [35, -1.4],
+                [35, -0.65],
+                [34, -0.65],
+                [34, -1.4],
+                [33, -1.4],
+                [33, -2.9]
+              ]
+            ],
+            [
+              [
+                [33, 3.11],
+                [34, 3.11],
+                [34, 2.36],
+                [36, 2.36],
+                [36, 1.6],
+                [40, 1.6],
+                [40, 2.36],
+                [39, 2.36],
+                [39, 3.11],
+                [37, 3.11],
+                [37, 3.86],
+                [36, 3.86],
+                [36, 5.37],
+                [33, 5.37],
+                [33, 3.11]
+              ]
+            ],
+            [
+              [
+                [37, -5.91],
+                [39, -5.91],
+                [39, -2.9],
+                [40, -2.9],
+                [40, 0.1],
+                [37, 0.1],
+                [37, -5.91]
+              ]
+            ],
+            [
+              [
+                [37, 6.88],
+                [39, 6.88],
+                [39, 7.63],
+                [40, 7.63],
+                [40, 8.39],
+                [41, 8.39],
+                [41, 3.11],
+                [42, 3.11],
+                [42, 2.36],
+                [43, 2.36],
+                [43, 1.6],
+                [46, 1.6],
+                [46, 2.36],
+                [47, 2.36],
+                [47, 4.61],
+                [46, 4.61],
+                [46, 6.12],
+                [45, 6.12],
+                [45, 9.15],
+                [44, 9.15],
+                [44, 10.68],
+                [39, 10.68],
+                [39, 9.91],
+                [38, 9.91],
+                [38, 9.15],
+                [37, 9.15],
+                [37, 6.88]
+              ],
+              [
+                [41, 8.39],
+                [41, 9.15],
+                [42, 9.15],
+                [42, 8.39],
+                [41, 8.39]
+              ]
+            ]
+          ]
+        }
+      }
+    ]
+  }
+}

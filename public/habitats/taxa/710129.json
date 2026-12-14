@@ -1,0 +1,78 @@
+{
+  "schemaVersion": 1,
+  "taxid": 710129,
+  "scientificName": "Thylogale browni",
+  "primarySource": "phylacine-1.2",
+  "geometryKind": "expert_polygon",
+  "bbox": [140, -8.18, 148, -2.15],
+  "centroid": [143.84, -5.23],
+  "summary": {
+    "areaKm2": 362132,
+    "bbox": [140, -8.18, 148, -2.15],
+    "centroid": [143.84, -5.23],
+    "realms": ["terrestrial"],
+    "realm": "terrestrial",
+    "iucnStatus": null,
+    "quality": "expert"
+  },
+  "provenance": {
+    "sources": [
+      {
+        "sourceId": "phylacine-1.2",
+        "role": "range",
+        "sourceName": "PHYLACINE 1.2.1 (Current Mammal Ranges)",
+        "shortLabel": "PHYLACINE 1.2",
+        "sourceUrl": "https://github.com/MegaPast2Future/PHYLACINE_1.2/blob/master/Data/Ranges/Current/Thylogale_browni.tif",
+        "license": "CC-BY-4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+        "datasetVersion": "1.2.1",
+        "fetchedAt": "2026-12-14",
+        "matchMethod": "exact_binomial",
+        "externalTaxonKey": "Thylogale_browni",
+        "matchedName": "Thylogale browni",
+        "granularity": "96.5 km Behrmann equal-area grid vectorized to WGS84",
+        "citation": "Faurby, S., Davis, M., Pedersen, R. Ø., Schowanek, S. D., Antonelli, A., & Svenning, J.-C. (2018). PHYLACINE 1.2: The Phylogenetic Atlas of Mammal Macroecology. Ecology, 99(11), 2626. [Thylogale browni; key: Thylogale_browni]"
+      }
+    ],
+    "method": "96.5 km Behrmann equal-area grid vectorized to WGS84",
+    "updated": "2026-12-14"
+  },
+  "range": {
+    "type": "FeatureCollection",
+    "features": [
+      {
+        "type": "Feature",
+        "properties": {
+          "presence": "native",
+          "origin": "native",
+          "sourceId": "phylacine-1.2",
+          "geometryKind": "expert_polygon"
+        },
+        "geometry": {
+          "type": "Polygon",
+          "coordinates": [
+            [
+              [140, -5.91],
+              [142, -5.91],
+              [142, -6.67],
+              [143, -6.67],
+              [143, -7.43],
+              [146, -7.43],
+              [146, -8.18],
+              [148, -8.18],
+              [148, -5.16],
+              [146, -5.16],
+              [146, -3.65],
+              [144, -3.65],
+              [144, -2.9],
+              [142, -2.9],
+              [142, -2.15],
+              [140, -2.15],
+              [140, -5.91]
+            ]
+          ]
+        }
+      }
+    ]
+  }
+}

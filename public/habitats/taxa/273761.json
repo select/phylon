@@ -1,0 +1,74 @@
+{
+  "schemaVersion": 1,
+  "taxid": 273761,
+  "scientificName": "Phascolosorex doriae",
+  "primarySource": "phylacine-1.2",
+  "geometryKind": "expert_polygon",
+  "bbox": [132, -5.16, 140, -0.65],
+  "centroid": [136.18, -3.18],
+  "summary": {
+    "areaKm2": 204394,
+    "bbox": [132, -5.16, 140, -0.65],
+    "centroid": [136.18, -3.18],
+    "realms": ["terrestrial"],
+    "realm": "terrestrial",
+    "iucnStatus": null,
+    "quality": "expert"
+  },
+  "provenance": {
+    "sources": [
+      {
+        "sourceId": "phylacine-1.2",
+        "role": "range",
+        "sourceName": "PHYLACINE 1.2.1 (Current Mammal Ranges)",
+        "shortLabel": "PHYLACINE 1.2",
+        "sourceUrl": "https://github.com/MegaPast2Future/PHYLACINE_1.2/blob/master/Data/Ranges/Current/Phascolosorex_doriae.tif",
+        "license": "CC-BY-4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+        "datasetVersion": "1.2.1",
+        "fetchedAt": "2026-12-14",
+        "matchMethod": "exact_binomial",
+        "externalTaxonKey": "Phascolosorex_doriae",
+        "matchedName": "Phascolosorex doriae",
+        "granularity": "96.5 km Behrmann equal-area grid vectorized to WGS84",
+        "citation": "Faurby, S., Davis, M., Pedersen, R. Ø., Schowanek, S. D., Antonelli, A., & Svenning, J.-C. (2018). PHYLACINE 1.2: The Phylogenetic Atlas of Mammal Macroecology. Ecology, 99(11), 2626. [Phascolosorex doriae; key: Phascolosorex_doriae]"
+      }
+    ],
+    "method": "96.5 km Behrmann equal-area grid vectorized to WGS84",
+    "updated": "2026-12-14"
+  },
+  "range": {
+    "type": "FeatureCollection",
+    "features": [
+      {
+        "type": "Feature",
+        "properties": {
+          "presence": "native",
+          "origin": "native",
+          "sourceId": "phylacine-1.2",
+          "geometryKind": "expert_polygon"
+        },
+        "geometry": {
+          "type": "Polygon",
+          "coordinates": [
+            [
+              [132, -1.4],
+              [133, -1.4],
+              [133, -2.9],
+              [134, -2.9],
+              [134, -4.41],
+              [137, -4.41],
+              [137, -5.16],
+              [140, -5.16],
+              [140, -2.9],
+              [135, -2.9],
+              [135, -0.65],
+              [132, -0.65],
+              [132, -1.4]
+            ]
+          ]
+        }
+      }
+    ]
+  }
+}

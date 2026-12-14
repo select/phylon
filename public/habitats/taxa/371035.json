@@ -1,0 +1,114 @@
+{
+  "schemaVersion": 1,
+  "taxid": 371035,
+  "scientificName": "Hippocamelus antisensis",
+  "primarySource": "phylacine-1.2",
+  "geometryKind": "expert_polygon",
+  "bbox": [-79, -27.19, -64, -6.67],
+  "centroid": [-70.25, -17.2],
+  "summary": {
+    "areaKm2": 919105,
+    "bbox": [-79, -27.19, -64, -6.67],
+    "centroid": [-70.25, -17.2],
+    "realms": ["terrestrial"],
+    "realm": "terrestrial",
+    "iucnStatus": null,
+    "quality": "expert"
+  },
+  "provenance": {
+    "sources": [
+      {
+        "sourceId": "phylacine-1.2",
+        "role": "range",
+        "sourceName": "PHYLACINE 1.2.1 (Current Mammal Ranges)",
+        "shortLabel": "PHYLACINE 1.2",
+        "sourceUrl": "https://github.com/MegaPast2Future/PHYLACINE_1.2/blob/master/Data/Ranges/Current/Hippocamelus_antisensis.tif",
+        "license": "CC-BY-4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+        "datasetVersion": "1.2.1",
+        "fetchedAt": "2026-12-14",
+        "matchMethod": "exact_binomial",
+        "externalTaxonKey": "Hippocamelus_antisensis",
+        "matchedName": "Hippocamelus antisensis",
+        "granularity": "96.5 km Behrmann equal-area grid vectorized to WGS84",
+        "citation": "Faurby, S., Davis, M., Pedersen, R. Ø., Schowanek, S. D., Antonelli, A., & Svenning, J.-C. (2018). PHYLACINE 1.2: The Phylogenetic Atlas of Mammal Macroecology. Ecology, 99(11), 2626. [Hippocamelus antisensis; key: Hippocamelus_antisensis]"
+      }
+    ],
+    "method": "96.5 km Behrmann equal-area grid vectorized to WGS84",
+    "updated": "2026-12-14"
+  },
+  "range": {
+    "type": "FeatureCollection",
+    "features": [
+      {
+        "type": "Feature",
+        "properties": {
+          "presence": "native",
+          "origin": "native",
+          "sourceId": "phylacine-1.2",
+          "geometryKind": "expert_polygon"
+        },
+        "geometry": {
+          "type": "Polygon",
+          "coordinates": [
+            [
+              [-79, -8.94],
+              [-78, -8.94],
+              [-78, -11.23],
+              [-77, -11.23],
+              [-77, -12.77],
+              [-76, -12.77],
+              [-76, -14.31],
+              [-75, -14.31],
+              [-75, -15.87],
+              [-72, -15.87],
+              [-72, -16.65],
+              [-71, -16.65],
+              [-71, -18.22],
+              [-70, -18.22],
+              [-70, -19.02],
+              [-69, -19.02],
+              [-69, -22.22],
+              [-68, -22.22],
+              [-68, -25.51],
+              [-69, -25.51],
+              [-69, -27.19],
+              [-67, -27.19],
+              [-67, -26.34],
+              [-66, -26.34],
+              [-66, -24.68],
+              [-65, -24.68],
+              [-65, -22.22],
+              [-64, -22.22],
+              [-64, -20.61],
+              [-65, -20.61],
+              [-65, -17.43],
+              [-66, -17.43],
+              [-66, -16.65],
+              [-67, -16.65],
+              [-67, -15.87],
+              [-68, -15.87],
+              [-68, -15.09],
+              [-69, -15.09],
+              [-69, -13.54],
+              [-70, -13.54],
+              [-70, -12.77],
+              [-74, -12.77],
+              [-74, -11.23],
+              [-75, -11.23],
+              [-75, -9.7],
+              [-76, -9.7],
+              [-76, -8.94],
+              [-77, -8.94],
+              [-77, -6.67],
+              [-78, -6.67],
+              [-78, -8.18],
+              [-79, -8.18],
+              [-79, -8.94]
+            ]
+          ]
+        }
+      }
+    ]
+  }
+}

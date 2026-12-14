@@ -1,0 +1,100 @@
+{
+  "schemaVersion": 1,
+  "taxid": 50380,
+  "scientificName": "Sylvilagus palustris",
+  "primarySource": "phylacine-1.2",
+  "geometryKind": "expert_polygon",
+  "bbox": [-88, 24.08, -75, 37.2],
+  "centroid": [-81.18, 31.38],
+  "summary": {
+    "areaKm2": 621920,
+    "bbox": [-88, 24.08, -75, 37.2],
+    "centroid": [-81.18, 31.38],
+    "realms": ["terrestrial"],
+    "realm": "terrestrial",
+    "iucnStatus": null,
+    "quality": "expert"
+  },
+  "provenance": {
+    "sources": [
+      {
+        "sourceId": "phylacine-1.2",
+        "role": "range",
+        "sourceName": "PHYLACINE 1.2.1 (Current Mammal Ranges)",
+        "shortLabel": "PHYLACINE 1.2",
+        "sourceUrl": "https://github.com/MegaPast2Future/PHYLACINE_1.2/blob/master/Data/Ranges/Current/Sylvilagus_palustris.tif",
+        "license": "CC-BY-4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+        "datasetVersion": "1.2.1",
+        "fetchedAt": "2026-12-14",
+        "matchMethod": "exact_binomial",
+        "externalTaxonKey": "Sylvilagus_palustris",
+        "matchedName": "Sylvilagus palustris",
+        "granularity": "96.5 km Behrmann equal-area grid vectorized to WGS84",
+        "citation": "Faurby, S., Davis, M., Pedersen, R. Ø., Schowanek, S. D., Antonelli, A., & Svenning, J.-C. (2018). PHYLACINE 1.2: The Phylogenetic Atlas of Mammal Macroecology. Ecology, 99(11), 2626. [Sylvilagus palustris; key: Sylvilagus_palustris]"
+      }
+    ],
+    "method": "96.5 km Behrmann equal-area grid vectorized to WGS84",
+    "updated": "2026-12-14"
+  },
+  "range": {
+    "type": "FeatureCollection",
+    "features": [
+      {
+        "type": "Feature",
+        "properties": {
+          "presence": "native",
+          "origin": "native",
+          "sourceId": "phylacine-1.2",
+          "geometryKind": "expert_polygon"
+        },
+        "geometry": {
+          "type": "Polygon",
+          "coordinates": [
+            [
+              [-88, 29.99],
+              [-86, 29.99],
+              [-86, 29.12],
+              [-84, 29.12],
+              [-84, 28.27],
+              [-83, 28.27],
+              [-83, 25.74],
+              [-82, 25.74],
+              [-82, 24.08],
+              [-80, 24.08],
+              [-80, 29.12],
+              [-81, 29.12],
+              [-81, 30.86],
+              [-80, 30.86],
+              [-80, 31.74],
+              [-79, 31.74],
+              [-79, 32.62],
+              [-78, 32.62],
+              [-78, 33.52],
+              [-77, 33.52],
+              [-77, 34.42],
+              [-75, 34.42],
+              [-75, 37.2],
+              [-78, 37.2],
+              [-78, 36.26],
+              [-79, 36.26],
+              [-79, 35.34],
+              [-81, 35.34],
+              [-81, 34.42],
+              [-83, 34.42],
+              [-83, 33.52],
+              [-84, 33.52],
+              [-84, 32.62],
+              [-85, 32.62],
+              [-85, 31.74],
+              [-87, 31.74],
+              [-87, 30.86],
+              [-88, 30.86],
+              [-88, 29.99]
+            ]
+          ]
+        }
+      }
+    ]
+  }
+}

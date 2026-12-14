@@ -1,0 +1,100 @@
+{
+  "schemaVersion": 1,
+  "taxid": 545503,
+  "scientificName": "Rhinolophus subrufus",
+  "primarySource": "phylacine-1.2",
+  "geometryKind": "expert_polygon",
+  "bbox": [119, 5.37, 127, 19.23],
+  "centroid": [123.06, 11.97],
+  "summary": {
+    "areaKm2": 593687,
+    "bbox": [119, 5.37, 127, 19.23],
+    "centroid": [123.06, 11.97],
+    "realms": ["terrestrial"],
+    "realm": "terrestrial",
+    "iucnStatus": null,
+    "quality": "expert"
+  },
+  "provenance": {
+    "sources": [
+      {
+        "sourceId": "phylacine-1.2",
+        "role": "range",
+        "sourceName": "PHYLACINE 1.2.1 (Current Mammal Ranges)",
+        "shortLabel": "PHYLACINE 1.2",
+        "sourceUrl": "https://github.com/MegaPast2Future/PHYLACINE_1.2/blob/master/Data/Ranges/Current/Rhinolophus_subrufus.tif",
+        "license": "CC-BY-4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+        "datasetVersion": "1.2.1",
+        "fetchedAt": "2026-12-14",
+        "matchMethod": "exact_binomial",
+        "externalTaxonKey": "Rhinolophus_subrufus",
+        "matchedName": "Rhinolophus subrufus",
+        "granularity": "96.5 km Behrmann equal-area grid vectorized to WGS84",
+        "citation": "Faurby, S., Davis, M., Pedersen, R. Ø., Schowanek, S. D., Antonelli, A., & Svenning, J.-C. (2018). PHYLACINE 1.2: The Phylogenetic Atlas of Mammal Macroecology. Ecology, 99(11), 2626. [Rhinolophus subrufus; key: Rhinolophus_subrufus]"
+      }
+    ],
+    "method": "96.5 km Behrmann equal-area grid vectorized to WGS84",
+    "updated": "2026-12-14"
+  },
+  "range": {
+    "type": "FeatureCollection",
+    "features": [
+      {
+        "type": "Feature",
+        "properties": {
+          "presence": "native",
+          "origin": "native",
+          "sourceId": "phylacine-1.2",
+          "geometryKind": "expert_polygon"
+        },
+        "geometry": {
+          "type": "Polygon",
+          "coordinates": [
+            [
+              [119, 14.52],
+              [120, 14.52],
+              [120, 12.21],
+              [121, 12.21],
+              [121, 11.44],
+              [122, 11.44],
+              [122, 12.98],
+              [123, 12.98],
+              [123, 12.21],
+              [124, 12.21],
+              [124, 9.15],
+              [123, 9.15],
+              [123, 8.39],
+              [122, 8.39],
+              [122, 7.63],
+              [121, 7.63],
+              [121, 6.88],
+              [122, 6.88],
+              [122, 6.12],
+              [124, 6.12],
+              [124, 5.37],
+              [126, 5.37],
+              [126, 6.12],
+              [127, 6.12],
+              [127, 9.91],
+              [126, 9.91],
+              [126, 11.44],
+              [125, 11.44],
+              [125, 14.52],
+              [122, 14.52],
+              [122, 15.3],
+              [123, 15.3],
+              [123, 18.44],
+              [122, 18.44],
+              [122, 19.23],
+              [120, 19.23],
+              [120, 16.86],
+              [119, 16.86],
+              [119, 14.52]
+            ]
+          ]
+        }
+      }
+    ]
+  }
+}

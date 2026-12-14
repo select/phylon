@@ -1,0 +1,115 @@
+{
+  "schemaVersion": 1,
+  "taxid": 170211,
+  "scientificName": "Nyctimene vizcaccia",
+  "primarySource": "phylacine-1.2",
+  "geometryKind": "expert_polygon",
+  "bbox": [146, -10.47, 161, -1.4],
+  "centroid": [154.04, -6.14],
+  "summary": {
+    "areaKm2": 426793,
+    "bbox": [146, -10.47, 161, -1.4],
+    "centroid": [154.04, -6.14],
+    "realms": ["terrestrial"],
+    "realm": "terrestrial",
+    "iucnStatus": null,
+    "quality": "expert"
+  },
+  "provenance": {
+    "sources": [
+      {
+        "sourceId": "phylacine-1.2",
+        "role": "range",
+        "sourceName": "PHYLACINE 1.2.1 (Current Mammal Ranges)",
+        "shortLabel": "PHYLACINE 1.2",
+        "sourceUrl": "https://github.com/MegaPast2Future/PHYLACINE_1.2/blob/master/Data/Ranges/Current/Nyctimene_vizcaccia.tif",
+        "license": "CC-BY-4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+        "datasetVersion": "1.2.1",
+        "fetchedAt": "2026-12-14",
+        "matchMethod": "exact_binomial",
+        "externalTaxonKey": "Nyctimene_vizcaccia",
+        "matchedName": "Nyctimene vizcaccia",
+        "granularity": "96.5 km Behrmann equal-area grid vectorized to WGS84",
+        "citation": "Faurby, S., Davis, M., Pedersen, R. Ø., Schowanek, S. D., Antonelli, A., & Svenning, J.-C. (2018). PHYLACINE 1.2: The Phylogenetic Atlas of Mammal Macroecology. Ecology, 99(11), 2626. [Nyctimene vizcaccia; key: Nyctimene_vizcaccia]"
+      }
+    ],
+    "method": "96.5 km Behrmann equal-area grid vectorized to WGS84",
+    "updated": "2026-12-14"
+  },
+  "range": {
+    "type": "FeatureCollection",
+    "features": [
+      {
+        "type": "Feature",
+        "properties": {
+          "presence": "native",
+          "origin": "native",
+          "sourceId": "phylacine-1.2",
+          "geometryKind": "expert_polygon"
+        },
+        "geometry": {
+          "type": "MultiPolygon",
+          "coordinates": [
+            [
+              [
+                [146, -2.9],
+                [148, -2.9],
+                [148, -1.4],
+                [146, -1.4],
+                [146, -2.9]
+              ]
+            ],
+            [
+              [
+                [147, -5.91],
+                [148, -5.91],
+                [148, -6.67],
+                [152, -6.67],
+                [152, -5.91],
+                [153, -5.91],
+                [153, -5.16],
+                [154, -5.16],
+                [154, -6.67],
+                [155, -6.67],
+                [155, -7.43],
+                [156, -7.43],
+                [156, -8.18],
+                [157, -8.18],
+                [157, -8.94],
+                [159, -8.94],
+                [159, -10.47],
+                [161, -10.47],
+                [161, -8.94],
+                [160, -8.94],
+                [160, -7.43],
+                [158, -7.43],
+                [158, -6.67],
+                [157, -6.67],
+                [157, -5.91],
+                [156, -5.91],
+                [156, -5.16],
+                [155, -5.16],
+                [155, -4.41],
+                [154, -4.41],
+                [154, -3.65],
+                [153, -3.65],
+                [153, -2.9],
+                [152, -2.9],
+                [152, -2.15],
+                [150, -2.15],
+                [150, -2.9],
+                [151, -2.9],
+                [151, -4.41],
+                [149, -4.41],
+                [149, -5.16],
+                [147, -5.16],
+                [147, -5.91]
+              ]
+            ]
+          ]
+        }
+      }
+    ]
+  }
+}

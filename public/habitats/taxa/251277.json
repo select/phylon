@@ -1,0 +1,70 @@
+{
+  "schemaVersion": 1,
+  "taxid": 251277,
+  "scientificName": "Arborimus pomo",
+  "primarySource": "phylacine-1.2",
+  "geometryKind": "expert_polygon",
+  "bbox": [-125, 37.2, -122, 42.08],
+  "centroid": [-123.61, 39.64],
+  "summary": {
+    "areaKm2": 92901,
+    "bbox": [-125, 37.2, -122, 42.08],
+    "centroid": [-123.61, 39.64],
+    "realms": ["terrestrial"],
+    "realm": "terrestrial",
+    "iucnStatus": null,
+    "quality": "expert"
+  },
+  "provenance": {
+    "sources": [
+      {
+        "sourceId": "phylacine-1.2",
+        "role": "range",
+        "sourceName": "PHYLACINE 1.2.1 (Current Mammal Ranges)",
+        "shortLabel": "PHYLACINE 1.2",
+        "sourceUrl": "https://github.com/MegaPast2Future/PHYLACINE_1.2/blob/master/Data/Ranges/Current/Arborimus_pomo.tif",
+        "license": "CC-BY-4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+        "datasetVersion": "1.2.1",
+        "fetchedAt": "2026-12-14",
+        "matchMethod": "exact_binomial",
+        "externalTaxonKey": "Arborimus_pomo",
+        "matchedName": "Arborimus pomo",
+        "granularity": "96.5 km Behrmann equal-area grid vectorized to WGS84",
+        "citation": "Faurby, S., Davis, M., Pedersen, R. Ø., Schowanek, S. D., Antonelli, A., & Svenning, J.-C. (2018). PHYLACINE 1.2: The Phylogenetic Atlas of Mammal Macroecology. Ecology, 99(11), 2626. [Arborimus pomo; key: Arborimus_pomo]"
+      }
+    ],
+    "method": "96.5 km Behrmann equal-area grid vectorized to WGS84",
+    "updated": "2026-12-14"
+  },
+  "range": {
+    "type": "FeatureCollection",
+    "features": [
+      {
+        "type": "Feature",
+        "properties": {
+          "presence": "native",
+          "origin": "native",
+          "sourceId": "phylacine-1.2",
+          "geometryKind": "expert_polygon"
+        },
+        "geometry": {
+          "type": "Polygon",
+          "coordinates": [
+            [
+              [-125, 39.11],
+              [-124, 39.11],
+              [-124, 37.2],
+              [-122, 37.2],
+              [-122, 39.11],
+              [-123, 39.11],
+              [-123, 42.08],
+              [-125, 42.08],
+              [-125, 39.11]
+            ]
+          ]
+        }
+      }
+    ]
+  }
+}

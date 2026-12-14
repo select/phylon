@@ -1,0 +1,100 @@
+{
+  "schemaVersion": 1,
+  "taxid": 1365920,
+  "scientificName": "Chimarrogale styani",
+  "primarySource": "phylacine-1.2",
+  "geometryKind": "expert_polygon",
+  "bbox": [93, 24.08, 108, 36.26],
+  "centroid": [100.67, 30.72],
+  "summary": {
+    "areaKm2": 1113812,
+    "bbox": [93, 24.08, 108, 36.26],
+    "centroid": [100.67, 30.72],
+    "realms": ["terrestrial"],
+    "realm": "terrestrial",
+    "iucnStatus": null,
+    "quality": "expert"
+  },
+  "provenance": {
+    "sources": [
+      {
+        "sourceId": "phylacine-1.2",
+        "role": "range",
+        "sourceName": "PHYLACINE 1.2.1 (Current Mammal Ranges)",
+        "shortLabel": "PHYLACINE 1.2",
+        "sourceUrl": "https://github.com/MegaPast2Future/PHYLACINE_1.2/blob/master/Data/Ranges/Current/Chimarrogale_styani.tif",
+        "license": "CC-BY-4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+        "datasetVersion": "1.2.1",
+        "fetchedAt": "2026-12-14",
+        "matchMethod": "exact_binomial",
+        "externalTaxonKey": "Chimarrogale_styani",
+        "matchedName": "Chimarrogale styani",
+        "granularity": "96.5 km Behrmann equal-area grid vectorized to WGS84",
+        "citation": "Faurby, S., Davis, M., Pedersen, R. Ø., Schowanek, S. D., Antonelli, A., & Svenning, J.-C. (2018). PHYLACINE 1.2: The Phylogenetic Atlas of Mammal Macroecology. Ecology, 99(11), 2626. [Chimarrogale styani; key: Chimarrogale_styani]"
+      }
+    ],
+    "method": "96.5 km Behrmann equal-area grid vectorized to WGS84",
+    "updated": "2026-12-14"
+  },
+  "range": {
+    "type": "FeatureCollection",
+    "features": [
+      {
+        "type": "Feature",
+        "properties": {
+          "presence": "native",
+          "origin": "native",
+          "sourceId": "phylacine-1.2",
+          "geometryKind": "expert_polygon"
+        },
+        "geometry": {
+          "type": "Polygon",
+          "coordinates": [
+            [
+              [93, 28.27],
+              [97, 28.27],
+              [97, 24.08],
+              [99, 24.08],
+              [99, 24.91],
+              [100, 24.91],
+              [100, 25.74],
+              [103, 25.74],
+              [103, 27.42],
+              [104, 27.42],
+              [104, 29.12],
+              [106, 29.12],
+              [106, 29.99],
+              [107, 29.99],
+              [107, 30.86],
+              [108, 30.86],
+              [108, 33.52],
+              [107, 33.52],
+              [107, 34.42],
+              [106, 34.42],
+              [106, 35.34],
+              [105, 35.34],
+              [105, 36.26],
+              [103, 36.26],
+              [103, 35.34],
+              [101, 35.34],
+              [101, 34.42],
+              [100, 34.42],
+              [100, 35.34],
+              [97, 35.34],
+              [97, 33.52],
+              [96, 33.52],
+              [96, 32.62],
+              [95, 32.62],
+              [95, 31.74],
+              [94, 31.74],
+              [94, 29.99],
+              [93, 29.99],
+              [93, 28.27]
+            ]
+          ]
+        }
+      }
+    ]
+  }
+}

@@ -1,0 +1,90 @@
+{
+  "schemaVersion": 1,
+  "taxid": 356665,
+  "scientificName": "Saguinus niger",
+  "primarySource": "phylacine-1.2",
+  "geometryKind": "expert_polygon",
+  "bbox": [-53, -9.7, -43, 0.1],
+  "centroid": [-48.53, -4.24],
+  "summary": {
+    "areaKm2": 844592,
+    "bbox": [-53, -9.7, -43, 0.1],
+    "centroid": [-48.53, -4.24],
+    "realms": ["terrestrial"],
+    "realm": "terrestrial",
+    "iucnStatus": null,
+    "quality": "expert"
+  },
+  "provenance": {
+    "sources": [
+      {
+        "sourceId": "phylacine-1.2",
+        "role": "range",
+        "sourceName": "PHYLACINE 1.2.1 (Current Mammal Ranges)",
+        "shortLabel": "PHYLACINE 1.2",
+        "sourceUrl": "https://github.com/MegaPast2Future/PHYLACINE_1.2/blob/master/Data/Ranges/Current/Saguinus_niger.tif",
+        "license": "CC-BY-4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+        "datasetVersion": "1.2.1",
+        "fetchedAt": "2026-12-14",
+        "matchMethod": "exact_binomial",
+        "externalTaxonKey": "Saguinus_niger",
+        "matchedName": "Saguinus niger",
+        "granularity": "96.5 km Behrmann equal-area grid vectorized to WGS84",
+        "citation": "Faurby, S., Davis, M., Pedersen, R. Ø., Schowanek, S. D., Antonelli, A., & Svenning, J.-C. (2018). PHYLACINE 1.2: The Phylogenetic Atlas of Mammal Macroecology. Ecology, 99(11), 2626. [Saguinus niger; key: Saguinus_niger]"
+      }
+    ],
+    "method": "96.5 km Behrmann equal-area grid vectorized to WGS84",
+    "updated": "2026-12-14"
+  },
+  "range": {
+    "type": "FeatureCollection",
+    "features": [
+      {
+        "type": "Feature",
+        "properties": {
+          "presence": "native",
+          "origin": "native",
+          "sourceId": "phylacine-1.2",
+          "geometryKind": "expert_polygon"
+        },
+        "geometry": {
+          "type": "Polygon",
+          "coordinates": [
+            [
+              [-53, -6.67],
+              [-52, -6.67],
+              [-52, -9.7],
+              [-50, -9.7],
+              [-50, -8.18],
+              [-49, -8.18],
+              [-49, -7.43],
+              [-48, -7.43],
+              [-48, -6.67],
+              [-47, -6.67],
+              [-47, -7.43],
+              [-44, -7.43],
+              [-44, -5.91],
+              [-43, -5.91],
+              [-43, -3.65],
+              [-44, -3.65],
+              [-44, -1.4],
+              [-45, -1.4],
+              [-45, -0.65],
+              [-47, -0.65],
+              [-47, 0.1],
+              [-48, 0.1],
+              [-48, -0.65],
+              [-49, -0.65],
+              [-49, 0.1],
+              [-52, 0.1],
+              [-52, -1.4],
+              [-53, -1.4],
+              [-53, -6.67]
+            ]
+          ]
+        }
+      }
+    ]
+  }
+}

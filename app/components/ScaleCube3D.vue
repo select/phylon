@@ -17,6 +17,7 @@ import {
   type ScaleReference,
 } from '~/utils/scaleReferences'
 import type { ScaleSceneHandle } from '~/utils/scaleScene'
+import type { TaxaModelEntry } from '~/utils/taxaModels'
 
 const props = withDefaults(
   defineProps<{
@@ -30,11 +31,20 @@ const props = withDefaults(
     /** One-line explanation of what the cube represents. */
     cubeNote?: string | null
     references: readonly ScaleReference[]
+    /** Optional 3D GLB model from `public/models/taxa/` rendered instead of the plain cube. */
+    subjectModel?: TaxaModelEntry | null
+    subjectModelMatch?: 'exact' | 'clade' | null
     /** Accent hue for the cube; desaturated in the scene. */
     accent?: string
     ariaLabel?: string
   }>(),
-  { cubeNote: null, accent: '#2383e2', ariaLabel: '3D scale comparison' }
+  {
+    cubeNote: null,
+    subjectModel: null,
+    subjectModelMatch: null,
+    accent: '#2383e2',
+    ariaLabel: '3D scale comparison',
+  }
 )
 
 const hostEl = ref<HTMLDivElement | null>(null)
@@ -46,13 +56,20 @@ const status = ref<'loading' | 'ready' | 'unsupported'>('loading')
 const modelLoading = ref(false)
 const runtimeConfig = useRuntimeConfig()
 const modelBaseUrl = `${runtimeConfig.app.baseURL.replace(/\/?$/, '/')}models/scale/`
+const taxaBaseUrl = `${runtimeConfig.app.baseURL.replace(/\/?$/, '/')}models/taxa/`
+const subjectModelUrl = computed(() =>
+  props.subjectModel ? `${taxaBaseUrl}${props.subjectModel.taxid}.glb` : null
+)
 
-const lengthM = computed(() => props.boxM[0])
+const lengthM = computed(() => (props.subjectModel ? Math.max(...props.boxM) : props.boxM[0]))
 const isCube = computed(() => {
+  if (props.subjectModel) return false
   const [x, y, z] = props.boxM
   return Math.abs(x - y) / x < 0.01 && Math.abs(x - z) / x < 0.01
 })
-const shapeWord = computed(() => (isCube.value ? 'cube edge' : 'cuboid length'))
+const shapeWord = computed(() =>
+  props.subjectModel ? 'organism length' : isCube.value ? 'cube edge' : 'cuboid length'
+)
 
 const autoIndex = computed(() => closestReferenceIndex(props.references, lengthM.value))
 const selectedIndex = ref(autoIndex.value)
@@ -109,7 +126,9 @@ let disposed = false
 let themeObserver: MutationObserver | null = null
 
 function pushComparison() {
-  if (handle.value && reference.value) handle.value.setComparison(props.boxM, reference.value)
+  if (handle.value && reference.value) {
+    handle.value.setComparison(props.boxM, reference.value, subjectModelUrl.value)
+  }
 }
 
 onMounted(async () => {
@@ -146,7 +165,7 @@ onMounted(async () => {
   }
 })
 
-watch([() => props.boxM.join(), reference], pushComparison)
+watch([() => props.boxM.join(), reference, subjectModelUrl], pushComparison)
 watch(
   () => props.accent,
   a => handle.value?.setAccent(a)
@@ -314,8 +333,29 @@ onBeforeUnmount(() => {
       <p v-if="cubeNote" class="mt-1 text-[10.5px] leading-relaxed text-theme-textmuted/80">
         {{ cubeNote }}
       </p>
+      <p v-if="subjectModel" class="mt-1 text-[9.5px] leading-relaxed text-theme-textmuted/60">
+        Subject 3D model:
+        <a
+          :href="subjectModel.sourceUrl"
+          target="_blank"
+          rel="noopener noreferrer"
+          class="underline decoration-theme-textmuted/30 underline-offset-2 hover:text-theme-text"
+          >{{ subjectModel.title }}</a
+        >
+        <template v-if="subjectModelMatch === 'clade'">
+          ({{ subjectModel.scientificName }})
+        </template>
+        by {{ subjectModel.author }},
+        <a
+          :href="subjectModel.licenceUrl"
+          target="_blank"
+          rel="noopener noreferrer"
+          class="underline decoration-theme-textmuted/30 underline-offset-2 hover:text-theme-text"
+          >{{ subjectModel.licence }}</a
+        >
+      </p>
       <p v-if="credit" class="mt-1 text-[9.5px] leading-relaxed text-theme-textmuted/60">
-        3D model:
+        {{ subjectModel ? 'Reference 3D model:' : '3D model:' }}
         <a
           :href="credit.url"
           target="_blank"

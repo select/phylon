@@ -1,0 +1,84 @@
+{
+  "schemaVersion": 1,
+  "taxid": 856705,
+  "scientificName": "Gerbillus latastei",
+  "primarySource": "phylacine-1.2",
+  "geometryKind": "expert_polygon",
+  "bbox": [8, 29.12, 20, 35.34],
+  "centroid": [12.81, 31.81],
+  "summary": {
+    "areaKm2": 380758,
+    "bbox": [8, 29.12, 20, 35.34],
+    "centroid": [12.81, 31.81],
+    "realms": ["terrestrial"],
+    "realm": "terrestrial",
+    "iucnStatus": null,
+    "quality": "expert"
+  },
+  "provenance": {
+    "sources": [
+      {
+        "sourceId": "phylacine-1.2",
+        "role": "range",
+        "sourceName": "PHYLACINE 1.2.1 (Current Mammal Ranges)",
+        "shortLabel": "PHYLACINE 1.2",
+        "sourceUrl": "https://github.com/MegaPast2Future/PHYLACINE_1.2/blob/master/Data/Ranges/Current/Gerbillus_latastei.tif",
+        "license": "CC-BY-4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+        "datasetVersion": "1.2.1",
+        "fetchedAt": "2026-12-14",
+        "matchMethod": "exact_binomial",
+        "externalTaxonKey": "Gerbillus_latastei",
+        "matchedName": "Gerbillus latastei",
+        "granularity": "96.5 km Behrmann equal-area grid vectorized to WGS84",
+        "citation": "Faurby, S., Davis, M., Pedersen, R. Ø., Schowanek, S. D., Antonelli, A., & Svenning, J.-C. (2018). PHYLACINE 1.2: The Phylogenetic Atlas of Mammal Macroecology. Ecology, 99(11), 2626. [Gerbillus latastei; key: Gerbillus_latastei]"
+      }
+    ],
+    "method": "96.5 km Behrmann equal-area grid vectorized to WGS84",
+    "updated": "2026-12-14"
+  },
+  "range": {
+    "type": "FeatureCollection",
+    "features": [
+      {
+        "type": "Feature",
+        "properties": {
+          "presence": "native",
+          "origin": "native",
+          "sourceId": "phylacine-1.2",
+          "geometryKind": "expert_polygon"
+        },
+        "geometry": {
+          "type": "Polygon",
+          "coordinates": [
+            [
+              [8, 32.62],
+              [9, 32.62],
+              [9, 29.12],
+              [11, 29.12],
+              [11, 29.99],
+              [12, 29.99],
+              [12, 30.86],
+              [15, 30.86],
+              [15, 29.99],
+              [17, 29.99],
+              [17, 29.12],
+              [20, 29.12],
+              [20, 30.86],
+              [18, 30.86],
+              [18, 31.74],
+              [16, 31.74],
+              [16, 32.62],
+              [14, 32.62],
+              [14, 33.52],
+              [11, 33.52],
+              [11, 35.34],
+              [8, 35.34],
+              [8, 32.62]
+            ]
+          ]
+        }
+      }
+    ]
+  }
+}

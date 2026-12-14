@@ -1,0 +1,72 @@
+{
+  "schemaVersion": 1,
+  "taxid": 3370900,
+  "scientificName": "Thomasomys cinereiventer",
+  "primarySource": "phylacine-1.2",
+  "geometryKind": "expert_polygon",
+  "bbox": [-78, 0.1, -75, 6.88],
+  "centroid": [-76.38, 3.13],
+  "summary": {
+    "areaKm2": 157952,
+    "bbox": [-78, 0.1, -75, 6.88],
+    "centroid": [-76.38, 3.13],
+    "realms": ["terrestrial"],
+    "realm": "terrestrial",
+    "iucnStatus": null,
+    "quality": "expert"
+  },
+  "provenance": {
+    "sources": [
+      {
+        "sourceId": "phylacine-1.2",
+        "role": "range",
+        "sourceName": "PHYLACINE 1.2.1 (Current Mammal Ranges)",
+        "shortLabel": "PHYLACINE 1.2",
+        "sourceUrl": "https://github.com/MegaPast2Future/PHYLACINE_1.2/blob/master/Data/Ranges/Current/Thomasomys_cinereiventer.tif",
+        "license": "CC-BY-4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+        "datasetVersion": "1.2.1",
+        "fetchedAt": "2026-12-14",
+        "matchMethod": "exact_binomial",
+        "externalTaxonKey": "Thomasomys_cinereiventer",
+        "matchedName": "Thomasomys cinereiventer",
+        "granularity": "96.5 km Behrmann equal-area grid vectorized to WGS84",
+        "citation": "Faurby, S., Davis, M., Pedersen, R. Ø., Schowanek, S. D., Antonelli, A., & Svenning, J.-C. (2018). PHYLACINE 1.2: The Phylogenetic Atlas of Mammal Macroecology. Ecology, 99(11), 2626. [Thomasomys cinereiventer; key: Thomasomys_cinereiventer]"
+      }
+    ],
+    "method": "96.5 km Behrmann equal-area grid vectorized to WGS84",
+    "updated": "2026-12-14"
+  },
+  "range": {
+    "type": "FeatureCollection",
+    "features": [
+      {
+        "type": "Feature",
+        "properties": {
+          "presence": "native",
+          "origin": "native",
+          "sourceId": "phylacine-1.2",
+          "geometryKind": "expert_polygon"
+        },
+        "geometry": {
+          "type": "Polygon",
+          "coordinates": [
+            [
+              [-78, 0.1],
+              [-76, 0.1],
+              [-76, 2.36],
+              [-75, 2.36],
+              [-75, 6.88],
+              [-76, 6.88],
+              [-76, 5.37],
+              [-77, 5.37],
+              [-77, 3.11],
+              [-78, 3.11],
+              [-78, 0.1]
+            ]
+          ]
+        }
+      }
+    ]
+  }
+}

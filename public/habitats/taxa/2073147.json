@@ -1,0 +1,91 @@
+{
+  "schemaVersion": 1,
+  "taxid": 2073147,
+  "scientificName": "Vernaya fulva",
+  "primarySource": "phylacine-1.2",
+  "geometryKind": "expert_polygon",
+  "bbox": [97, 23.26, 109, 35.34],
+  "centroid": [100.09, 26.33],
+  "summary": {
+    "areaKm2": 547882,
+    "bbox": [97, 23.26, 109, 35.34],
+    "centroid": [100.09, 26.33],
+    "realms": ["terrestrial"],
+    "realm": "terrestrial",
+    "iucnStatus": null,
+    "quality": "expert"
+  },
+  "provenance": {
+    "sources": [
+      {
+        "sourceId": "phylacine-1.2",
+        "role": "range",
+        "sourceName": "PHYLACINE 1.2.1 (Current Mammal Ranges)",
+        "shortLabel": "PHYLACINE 1.2",
+        "sourceUrl": "https://github.com/MegaPast2Future/PHYLACINE_1.2/blob/master/Data/Ranges/Current/Vernaya_fulva.tif",
+        "license": "CC-BY-4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+        "datasetVersion": "1.2.1",
+        "fetchedAt": "2026-12-14",
+        "matchMethod": "exact_binomial",
+        "externalTaxonKey": "Vernaya_fulva",
+        "matchedName": "Vernaya fulva",
+        "granularity": "96.5 km Behrmann equal-area grid vectorized to WGS84",
+        "citation": "Faurby, S., Davis, M., Pedersen, R. Ø., Schowanek, S. D., Antonelli, A., & Svenning, J.-C. (2018). PHYLACINE 1.2: The Phylogenetic Atlas of Mammal Macroecology. Ecology, 99(11), 2626. [Vernaya fulva; key: Vernaya_fulva]"
+      }
+    ],
+    "method": "96.5 km Behrmann equal-area grid vectorized to WGS84",
+    "updated": "2026-12-14"
+  },
+  "range": {
+    "type": "FeatureCollection",
+    "features": [
+      {
+        "type": "Feature",
+        "properties": {
+          "presence": "native",
+          "origin": "native",
+          "sourceId": "phylacine-1.2",
+          "geometryKind": "expert_polygon"
+        },
+        "geometry": {
+          "type": "MultiPolygon",
+          "coordinates": [
+            [
+              [
+                [97, 23.26],
+                [102, 23.26],
+                [102, 25.74],
+                [103, 25.74],
+                [103, 29.99],
+                [101, 29.99],
+                [101, 29.12],
+                [99, 29.12],
+                [99, 28.27],
+                [98, 28.27],
+                [98, 27.42],
+                [97, 27.42],
+                [97, 23.26]
+              ]
+            ],
+            [
+              [
+                [103, 30.86],
+                [105, 30.86],
+                [105, 31.74],
+                [106, 31.74],
+                [106, 32.62],
+                [109, 32.62],
+                [109, 35.34],
+                [105, 35.34],
+                [105, 34.42],
+                [103, 34.42],
+                [103, 30.86]
+              ]
+            ]
+          ]
+        }
+      }
+    ]
+  }
+}

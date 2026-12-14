@@ -1,0 +1,90 @@
+{
+  "schemaVersion": 1,
+  "taxid": 649740,
+  "scientificName": "Eumops bonariensis",
+  "primarySource": "phylacine-1.2",
+  "geometryKind": "expert_polygon",
+  "bbox": [-66, -36.01, -49, -24.68],
+  "centroid": [-58.14, -29.72],
+  "summary": {
+    "areaKm2": 1467226,
+    "bbox": [-66, -36.01, -49, -24.68],
+    "centroid": [-58.14, -29.72],
+    "realms": ["terrestrial"],
+    "realm": "terrestrial",
+    "iucnStatus": null,
+    "quality": "expert"
+  },
+  "provenance": {
+    "sources": [
+      {
+        "sourceId": "phylacine-1.2",
+        "role": "range",
+        "sourceName": "PHYLACINE 1.2.1 (Current Mammal Ranges)",
+        "shortLabel": "PHYLACINE 1.2",
+        "sourceUrl": "https://github.com/MegaPast2Future/PHYLACINE_1.2/blob/master/Data/Ranges/Current/Eumops_bonariensis.tif",
+        "license": "CC-BY-4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+        "datasetVersion": "1.2.1",
+        "fetchedAt": "2026-12-14",
+        "matchMethod": "exact_binomial",
+        "externalTaxonKey": "Eumops_bonariensis",
+        "matchedName": "Eumops bonariensis",
+        "granularity": "96.5 km Behrmann equal-area grid vectorized to WGS84",
+        "citation": "Faurby, S., Davis, M., Pedersen, R. Ø., Schowanek, S. D., Antonelli, A., & Svenning, J.-C. (2018). PHYLACINE 1.2: The Phylogenetic Atlas of Mammal Macroecology. Ecology, 99(11), 2626. [Eumops bonariensis; key: Eumops_bonariensis]"
+      }
+    ],
+    "method": "96.5 km Behrmann equal-area grid vectorized to WGS84",
+    "updated": "2026-12-14"
+  },
+  "range": {
+    "type": "FeatureCollection",
+    "features": [
+      {
+        "type": "Feature",
+        "properties": {
+          "presence": "native",
+          "origin": "native",
+          "sourceId": "phylacine-1.2",
+          "geometryKind": "expert_polygon"
+        },
+        "geometry": {
+          "type": "Polygon",
+          "coordinates": [
+            [
+              [-66, -30.62],
+              [-65, -30.62],
+              [-65, -32.38],
+              [-61, -32.38],
+              [-61, -36.01],
+              [-57, -36.01],
+              [-57, -35.09],
+              [-53, -35.09],
+              [-53, -33.27],
+              [-52, -33.27],
+              [-52, -32.38],
+              [-51, -32.38],
+              [-51, -31.49],
+              [-50, -31.49],
+              [-50, -29.75],
+              [-49, -29.75],
+              [-49, -28.89],
+              [-50, -28.89],
+              [-50, -28.03],
+              [-52, -28.03],
+              [-52, -26.34],
+              [-53, -26.34],
+              [-53, -25.51],
+              [-55, -25.51],
+              [-55, -24.68],
+              [-65, -24.68],
+              [-65, -25.51],
+              [-66, -25.51],
+              [-66, -30.62]
+            ]
+          ]
+        }
+      }
+    ]
+  }
+}

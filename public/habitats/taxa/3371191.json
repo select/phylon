@@ -1,0 +1,98 @@
+{
+  "schemaVersion": 1,
+  "taxid": 3371191,
+  "scientificName": "Mus setzeri",
+  "primarySource": "phylacine-1.2",
+  "geometryKind": "expert_polygon",
+  "bbox": [17, -25.51, 25, -12.77],
+  "centroid": [20.14, -19.42],
+  "summary": {
+    "areaKm2": 343597,
+    "bbox": [17, -25.51, 25, -12.77],
+    "centroid": [20.14, -19.42],
+    "realms": ["terrestrial"],
+    "realm": "terrestrial",
+    "iucnStatus": null,
+    "quality": "expert"
+  },
+  "provenance": {
+    "sources": [
+      {
+        "sourceId": "phylacine-1.2",
+        "role": "range",
+        "sourceName": "PHYLACINE 1.2.1 (Current Mammal Ranges)",
+        "shortLabel": "PHYLACINE 1.2",
+        "sourceUrl": "https://github.com/MegaPast2Future/PHYLACINE_1.2/blob/master/Data/Ranges/Current/Mus_setzeri.tif",
+        "license": "CC-BY-4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+        "datasetVersion": "1.2.1",
+        "fetchedAt": "2026-12-14",
+        "matchMethod": "exact_binomial",
+        "externalTaxonKey": "Mus_setzeri",
+        "matchedName": "Mus setzeri",
+        "granularity": "96.5 km Behrmann equal-area grid vectorized to WGS84",
+        "citation": "Faurby, S., Davis, M., Pedersen, R. Ø., Schowanek, S. D., Antonelli, A., & Svenning, J.-C. (2018). PHYLACINE 1.2: The Phylogenetic Atlas of Mammal Macroecology. Ecology, 99(11), 2626. [Mus setzeri; key: Mus_setzeri]"
+      }
+    ],
+    "method": "96.5 km Behrmann equal-area grid vectorized to WGS84",
+    "updated": "2026-12-14"
+  },
+  "range": {
+    "type": "FeatureCollection",
+    "features": [
+      {
+        "type": "Feature",
+        "properties": {
+          "presence": "native",
+          "origin": "native",
+          "sourceId": "phylacine-1.2",
+          "geometryKind": "expert_polygon"
+        },
+        "geometry": {
+          "type": "MultiPolygon",
+          "coordinates": [
+            [
+              [
+                [17, -20.61],
+                [19, -20.61],
+                [19, -21.42],
+                [22, -21.42],
+                [22, -19.81],
+                [23, -19.81],
+                [23, -18.22],
+                [22, -18.22],
+                [22, -17.43],
+                [19, -17.43],
+                [19, -18.22],
+                [18, -18.22],
+                [18, -19.02],
+                [17, -19.02],
+                [17, -20.61]
+              ]
+            ],
+            [
+              [
+                [22, -24.68],
+                [23, -24.68],
+                [23, -25.51],
+                [25, -25.51],
+                [25, -23.86],
+                [22, -23.86],
+                [22, -24.68]
+              ]
+            ],
+            [
+              [
+                [22, -16.65],
+                [24, -16.65],
+                [24, -12.77],
+                [22, -12.77],
+                [22, -16.65]
+              ]
+            ]
+          ]
+        }
+      }
+    ]
+  }
+}

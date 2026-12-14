@@ -1,0 +1,86 @@
+{
+  "schemaVersion": 1,
+  "taxid": 92537,
+  "scientificName": "Dicrostonyx richardsoni",
+  "primarySource": "phylacine-1.2",
+  "geometryKind": "expert_polygon",
+  "bbox": [-112, 55.83, -91, 64.96],
+  "centroid": [-100.3, 60.89],
+  "summary": {
+    "areaKm2": 612580,
+    "bbox": [-112, 55.83, -91, 64.96],
+    "centroid": [-100.3, 60.89],
+    "realms": ["terrestrial"],
+    "realm": "terrestrial",
+    "iucnStatus": null,
+    "quality": "expert"
+  },
+  "provenance": {
+    "sources": [
+      {
+        "sourceId": "phylacine-1.2",
+        "role": "range",
+        "sourceName": "PHYLACINE 1.2.1 (Current Mammal Ranges)",
+        "shortLabel": "PHYLACINE 1.2",
+        "sourceUrl": "https://github.com/MegaPast2Future/PHYLACINE_1.2/blob/master/Data/Ranges/Current/Dicrostonyx_richardsoni.tif",
+        "license": "CC-BY-4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+        "datasetVersion": "1.2.1",
+        "fetchedAt": "2026-12-14",
+        "matchMethod": "exact_binomial",
+        "externalTaxonKey": "Dicrostonyx_richardsoni",
+        "matchedName": "Dicrostonyx richardsoni",
+        "granularity": "96.5 km Behrmann equal-area grid vectorized to WGS84",
+        "citation": "Faurby, S., Davis, M., Pedersen, R. Ø., Schowanek, S. D., Antonelli, A., & Svenning, J.-C. (2018). PHYLACINE 1.2: The Phylogenetic Atlas of Mammal Macroecology. Ecology, 99(11), 2626. [Dicrostonyx richardsoni; key: Dicrostonyx_richardsoni]"
+      }
+    ],
+    "method": "96.5 km Behrmann equal-area grid vectorized to WGS84",
+    "updated": "2026-12-14"
+  },
+  "range": {
+    "type": "FeatureCollection",
+    "features": [
+      {
+        "type": "Feature",
+        "properties": {
+          "presence": "native",
+          "origin": "native",
+          "sourceId": "phylacine-1.2",
+          "geometryKind": "expert_polygon"
+        },
+        "geometry": {
+          "type": "Polygon",
+          "coordinates": [
+            [
+              [-112, 61.62],
+              [-110, 61.62],
+              [-110, 60.08],
+              [-105, 60.08],
+              [-105, 58.61],
+              [-102, 58.61],
+              [-102, 57.19],
+              [-96, 57.19],
+              [-96, 55.83],
+              [-94, 55.83],
+              [-94, 57.19],
+              [-92, 57.19],
+              [-92, 58.61],
+              [-94, 58.61],
+              [-94, 60.08],
+              [-93, 60.08],
+              [-93, 61.62],
+              [-91, 61.62],
+              [-91, 63.24],
+              [-98, 63.24],
+              [-98, 64.96],
+              [-103, 64.96],
+              [-103, 63.24],
+              [-112, 63.24],
+              [-112, 61.62]
+            ]
+          ]
+        }
+      }
+    ]
+  }
+}

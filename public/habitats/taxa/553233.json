@@ -1,0 +1,80 @@
+{
+  "schemaVersion": 1,
+  "taxid": 553233,
+  "scientificName": "Abrothrix lanosus",
+  "primarySource": "phylacine-1.2",
+  "geometryKind": "expert_polygon",
+  "bbox": [-75, -55.47, -67, -49.31],
+  "centroid": [-70.67, -52.36],
+  "summary": {
+    "areaKm2": 157837,
+    "bbox": [-75, -55.47, -67, -49.31],
+    "centroid": [-70.67, -52.36],
+    "realms": ["terrestrial"],
+    "realm": "terrestrial",
+    "iucnStatus": null,
+    "quality": "expert"
+  },
+  "provenance": {
+    "sources": [
+      {
+        "sourceId": "phylacine-1.2",
+        "role": "range",
+        "sourceName": "PHYLACINE 1.2.1 (Current Mammal Ranges)",
+        "shortLabel": "PHYLACINE 1.2",
+        "sourceUrl": "https://github.com/MegaPast2Future/PHYLACINE_1.2/blob/master/Data/Ranges/Current/Abrothrix_lanosus.tif",
+        "license": "CC-BY-4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+        "datasetVersion": "1.2.1",
+        "fetchedAt": "2026-12-14",
+        "matchMethod": "exact_binomial",
+        "externalTaxonKey": "Abrothrix_lanosus",
+        "matchedName": "Abrothrix lanosus",
+        "granularity": "96.5 km Behrmann equal-area grid vectorized to WGS84",
+        "citation": "Faurby, S., Davis, M., Pedersen, R. Ø., Schowanek, S. D., Antonelli, A., & Svenning, J.-C. (2018). PHYLACINE 1.2: The Phylogenetic Atlas of Mammal Macroecology. Ecology, 99(11), 2626. [Abrothrix lanosus; key: Abrothrix_lanosus]"
+      }
+    ],
+    "method": "96.5 km Behrmann equal-area grid vectorized to WGS84",
+    "updated": "2026-12-14"
+  },
+  "range": {
+    "type": "FeatureCollection",
+    "features": [
+      {
+        "type": "Feature",
+        "properties": {
+          "presence": "native",
+          "origin": "native",
+          "sourceId": "phylacine-1.2",
+          "geometryKind": "expert_polygon"
+        },
+        "geometry": {
+          "type": "Polygon",
+          "coordinates": [
+            [
+              [-75, -51.67],
+              [-73, -51.67],
+              [-73, -52.9],
+              [-71, -52.9],
+              [-71, -54.16],
+              [-69, -54.16],
+              [-69, -55.47],
+              [-67, -55.47],
+              [-67, -52.9],
+              [-68, -52.9],
+              [-68, -51.67],
+              [-71, -51.67],
+              [-71, -50.48],
+              [-72, -50.48],
+              [-72, -49.31],
+              [-74, -49.31],
+              [-74, -50.48],
+              [-75, -50.48],
+              [-75, -51.67]
+            ]
+          ]
+        }
+      }
+    ]
+  }
+}

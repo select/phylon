@@ -1,0 +1,88 @@
+{
+  "schemaVersion": 1,
+  "taxid": 10075,
+  "scientificName": "Akodon mollis",
+  "primarySource": "phylacine-1.2",
+  "geometryKind": "expert_polygon",
+  "bbox": [-81, -12.77, -74, 0.1],
+  "centroid": [-77.82, -6.26],
+  "summary": {
+    "areaKm2": 482641,
+    "bbox": [-81, -12.77, -74, 0.1],
+    "centroid": [-77.82, -6.26],
+    "realms": ["terrestrial"],
+    "realm": "terrestrial",
+    "iucnStatus": null,
+    "quality": "expert"
+  },
+  "provenance": {
+    "sources": [
+      {
+        "sourceId": "phylacine-1.2",
+        "role": "range",
+        "sourceName": "PHYLACINE 1.2.1 (Current Mammal Ranges)",
+        "shortLabel": "PHYLACINE 1.2",
+        "sourceUrl": "https://github.com/MegaPast2Future/PHYLACINE_1.2/blob/master/Data/Ranges/Current/Akodon_mollis.tif",
+        "license": "CC-BY-4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+        "datasetVersion": "1.2.1",
+        "fetchedAt": "2026-12-14",
+        "matchMethod": "exact_binomial",
+        "externalTaxonKey": "Akodon_mollis",
+        "matchedName": "Akodon mollis",
+        "granularity": "96.5 km Behrmann equal-area grid vectorized to WGS84",
+        "citation": "Faurby, S., Davis, M., Pedersen, R. Ø., Schowanek, S. D., Antonelli, A., & Svenning, J.-C. (2018). PHYLACINE 1.2: The Phylogenetic Atlas of Mammal Macroecology. Ecology, 99(11), 2626. [Akodon mollis; key: Akodon_mollis]"
+      }
+    ],
+    "method": "96.5 km Behrmann equal-area grid vectorized to WGS84",
+    "updated": "2026-12-14"
+  },
+  "range": {
+    "type": "FeatureCollection",
+    "features": [
+      {
+        "type": "Feature",
+        "properties": {
+          "presence": "native",
+          "origin": "native",
+          "sourceId": "phylacine-1.2",
+          "geometryKind": "expert_polygon"
+        },
+        "geometry": {
+          "type": "Polygon",
+          "coordinates": [
+            [
+              [-81, -5.16],
+              [-80, -5.16],
+              [-80, -8.18],
+              [-79, -8.18],
+              [-79, -8.94],
+              [-78, -8.94],
+              [-78, -11.23],
+              [-76, -11.23],
+              [-76, -12.77],
+              [-74, -12.77],
+              [-74, -11.23],
+              [-75, -11.23],
+              [-75, -8.18],
+              [-76, -8.18],
+              [-76, -6.67],
+              [-77, -6.67],
+              [-77, -5.16],
+              [-78, -5.16],
+              [-78, -3.65],
+              [-77, -3.65],
+              [-77, 0.1],
+              [-79, 0.1],
+              [-79, -0.65],
+              [-80, -0.65],
+              [-80, -2.9],
+              [-81, -2.9],
+              [-81, -5.16]
+            ]
+          ]
+        }
+      }
+    ]
+  }
+}

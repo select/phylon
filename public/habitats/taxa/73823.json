@@ -1,0 +1,114 @@
+{
+  "schemaVersion": 1,
+  "taxid": 73823,
+  "scientificName": "Tetracerus quadricornis",
+  "primarySource": "phylacine-1.2",
+  "geometryKind": "expert_polygon",
+  "bbox": [70, 11.44, 88, 29.99],
+  "centroid": [78.77, 21.79],
+  "summary": {
+    "areaKm2": 2470121,
+    "bbox": [70, 11.44, 88, 29.99],
+    "centroid": [78.77, 21.79],
+    "realms": ["terrestrial"],
+    "realm": "terrestrial",
+    "iucnStatus": null,
+    "quality": "expert"
+  },
+  "provenance": {
+    "sources": [
+      {
+        "sourceId": "phylacine-1.2",
+        "role": "range",
+        "sourceName": "PHYLACINE 1.2.1 (Current Mammal Ranges)",
+        "shortLabel": "PHYLACINE 1.2",
+        "sourceUrl": "https://github.com/MegaPast2Future/PHYLACINE_1.2/blob/master/Data/Ranges/Current/Tetracerus_quadricornis.tif",
+        "license": "CC-BY-4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+        "datasetVersion": "1.2.1",
+        "fetchedAt": "2026-12-14",
+        "matchMethod": "exact_binomial",
+        "externalTaxonKey": "Tetracerus_quadricornis",
+        "matchedName": "Tetracerus quadricornis",
+        "granularity": "96.5 km Behrmann equal-area grid vectorized to WGS84",
+        "citation": "Faurby, S., Davis, M., Pedersen, R. Ø., Schowanek, S. D., Antonelli, A., & Svenning, J.-C. (2018). PHYLACINE 1.2: The Phylogenetic Atlas of Mammal Macroecology. Ecology, 99(11), 2626. [Tetracerus quadricornis; key: Tetracerus_quadricornis]"
+      }
+    ],
+    "method": "96.5 km Behrmann equal-area grid vectorized to WGS84",
+    "updated": "2026-12-14"
+  },
+  "range": {
+    "type": "FeatureCollection",
+    "features": [
+      {
+        "type": "Feature",
+        "properties": {
+          "presence": "native",
+          "origin": "native",
+          "sourceId": "phylacine-1.2",
+          "geometryKind": "expert_polygon"
+        },
+        "geometry": {
+          "type": "Polygon",
+          "coordinates": [
+            [
+              [70, 20.03],
+              [72, 20.03],
+              [72, 17.65],
+              [73, 17.65],
+              [73, 14.52],
+              [74, 14.52],
+              [74, 12.21],
+              [76, 12.21],
+              [76, 11.44],
+              [77, 11.44],
+              [77, 12.21],
+              [78, 12.21],
+              [78, 12.98],
+              [79, 12.98],
+              [79, 13.75],
+              [80, 13.75],
+              [80, 14.52],
+              [81, 14.52],
+              [81, 15.3],
+              [82, 15.3],
+              [82, 16.08],
+              [83, 16.08],
+              [83, 16.86],
+              [84, 16.86],
+              [84, 17.65],
+              [85, 17.65],
+              [85, 18.44],
+              [86, 18.44],
+              [86, 19.23],
+              [87, 19.23],
+              [87, 20.03],
+              [88, 20.03],
+              [88, 22.45],
+              [87, 22.45],
+              [87, 26.57],
+              [86, 26.57],
+              [86, 27.42],
+              [84, 27.42],
+              [84, 28.27],
+              [83, 28.27],
+              [83, 29.12],
+              [81, 29.12],
+              [81, 29.99],
+              [74, 29.99],
+              [74, 29.12],
+              [73, 29.12],
+              [73, 27.42],
+              [72, 27.42],
+              [72, 21.64],
+              [71, 21.64],
+              [71, 22.45],
+              [70, 22.45],
+              [70, 20.03]
+            ]
+          ]
+        }
+      }
+    ]
+  }
+}

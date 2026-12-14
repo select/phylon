@@ -1,0 +1,124 @@
+{
+  "schemaVersion": 1,
+  "taxid": 360159,
+  "scientificName": "Plecotus sacrimontis",
+  "primarySource": "phylacine-1.2",
+  "geometryKind": "expert_polygon",
+  "bbox": [132, 32.62, 149, 46.27],
+  "centroid": [138.4, 35.97],
+  "summary": {
+    "areaKm2": 566481,
+    "bbox": [132, 32.62, 149, 46.27],
+    "centroid": [138.4, 35.97],
+    "realms": ["terrestrial"],
+    "realm": "terrestrial",
+    "iucnStatus": null,
+    "quality": "expert"
+  },
+  "provenance": {
+    "sources": [
+      {
+        "sourceId": "phylacine-1.2",
+        "role": "range",
+        "sourceName": "PHYLACINE 1.2.1 (Current Mammal Ranges)",
+        "shortLabel": "PHYLACINE 1.2",
+        "sourceUrl": "https://github.com/MegaPast2Future/PHYLACINE_1.2/blob/master/Data/Ranges/Current/Plecotus_sacrimontis.tif",
+        "license": "CC-BY-4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+        "datasetVersion": "1.2.1",
+        "fetchedAt": "2026-12-14",
+        "matchMethod": "exact_binomial",
+        "externalTaxonKey": "Plecotus_sacrimontis",
+        "matchedName": "Plecotus sacrimontis",
+        "granularity": "96.5 km Behrmann equal-area grid vectorized to WGS84",
+        "citation": "Faurby, S., Davis, M., Pedersen, R. Ø., Schowanek, S. D., Antonelli, A., & Svenning, J.-C. (2018). PHYLACINE 1.2: The Phylogenetic Atlas of Mammal Macroecology. Ecology, 99(11), 2626. [Plecotus sacrimontis; key: Plecotus_sacrimontis]"
+      }
+    ],
+    "method": "96.5 km Behrmann equal-area grid vectorized to WGS84",
+    "updated": "2026-12-14"
+  },
+  "range": {
+    "type": "FeatureCollection",
+    "features": [
+      {
+        "type": "Feature",
+        "properties": {
+          "presence": "native",
+          "origin": "native",
+          "sourceId": "phylacine-1.2",
+          "geometryKind": "expert_polygon"
+        },
+        "geometry": {
+          "type": "MultiPolygon",
+          "coordinates": [
+            [
+              [
+                [132, 32.62],
+                [134, 32.62],
+                [134, 33.52],
+                [132, 33.52],
+                [132, 32.62]
+              ]
+            ],
+            [
+              [
+                [134, 33.52],
+                [135, 33.52],
+                [135, 32.62],
+                [137, 32.62],
+                [137, 33.52],
+                [139, 33.52],
+                [139, 34.42],
+                [141, 34.42],
+                [141, 36.26],
+                [142, 36.26],
+                [142, 39.11],
+                [139, 39.11],
+                [139, 38.15],
+                [137, 38.15],
+                [137, 37.2],
+                [136, 37.2],
+                [136, 36.26],
+                [135, 36.26],
+                [135, 35.34],
+                [136, 35.34],
+                [136, 34.42],
+                [134, 34.42],
+                [134, 33.52]
+              ]
+            ],
+            [
+              [
+                [139, 41.07],
+                [144, 41.07],
+                [144, 42.08],
+                [146, 42.08],
+                [146, 43.1],
+                [147, 43.1],
+                [147, 44.14],
+                [149, 44.14],
+                [149, 46.27],
+                [148, 46.27],
+                [148, 45.19],
+                [146, 45.19],
+                [146, 44.14],
+                [144, 44.14],
+                [144, 45.19],
+                [142, 45.19],
+                [142, 46.27],
+                [141, 46.27],
+                [141, 45.19],
+                [140, 45.19],
+                [140, 44.14],
+                [141, 44.14],
+                [141, 43.1],
+                [139, 43.1],
+                [139, 41.07]
+              ]
+            ]
+          ]
+        }
+      }
+    ]
+  }
+}

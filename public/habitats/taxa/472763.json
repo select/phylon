@@ -1,0 +1,84 @@
+{
+  "schemaVersion": 1,
+  "taxid": 472763,
+  "scientificName": "Rattus steini",
+  "primarySource": "phylacine-1.2",
+  "geometryKind": "expert_polygon",
+  "bbox": [135, -8.94, 148, -2.9],
+  "centroid": [142.3, -5.22],
+  "summary": {
+    "areaKm2": 454939,
+    "bbox": [135, -8.94, 148, -2.9],
+    "centroid": [142.3, -5.22],
+    "realms": ["terrestrial"],
+    "realm": "terrestrial",
+    "iucnStatus": null,
+    "quality": "expert"
+  },
+  "provenance": {
+    "sources": [
+      {
+        "sourceId": "phylacine-1.2",
+        "role": "range",
+        "sourceName": "PHYLACINE 1.2.1 (Current Mammal Ranges)",
+        "shortLabel": "PHYLACINE 1.2",
+        "sourceUrl": "https://github.com/MegaPast2Future/PHYLACINE_1.2/blob/master/Data/Ranges/Current/Rattus_steini.tif",
+        "license": "CC-BY-4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+        "datasetVersion": "1.2.1",
+        "fetchedAt": "2026-12-14",
+        "matchMethod": "exact_binomial",
+        "externalTaxonKey": "Rattus_steini",
+        "matchedName": "Rattus steini",
+        "granularity": "96.5 km Behrmann equal-area grid vectorized to WGS84",
+        "citation": "Faurby, S., Davis, M., Pedersen, R. Ø., Schowanek, S. D., Antonelli, A., & Svenning, J.-C. (2018). PHYLACINE 1.2: The Phylogenetic Atlas of Mammal Macroecology. Ecology, 99(11), 2626. [Rattus steini; key: Rattus_steini]"
+      }
+    ],
+    "method": "96.5 km Behrmann equal-area grid vectorized to WGS84",
+    "updated": "2026-12-14"
+  },
+  "range": {
+    "type": "FeatureCollection",
+    "features": [
+      {
+        "type": "Feature",
+        "properties": {
+          "presence": "native",
+          "origin": "native",
+          "sourceId": "phylacine-1.2",
+          "geometryKind": "expert_polygon"
+        },
+        "geometry": {
+          "type": "Polygon",
+          "coordinates": [
+            [
+              [135, -4.41],
+              [137, -4.41],
+              [137, -5.16],
+              [140, -5.16],
+              [140, -5.91],
+              [142, -5.91],
+              [142, -7.43],
+              [145, -7.43],
+              [145, -8.18],
+              [147, -8.18],
+              [147, -8.94],
+              [148, -8.94],
+              [148, -5.91],
+              [147, -5.91],
+              [147, -5.16],
+              [146, -5.16],
+              [146, -4.41],
+              [143, -4.41],
+              [143, -3.65],
+              [144, -3.65],
+              [144, -2.9],
+              [135, -2.9],
+              [135, -4.41]
+            ]
+          ]
+        }
+      }
+    ]
+  }
+}

@@ -1,0 +1,114 @@
+{
+  "schemaVersion": 1,
+  "taxid": 10007,
+  "scientificName": "Sciurus aberti",
+  "primarySource": "phylacine-1.2",
+  "geometryKind": "expert_polygon",
+  "bbox": [-113, 22.45, -104, 41.07],
+  "centroid": [-108.11, 36.12],
+  "summary": {
+    "areaKm2": 649896,
+    "bbox": [-113, 22.45, -104, 41.07],
+    "centroid": [-108.11, 36.12],
+    "realms": ["terrestrial"],
+    "realm": "terrestrial",
+    "iucnStatus": null,
+    "quality": "expert"
+  },
+  "provenance": {
+    "sources": [
+      {
+        "sourceId": "phylacine-1.2",
+        "role": "range",
+        "sourceName": "PHYLACINE 1.2.1 (Current Mammal Ranges)",
+        "shortLabel": "PHYLACINE 1.2",
+        "sourceUrl": "https://github.com/MegaPast2Future/PHYLACINE_1.2/blob/master/Data/Ranges/Current/Sciurus_aberti.tif",
+        "license": "CC-BY-4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+        "datasetVersion": "1.2.1",
+        "fetchedAt": "2026-12-14",
+        "matchMethod": "exact_binomial",
+        "externalTaxonKey": "Sciurus_aberti",
+        "matchedName": "Sciurus aberti",
+        "granularity": "96.5 km Behrmann equal-area grid vectorized to WGS84",
+        "citation": "Faurby, S., Davis, M., Pedersen, R. Ø., Schowanek, S. D., Antonelli, A., & Svenning, J.-C. (2018). PHYLACINE 1.2: The Phylogenetic Atlas of Mammal Macroecology. Ecology, 99(11), 2626. [Sciurus aberti; key: Sciurus_aberti]"
+      }
+    ],
+    "method": "96.5 km Behrmann equal-area grid vectorized to WGS84",
+    "updated": "2026-12-14"
+  },
+  "range": {
+    "type": "FeatureCollection",
+    "features": [
+      {
+        "type": "Feature",
+        "properties": {
+          "presence": "native",
+          "origin": "native",
+          "sourceId": "phylacine-1.2",
+          "geometryKind": "expert_polygon"
+        },
+        "geometry": {
+          "type": "MultiPolygon",
+          "coordinates": [
+            [
+              [
+                [-113, 34.42],
+                [-112, 34.42],
+                [-112, 33.52],
+                [-111, 33.52],
+                [-111, 32.62],
+                [-109, 32.62],
+                [-109, 31.74],
+                [-107, 31.74],
+                [-107, 35.34],
+                [-106, 35.34],
+                [-106, 34.42],
+                [-105, 34.42],
+                [-105, 35.34],
+                [-104, 35.34],
+                [-104, 41.07],
+                [-106, 41.07],
+                [-106, 39.11],
+                [-107, 39.11],
+                [-107, 38.15],
+                [-111, 38.15],
+                [-111, 37.2],
+                [-113, 37.2],
+                [-113, 34.42]
+              ],
+              [
+                [-111, 37.2],
+                [-110, 37.2],
+                [-110, 35.34],
+                [-111, 35.34],
+                [-111, 37.2]
+              ]
+            ],
+            [
+              [
+                [-109, 26.57],
+                [-108, 26.57],
+                [-108, 24.91],
+                [-107, 24.91],
+                [-107, 23.26],
+                [-106, 23.26],
+                [-106, 22.45],
+                [-104, 22.45],
+                [-104, 24.91],
+                [-105, 24.91],
+                [-105, 25.74],
+                [-106, 25.74],
+                [-106, 27.42],
+                [-107, 27.42],
+                [-107, 29.99],
+                [-109, 29.99],
+                [-109, 26.57]
+              ]
+            ]
+          ]
+        }
+      }
+    ]
+  }
+}

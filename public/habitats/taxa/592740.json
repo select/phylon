@@ -1,0 +1,135 @@
+{
+  "schemaVersion": 1,
+  "taxid": 592740,
+  "scientificName": "Lemmus amurensis",
+  "primarySource": "phylacine-1.2",
+  "geometryKind": "expert_polygon",
+  "bbox": [110, 48.48, 163, 66.8],
+  "centroid": [133.1, 58.96],
+  "summary": {
+    "areaKm2": 2840520,
+    "bbox": [110, 48.48, 163, 66.8],
+    "centroid": [133.1, 58.96],
+    "realms": ["terrestrial"],
+    "realm": "terrestrial",
+    "iucnStatus": null,
+    "quality": "expert"
+  },
+  "provenance": {
+    "sources": [
+      {
+        "sourceId": "phylacine-1.2",
+        "role": "range",
+        "sourceName": "PHYLACINE 1.2.1 (Current Mammal Ranges)",
+        "shortLabel": "PHYLACINE 1.2",
+        "sourceUrl": "https://github.com/MegaPast2Future/PHYLACINE_1.2/blob/master/Data/Ranges/Current/Lemmus_amurensis.tif",
+        "license": "CC-BY-4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+        "datasetVersion": "1.2.1",
+        "fetchedAt": "2026-12-14",
+        "matchMethod": "exact_binomial",
+        "externalTaxonKey": "Lemmus_amurensis",
+        "matchedName": "Lemmus amurensis",
+        "granularity": "96.5 km Behrmann equal-area grid vectorized to WGS84",
+        "citation": "Faurby, S., Davis, M., Pedersen, R. Ø., Schowanek, S. D., Antonelli, A., & Svenning, J.-C. (2018). PHYLACINE 1.2: The Phylogenetic Atlas of Mammal Macroecology. Ecology, 99(11), 2626. [Lemmus amurensis; key: Lemmus_amurensis]"
+      }
+    ],
+    "method": "96.5 km Behrmann equal-area grid vectorized to WGS84",
+    "updated": "2026-12-14"
+  },
+  "range": {
+    "type": "FeatureCollection",
+    "features": [
+      {
+        "type": "Feature",
+        "properties": {
+          "presence": "native",
+          "origin": "native",
+          "sourceId": "phylacine-1.2",
+          "geometryKind": "expert_polygon"
+        },
+        "geometry": {
+          "type": "MultiPolygon",
+          "coordinates": [
+            [
+              [
+                [110, 52.01],
+                [111, 52.01],
+                [111, 50.8],
+                [113, 50.8],
+                [113, 49.63],
+                [116, 49.63],
+                [116, 48.48],
+                [119, 48.48],
+                [119, 49.63],
+                [120, 49.63],
+                [120, 52.01],
+                [122, 52.01],
+                [122, 53.24],
+                [125, 53.24],
+                [125, 52.01],
+                [132, 52.01],
+                [132, 54.52],
+                [134, 54.52],
+                [134, 55.83],
+                [135, 55.83],
+                [135, 57.19],
+                [138, 57.19],
+                [138, 58.61],
+                [141, 58.61],
+                [141, 60.08],
+                [156, 60.08],
+                [156, 61.62],
+                [161, 61.62],
+                [161, 63.24],
+                [162, 63.24],
+                [162, 64.96],
+                [161, 64.96],
+                [161, 66.8],
+                [152, 66.8],
+                [152, 64.96],
+                [130, 64.96],
+                [130, 63.24],
+                [126, 63.24],
+                [126, 61.62],
+                [121, 61.62],
+                [121, 60.08],
+                [119, 60.08],
+                [119, 58.61],
+                [115, 58.61],
+                [115, 57.19],
+                [112, 57.19],
+                [112, 55.83],
+                [110, 55.83],
+                [110, 52.01]
+              ]
+            ],
+            [
+              [
+                [155, 52.01],
+                [156, 52.01],
+                [156, 49.63],
+                [158, 49.63],
+                [158, 50.8],
+                [159, 50.8],
+                [159, 52.01],
+                [160, 52.01],
+                [160, 53.24],
+                [162, 53.24],
+                [162, 54.52],
+                [163, 54.52],
+                [163, 60.08],
+                [159, 60.08],
+                [159, 58.61],
+                [156, 58.61],
+                [156, 55.83],
+                [155, 55.83],
+                [155, 52.01]
+              ]
+            ]
+          ]
+        }
+      }
+    ]
+  }
+}

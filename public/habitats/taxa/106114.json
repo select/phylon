@@ -1,0 +1,94 @@
+{
+  "schemaVersion": 1,
+  "taxid": 106114,
+  "scientificName": "Akodon serrensis",
+  "primarySource": "phylacine-1.2",
+  "geometryKind": "expert_polygon",
+  "bbox": [-54, -28.89, -41, -19.02],
+  "centroid": [-48.32, -24.12],
+  "summary": {
+    "areaKm2": 510570,
+    "bbox": [-54, -28.89, -41, -19.02],
+    "centroid": [-48.32, -24.12],
+    "realms": ["terrestrial"],
+    "realm": "terrestrial",
+    "iucnStatus": null,
+    "quality": "expert"
+  },
+  "provenance": {
+    "sources": [
+      {
+        "sourceId": "phylacine-1.2",
+        "role": "range",
+        "sourceName": "PHYLACINE 1.2.1 (Current Mammal Ranges)",
+        "shortLabel": "PHYLACINE 1.2",
+        "sourceUrl": "https://github.com/MegaPast2Future/PHYLACINE_1.2/blob/master/Data/Ranges/Current/Akodon_serrensis.tif",
+        "license": "CC-BY-4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+        "datasetVersion": "1.2.1",
+        "fetchedAt": "2026-12-14",
+        "matchMethod": "exact_binomial",
+        "externalTaxonKey": "Akodon_serrensis",
+        "matchedName": "Akodon serrensis",
+        "granularity": "96.5 km Behrmann equal-area grid vectorized to WGS84",
+        "citation": "Faurby, S., Davis, M., Pedersen, R. Ø., Schowanek, S. D., Antonelli, A., & Svenning, J.-C. (2018). PHYLACINE 1.2: The Phylogenetic Atlas of Mammal Macroecology. Ecology, 99(11), 2626. [Akodon serrensis; key: Akodon_serrensis]"
+      }
+    ],
+    "method": "96.5 km Behrmann equal-area grid vectorized to WGS84",
+    "updated": "2026-12-14"
+  },
+  "range": {
+    "type": "FeatureCollection",
+    "features": [
+      {
+        "type": "Feature",
+        "properties": {
+          "presence": "native",
+          "origin": "native",
+          "sourceId": "phylacine-1.2",
+          "geometryKind": "expert_polygon"
+        },
+        "geometry": {
+          "type": "Polygon",
+          "coordinates": [
+            [
+              [-54, -27.19],
+              [-52, -27.19],
+              [-52, -28.03],
+              [-51, -28.03],
+              [-51, -28.89],
+              [-49, -28.89],
+              [-49, -26.34],
+              [-48, -26.34],
+              [-48, -24.68],
+              [-46, -24.68],
+              [-46, -23.86],
+              [-45, -23.86],
+              [-45, -23.04],
+              [-43, -23.04],
+              [-43, -22.22],
+              [-41, -22.22],
+              [-41, -19.02],
+              [-43, -19.02],
+              [-43, -20.61],
+              [-44, -20.61],
+              [-44, -21.42],
+              [-46, -21.42],
+              [-46, -22.22],
+              [-47, -22.22],
+              [-47, -23.04],
+              [-50, -23.04],
+              [-50, -22.22],
+              [-52, -22.22],
+              [-52, -23.04],
+              [-53, -23.04],
+              [-53, -24.68],
+              [-54, -24.68],
+              [-54, -27.19]
+            ]
+          ]
+        }
+      }
+    ]
+  }
+}

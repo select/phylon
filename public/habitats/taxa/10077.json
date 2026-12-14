@@ -1,0 +1,90 @@
+{
+  "schemaVersion": 1,
+  "taxid": 10077,
+  "scientificName": "Akodon subfuscus",
+  "primarySource": "phylacine-1.2",
+  "geometryKind": "expert_polygon",
+  "bbox": [-75, -18.22, -65, -12],
+  "centroid": [-70.18, -15.07],
+  "summary": {
+    "areaKm2": 361627,
+    "bbox": [-75, -18.22, -65, -12],
+    "centroid": [-70.18, -15.07],
+    "realms": ["terrestrial"],
+    "realm": "terrestrial",
+    "iucnStatus": null,
+    "quality": "expert"
+  },
+  "provenance": {
+    "sources": [
+      {
+        "sourceId": "phylacine-1.2",
+        "role": "range",
+        "sourceName": "PHYLACINE 1.2.1 (Current Mammal Ranges)",
+        "shortLabel": "PHYLACINE 1.2",
+        "sourceUrl": "https://github.com/MegaPast2Future/PHYLACINE_1.2/blob/master/Data/Ranges/Current/Akodon_subfuscus.tif",
+        "license": "CC-BY-4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+        "datasetVersion": "1.2.1",
+        "fetchedAt": "2026-12-14",
+        "matchMethod": "exact_binomial",
+        "externalTaxonKey": "Akodon_subfuscus",
+        "matchedName": "Akodon subfuscus",
+        "granularity": "96.5 km Behrmann equal-area grid vectorized to WGS84",
+        "citation": "Faurby, S., Davis, M., Pedersen, R. Ø., Schowanek, S. D., Antonelli, A., & Svenning, J.-C. (2018). PHYLACINE 1.2: The Phylogenetic Atlas of Mammal Macroecology. Ecology, 99(11), 2626. [Akodon subfuscus; key: Akodon_subfuscus]"
+      }
+    ],
+    "method": "96.5 km Behrmann equal-area grid vectorized to WGS84",
+    "updated": "2026-12-14"
+  },
+  "range": {
+    "type": "FeatureCollection",
+    "features": [
+      {
+        "type": "Feature",
+        "properties": {
+          "presence": "native",
+          "origin": "native",
+          "sourceId": "phylacine-1.2",
+          "geometryKind": "expert_polygon"
+        },
+        "geometry": {
+          "type": "Polygon",
+          "coordinates": [
+            [
+              [-75, -14.31],
+              [-73, -14.31],
+              [-73, -15.09],
+              [-74, -15.09],
+              [-74, -15.87],
+              [-73, -15.87],
+              [-73, -16.65],
+              [-70, -16.65],
+              [-70, -15.87],
+              [-69, -15.87],
+              [-69, -17.43],
+              [-68, -17.43],
+              [-68, -18.22],
+              [-66, -18.22],
+              [-66, -17.43],
+              [-65, -17.43],
+              [-65, -15.87],
+              [-67, -15.87],
+              [-67, -15.09],
+              [-68, -15.09],
+              [-68, -13.54],
+              [-70, -13.54],
+              [-70, -12.77],
+              [-71, -12.77],
+              [-71, -12],
+              [-73, -12],
+              [-73, -12.77],
+              [-75, -12.77],
+              [-75, -14.31]
+            ]
+          ]
+        }
+      }
+    ]
+  }
+}

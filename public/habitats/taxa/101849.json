@@ -1,0 +1,94 @@
+{
+  "schemaVersion": 1,
+  "taxid": 101849,
+  "scientificName": "Lobodon carcinophaga",
+  "primarySource": "phylacine-1.2",
+  "geometryKind": "expert_polygon",
+  "bbox": [-51, -59.67, 119, -54.16],
+  "centroid": [30.08, -57.85],
+  "summary": {
+    "areaKm2": 3610451,
+    "bbox": [-51, -59.67, 119, -54.16],
+    "centroid": [30.08, -57.85],
+    "realms": ["marine"],
+    "realm": "marine",
+    "iucnStatus": null,
+    "quality": "expert"
+  },
+  "provenance": {
+    "sources": [
+      {
+        "sourceId": "phylacine-1.2",
+        "role": "range",
+        "sourceName": "PHYLACINE 1.2.1 (Current Mammal Ranges)",
+        "shortLabel": "PHYLACINE 1.2",
+        "sourceUrl": "https://github.com/MegaPast2Future/PHYLACINE_1.2/blob/master/Data/Ranges/Current/Lobodon_carcinophaga.tif",
+        "license": "CC-BY-4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+        "datasetVersion": "1.2.1",
+        "fetchedAt": "2026-12-14",
+        "matchMethod": "exact_binomial",
+        "externalTaxonKey": "Lobodon_carcinophaga",
+        "matchedName": "Lobodon carcinophaga",
+        "granularity": "96.5 km Behrmann equal-area grid vectorized to WGS84",
+        "citation": "Faurby, S., Davis, M., Pedersen, R. Ø., Schowanek, S. D., Antonelli, A., & Svenning, J.-C. (2018). PHYLACINE 1.2: The Phylogenetic Atlas of Mammal Macroecology. Ecology, 99(11), 2626. [Lobodon carcinophaga; key: Lobodon_carcinophaga]"
+      }
+    ],
+    "method": "96.5 km Behrmann equal-area grid vectorized to WGS84",
+    "updated": "2026-12-14"
+  },
+  "range": {
+    "type": "FeatureCollection",
+    "features": [
+      {
+        "type": "Feature",
+        "properties": {
+          "presence": "native",
+          "origin": "native",
+          "sourceId": "phylacine-1.2",
+          "geometryKind": "expert_polygon"
+        },
+        "geometry": {
+          "type": "Polygon",
+          "coordinates": [
+            [
+              [-51, -59.67],
+              [119, -59.67],
+              [119, -58.21],
+              [106, -58.21],
+              [106, -56.82],
+              [98, -56.82],
+              [98, -55.47],
+              [95, -55.47],
+              [95, -56.82],
+              [84, -56.82],
+              [84, -55.47],
+              [78, -55.47],
+              [78, -56.82],
+              [52, -56.82],
+              [52, -58.21],
+              [50, -58.21],
+              [50, -56.82],
+              [27, -56.82],
+              [27, -55.47],
+              [25, -55.47],
+              [25, -54.16],
+              [5, -54.16],
+              [5, -55.47],
+              [-10, -55.47],
+              [-10, -56.82],
+              [-23, -56.82],
+              [-23, -55.47],
+              [-31, -55.47],
+              [-31, -56.82],
+              [-41, -56.82],
+              [-41, -58.21],
+              [-51, -58.21],
+              [-51, -59.67]
+            ]
+          ]
+        }
+      }
+    ]
+  }
+}

@@ -1,0 +1,100 @@
+{
+  "schemaVersion": 1,
+  "taxid": 384633,
+  "scientificName": "Myotis atacamensis",
+  "primarySource": "phylacine-1.2",
+  "geometryKind": "expert_polygon",
+  "bbox": [-78, -29.75, -68, -10.47],
+  "centroid": [-72.12, -19.4],
+  "summary": {
+    "areaKm2": 584852,
+    "bbox": [-78, -29.75, -68, -10.47],
+    "centroid": [-72.12, -19.4],
+    "realms": ["terrestrial"],
+    "realm": "terrestrial",
+    "iucnStatus": null,
+    "quality": "expert"
+  },
+  "provenance": {
+    "sources": [
+      {
+        "sourceId": "phylacine-1.2",
+        "role": "range",
+        "sourceName": "PHYLACINE 1.2.1 (Current Mammal Ranges)",
+        "shortLabel": "PHYLACINE 1.2",
+        "sourceUrl": "https://github.com/MegaPast2Future/PHYLACINE_1.2/blob/master/Data/Ranges/Current/Myotis_atacamensis.tif",
+        "license": "CC-BY-4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+        "datasetVersion": "1.2.1",
+        "fetchedAt": "2026-12-14",
+        "matchMethod": "exact_binomial",
+        "externalTaxonKey": "Myotis_atacamensis",
+        "matchedName": "Myotis atacamensis",
+        "granularity": "96.5 km Behrmann equal-area grid vectorized to WGS84",
+        "citation": "Faurby, S., Davis, M., Pedersen, R. Ø., Schowanek, S. D., Antonelli, A., & Svenning, J.-C. (2018). PHYLACINE 1.2: The Phylogenetic Atlas of Mammal Macroecology. Ecology, 99(11), 2626. [Myotis atacamensis; key: Myotis_atacamensis]"
+      }
+    ],
+    "method": "96.5 km Behrmann equal-area grid vectorized to WGS84",
+    "updated": "2026-12-14"
+  },
+  "range": {
+    "type": "FeatureCollection",
+    "features": [
+      {
+        "type": "Feature",
+        "properties": {
+          "presence": "native",
+          "origin": "native",
+          "sourceId": "phylacine-1.2",
+          "geometryKind": "expert_polygon"
+        },
+        "geometry": {
+          "type": "Polygon",
+          "coordinates": [
+            [
+              [-78, -12.77],
+              [-77, -12.77],
+              [-77, -15.09],
+              [-76, -15.09],
+              [-76, -15.87],
+              [-75, -15.87],
+              [-75, -16.65],
+              [-73, -16.65],
+              [-73, -17.43],
+              [-72, -17.43],
+              [-72, -18.22],
+              [-71, -18.22],
+              [-71, -27.19],
+              [-72, -27.19],
+              [-72, -29.75],
+              [-70, -29.75],
+              [-70, -28.89],
+              [-69, -28.89],
+              [-69, -24.68],
+              [-70, -24.68],
+              [-70, -23.86],
+              [-69, -23.86],
+              [-69, -23.04],
+              [-68, -23.04],
+              [-68, -22.22],
+              [-69, -22.22],
+              [-69, -16.65],
+              [-70, -16.65],
+              [-70, -15.87],
+              [-71, -15.87],
+              [-71, -15.09],
+              [-74, -15.09],
+              [-74, -13.54],
+              [-75, -13.54],
+              [-75, -11.23],
+              [-76, -11.23],
+              [-76, -10.47],
+              [-78, -10.47],
+              [-78, -12.77]
+            ]
+          ]
+        }
+      }
+    ]
+  }
+}

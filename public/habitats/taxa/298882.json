@@ -1,0 +1,147 @@
+{
+  "schemaVersion": 1,
+  "taxid": 298882,
+  "scientificName": "Gerbillus pyramidum",
+  "primarySource": "phylacine-1.2",
+  "geometryKind": "expert_polygon",
+  "bbox": [-17, 12.98, 38, 31.74],
+  "centroid": [21.88, 19.64],
+  "summary": {
+    "areaKm2": 4094522,
+    "bbox": [-17, 12.98, 38, 31.74],
+    "centroid": [21.88, 19.64],
+    "realms": ["terrestrial"],
+    "realm": "terrestrial",
+    "iucnStatus": null,
+    "quality": "expert"
+  },
+  "provenance": {
+    "sources": [
+      {
+        "sourceId": "phylacine-1.2",
+        "role": "range",
+        "sourceName": "PHYLACINE 1.2.1 (Current Mammal Ranges)",
+        "shortLabel": "PHYLACINE 1.2",
+        "sourceUrl": "https://github.com/MegaPast2Future/PHYLACINE_1.2/blob/master/Data/Ranges/Current/Gerbillus_pyramidum.tif",
+        "license": "CC-BY-4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+        "datasetVersion": "1.2.1",
+        "fetchedAt": "2026-12-14",
+        "matchMethod": "exact_binomial",
+        "externalTaxonKey": "Gerbillus_pyramidum",
+        "matchedName": "Gerbillus pyramidum",
+        "granularity": "96.5 km Behrmann equal-area grid vectorized to WGS84",
+        "citation": "Faurby, S., Davis, M., Pedersen, R. Ø., Schowanek, S. D., Antonelli, A., & Svenning, J.-C. (2018). PHYLACINE 1.2: The Phylogenetic Atlas of Mammal Macroecology. Ecology, 99(11), 2626. [Gerbillus pyramidum; key: Gerbillus_pyramidum]"
+      }
+    ],
+    "method": "96.5 km Behrmann equal-area grid vectorized to WGS84",
+    "updated": "2026-12-14"
+  },
+  "range": {
+    "type": "FeatureCollection",
+    "features": [
+      {
+        "type": "Feature",
+        "properties": {
+          "presence": "native",
+          "origin": "native",
+          "sourceId": "phylacine-1.2",
+          "geometryKind": "expert_polygon"
+        },
+        "geometry": {
+          "type": "MultiPolygon",
+          "coordinates": [
+            [
+              [
+                [-17, 17.65],
+                [-16, 17.65],
+                [-16, 18.44],
+                [-14, 18.44],
+                [-14, 19.23],
+                [-13, 19.23],
+                [-13, 20.03],
+                [-12, 20.03],
+                [-12, 20.83],
+                [-14, 20.83],
+                [-14, 20.03],
+                [-16, 20.03],
+                [-16, 19.23],
+                [-17, 19.23],
+                [-17, 17.65]
+              ]
+            ],
+            [
+              [
+                [-1, 16.86],
+                [0, 16.86],
+                [0, 15.3],
+                [2, 15.3],
+                [2, 14.52],
+                [6, 14.52],
+                [6, 13.75],
+                [11, 13.75],
+                [11, 12.98],
+                [27, 12.98],
+                [27, 13.75],
+                [31, 13.75],
+                [31, 14.52],
+                [34, 14.52],
+                [34, 15.3],
+                [35, 15.3],
+                [35, 16.08],
+                [36, 16.08],
+                [36, 17.65],
+                [37, 17.65],
+                [37, 20.03],
+                [38, 20.03],
+                [38, 21.64],
+                [37, 21.64],
+                [37, 22.45],
+                [36, 22.45],
+                [36, 24.91],
+                [35, 24.91],
+                [35, 31.74],
+                [29, 31.74],
+                [29, 30.86],
+                [26, 30.86],
+                [26, 29.99],
+                [25, 29.99],
+                [25, 27.42],
+                [26, 27.42],
+                [26, 26.57],
+                [27, 26.57],
+                [27, 25.74],
+                [28, 25.74],
+                [28, 23.26],
+                [29, 23.26],
+                [29, 22.45],
+                [28, 22.45],
+                [28, 20.83],
+                [27, 20.83],
+                [27, 20.03],
+                [22, 20.03],
+                [22, 20.83],
+                [18, 20.83],
+                [18, 21.64],
+                [13, 21.64],
+                [13, 20.83],
+                [10, 20.83],
+                [10, 20.03],
+                [7, 20.03],
+                [7, 19.23],
+                [3, 19.23],
+                [3, 20.03],
+                [2, 20.03],
+                [2, 20.83],
+                [0, 20.83],
+                [0, 20.03],
+                [-1, 20.03],
+                [-1, 16.86]
+              ]
+            ]
+          ]
+        }
+      }
+    ]
+  }
+}

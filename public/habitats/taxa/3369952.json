@@ -1,0 +1,104 @@
+{
+  "schemaVersion": 1,
+  "taxid": 3369952,
+  "scientificName": "Dyacopterus brooksi",
+  "primarySource": "phylacine-1.2",
+  "geometryKind": "expert_polygon",
+  "bbox": [95, -5.91, 107, 6.12],
+  "centroid": [101.24, -0.29],
+  "summary": {
+    "areaKm2": 649674,
+    "bbox": [95, -5.91, 107, 6.12],
+    "centroid": [101.24, -0.29],
+    "realms": ["terrestrial"],
+    "realm": "terrestrial",
+    "iucnStatus": null,
+    "quality": "expert"
+  },
+  "provenance": {
+    "sources": [
+      {
+        "sourceId": "phylacine-1.2",
+        "role": "range",
+        "sourceName": "PHYLACINE 1.2.1 (Current Mammal Ranges)",
+        "shortLabel": "PHYLACINE 1.2",
+        "sourceUrl": "https://github.com/MegaPast2Future/PHYLACINE_1.2/blob/master/Data/Ranges/Current/Dyacopterus_brooksi.tif",
+        "license": "CC-BY-4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+        "datasetVersion": "1.2.1",
+        "fetchedAt": "2026-12-14",
+        "matchMethod": "exact_binomial",
+        "externalTaxonKey": "Dyacopterus_brooksi",
+        "matchedName": "Dyacopterus brooksi",
+        "granularity": "96.5 km Behrmann equal-area grid vectorized to WGS84",
+        "citation": "Faurby, S., Davis, M., Pedersen, R. Ø., Schowanek, S. D., Antonelli, A., & Svenning, J.-C. (2018). PHYLACINE 1.2: The Phylogenetic Atlas of Mammal Macroecology. Ecology, 99(11), 2626. [Dyacopterus brooksi; key: Dyacopterus_brooksi]"
+      }
+    ],
+    "method": "96.5 km Behrmann equal-area grid vectorized to WGS84",
+    "updated": "2026-12-14"
+  },
+  "range": {
+    "type": "FeatureCollection",
+    "features": [
+      {
+        "type": "Feature",
+        "properties": {
+          "presence": "native",
+          "origin": "native",
+          "sourceId": "phylacine-1.2",
+          "geometryKind": "expert_polygon"
+        },
+        "geometry": {
+          "type": "Polygon",
+          "coordinates": [
+            [
+              [95, 3.86],
+              [96, 3.86],
+              [96, 3.11],
+              [97, 3.11],
+              [97, 1.6],
+              [98, 1.6],
+              [98, 0.1],
+              [99, 0.1],
+              [99, -0.65],
+              [100, -0.65],
+              [100, -2.9],
+              [101, -2.9],
+              [101, -3.65],
+              [102, -3.65],
+              [102, -5.16],
+              [103, -5.16],
+              [103, -5.91],
+              [106, -5.91],
+              [106, -3.65],
+              [107, -3.65],
+              [107, -2.9],
+              [106, -2.9],
+              [106, -2.15],
+              [105, -2.15],
+              [105, -0.65],
+              [104, -0.65],
+              [104, 0.85],
+              [103, 0.85],
+              [103, 1.6],
+              [102, 1.6],
+              [102, 2.36],
+              [101, 2.36],
+              [101, 3.11],
+              [100, 3.11],
+              [100, 3.86],
+              [99, 3.86],
+              [99, 4.61],
+              [98, 4.61],
+              [98, 5.37],
+              [96, 5.37],
+              [96, 6.12],
+              [95, 6.12],
+              [95, 3.86]
+            ]
+          ]
+        }
+      }
+    ]
+  }
+}

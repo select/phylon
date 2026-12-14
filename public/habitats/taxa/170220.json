@@ -1,0 +1,87 @@
+{
+  "schemaVersion": 1,
+  "taxid": 170220,
+  "scientificName": "Pteropus anetianus",
+  "primarySource": "phylacine-1.2",
+  "geometryKind": "expert_polygon",
+  "bbox": [166, -20.61, 170, -12.77],
+  "centroid": [167.97, -15.76],
+  "summary": {
+    "areaKm2": 148686,
+    "bbox": [166, -20.61, 170, -12.77],
+    "centroid": [167.97, -15.76],
+    "realms": ["terrestrial"],
+    "realm": "terrestrial",
+    "iucnStatus": null,
+    "quality": "expert"
+  },
+  "provenance": {
+    "sources": [
+      {
+        "sourceId": "phylacine-1.2",
+        "role": "range",
+        "sourceName": "PHYLACINE 1.2.1 (Current Mammal Ranges)",
+        "shortLabel": "PHYLACINE 1.2",
+        "sourceUrl": "https://github.com/MegaPast2Future/PHYLACINE_1.2/blob/master/Data/Ranges/Current/Pteropus_anetianus.tif",
+        "license": "CC-BY-4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+        "datasetVersion": "1.2.1",
+        "fetchedAt": "2026-12-14",
+        "matchMethod": "exact_binomial",
+        "externalTaxonKey": "Pteropus_anetianus",
+        "matchedName": "Pteropus anetianus",
+        "granularity": "96.5 km Behrmann equal-area grid vectorized to WGS84",
+        "citation": "Faurby, S., Davis, M., Pedersen, R. Ø., Schowanek, S. D., Antonelli, A., & Svenning, J.-C. (2018). PHYLACINE 1.2: The Phylogenetic Atlas of Mammal Macroecology. Ecology, 99(11), 2626. [Pteropus anetianus; key: Pteropus_anetianus]"
+      }
+    ],
+    "method": "96.5 km Behrmann equal-area grid vectorized to WGS84",
+    "updated": "2026-12-14"
+  },
+  "range": {
+    "type": "FeatureCollection",
+    "features": [
+      {
+        "type": "Feature",
+        "properties": {
+          "presence": "native",
+          "origin": "native",
+          "sourceId": "phylacine-1.2",
+          "geometryKind": "expert_polygon"
+        },
+        "geometry": {
+          "type": "MultiPolygon",
+          "coordinates": [
+            [
+              [
+                [166, -15.87],
+                [167, -15.87],
+                [167, -16.65],
+                [168, -16.65],
+                [168, -19.02],
+                [170, -19.02],
+                [170, -18.22],
+                [169, -18.22],
+                [169, -13.54],
+                [168, -13.54],
+                [168, -12.77],
+                [167, -12.77],
+                [167, -14.31],
+                [166, -14.31],
+                [166, -15.87]
+              ]
+            ],
+            [
+              [
+                [169, -20.61],
+                [170, -20.61],
+                [170, -19.81],
+                [169, -19.81],
+                [169, -20.61]
+              ]
+            ]
+          ]
+        }
+      }
+    ]
+  }
+}

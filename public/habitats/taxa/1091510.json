@@ -1,0 +1,101 @@
+{
+  "schemaVersion": 1,
+  "taxid": 1091510,
+  "scientificName": "Eonycteris robusta",
+  "primarySource": "phylacine-1.2",
+  "geometryKind": "expert_polygon",
+  "bbox": [120, 5.37, 127, 18.44],
+  "centroid": [124.25, 9.26],
+  "summary": {
+    "areaKm2": 510445,
+    "bbox": [120, 5.37, 127, 18.44],
+    "centroid": [124.25, 9.26],
+    "realms": ["terrestrial"],
+    "realm": "terrestrial",
+    "iucnStatus": null,
+    "quality": "expert"
+  },
+  "provenance": {
+    "sources": [
+      {
+        "sourceId": "phylacine-1.2",
+        "role": "range",
+        "sourceName": "PHYLACINE 1.2.1 (Current Mammal Ranges)",
+        "shortLabel": "PHYLACINE 1.2",
+        "sourceUrl": "https://github.com/MegaPast2Future/PHYLACINE_1.2/blob/master/Data/Ranges/Current/Eonycteris_robusta.tif",
+        "license": "CC-BY-4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+        "datasetVersion": "1.2.1",
+        "fetchedAt": "2026-12-14",
+        "matchMethod": "exact_binomial",
+        "externalTaxonKey": "Eonycteris_robusta",
+        "matchedName": "Eonycteris robusta",
+        "granularity": "96.5 km Behrmann equal-area grid vectorized to WGS84",
+        "citation": "Faurby, S., Davis, M., Pedersen, R. Ø., Schowanek, S. D., Antonelli, A., & Svenning, J.-C. (2018). PHYLACINE 1.2: The Phylogenetic Atlas of Mammal Macroecology. Ecology, 99(11), 2626. [Eonycteris robusta; key: Eonycteris_robusta]"
+      }
+    ],
+    "method": "96.5 km Behrmann equal-area grid vectorized to WGS84",
+    "updated": "2026-12-14"
+  },
+  "range": {
+    "type": "FeatureCollection",
+    "features": [
+      {
+        "type": "Feature",
+        "properties": {
+          "presence": "native",
+          "origin": "native",
+          "sourceId": "phylacine-1.2",
+          "geometryKind": "expert_polygon"
+        },
+        "geometry": {
+          "type": "MultiPolygon",
+          "coordinates": [
+            [
+              [
+                [120, 12.98],
+                [123, 12.98],
+                [123, 13.75],
+                [122, 13.75],
+                [122, 14.52],
+                [123, 14.52],
+                [123, 16.86],
+                [122, 16.86],
+                [122, 18.44],
+                [120, 18.44],
+                [120, 16.86],
+                [121, 16.86],
+                [121, 15.3],
+                [120, 15.3],
+                [120, 12.98]
+              ]
+            ],
+            [
+              [
+                [121, 6.88],
+                [122, 6.88],
+                [122, 6.12],
+                [124, 6.12],
+                [124, 5.37],
+                [126, 5.37],
+                [126, 9.15],
+                [127, 9.15],
+                [127, 10.68],
+                [126, 10.68],
+                [126, 12.98],
+                [125, 12.98],
+                [125, 14.52],
+                [124, 14.52],
+                [124, 11.44],
+                [122, 11.44],
+                [122, 7.63],
+                [121, 7.63],
+                [121, 6.88]
+              ]
+            ]
+          ]
+        }
+      }
+    ]
+  }
+}

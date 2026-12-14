@@ -1,0 +1,95 @@
+{
+  "schemaVersion": 1,
+  "taxid": 42061,
+  "scientificName": "Pronolagus rupestris",
+  "primarySource": "phylacine-1.2",
+  "geometryKind": "expert_polygon",
+  "bbox": [17, -30.62, 37, 0.85],
+  "centroid": [34.28, -5.98],
+  "summary": {
+    "areaKm2": 798687,
+    "bbox": [17, -30.62, 37, 0.85],
+    "centroid": [34.28, -5.98],
+    "realms": ["terrestrial"],
+    "realm": "terrestrial",
+    "iucnStatus": null,
+    "quality": "expert"
+  },
+  "provenance": {
+    "sources": [
+      {
+        "sourceId": "phylacine-1.2",
+        "role": "range",
+        "sourceName": "PHYLACINE 1.2.1 (Current Mammal Ranges)",
+        "shortLabel": "PHYLACINE 1.2",
+        "sourceUrl": "https://github.com/MegaPast2Future/PHYLACINE_1.2/blob/master/Data/Ranges/Current/Pronolagus_rupestris.tif",
+        "license": "CC-BY-4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+        "datasetVersion": "1.2.1",
+        "fetchedAt": "2026-12-14",
+        "matchMethod": "exact_binomial",
+        "externalTaxonKey": "Pronolagus_rupestris",
+        "matchedName": "Pronolagus rupestris",
+        "granularity": "96.5 km Behrmann equal-area grid vectorized to WGS84",
+        "citation": "Faurby, S., Davis, M., Pedersen, R. Ø., Schowanek, S. D., Antonelli, A., & Svenning, J.-C. (2018). PHYLACINE 1.2: The Phylogenetic Atlas of Mammal Macroecology. Ecology, 99(11), 2626. [Pronolagus rupestris; key: Pronolagus_rupestris]"
+      }
+    ],
+    "method": "96.5 km Behrmann equal-area grid vectorized to WGS84",
+    "updated": "2026-12-14"
+  },
+  "range": {
+    "type": "FeatureCollection",
+    "features": [
+      {
+        "type": "Feature",
+        "properties": {
+          "presence": "native",
+          "origin": "native",
+          "sourceId": "phylacine-1.2",
+          "geometryKind": "expert_polygon"
+        },
+        "geometry": {
+          "type": "MultiPolygon",
+          "coordinates": [
+            [
+              [
+                [17, -30.62],
+                [23, -30.62],
+                [23, -29.75],
+                [27, -29.75],
+                [27, -27.19],
+                [26, -27.19],
+                [26, -26.34],
+                [22, -26.34],
+                [22, -28.89],
+                [17, -28.89],
+                [17, -30.62]
+              ]
+            ],
+            [
+              [
+                [32, -12.77],
+                [34, -12.77],
+                [34, -12],
+                [35, -12],
+                [35, -5.91],
+                [36, -5.91],
+                [36, -5.16],
+                [37, -5.16],
+                [37, 0.85],
+                [35, 0.85],
+                [35, -1.4],
+                [34, -1.4],
+                [34, -2.9],
+                [33, -2.9],
+                [33, -3.65],
+                [32, -3.65],
+                [32, -12.77]
+              ]
+            ]
+          ]
+        }
+      }
+    ]
+  }
+}

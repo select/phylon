@@ -1,0 +1,106 @@
+{
+  "schemaVersion": 1,
+  "taxid": 218826,
+  "scientificName": "Oligoryzomys stramineus",
+  "primarySource": "phylacine-1.2",
+  "geometryKind": "expert_polygon",
+  "bbox": [-48, -17.43, -34, -5.91],
+  "centroid": [-41.33, -11.61],
+  "summary": {
+    "areaKm2": 844745,
+    "bbox": [-48, -17.43, -34, -5.91],
+    "centroid": [-41.33, -11.61],
+    "realms": ["terrestrial"],
+    "realm": "terrestrial",
+    "iucnStatus": null,
+    "quality": "expert"
+  },
+  "provenance": {
+    "sources": [
+      {
+        "sourceId": "phylacine-1.2",
+        "role": "range",
+        "sourceName": "PHYLACINE 1.2.1 (Current Mammal Ranges)",
+        "shortLabel": "PHYLACINE 1.2",
+        "sourceUrl": "https://github.com/MegaPast2Future/PHYLACINE_1.2/blob/master/Data/Ranges/Current/Oligoryzomys_stramineus.tif",
+        "license": "CC-BY-4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+        "datasetVersion": "1.2.1",
+        "fetchedAt": "2026-12-14",
+        "matchMethod": "exact_binomial",
+        "externalTaxonKey": "Oligoryzomys_stramineus",
+        "matchedName": "Oligoryzomys stramineus",
+        "granularity": "96.5 km Behrmann equal-area grid vectorized to WGS84",
+        "citation": "Faurby, S., Davis, M., Pedersen, R. Ø., Schowanek, S. D., Antonelli, A., & Svenning, J.-C. (2018). PHYLACINE 1.2: The Phylogenetic Atlas of Mammal Macroecology. Ecology, 99(11), 2626. [Oligoryzomys stramineus; key: Oligoryzomys_stramineus]"
+      }
+    ],
+    "method": "96.5 km Behrmann equal-area grid vectorized to WGS84",
+    "updated": "2026-12-14"
+  },
+  "range": {
+    "type": "FeatureCollection",
+    "features": [
+      {
+        "type": "Feature",
+        "properties": {
+          "presence": "native",
+          "origin": "native",
+          "sourceId": "phylacine-1.2",
+          "geometryKind": "expert_polygon"
+        },
+        "geometry": {
+          "type": "Polygon",
+          "coordinates": [
+            [
+              [-48, -15.09],
+              [-47, -15.09],
+              [-47, -15.87],
+              [-46, -15.87],
+              [-46, -16.65],
+              [-45, -16.65],
+              [-45, -17.43],
+              [-40, -17.43],
+              [-40, -15.09],
+              [-42, -15.09],
+              [-42, -14.31],
+              [-43, -14.31],
+              [-43, -13.54],
+              [-42, -13.54],
+              [-42, -12.77],
+              [-41, -12.77],
+              [-41, -12],
+              [-40, -12],
+              [-40, -11.23],
+              [-39, -11.23],
+              [-39, -10.47],
+              [-37, -10.47],
+              [-37, -9.7],
+              [-35, -9.7],
+              [-35, -8.94],
+              [-34, -8.94],
+              [-34, -5.91],
+              [-38, -5.91],
+              [-38, -6.67],
+              [-40, -6.67],
+              [-40, -7.43],
+              [-41, -7.43],
+              [-41, -8.18],
+              [-42, -8.18],
+              [-42, -9.7],
+              [-43, -9.7],
+              [-43, -10.47],
+              [-45, -10.47],
+              [-45, -11.23],
+              [-46, -11.23],
+              [-46, -12],
+              [-47, -12],
+              [-47, -12.77],
+              [-48, -12.77],
+              [-48, -15.09]
+            ]
+          ]
+        }
+      }
+    ]
+  }
+}

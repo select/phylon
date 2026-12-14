@@ -1,0 +1,128 @@
+{
+  "schemaVersion": 1,
+  "taxid": 9917,
+  "scientificName": "Boselaphus tragocamelus",
+  "primarySource": "phylacine-1.2",
+  "geometryKind": "expert_polygon",
+  "bbox": [68, 11.44, 88, 32.62],
+  "centroid": [78.38, 22.52],
+  "summary": {
+    "areaKm2": 2729801,
+    "bbox": [68, 11.44, 88, 32.62],
+    "centroid": [78.38, 22.52],
+    "realms": ["terrestrial"],
+    "realm": "terrestrial",
+    "iucnStatus": null,
+    "quality": "expert"
+  },
+  "provenance": {
+    "sources": [
+      {
+        "sourceId": "phylacine-1.2",
+        "role": "range",
+        "sourceName": "PHYLACINE 1.2.1 (Current Mammal Ranges)",
+        "shortLabel": "PHYLACINE 1.2",
+        "sourceUrl": "https://github.com/MegaPast2Future/PHYLACINE_1.2/blob/master/Data/Ranges/Current/Boselaphus_tragocamelus.tif",
+        "license": "CC-BY-4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+        "datasetVersion": "1.2.1",
+        "fetchedAt": "2026-12-14",
+        "matchMethod": "exact_binomial",
+        "externalTaxonKey": "Boselaphus_tragocamelus",
+        "matchedName": "Boselaphus tragocamelus",
+        "granularity": "96.5 km Behrmann equal-area grid vectorized to WGS84",
+        "citation": "Faurby, S., Davis, M., Pedersen, R. Ø., Schowanek, S. D., Antonelli, A., & Svenning, J.-C. (2018). PHYLACINE 1.2: The Phylogenetic Atlas of Mammal Macroecology. Ecology, 99(11), 2626. [Boselaphus tragocamelus; key: Boselaphus_tragocamelus]"
+      }
+    ],
+    "method": "96.5 km Behrmann equal-area grid vectorized to WGS84",
+    "updated": "2026-12-14"
+  },
+  "range": {
+    "type": "FeatureCollection",
+    "features": [
+      {
+        "type": "Feature",
+        "properties": {
+          "presence": "native",
+          "origin": "native",
+          "sourceId": "phylacine-1.2",
+          "geometryKind": "expert_polygon"
+        },
+        "geometry": {
+          "type": "Polygon",
+          "coordinates": [
+            [
+              [68, 21.64],
+              [69, 21.64],
+              [69, 20.83],
+              [70, 20.83],
+              [70, 20.03],
+              [72, 20.03],
+              [72, 17.65],
+              [73, 17.65],
+              [73, 16.86],
+              [74, 16.86],
+              [74, 14.52],
+              [75, 14.52],
+              [75, 12.98],
+              [76, 12.98],
+              [76, 11.44],
+              [79, 11.44],
+              [79, 12.98],
+              [80, 12.98],
+              [80, 14.52],
+              [81, 14.52],
+              [81, 15.3],
+              [82, 15.3],
+              [82, 16.08],
+              [83, 16.08],
+              [83, 16.86],
+              [84, 16.86],
+              [84, 17.65],
+              [85, 17.65],
+              [85, 18.44],
+              [86, 18.44],
+              [86, 19.23],
+              [87, 19.23],
+              [87, 22.45],
+              [88, 22.45],
+              [88, 25.74],
+              [87, 25.74],
+              [87, 26.57],
+              [86, 26.57],
+              [86, 27.42],
+              [84, 27.42],
+              [84, 28.27],
+              [83, 28.27],
+              [83, 29.12],
+              [81, 29.12],
+              [81, 29.99],
+              [80, 29.99],
+              [80, 30.86],
+              [79, 30.86],
+              [79, 31.74],
+              [78, 31.74],
+              [78, 32.62],
+              [75, 32.62],
+              [75, 31.74],
+              [74, 31.74],
+              [74, 30.86],
+              [73, 30.86],
+              [73, 29.12],
+              [72, 29.12],
+              [72, 26.57],
+              [71, 26.57],
+              [71, 24.08],
+              [70, 24.08],
+              [70, 23.26],
+              [69, 23.26],
+              [69, 22.45],
+              [68, 22.45],
+              [68, 21.64]
+            ]
+          ]
+        }
+      }
+    ]
+  }
+}

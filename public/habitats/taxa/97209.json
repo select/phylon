@@ -1,0 +1,78 @@
+{
+  "schemaVersion": 1,
+  "taxid": 97209,
+  "scientificName": "Peromyscus levipes",
+  "primarySource": "phylacine-1.2",
+  "geometryKind": "expert_polygon",
+  "bbox": [-104, 18.44, -96, 25.74],
+  "centroid": [-100.06, 21.01],
+  "summary": {
+    "areaKm2": 315714,
+    "bbox": [-104, 18.44, -96, 25.74],
+    "centroid": [-100.06, 21.01],
+    "realms": ["terrestrial"],
+    "realm": "terrestrial",
+    "iucnStatus": null,
+    "quality": "expert"
+  },
+  "provenance": {
+    "sources": [
+      {
+        "sourceId": "phylacine-1.2",
+        "role": "range",
+        "sourceName": "PHYLACINE 1.2.1 (Current Mammal Ranges)",
+        "shortLabel": "PHYLACINE 1.2",
+        "sourceUrl": "https://github.com/MegaPast2Future/PHYLACINE_1.2/blob/master/Data/Ranges/Current/Peromyscus_levipes.tif",
+        "license": "CC-BY-4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+        "datasetVersion": "1.2.1",
+        "fetchedAt": "2026-12-14",
+        "matchMethod": "exact_binomial",
+        "externalTaxonKey": "Peromyscus_levipes",
+        "matchedName": "Peromyscus levipes",
+        "granularity": "96.5 km Behrmann equal-area grid vectorized to WGS84",
+        "citation": "Faurby, S., Davis, M., Pedersen, R. Ø., Schowanek, S. D., Antonelli, A., & Svenning, J.-C. (2018). PHYLACINE 1.2: The Phylogenetic Atlas of Mammal Macroecology. Ecology, 99(11), 2626. [Peromyscus levipes; key: Peromyscus_levipes]"
+      }
+    ],
+    "method": "96.5 km Behrmann equal-area grid vectorized to WGS84",
+    "updated": "2026-12-14"
+  },
+  "range": {
+    "type": "FeatureCollection",
+    "features": [
+      {
+        "type": "Feature",
+        "properties": {
+          "presence": "native",
+          "origin": "native",
+          "sourceId": "phylacine-1.2",
+          "geometryKind": "expert_polygon"
+        },
+        "geometry": {
+          "type": "Polygon",
+          "coordinates": [
+            [
+              [-104, 19.23],
+              [-103, 19.23],
+              [-103, 18.44],
+              [-97, 18.44],
+              [-97, 19.23],
+              [-96, 19.23],
+              [-96, 20.03],
+              [-97, 20.03],
+              [-97, 20.83],
+              [-98, 20.83],
+              [-98, 21.64],
+              [-99, 21.64],
+              [-99, 25.74],
+              [-101, 25.74],
+              [-101, 20.83],
+              [-104, 20.83],
+              [-104, 19.23]
+            ]
+          ]
+        }
+      }
+    ]
+  }
+}

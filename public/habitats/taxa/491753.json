@@ -1,0 +1,103 @@
+{
+  "schemaVersion": 1,
+  "taxid": 491753,
+  "scientificName": "Grammomys cometes",
+  "primarySource": "phylacine-1.2",
+  "geometryKind": "expert_polygon",
+  "bbox": [25, -34.17, 37, -17.43],
+  "centroid": [33.12, -22.87],
+  "summary": {
+    "areaKm2": 696358,
+    "bbox": [25, -34.17, 37, -17.43],
+    "centroid": [33.12, -22.87],
+    "realms": ["terrestrial"],
+    "realm": "terrestrial",
+    "iucnStatus": null,
+    "quality": "expert"
+  },
+  "provenance": {
+    "sources": [
+      {
+        "sourceId": "phylacine-1.2",
+        "role": "range",
+        "sourceName": "PHYLACINE 1.2.1 (Current Mammal Ranges)",
+        "shortLabel": "PHYLACINE 1.2",
+        "sourceUrl": "https://github.com/MegaPast2Future/PHYLACINE_1.2/blob/master/Data/Ranges/Current/Grammomys_cometes.tif",
+        "license": "CC-BY-4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+        "datasetVersion": "1.2.1",
+        "fetchedAt": "2026-12-14",
+        "matchMethod": "exact_binomial",
+        "externalTaxonKey": "Grammomys_cometes",
+        "matchedName": "Grammomys cometes",
+        "granularity": "96.5 km Behrmann equal-area grid vectorized to WGS84",
+        "citation": "Faurby, S., Davis, M., Pedersen, R. Ø., Schowanek, S. D., Antonelli, A., & Svenning, J.-C. (2018). PHYLACINE 1.2: The Phylogenetic Atlas of Mammal Macroecology. Ecology, 99(11), 2626. [Grammomys cometes; key: Grammomys_cometes]"
+      }
+    ],
+    "method": "96.5 km Behrmann equal-area grid vectorized to WGS84",
+    "updated": "2026-12-14"
+  },
+  "range": {
+    "type": "FeatureCollection",
+    "features": [
+      {
+        "type": "Feature",
+        "properties": {
+          "presence": "native",
+          "origin": "native",
+          "sourceId": "phylacine-1.2",
+          "geometryKind": "expert_polygon"
+        },
+        "geometry": {
+          "type": "MultiPolygon",
+          "coordinates": [
+            [
+              [
+                [25, -34.17],
+                [28, -34.17],
+                [28, -33.27],
+                [29, -33.27],
+                [29, -32.38],
+                [30, -32.38],
+                [30, -30.62],
+                [26, -30.62],
+                [26, -31.49],
+                [25, -31.49],
+                [25, -34.17]
+              ]
+            ],
+            [
+              [
+                [29, -23.86],
+                [30, -23.86],
+                [30, -26.34],
+                [31, -26.34],
+                [31, -29.75],
+                [32, -29.75],
+                [32, -28.89],
+                [33, -28.89],
+                [33, -25.51],
+                [35, -25.51],
+                [35, -24.68],
+                [36, -24.68],
+                [36, -19.02],
+                [37, -19.02],
+                [37, -17.43],
+                [34, -17.43],
+                [34, -18.22],
+                [33, -18.22],
+                [33, -19.02],
+                [32, -19.02],
+                [32, -21.42],
+                [31, -21.42],
+                [31, -22.22],
+                [29, -22.22],
+                [29, -23.86]
+              ]
+            ]
+          ]
+        }
+      }
+    ]
+  }
+}

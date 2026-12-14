@@ -1,0 +1,124 @@
+{
+  "schemaVersion": 1,
+  "taxid": 99855,
+  "scientificName": "Spermophilus pygmaeus",
+  "primarySource": "phylacine-1.2",
+  "geometryKind": "expert_polygon",
+  "bbox": [31, 42.08, 72, 53.24],
+  "centroid": [53.39, 48.18],
+  "summary": {
+    "areaKm2": 2393860,
+    "bbox": [31, 42.08, 72, 53.24],
+    "centroid": [53.39, 48.18],
+    "realms": ["terrestrial"],
+    "realm": "terrestrial",
+    "iucnStatus": null,
+    "quality": "expert"
+  },
+  "provenance": {
+    "sources": [
+      {
+        "sourceId": "phylacine-1.2",
+        "role": "range",
+        "sourceName": "PHYLACINE 1.2.1 (Current Mammal Ranges)",
+        "shortLabel": "PHYLACINE 1.2",
+        "sourceUrl": "https://github.com/MegaPast2Future/PHYLACINE_1.2/blob/master/Data/Ranges/Current/Spermophilus_pygmaeus.tif",
+        "license": "CC-BY-4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+        "datasetVersion": "1.2.1",
+        "fetchedAt": "2026-12-14",
+        "matchMethod": "exact_binomial",
+        "externalTaxonKey": "Spermophilus_pygmaeus",
+        "matchedName": "Spermophilus pygmaeus",
+        "granularity": "96.5 km Behrmann equal-area grid vectorized to WGS84",
+        "citation": "Faurby, S., Davis, M., Pedersen, R. Ø., Schowanek, S. D., Antonelli, A., & Svenning, J.-C. (2018). PHYLACINE 1.2: The Phylogenetic Atlas of Mammal Macroecology. Ecology, 99(11), 2626. [Spermophilus pygmaeus; key: Spermophilus_pygmaeus]"
+      }
+    ],
+    "method": "96.5 km Behrmann equal-area grid vectorized to WGS84",
+    "updated": "2026-12-14"
+  },
+  "range": {
+    "type": "FeatureCollection",
+    "features": [
+      {
+        "type": "Feature",
+        "properties": {
+          "presence": "native",
+          "origin": "native",
+          "sourceId": "phylacine-1.2",
+          "geometryKind": "expert_polygon"
+        },
+        "geometry": {
+          "type": "Polygon",
+          "coordinates": [
+            [
+              [31, 45.19],
+              [32, 45.19],
+              [32, 44.14],
+              [37, 44.14],
+              [37, 45.19],
+              [36, 45.19],
+              [36, 46.27],
+              [40, 46.27],
+              [40, 45.19],
+              [41, 45.19],
+              [41, 44.14],
+              [43, 44.14],
+              [43, 43.1],
+              [46, 43.1],
+              [46, 42.08],
+              [48, 42.08],
+              [48, 45.19],
+              [50, 45.19],
+              [50, 46.27],
+              [52, 46.27],
+              [52, 45.19],
+              [53, 45.19],
+              [53, 44.14],
+              [59, 44.14],
+              [59, 45.19],
+              [61, 45.19],
+              [61, 44.14],
+              [66, 44.14],
+              [66, 43.1],
+              [68, 43.1],
+              [68, 44.14],
+              [69, 44.14],
+              [69, 45.19],
+              [70, 45.19],
+              [70, 46.27],
+              [71, 46.27],
+              [71, 47.36],
+              [72, 47.36],
+              [72, 50.8],
+              [71, 50.8],
+              [71, 52.01],
+              [68, 52.01],
+              [68, 53.24],
+              [65, 53.24],
+              [65, 52.01],
+              [62, 52.01],
+              [62, 53.24],
+              [59, 53.24],
+              [59, 52.01],
+              [55, 52.01],
+              [55, 53.24],
+              [47, 53.24],
+              [47, 52.01],
+              [43, 52.01],
+              [43, 50.8],
+              [41, 50.8],
+              [41, 49.63],
+              [34, 49.63],
+              [34, 48.48],
+              [33, 48.48],
+              [33, 47.36],
+              [31, 47.36],
+              [31, 45.19]
+            ]
+          ]
+        }
+      }
+    ]
+  }
+}

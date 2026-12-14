@@ -1,0 +1,80 @@
+{
+  "schemaVersion": 1,
+  "taxid": 176108,
+  "scientificName": "Chrysospalax trevelyani",
+  "primarySource": "phylacine-1.2",
+  "geometryKind": "expert_polygon",
+  "bbox": [26, -34.17, 31, -29.75],
+  "centroid": [28.28, -31.76],
+  "summary": {
+    "areaKm2": 129809,
+    "bbox": [26, -34.17, 31, -29.75],
+    "centroid": [28.28, -31.76],
+    "realms": ["terrestrial"],
+    "realm": "terrestrial",
+    "iucnStatus": null,
+    "quality": "expert"
+  },
+  "provenance": {
+    "sources": [
+      {
+        "sourceId": "phylacine-1.2",
+        "role": "range",
+        "sourceName": "PHYLACINE 1.2.1 (Current Mammal Ranges)",
+        "shortLabel": "PHYLACINE 1.2",
+        "sourceUrl": "https://github.com/MegaPast2Future/PHYLACINE_1.2/blob/master/Data/Ranges/Current/Chrysospalax_trevelyani.tif",
+        "license": "CC-BY-4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+        "datasetVersion": "1.2.1",
+        "fetchedAt": "2026-12-14",
+        "matchMethod": "exact_binomial",
+        "externalTaxonKey": "Chrysospalax_trevelyani",
+        "matchedName": "Chrysospalax trevelyani",
+        "granularity": "96.5 km Behrmann equal-area grid vectorized to WGS84",
+        "citation": "Faurby, S., Davis, M., Pedersen, R. Ø., Schowanek, S. D., Antonelli, A., & Svenning, J.-C. (2018). PHYLACINE 1.2: The Phylogenetic Atlas of Mammal Macroecology. Ecology, 99(11), 2626. [Chrysospalax trevelyani; key: Chrysospalax_trevelyani]"
+      }
+    ],
+    "method": "96.5 km Behrmann equal-area grid vectorized to WGS84",
+    "updated": "2026-12-14"
+  },
+  "range": {
+    "type": "FeatureCollection",
+    "features": [
+      {
+        "type": "Feature",
+        "properties": {
+          "presence": "native",
+          "origin": "native",
+          "sourceId": "phylacine-1.2",
+          "geometryKind": "expert_polygon"
+        },
+        "geometry": {
+          "type": "Polygon",
+          "coordinates": [
+            [
+              [26, -33.27],
+              [27, -33.27],
+              [27, -34.17],
+              [28, -34.17],
+              [28, -33.27],
+              [29, -33.27],
+              [29, -32.38],
+              [30, -32.38],
+              [30, -31.49],
+              [31, -31.49],
+              [31, -30.62],
+              [30, -30.62],
+              [30, -29.75],
+              [28, -29.75],
+              [28, -30.62],
+              [27, -30.62],
+              [27, -31.49],
+              [26, -31.49],
+              [26, -33.27]
+            ]
+          ]
+        }
+      }
+    ]
+  }
+}

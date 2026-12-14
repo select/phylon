@@ -1,0 +1,128 @@
+{
+  "schemaVersion": 1,
+  "taxid": 93162,
+  "scientificName": "Marmota flaviventris",
+  "primarySource": "phylacine-1.2",
+  "geometryKind": "expert_polygon",
+  "bbox": [-123, 33.52, -100, 50.8],
+  "centroid": [-112.46, 42.91],
+  "summary": {
+    "areaKm2": 2292960,
+    "bbox": [-123, 33.52, -100, 50.8],
+    "centroid": [-112.46, 42.91],
+    "realms": ["terrestrial"],
+    "realm": "terrestrial",
+    "iucnStatus": null,
+    "quality": "expert"
+  },
+  "provenance": {
+    "sources": [
+      {
+        "sourceId": "phylacine-1.2",
+        "role": "range",
+        "sourceName": "PHYLACINE 1.2.1 (Current Mammal Ranges)",
+        "shortLabel": "PHYLACINE 1.2",
+        "sourceUrl": "https://github.com/MegaPast2Future/PHYLACINE_1.2/blob/master/Data/Ranges/Current/Marmota_flaviventris.tif",
+        "license": "CC-BY-4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+        "datasetVersion": "1.2.1",
+        "fetchedAt": "2026-12-14",
+        "matchMethod": "exact_binomial",
+        "externalTaxonKey": "Marmota_flaviventris",
+        "matchedName": "Marmota flaviventris",
+        "granularity": "96.5 km Behrmann equal-area grid vectorized to WGS84",
+        "citation": "Faurby, S., Davis, M., Pedersen, R. Ø., Schowanek, S. D., Antonelli, A., & Svenning, J.-C. (2018). PHYLACINE 1.2: The Phylogenetic Atlas of Mammal Macroecology. Ecology, 99(11), 2626. [Marmota flaviventris; key: Marmota_flaviventris]"
+      }
+    ],
+    "method": "96.5 km Behrmann equal-area grid vectorized to WGS84",
+    "updated": "2026-12-14"
+  },
+  "range": {
+    "type": "FeatureCollection",
+    "features": [
+      {
+        "type": "Feature",
+        "properties": {
+          "presence": "native",
+          "origin": "native",
+          "sourceId": "phylacine-1.2",
+          "geometryKind": "expert_polygon"
+        },
+        "geometry": {
+          "type": "Polygon",
+          "coordinates": [
+            [
+              [-123, 41.07],
+              [-122, 41.07],
+              [-122, 40.09],
+              [-121, 40.09],
+              [-121, 39.11],
+              [-120, 39.11],
+              [-120, 38.15],
+              [-119, 38.15],
+              [-119, 34.42],
+              [-118, 34.42],
+              [-118, 33.52],
+              [-117, 33.52],
+              [-117, 35.34],
+              [-116, 35.34],
+              [-116, 37.2],
+              [-115, 37.2],
+              [-115, 41.07],
+              [-114, 41.07],
+              [-114, 39.11],
+              [-113, 39.11],
+              [-113, 38.15],
+              [-114, 38.15],
+              [-114, 36.26],
+              [-112, 36.26],
+              [-112, 37.2],
+              [-111, 37.2],
+              [-111, 35.34],
+              [-108, 35.34],
+              [-108, 33.52],
+              [-106, 33.52],
+              [-106, 36.26],
+              [-104, 36.26],
+              [-104, 38.15],
+              [-103, 38.15],
+              [-103, 42.08],
+              [-105, 42.08],
+              [-105, 43.1],
+              [-100, 43.1],
+              [-100, 44.14],
+              [-101, 44.14],
+              [-101, 45.19],
+              [-103, 45.19],
+              [-103, 46.27],
+              [-104, 46.27],
+              [-104, 47.36],
+              [-105, 47.36],
+              [-105, 48.48],
+              [-106, 48.48],
+              [-106, 49.63],
+              [-107, 49.63],
+              [-107, 50.8],
+              [-112, 50.8],
+              [-112, 49.63],
+              [-113, 49.63],
+              [-113, 46.27],
+              [-114, 46.27],
+              [-114, 47.36],
+              [-115, 47.36],
+              [-115, 48.48],
+              [-117, 48.48],
+              [-117, 50.8],
+              [-121, 50.8],
+              [-121, 49.63],
+              [-122, 49.63],
+              [-122, 46.27],
+              [-123, 46.27],
+              [-123, 41.07]
+            ]
+          ]
+        }
+      }
+    ]
+  }
+}

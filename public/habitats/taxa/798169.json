@@ -1,0 +1,83 @@
+{
+  "schemaVersion": 1,
+  "taxid": 798169,
+  "scientificName": "Neodon sikimensis",
+  "primarySource": "phylacine-1.2",
+  "geometryKind": "expert_polygon",
+  "bbox": [83, 26.57, 98, 30.86],
+  "centroid": [86.76, 27.71],
+  "summary": {
+    "areaKm2": 334613,
+    "bbox": [83, 26.57, 98, 30.86],
+    "centroid": [86.76, 27.71],
+    "realms": ["terrestrial"],
+    "realm": "terrestrial",
+    "iucnStatus": null,
+    "quality": "expert"
+  },
+  "provenance": {
+    "sources": [
+      {
+        "sourceId": "phylacine-1.2",
+        "role": "range",
+        "sourceName": "PHYLACINE 1.2.1 (Current Mammal Ranges)",
+        "shortLabel": "PHYLACINE 1.2",
+        "sourceUrl": "https://github.com/MegaPast2Future/PHYLACINE_1.2/blob/master/Data/Ranges/Current/Neodon_sikimensis.tif",
+        "license": "CC-BY-4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+        "datasetVersion": "1.2.1",
+        "fetchedAt": "2026-12-14",
+        "matchMethod": "exact_binomial",
+        "externalTaxonKey": "Neodon_sikimensis",
+        "matchedName": "Neodon sikimensis",
+        "granularity": "96.5 km Behrmann equal-area grid vectorized to WGS84",
+        "citation": "Faurby, S., Davis, M., Pedersen, R. Ø., Schowanek, S. D., Antonelli, A., & Svenning, J.-C. (2018). PHYLACINE 1.2: The Phylogenetic Atlas of Mammal Macroecology. Ecology, 99(11), 2626. [Neodon sikimensis; key: Neodon_sikimensis]"
+      }
+    ],
+    "method": "96.5 km Behrmann equal-area grid vectorized to WGS84",
+    "updated": "2026-12-14"
+  },
+  "range": {
+    "type": "FeatureCollection",
+    "features": [
+      {
+        "type": "Feature",
+        "properties": {
+          "presence": "native",
+          "origin": "native",
+          "sourceId": "phylacine-1.2",
+          "geometryKind": "expert_polygon"
+        },
+        "geometry": {
+          "type": "MultiPolygon",
+          "coordinates": [
+            [
+              [
+                [83, 27.42],
+                [84, 27.42],
+                [84, 26.57],
+                [91, 26.57],
+                [91, 28.27],
+                [87, 28.27],
+                [87, 29.12],
+                [83, 29.12],
+                [83, 27.42]
+              ]
+            ],
+            [
+              [
+                [93, 28.27],
+                [96, 28.27],
+                [96, 27.42],
+                [98, 27.42],
+                [98, 30.86],
+                [93, 30.86],
+                [93, 28.27]
+              ]
+            ]
+          ]
+        }
+      }
+    ]
+  }
+}

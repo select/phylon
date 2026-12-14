@@ -1,0 +1,96 @@
+{
+  "schemaVersion": 1,
+  "taxid": 1157042,
+  "scientificName": "Nephelomys levipes",
+  "primarySource": "phylacine-1.2",
+  "geometryKind": "expert_polygon",
+  "bbox": [-75, -19.02, -64, -10.47],
+  "centroid": [-69.15, -14.93],
+  "summary": {
+    "areaKm2": 371288,
+    "bbox": [-75, -19.02, -64, -10.47],
+    "centroid": [-69.15, -14.93],
+    "realms": ["terrestrial"],
+    "realm": "terrestrial",
+    "iucnStatus": null,
+    "quality": "expert"
+  },
+  "provenance": {
+    "sources": [
+      {
+        "sourceId": "phylacine-1.2",
+        "role": "range",
+        "sourceName": "PHYLACINE 1.2.1 (Current Mammal Ranges)",
+        "shortLabel": "PHYLACINE 1.2",
+        "sourceUrl": "https://github.com/MegaPast2Future/PHYLACINE_1.2/blob/master/Data/Ranges/Current/Nephelomys_levipes.tif",
+        "license": "CC-BY-4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+        "datasetVersion": "1.2.1",
+        "fetchedAt": "2026-12-14",
+        "matchMethod": "exact_binomial",
+        "externalTaxonKey": "Nephelomys_levipes",
+        "matchedName": "Nephelomys levipes",
+        "granularity": "96.5 km Behrmann equal-area grid vectorized to WGS84",
+        "citation": "Faurby, S., Davis, M., Pedersen, R. Ø., Schowanek, S. D., Antonelli, A., & Svenning, J.-C. (2018). PHYLACINE 1.2: The Phylogenetic Atlas of Mammal Macroecology. Ecology, 99(11), 2626. [Nephelomys levipes; key: Nephelomys_levipes]"
+      }
+    ],
+    "method": "96.5 km Behrmann equal-area grid vectorized to WGS84",
+    "updated": "2026-12-14"
+  },
+  "range": {
+    "type": "FeatureCollection",
+    "features": [
+      {
+        "type": "Feature",
+        "properties": {
+          "presence": "native",
+          "origin": "native",
+          "sourceId": "phylacine-1.2",
+          "geometryKind": "expert_polygon"
+        },
+        "geometry": {
+          "type": "Polygon",
+          "coordinates": [
+            [
+              [-75, -12.77],
+              [-74, -12.77],
+              [-74, -13.54],
+              [-72, -13.54],
+              [-72, -14.31],
+              [-71, -14.31],
+              [-71, -15.09],
+              [-70, -15.09],
+              [-70, -15.87],
+              [-69, -15.87],
+              [-69, -17.43],
+              [-68, -17.43],
+              [-68, -18.22],
+              [-66, -18.22],
+              [-66, -19.02],
+              [-64, -19.02],
+              [-64, -16.65],
+              [-65, -16.65],
+              [-65, -15.87],
+              [-66, -15.87],
+              [-66, -15.09],
+              [-67, -15.09],
+              [-67, -14.31],
+              [-68, -14.31],
+              [-68, -13.54],
+              [-69, -13.54],
+              [-69, -12.77],
+              [-71, -12.77],
+              [-71, -12],
+              [-72, -12],
+              [-72, -11.23],
+              [-74, -11.23],
+              [-74, -10.47],
+              [-75, -10.47],
+              [-75, -12.77]
+            ]
+          ]
+        }
+      }
+    ]
+  }
+}

@@ -1,0 +1,78 @@
+{
+  "schemaVersion": 1,
+  "taxid": 109227,
+  "scientificName": "Trinomys gratiosus",
+  "primarySource": "phylacine-1.2",
+  "geometryKind": "expert_polygon",
+  "bbox": [-47, -23.04, -40, -19.02],
+  "centroid": [-42.95, -21.47],
+  "summary": {
+    "areaKm2": 167159,
+    "bbox": [-47, -23.04, -40, -19.02],
+    "centroid": [-42.95, -21.47],
+    "realms": ["terrestrial"],
+    "realm": "terrestrial",
+    "iucnStatus": null,
+    "quality": "expert"
+  },
+  "provenance": {
+    "sources": [
+      {
+        "sourceId": "phylacine-1.2",
+        "role": "range",
+        "sourceName": "PHYLACINE 1.2.1 (Current Mammal Ranges)",
+        "shortLabel": "PHYLACINE 1.2",
+        "sourceUrl": "https://github.com/MegaPast2Future/PHYLACINE_1.2/blob/master/Data/Ranges/Current/Trinomys_gratiosus.tif",
+        "license": "CC-BY-4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+        "datasetVersion": "1.2.1",
+        "fetchedAt": "2026-12-14",
+        "matchMethod": "exact_binomial",
+        "externalTaxonKey": "Trinomys_gratiosus",
+        "matchedName": "Trinomys gratiosus",
+        "granularity": "96.5 km Behrmann equal-area grid vectorized to WGS84",
+        "citation": "Faurby, S., Davis, M., Pedersen, R. Ø., Schowanek, S. D., Antonelli, A., & Svenning, J.-C. (2018). PHYLACINE 1.2: The Phylogenetic Atlas of Mammal Macroecology. Ecology, 99(11), 2626. [Trinomys gratiosus; key: Trinomys_gratiosus]"
+      }
+    ],
+    "method": "96.5 km Behrmann equal-area grid vectorized to WGS84",
+    "updated": "2026-12-14"
+  },
+  "range": {
+    "type": "FeatureCollection",
+    "features": [
+      {
+        "type": "Feature",
+        "properties": {
+          "presence": "native",
+          "origin": "native",
+          "sourceId": "phylacine-1.2",
+          "geometryKind": "expert_polygon"
+        },
+        "geometry": {
+          "type": "Polygon",
+          "coordinates": [
+            [
+              [-47, -23.04],
+              [-42, -23.04],
+              [-42, -22.22],
+              [-41, -22.22],
+              [-41, -21.42],
+              [-40, -21.42],
+              [-40, -19.02],
+              [-41, -19.02],
+              [-41, -19.81],
+              [-43, -19.81],
+              [-43, -20.61],
+              [-44, -20.61],
+              [-44, -21.42],
+              [-46, -21.42],
+              [-46, -22.22],
+              [-47, -22.22],
+              [-47, -23.04]
+            ]
+          ]
+        }
+      }
+    ]
+  }
+}

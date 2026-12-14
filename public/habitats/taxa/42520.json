@@ -1,0 +1,86 @@
+{
+  "schemaVersion": 1,
+  "taxid": 42520,
+  "scientificName": "Peromyscus californicus",
+  "primarySource": "phylacine-1.2",
+  "geometryKind": "expert_polygon",
+  "bbox": [-123, 29.12, -114, 38.15],
+  "centroid": [-118.53, 34.27],
+  "summary": {
+    "areaKm2": 343536,
+    "bbox": [-123, 29.12, -114, 38.15],
+    "centroid": [-118.53, 34.27],
+    "realms": ["terrestrial"],
+    "realm": "terrestrial",
+    "iucnStatus": null,
+    "quality": "expert"
+  },
+  "provenance": {
+    "sources": [
+      {
+        "sourceId": "phylacine-1.2",
+        "role": "range",
+        "sourceName": "PHYLACINE 1.2.1 (Current Mammal Ranges)",
+        "shortLabel": "PHYLACINE 1.2",
+        "sourceUrl": "https://github.com/MegaPast2Future/PHYLACINE_1.2/blob/master/Data/Ranges/Current/Peromyscus_californicus.tif",
+        "license": "CC-BY-4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+        "datasetVersion": "1.2.1",
+        "fetchedAt": "2026-12-14",
+        "matchMethod": "exact_binomial",
+        "externalTaxonKey": "Peromyscus_californicus",
+        "matchedName": "Peromyscus californicus",
+        "granularity": "96.5 km Behrmann equal-area grid vectorized to WGS84",
+        "citation": "Faurby, S., Davis, M., Pedersen, R. Ø., Schowanek, S. D., Antonelli, A., & Svenning, J.-C. (2018). PHYLACINE 1.2: The Phylogenetic Atlas of Mammal Macroecology. Ecology, 99(11), 2626. [Peromyscus californicus; key: Peromyscus_californicus]"
+      }
+    ],
+    "method": "96.5 km Behrmann equal-area grid vectorized to WGS84",
+    "updated": "2026-12-14"
+  },
+  "range": {
+    "type": "FeatureCollection",
+    "features": [
+      {
+        "type": "Feature",
+        "properties": {
+          "presence": "native",
+          "origin": "native",
+          "sourceId": "phylacine-1.2",
+          "geometryKind": "expert_polygon"
+        },
+        "geometry": {
+          "type": "Polygon",
+          "coordinates": [
+            [
+              [-123, 36.26],
+              [-122, 36.26],
+              [-122, 34.42],
+              [-121, 34.42],
+              [-121, 33.52],
+              [-119, 33.52],
+              [-119, 32.62],
+              [-118, 32.62],
+              [-118, 31.74],
+              [-117, 31.74],
+              [-117, 29.99],
+              [-116, 29.99],
+              [-116, 29.12],
+              [-114, 29.12],
+              [-114, 30.86],
+              [-115, 30.86],
+              [-115, 32.62],
+              [-116, 32.62],
+              [-116, 35.34],
+              [-118, 35.34],
+              [-118, 37.2],
+              [-119, 37.2],
+              [-119, 38.15],
+              [-123, 38.15],
+              [-123, 36.26]
+            ]
+          ]
+        }
+      }
+    ]
+  }
+}

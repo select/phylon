@@ -1,0 +1,92 @@
+{
+  "schemaVersion": 1,
+  "taxid": 55054,
+  "scientificName": "Leptonycteris curasoae",
+  "primarySource": "phylacine-1.2",
+  "geometryKind": "expert_polygon",
+  "bbox": [-76, 2.36, -61, 12.98],
+  "centroid": [-70.09, 8.25],
+  "summary": {
+    "areaKm2": 1169872,
+    "bbox": [-76, 2.36, -61, 12.98],
+    "centroid": [-70.09, 8.25],
+    "realms": ["terrestrial"],
+    "realm": "terrestrial",
+    "iucnStatus": null,
+    "quality": "expert"
+  },
+  "provenance": {
+    "sources": [
+      {
+        "sourceId": "phylacine-1.2",
+        "role": "range",
+        "sourceName": "PHYLACINE 1.2.1 (Current Mammal Ranges)",
+        "shortLabel": "PHYLACINE 1.2",
+        "sourceUrl": "https://github.com/MegaPast2Future/PHYLACINE_1.2/blob/master/Data/Ranges/Current/Leptonycteris_curasoae.tif",
+        "license": "CC-BY-4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+        "datasetVersion": "1.2.1",
+        "fetchedAt": "2026-12-14",
+        "matchMethod": "exact_binomial",
+        "externalTaxonKey": "Leptonycteris_curasoae",
+        "matchedName": "Leptonycteris curasoae",
+        "granularity": "96.5 km Behrmann equal-area grid vectorized to WGS84",
+        "citation": "Faurby, S., Davis, M., Pedersen, R. Ø., Schowanek, S. D., Antonelli, A., & Svenning, J.-C. (2018). PHYLACINE 1.2: The Phylogenetic Atlas of Mammal Macroecology. Ecology, 99(11), 2626. [Leptonycteris curasoae; key: Leptonycteris_curasoae]"
+      }
+    ],
+    "method": "96.5 km Behrmann equal-area grid vectorized to WGS84",
+    "updated": "2026-12-14"
+  },
+  "range": {
+    "type": "FeatureCollection",
+    "features": [
+      {
+        "type": "Feature",
+        "properties": {
+          "presence": "native",
+          "origin": "native",
+          "sourceId": "phylacine-1.2",
+          "geometryKind": "expert_polygon"
+        },
+        "geometry": {
+          "type": "Polygon",
+          "coordinates": [
+            [
+              [-76, 2.36],
+              [-74, 2.36],
+              [-74, 3.11],
+              [-72, 3.11],
+              [-72, 3.86],
+              [-71, 3.86],
+              [-71, 4.61],
+              [-69, 4.61],
+              [-69, 5.37],
+              [-68, 5.37],
+              [-68, 6.12],
+              [-66, 6.12],
+              [-66, 6.88],
+              [-64, 6.88],
+              [-64, 7.63],
+              [-63, 7.63],
+              [-63, 8.39],
+              [-61, 8.39],
+              [-61, 10.68],
+              [-62, 10.68],
+              [-62, 11.44],
+              [-65, 11.44],
+              [-65, 10.68],
+              [-68, 10.68],
+              [-68, 12.98],
+              [-72, 12.98],
+              [-72, 12.21],
+              [-73, 12.21],
+              [-73, 11.44],
+              [-76, 11.44],
+              [-76, 2.36]
+            ]
+          ]
+        }
+      }
+    ]
+  }
+}

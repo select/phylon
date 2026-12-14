@@ -1,0 +1,100 @@
+{
+  "schemaVersion": 1,
+  "taxid": 34838,
+  "scientificName": "Ctenomys boliviensis",
+  "primarySource": "phylacine-1.2",
+  "geometryKind": "expert_polygon",
+  "bbox": [-64, -20.61, -56, -11.23],
+  "centroid": [-58.09, -14.08],
+  "summary": {
+    "areaKm2": 287503,
+    "bbox": [-64, -20.61, -56, -11.23],
+    "centroid": [-58.09, -14.08],
+    "realms": ["terrestrial"],
+    "realm": "terrestrial",
+    "iucnStatus": null,
+    "quality": "expert"
+  },
+  "provenance": {
+    "sources": [
+      {
+        "sourceId": "phylacine-1.2",
+        "role": "range",
+        "sourceName": "PHYLACINE 1.2.1 (Current Mammal Ranges)",
+        "shortLabel": "PHYLACINE 1.2",
+        "sourceUrl": "https://github.com/MegaPast2Future/PHYLACINE_1.2/blob/master/Data/Ranges/Current/Ctenomys_boliviensis.tif",
+        "license": "CC-BY-4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+        "datasetVersion": "1.2.1",
+        "fetchedAt": "2026-12-14",
+        "matchMethod": "exact_binomial",
+        "externalTaxonKey": "Ctenomys_boliviensis",
+        "matchedName": "Ctenomys boliviensis",
+        "granularity": "96.5 km Behrmann equal-area grid vectorized to WGS84",
+        "citation": "Faurby, S., Davis, M., Pedersen, R. Ø., Schowanek, S. D., Antonelli, A., & Svenning, J.-C. (2018). PHYLACINE 1.2: The Phylogenetic Atlas of Mammal Macroecology. Ecology, 99(11), 2626. [Ctenomys boliviensis; key: Ctenomys_boliviensis]"
+      }
+    ],
+    "method": "96.5 km Behrmann equal-area grid vectorized to WGS84",
+    "updated": "2026-12-14"
+  },
+  "range": {
+    "type": "FeatureCollection",
+    "features": [
+      {
+        "type": "Feature",
+        "properties": {
+          "presence": "native",
+          "origin": "native",
+          "sourceId": "phylacine-1.2",
+          "geometryKind": "expert_polygon"
+        },
+        "geometry": {
+          "type": "MultiPolygon",
+          "coordinates": [
+            [
+              [
+                [-64, -17.43],
+                [-63, -17.43],
+                [-63, -18.22],
+                [-62, -18.22],
+                [-62, -17.43],
+                [-61, -17.43],
+                [-61, -16.65],
+                [-62, -16.65],
+                [-62, -15.87],
+                [-63, -15.87],
+                [-63, -16.65],
+                [-64, -16.65],
+                [-64, -17.43]
+              ]
+            ],
+            [
+              [
+                [-60, -15.09],
+                [-59, -15.09],
+                [-59, -16.65],
+                [-56, -16.65],
+                [-56, -13.54],
+                [-57, -13.54],
+                [-57, -12],
+                [-58, -12],
+                [-58, -11.23],
+                [-60, -11.23],
+                [-60, -15.09]
+              ]
+            ],
+            [
+              [
+                [-58, -20.61],
+                [-56, -20.61],
+                [-56, -19.02],
+                [-58, -19.02],
+                [-58, -20.61]
+              ]
+            ]
+          ]
+        }
+      }
+    ]
+  }
+}

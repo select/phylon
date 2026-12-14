@@ -1,0 +1,132 @@
+{
+  "schemaVersion": 1,
+  "taxid": 32560,
+  "scientificName": "Sminthopsis murina",
+  "primarySource": "phylacine-1.2",
+  "geometryKind": "expert_polygon",
+  "bbox": [138, -37.89, 154, -14.31],
+  "centroid": [147.03, -29.1],
+  "summary": {
+    "areaKm2": 1754622,
+    "bbox": [138, -37.89, 154, -14.31],
+    "centroid": [147.03, -29.1],
+    "realms": ["terrestrial"],
+    "realm": "terrestrial",
+    "iucnStatus": null,
+    "quality": "expert"
+  },
+  "provenance": {
+    "sources": [
+      {
+        "sourceId": "phylacine-1.2",
+        "role": "range",
+        "sourceName": "PHYLACINE 1.2.1 (Current Mammal Ranges)",
+        "shortLabel": "PHYLACINE 1.2",
+        "sourceUrl": "https://github.com/MegaPast2Future/PHYLACINE_1.2/blob/master/Data/Ranges/Current/Sminthopsis_murina.tif",
+        "license": "CC-BY-4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+        "datasetVersion": "1.2.1",
+        "fetchedAt": "2026-12-14",
+        "matchMethod": "exact_binomial",
+        "externalTaxonKey": "Sminthopsis_murina",
+        "matchedName": "Sminthopsis murina",
+        "granularity": "96.5 km Behrmann equal-area grid vectorized to WGS84",
+        "citation": "Faurby, S., Davis, M., Pedersen, R. Ø., Schowanek, S. D., Antonelli, A., & Svenning, J.-C. (2018). PHYLACINE 1.2: The Phylogenetic Atlas of Mammal Macroecology. Ecology, 99(11), 2626. [Sminthopsis murina; key: Sminthopsis_murina]"
+      }
+    ],
+    "method": "96.5 km Behrmann equal-area grid vectorized to WGS84",
+    "updated": "2026-12-14"
+  },
+  "range": {
+    "type": "FeatureCollection",
+    "features": [
+      {
+        "type": "Feature",
+        "properties": {
+          "presence": "native",
+          "origin": "native",
+          "sourceId": "phylacine-1.2",
+          "geometryKind": "expert_polygon"
+        },
+        "geometry": {
+          "type": "MultiPolygon",
+          "coordinates": [
+            [
+              [
+                [138, -36.01],
+                [139, -36.01],
+                [139, -37.89],
+                [146, -37.89],
+                [146, -35.09],
+                [148, -35.09],
+                [148, -36.01],
+                [150, -36.01],
+                [150, -35.09],
+                [151, -35.09],
+                [151, -34.17],
+                [152, -34.17],
+                [152, -33.27],
+                [153, -33.27],
+                [153, -31.49],
+                [154, -31.49],
+                [154, -25.51],
+                [153, -25.51],
+                [153, -23.86],
+                [152, -23.86],
+                [152, -23.04],
+                [151, -23.04],
+                [151, -21.42],
+                [150, -21.42],
+                [150, -20.61],
+                [149, -20.61],
+                [149, -19.02],
+                [147, -19.02],
+                [147, -16.65],
+                [146, -16.65],
+                [146, -14.31],
+                [144, -14.31],
+                [144, -19.81],
+                [145, -19.81],
+                [145, -20.61],
+                [147, -20.61],
+                [147, -22.22],
+                [148, -22.22],
+                [148, -23.04],
+                [147, -23.04],
+                [147, -24.68],
+                [146, -24.68],
+                [146, -29.75],
+                [145, -29.75],
+                [145, -31.49],
+                [144, -31.49],
+                [144, -32.38],
+                [143, -32.38],
+                [143, -31.49],
+                [139, -31.49],
+                [139, -33.27],
+                [138, -33.27],
+                [138, -36.01]
+              ],
+              [
+                [143, -36.01],
+                [143, -35.09],
+                [144, -35.09],
+                [144, -36.01],
+                [143, -36.01]
+              ]
+            ],
+            [
+              [
+                [139, -30.62],
+                [140, -30.62],
+                [140, -28.89],
+                [139, -28.89],
+                [139, -30.62]
+              ]
+            ]
+          ]
+        }
+      }
+    ]
+  }
+}

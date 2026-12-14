@@ -1,0 +1,108 @@
+{
+  "schemaVersion": 1,
+  "taxid": 144778,
+  "scientificName": "Sorex ugyunak",
+  "primarySource": "phylacine-1.2",
+  "geometryKind": "expert_polygon",
+  "bbox": [-167, 57.19, -81, 73.43],
+  "centroid": [-115.63, 66.63],
+  "summary": {
+    "areaKm2": 2377470,
+    "bbox": [-167, 57.19, -81, 73.43],
+    "centroid": [-115.63, 66.63],
+    "realms": ["terrestrial"],
+    "realm": "terrestrial",
+    "iucnStatus": null,
+    "quality": "expert"
+  },
+  "provenance": {
+    "sources": [
+      {
+        "sourceId": "phylacine-1.2",
+        "role": "range",
+        "sourceName": "PHYLACINE 1.2.1 (Current Mammal Ranges)",
+        "shortLabel": "PHYLACINE 1.2",
+        "sourceUrl": "https://github.com/MegaPast2Future/PHYLACINE_1.2/blob/master/Data/Ranges/Current/Sorex_ugyunak.tif",
+        "license": "CC-BY-4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+        "datasetVersion": "1.2.1",
+        "fetchedAt": "2026-12-14",
+        "matchMethod": "exact_binomial",
+        "externalTaxonKey": "Sorex_ugyunak",
+        "matchedName": "Sorex ugyunak",
+        "granularity": "96.5 km Behrmann equal-area grid vectorized to WGS84",
+        "citation": "Faurby, S., Davis, M., Pedersen, R. Ø., Schowanek, S. D., Antonelli, A., & Svenning, J.-C. (2018). PHYLACINE 1.2: The Phylogenetic Atlas of Mammal Macroecology. Ecology, 99(11), 2626. [Sorex ugyunak; key: Sorex_ugyunak]"
+      }
+    ],
+    "method": "96.5 km Behrmann equal-area grid vectorized to WGS84",
+    "updated": "2026-12-14"
+  },
+  "range": {
+    "type": "FeatureCollection",
+    "features": [
+      {
+        "type": "Feature",
+        "properties": {
+          "presence": "native",
+          "origin": "native",
+          "sourceId": "phylacine-1.2",
+          "geometryKind": "expert_polygon"
+        },
+        "geometry": {
+          "type": "Polygon",
+          "coordinates": [
+            [
+              [-167, 66.8],
+              [-116, 66.8],
+              [-116, 64.96],
+              [-112, 64.96],
+              [-112, 63.24],
+              [-110, 63.24],
+              [-110, 61.62],
+              [-108, 61.62],
+              [-108, 60.08],
+              [-106, 60.08],
+              [-106, 58.61],
+              [-100, 58.61],
+              [-100, 57.19],
+              [-95, 57.19],
+              [-95, 58.61],
+              [-94, 58.61],
+              [-94, 60.08],
+              [-93, 60.08],
+              [-93, 61.62],
+              [-90, 61.62],
+              [-90, 63.24],
+              [-86, 63.24],
+              [-86, 64.96],
+              [-81, 64.96],
+              [-81, 68.79],
+              [-82, 68.79],
+              [-82, 70.97],
+              [-86, 70.97],
+              [-86, 68.79],
+              [-90, 68.79],
+              [-90, 70.97],
+              [-93, 70.97],
+              [-93, 73.43],
+              [-96, 73.43],
+              [-96, 70.97],
+              [-97, 70.97],
+              [-97, 68.79],
+              [-119, 68.79],
+              [-119, 70.97],
+              [-136, 70.97],
+              [-136, 68.79],
+              [-138, 68.79],
+              [-138, 70.97],
+              [-164, 70.97],
+              [-164, 68.79],
+              [-167, 68.79],
+              [-167, 66.8]
+            ]
+          ]
+        }
+      }
+    ]
+  }
+}

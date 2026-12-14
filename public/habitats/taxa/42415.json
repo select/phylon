@@ -1,0 +1,153 @@
+{
+  "schemaVersion": 1,
+  "taxid": 42415,
+  "scientificName": "Sigmodon hispidus",
+  "primarySource": "phylacine-1.2",
+  "geometryKind": "expert_polygon",
+  "bbox": [-116, 23.26, -76, 41.07],
+  "centroid": [-93.43, 33.1],
+  "summary": {
+    "areaKm2": 3322390,
+    "bbox": [-116, 23.26, -76, 41.07],
+    "centroid": [-93.43, 33.1],
+    "realms": ["terrestrial"],
+    "realm": "terrestrial",
+    "iucnStatus": null,
+    "quality": "expert"
+  },
+  "provenance": {
+    "sources": [
+      {
+        "sourceId": "phylacine-1.2",
+        "role": "range",
+        "sourceName": "PHYLACINE 1.2.1 (Current Mammal Ranges)",
+        "shortLabel": "PHYLACINE 1.2",
+        "sourceUrl": "https://github.com/MegaPast2Future/PHYLACINE_1.2/blob/master/Data/Ranges/Current/Sigmodon_hispidus.tif",
+        "license": "CC-BY-4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+        "datasetVersion": "1.2.1",
+        "fetchedAt": "2026-12-14",
+        "matchMethod": "exact_binomial",
+        "externalTaxonKey": "Sigmodon_hispidus",
+        "matchedName": "Sigmodon hispidus",
+        "granularity": "96.5 km Behrmann equal-area grid vectorized to WGS84",
+        "citation": "Faurby, S., Davis, M., Pedersen, R. Ø., Schowanek, S. D., Antonelli, A., & Svenning, J.-C. (2018). PHYLACINE 1.2: The Phylogenetic Atlas of Mammal Macroecology. Ecology, 99(11), 2626. [Sigmodon hispidus; key: Sigmodon_hispidus]"
+      }
+    ],
+    "method": "96.5 km Behrmann equal-area grid vectorized to WGS84",
+    "updated": "2026-12-14"
+  },
+  "range": {
+    "type": "FeatureCollection",
+    "features": [
+      {
+        "type": "Feature",
+        "properties": {
+          "presence": "native",
+          "origin": "native",
+          "sourceId": "phylacine-1.2",
+          "geometryKind": "expert_polygon"
+        },
+        "geometry": {
+          "type": "MultiPolygon",
+          "coordinates": [
+            [
+              [
+                [-116, 30.86],
+                [-114, 30.86],
+                [-114, 33.52],
+                [-116, 33.52],
+                [-116, 30.86]
+              ]
+            ],
+            [
+              [
+                [-111, 31.74],
+                [-110, 31.74],
+                [-110, 30.86],
+                [-106, 30.86],
+                [-106, 29.99],
+                [-105, 29.99],
+                [-105, 29.12],
+                [-104, 29.12],
+                [-104, 28.27],
+                [-102, 28.27],
+                [-102, 29.12],
+                [-101, 29.12],
+                [-101, 24.91],
+                [-100, 24.91],
+                [-100, 23.26],
+                [-97, 23.26],
+                [-97, 27.42],
+                [-96, 27.42],
+                [-96, 28.27],
+                [-94, 28.27],
+                [-94, 29.12],
+                [-92, 29.12],
+                [-92, 28.27],
+                [-88, 28.27],
+                [-88, 29.12],
+                [-89, 29.12],
+                [-89, 29.99],
+                [-86, 29.99],
+                [-86, 29.12],
+                [-84, 29.12],
+                [-84, 28.27],
+                [-83, 28.27],
+                [-83, 25.74],
+                [-82, 25.74],
+                [-82, 24.91],
+                [-81, 24.91],
+                [-81, 24.08],
+                [-80, 24.08],
+                [-80, 29.12],
+                [-81, 29.12],
+                [-81, 30.86],
+                [-80, 30.86],
+                [-80, 31.74],
+                [-79, 31.74],
+                [-79, 32.62],
+                [-78, 32.62],
+                [-78, 33.52],
+                [-77, 33.52],
+                [-77, 34.42],
+                [-76, 34.42],
+                [-76, 38.15],
+                [-80, 38.15],
+                [-80, 37.2],
+                [-82, 37.2],
+                [-82, 36.26],
+                [-87, 36.26],
+                [-87, 37.2],
+                [-90, 37.2],
+                [-90, 38.15],
+                [-92, 38.15],
+                [-92, 39.11],
+                [-93, 39.11],
+                [-93, 40.09],
+                [-95, 40.09],
+                [-95, 41.07],
+                [-100, 41.07],
+                [-100, 40.09],
+                [-101, 40.09],
+                [-101, 39.11],
+                [-105, 39.11],
+                [-105, 37.2],
+                [-104, 37.2],
+                [-104, 36.26],
+                [-105, 36.26],
+                [-105, 35.34],
+                [-107, 35.34],
+                [-107, 34.42],
+                [-108, 34.42],
+                [-108, 33.52],
+                [-111, 33.52],
+                [-111, 31.74]
+              ]
+            ]
+          ]
+        }
+      }
+    ]
+  }
+}

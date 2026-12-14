@@ -1,0 +1,102 @@
+{
+  "schemaVersion": 1,
+  "taxid": 121579,
+  "scientificName": "Parotomys littledalei",
+  "primarySource": "phylacine-1.2",
+  "geometryKind": "expert_polygon",
+  "bbox": [11, -32.38, 26, -16.65],
+  "centroid": [18.5, -26.75],
+  "summary": {
+    "areaKm2": 909808,
+    "bbox": [11, -32.38, 26, -16.65],
+    "centroid": [18.5, -26.75],
+    "realms": ["terrestrial"],
+    "realm": "terrestrial",
+    "iucnStatus": null,
+    "quality": "expert"
+  },
+  "provenance": {
+    "sources": [
+      {
+        "sourceId": "phylacine-1.2",
+        "role": "range",
+        "sourceName": "PHYLACINE 1.2.1 (Current Mammal Ranges)",
+        "shortLabel": "PHYLACINE 1.2",
+        "sourceUrl": "https://github.com/MegaPast2Future/PHYLACINE_1.2/blob/master/Data/Ranges/Current/Parotomys_littledalei.tif",
+        "license": "CC-BY-4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+        "datasetVersion": "1.2.1",
+        "fetchedAt": "2026-12-14",
+        "matchMethod": "exact_binomial",
+        "externalTaxonKey": "Parotomys_littledalei",
+        "matchedName": "Parotomys littledalei",
+        "granularity": "96.5 km Behrmann equal-area grid vectorized to WGS84",
+        "citation": "Faurby, S., Davis, M., Pedersen, R. Ø., Schowanek, S. D., Antonelli, A., & Svenning, J.-C. (2018). PHYLACINE 1.2: The Phylogenetic Atlas of Mammal Macroecology. Ecology, 99(11), 2626. [Parotomys littledalei; key: Parotomys_littledalei]"
+      }
+    ],
+    "method": "96.5 km Behrmann equal-area grid vectorized to WGS84",
+    "updated": "2026-12-14"
+  },
+  "range": {
+    "type": "FeatureCollection",
+    "features": [
+      {
+        "type": "Feature",
+        "properties": {
+          "presence": "native",
+          "origin": "native",
+          "sourceId": "phylacine-1.2",
+          "geometryKind": "expert_polygon"
+        },
+        "geometry": {
+          "type": "Polygon",
+          "coordinates": [
+            [
+              [11, -19.02],
+              [12, -19.02],
+              [12, -19.81],
+              [13, -19.81],
+              [13, -22.22],
+              [14, -22.22],
+              [14, -25.51],
+              [15, -25.51],
+              [15, -28.89],
+              [16, -28.89],
+              [16, -29.75],
+              [17, -29.75],
+              [17, -31.49],
+              [18, -31.49],
+              [18, -32.38],
+              [25, -32.38],
+              [25, -30.62],
+              [26, -30.62],
+              [26, -28.89],
+              [25, -28.89],
+              [25, -27.19],
+              [21, -27.19],
+              [21, -26.34],
+              [20, -26.34],
+              [20, -25.51],
+              [19, -25.51],
+              [19, -23.86],
+              [18, -23.86],
+              [18, -23.04],
+              [17, -23.04],
+              [17, -22.22],
+              [16, -22.22],
+              [16, -21.42],
+              [15, -21.42],
+              [15, -19.81],
+              [14, -19.81],
+              [14, -18.22],
+              [13, -18.22],
+              [13, -16.65],
+              [11, -16.65],
+              [11, -19.02]
+            ]
+          ]
+        }
+      }
+    ]
+  }
+}

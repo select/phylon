@@ -1,0 +1,124 @@
+{
+  "schemaVersion": 1,
+  "taxid": 72004,
+  "scientificName": "Bos mutus",
+  "primarySource": "phylacine-1.2",
+  "geometryKind": "expert_polygon",
+  "bbox": [78, 28.27, 99, 39.11],
+  "centroid": [86.33, 34.23],
+  "summary": {
+    "areaKm2": 881993,
+    "bbox": [78, 28.27, 99, 39.11],
+    "centroid": [86.33, 34.23],
+    "realms": ["terrestrial"],
+    "realm": "terrestrial",
+    "iucnStatus": null,
+    "quality": "expert"
+  },
+  "provenance": {
+    "sources": [
+      {
+        "sourceId": "phylacine-1.2",
+        "role": "range",
+        "sourceName": "PHYLACINE 1.2.1 (Current Mammal Ranges)",
+        "shortLabel": "PHYLACINE 1.2",
+        "sourceUrl": "https://github.com/MegaPast2Future/PHYLACINE_1.2/blob/master/Data/Ranges/Current/Bos_mutus.tif",
+        "license": "CC-BY-4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+        "datasetVersion": "1.2.1",
+        "fetchedAt": "2026-12-14",
+        "matchMethod": "exact_binomial",
+        "externalTaxonKey": "Bos_mutus",
+        "matchedName": "Bos mutus",
+        "granularity": "96.5 km Behrmann equal-area grid vectorized to WGS84",
+        "citation": "Faurby, S., Davis, M., Pedersen, R. Ø., Schowanek, S. D., Antonelli, A., & Svenning, J.-C. (2018). PHYLACINE 1.2: The Phylogenetic Atlas of Mammal Macroecology. Ecology, 99(11), 2626. [Bos mutus; key: Bos_mutus]"
+      }
+    ],
+    "method": "96.5 km Behrmann equal-area grid vectorized to WGS84",
+    "updated": "2026-12-14"
+  },
+  "range": {
+    "type": "FeatureCollection",
+    "features": [
+      {
+        "type": "Feature",
+        "properties": {
+          "presence": "native",
+          "origin": "native",
+          "sourceId": "phylacine-1.2",
+          "geometryKind": "expert_polygon"
+        },
+        "geometry": {
+          "type": "MultiPolygon",
+          "coordinates": [
+            [
+              [
+                [78, 33.52],
+                [80, 33.52],
+                [80, 32.62],
+                [86, 32.62],
+                [86, 31.74],
+                [85, 31.74],
+                [85, 30.86],
+                [83, 30.86],
+                [83, 31.74],
+                [81, 31.74],
+                [81, 29.99],
+                [83, 29.99],
+                [83, 29.12],
+                [86, 29.12],
+                [86, 28.27],
+                [87, 28.27],
+                [87, 29.99],
+                [88, 29.99],
+                [88, 31.74],
+                [89, 31.74],
+                [89, 32.62],
+                [91, 32.62],
+                [91, 33.52],
+                [92, 33.52],
+                [92, 34.42],
+                [94, 34.42],
+                [94, 36.26],
+                [92, 36.26],
+                [92, 38.15],
+                [89, 38.15],
+                [89, 39.11],
+                [87, 39.11],
+                [87, 38.15],
+                [86, 38.15],
+                [86, 37.2],
+                [83, 37.2],
+                [83, 36.26],
+                [81, 36.26],
+                [81, 35.34],
+                [79, 35.34],
+                [79, 34.42],
+                [78, 34.42],
+                [78, 33.52]
+              ],
+              [
+                [85, 30.86],
+                [86, 30.86],
+                [86, 29.99],
+                [85, 29.99],
+                [85, 30.86]
+              ]
+            ],
+            [
+              [
+                [95, 37.2],
+                [99, 37.2],
+                [99, 38.15],
+                [97, 38.15],
+                [97, 39.11],
+                [95, 39.11],
+                [95, 37.2]
+              ]
+            ]
+          ]
+        }
+      }
+    ]
+  }
+}

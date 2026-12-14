@@ -1,0 +1,108 @@
+{
+  "schemaVersion": 1,
+  "taxid": 10037,
+  "scientificName": "Mesocricetus brandti",
+  "primarySource": "phylacine-1.2",
+  "geometryKind": "expert_polygon",
+  "bbox": [29, 32.62, 54, 43.1],
+  "centroid": [41.44, 38.46],
+  "summary": {
+    "areaKm2": 1105072,
+    "bbox": [29, 32.62, 54, 43.1],
+    "centroid": [41.44, 38.46],
+    "realms": ["terrestrial"],
+    "realm": "terrestrial",
+    "iucnStatus": null,
+    "quality": "expert"
+  },
+  "provenance": {
+    "sources": [
+      {
+        "sourceId": "phylacine-1.2",
+        "role": "range",
+        "sourceName": "PHYLACINE 1.2.1 (Current Mammal Ranges)",
+        "shortLabel": "PHYLACINE 1.2",
+        "sourceUrl": "https://github.com/MegaPast2Future/PHYLACINE_1.2/blob/master/Data/Ranges/Current/Mesocricetus_brandti.tif",
+        "license": "CC-BY-4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+        "datasetVersion": "1.2.1",
+        "fetchedAt": "2026-12-14",
+        "matchMethod": "exact_binomial",
+        "externalTaxonKey": "Mesocricetus_brandti",
+        "matchedName": "Mesocricetus brandti",
+        "granularity": "96.5 km Behrmann equal-area grid vectorized to WGS84",
+        "citation": "Faurby, S., Davis, M., Pedersen, R. Ø., Schowanek, S. D., Antonelli, A., & Svenning, J.-C. (2018). PHYLACINE 1.2: The Phylogenetic Atlas of Mammal Macroecology. Ecology, 99(11), 2626. [Mesocricetus brandti; key: Mesocricetus_brandti]"
+      }
+    ],
+    "method": "96.5 km Behrmann equal-area grid vectorized to WGS84",
+    "updated": "2026-12-14"
+  },
+  "range": {
+    "type": "FeatureCollection",
+    "features": [
+      {
+        "type": "Feature",
+        "properties": {
+          "presence": "native",
+          "origin": "native",
+          "sourceId": "phylacine-1.2",
+          "geometryKind": "expert_polygon"
+        },
+        "geometry": {
+          "type": "Polygon",
+          "coordinates": [
+            [
+              [29, 37.2],
+              [30, 37.2],
+              [30, 36.26],
+              [36, 36.26],
+              [36, 37.2],
+              [41, 37.2],
+              [41, 38.15],
+              [43, 38.15],
+              [43, 37.2],
+              [45, 37.2],
+              [45, 36.26],
+              [46, 36.26],
+              [46, 35.34],
+              [47, 35.34],
+              [47, 33.52],
+              [48, 33.52],
+              [48, 32.62],
+              [51, 32.62],
+              [51, 34.42],
+              [52, 34.42],
+              [52, 35.34],
+              [54, 35.34],
+              [54, 36.26],
+              [52, 36.26],
+              [52, 37.2],
+              [49, 37.2],
+              [49, 39.11],
+              [48, 39.11],
+              [48, 41.07],
+              [49, 41.07],
+              [49, 42.08],
+              [48, 42.08],
+              [48, 43.1],
+              [46, 43.1],
+              [46, 42.08],
+              [41, 42.08],
+              [41, 41.07],
+              [37, 41.07],
+              [37, 42.08],
+              [34, 42.08],
+              [34, 41.07],
+              [31, 41.07],
+              [31, 40.09],
+              [30, 40.09],
+              [30, 39.11],
+              [29, 39.11],
+              [29, 37.2]
+            ]
+          ]
+        }
+      }
+    ]
+  }
+}

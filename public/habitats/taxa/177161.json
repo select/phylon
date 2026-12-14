@@ -1,0 +1,135 @@
+{
+  "schemaVersion": 1,
+  "taxid": 177161,
+  "scientificName": "Glossophaga longirostris",
+  "primarySource": "phylacine-1.2",
+  "geometryKind": "expert_polygon",
+  "bbox": [-80, 0.1, -57, 13.75],
+  "centroid": [-66.85, 6.26],
+  "summary": {
+    "areaKm2": 2108211,
+    "bbox": [-80, 0.1, -57, 13.75],
+    "centroid": [-66.85, 6.26],
+    "realms": ["terrestrial"],
+    "realm": "terrestrial",
+    "iucnStatus": null,
+    "quality": "expert"
+  },
+  "provenance": {
+    "sources": [
+      {
+        "sourceId": "phylacine-1.2",
+        "role": "range",
+        "sourceName": "PHYLACINE 1.2.1 (Current Mammal Ranges)",
+        "shortLabel": "PHYLACINE 1.2",
+        "sourceUrl": "https://github.com/MegaPast2Future/PHYLACINE_1.2/blob/master/Data/Ranges/Current/Glossophaga_longirostris.tif",
+        "license": "CC-BY-4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+        "datasetVersion": "1.2.1",
+        "fetchedAt": "2026-12-14",
+        "matchMethod": "exact_binomial",
+        "externalTaxonKey": "Glossophaga_longirostris",
+        "matchedName": "Glossophaga longirostris",
+        "granularity": "96.5 km Behrmann equal-area grid vectorized to WGS84",
+        "citation": "Faurby, S., Davis, M., Pedersen, R. Ø., Schowanek, S. D., Antonelli, A., & Svenning, J.-C. (2018). PHYLACINE 1.2: The Phylogenetic Atlas of Mammal Macroecology. Ecology, 99(11), 2626. [Glossophaga longirostris; key: Glossophaga_longirostris]"
+      }
+    ],
+    "method": "96.5 km Behrmann equal-area grid vectorized to WGS84",
+    "updated": "2026-12-14"
+  },
+  "range": {
+    "type": "FeatureCollection",
+    "features": [
+      {
+        "type": "Feature",
+        "properties": {
+          "presence": "native",
+          "origin": "native",
+          "sourceId": "phylacine-1.2",
+          "geometryKind": "expert_polygon"
+        },
+        "geometry": {
+          "type": "MultiPolygon",
+          "coordinates": [
+            [
+              [
+                [-80, 0.85],
+                [-78, 0.85],
+                [-78, 0.1],
+                [-77, 0.1],
+                [-77, 0.85],
+                [-76, 0.85],
+                [-76, 1.6],
+                [-75, 1.6],
+                [-75, 2.36],
+                [-74, 2.36],
+                [-74, 3.11],
+                [-73, 3.11],
+                [-73, 4.61],
+                [-72, 4.61],
+                [-72, 5.37],
+                [-69, 5.37],
+                [-69, 4.61],
+                [-68, 4.61],
+                [-68, 1.6],
+                [-67, 1.6],
+                [-67, 0.1],
+                [-65, 0.1],
+                [-65, 0.85],
+                [-64, 0.85],
+                [-64, 1.6],
+                [-60, 1.6],
+                [-60, 0.85],
+                [-57, 0.85],
+                [-57, 6.88],
+                [-58, 6.88],
+                [-58, 8.39],
+                [-59, 8.39],
+                [-59, 9.15],
+                [-60, 9.15],
+                [-60, 11.44],
+                [-61, 11.44],
+                [-61, 12.21],
+                [-62, 12.21],
+                [-62, 11.44],
+                [-65, 11.44],
+                [-65, 10.68],
+                [-68, 10.68],
+                [-68, 11.44],
+                [-69, 11.44],
+                [-69, 12.21],
+                [-71, 12.21],
+                [-71, 12.98],
+                [-72, 12.98],
+                [-72, 12.21],
+                [-73, 12.21],
+                [-73, 11.44],
+                [-75, 11.44],
+                [-75, 5.37],
+                [-76, 5.37],
+                [-76, 4.61],
+                [-77, 4.61],
+                [-77, 3.86],
+                [-78, 3.86],
+                [-78, 3.11],
+                [-79, 3.11],
+                [-79, 2.36],
+                [-80, 2.36],
+                [-80, 0.85]
+              ]
+            ],
+            [
+              [
+                [-62, 12.98],
+                [-61, 12.98],
+                [-61, 13.75],
+                [-62, 13.75],
+                [-62, 12.98]
+              ]
+            ]
+          ]
+        }
+      }
+    ]
+  }
+}

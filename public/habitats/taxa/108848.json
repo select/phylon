@@ -1,0 +1,78 @@
+{
+  "schemaVersion": 1,
+  "taxid": 108848,
+  "scientificName": "Ctenomys maulinus",
+  "primarySource": "phylacine-1.2",
+  "geometryKind": "expert_polygon",
+  "bbox": [-73, -41.8, -70, -34.17],
+  "centroid": [-71.44, -37.82],
+  "summary": {
+    "areaKm2": 130020,
+    "bbox": [-73, -41.8, -70, -34.17],
+    "centroid": [-71.44, -37.82],
+    "realms": ["terrestrial"],
+    "realm": "terrestrial",
+    "iucnStatus": null,
+    "quality": "expert"
+  },
+  "provenance": {
+    "sources": [
+      {
+        "sourceId": "phylacine-1.2",
+        "role": "range",
+        "sourceName": "PHYLACINE 1.2.1 (Current Mammal Ranges)",
+        "shortLabel": "PHYLACINE 1.2",
+        "sourceUrl": "https://github.com/MegaPast2Future/PHYLACINE_1.2/blob/master/Data/Ranges/Current/Ctenomys_maulinus.tif",
+        "license": "CC-BY-4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+        "datasetVersion": "1.2.1",
+        "fetchedAt": "2026-12-14",
+        "matchMethod": "exact_binomial",
+        "externalTaxonKey": "Ctenomys_maulinus",
+        "matchedName": "Ctenomys maulinus",
+        "granularity": "96.5 km Behrmann equal-area grid vectorized to WGS84",
+        "citation": "Faurby, S., Davis, M., Pedersen, R. Ø., Schowanek, S. D., Antonelli, A., & Svenning, J.-C. (2018). PHYLACINE 1.2: The Phylogenetic Atlas of Mammal Macroecology. Ecology, 99(11), 2626. [Ctenomys maulinus; key: Ctenomys_maulinus]"
+      }
+    ],
+    "method": "96.5 km Behrmann equal-area grid vectorized to WGS84",
+    "updated": "2026-12-14"
+  },
+  "range": {
+    "type": "FeatureCollection",
+    "features": [
+      {
+        "type": "Feature",
+        "properties": {
+          "presence": "native",
+          "origin": "native",
+          "sourceId": "phylacine-1.2",
+          "geometryKind": "expert_polygon"
+        },
+        "geometry": {
+          "type": "Polygon",
+          "coordinates": [
+            [
+              [-73, -39.82],
+              [-72, -39.82],
+              [-72, -41.8],
+              [-71, -41.8],
+              [-71, -38.85],
+              [-70, -38.85],
+              [-70, -37.89],
+              [-71, -37.89],
+              [-71, -36.94],
+              [-70, -36.94],
+              [-70, -34.17],
+              [-71, -34.17],
+              [-71, -35.09],
+              [-72, -35.09],
+              [-72, -36.94],
+              [-73, -36.94],
+              [-73, -39.82]
+            ]
+          ]
+        }
+      }
+    ]
+  }
+}

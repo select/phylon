@@ -1,0 +1,146 @@
+{
+  "schemaVersion": 1,
+  "taxid": 89150,
+  "scientificName": "Reithrodontomys mexicanus",
+  "primarySource": "phylacine-1.2",
+  "geometryKind": "expert_polygon",
+  "bbox": [-104, -2.15, -75, 23.26],
+  "centroid": [-94.58, 17.14],
+  "summary": {
+    "areaKm2": 1123351,
+    "bbox": [-104, -2.15, -75, 23.26],
+    "centroid": [-94.58, 17.14],
+    "realms": ["terrestrial"],
+    "realm": "terrestrial",
+    "iucnStatus": null,
+    "quality": "expert"
+  },
+  "provenance": {
+    "sources": [
+      {
+        "sourceId": "phylacine-1.2",
+        "role": "range",
+        "sourceName": "PHYLACINE 1.2.1 (Current Mammal Ranges)",
+        "shortLabel": "PHYLACINE 1.2",
+        "sourceUrl": "https://github.com/MegaPast2Future/PHYLACINE_1.2/blob/master/Data/Ranges/Current/Reithrodontomys_mexicanus.tif",
+        "license": "CC-BY-4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+        "datasetVersion": "1.2.1",
+        "fetchedAt": "2026-12-14",
+        "matchMethod": "exact_binomial",
+        "externalTaxonKey": "Reithrodontomys_mexicanus",
+        "matchedName": "Reithrodontomys mexicanus",
+        "granularity": "96.5 km Behrmann equal-area grid vectorized to WGS84",
+        "citation": "Faurby, S., Davis, M., Pedersen, R. Ø., Schowanek, S. D., Antonelli, A., & Svenning, J.-C. (2018). PHYLACINE 1.2: The Phylogenetic Atlas of Mammal Macroecology. Ecology, 99(11), 2626. [Reithrodontomys mexicanus; key: Reithrodontomys_mexicanus]"
+      }
+    ],
+    "method": "96.5 km Behrmann equal-area grid vectorized to WGS84",
+    "updated": "2026-12-14"
+  },
+  "range": {
+    "type": "FeatureCollection",
+    "features": [
+      {
+        "type": "Feature",
+        "properties": {
+          "presence": "native",
+          "origin": "native",
+          "sourceId": "phylacine-1.2",
+          "geometryKind": "expert_polygon"
+        },
+        "geometry": {
+          "type": "MultiPolygon",
+          "coordinates": [
+            [
+              [
+                [-104, 17.65],
+                [-102, 17.65],
+                [-102, 16.86],
+                [-100, 16.86],
+                [-100, 16.08],
+                [-97, 16.08],
+                [-97, 15.3],
+                [-95, 15.3],
+                [-95, 16.08],
+                [-94, 16.08],
+                [-94, 15.3],
+                [-93, 15.3],
+                [-93, 14.52],
+                [-92, 14.52],
+                [-92, 13.75],
+                [-90, 13.75],
+                [-90, 12.98],
+                [-87, 12.98],
+                [-87, 12.21],
+                [-85, 12.21],
+                [-85, 15.3],
+                [-88, 15.3],
+                [-88, 16.08],
+                [-89, 16.08],
+                [-89, 16.86],
+                [-91, 16.86],
+                [-91, 18.44],
+                [-93, 18.44],
+                [-93, 17.65],
+                [-95, 17.65],
+                [-95, 18.44],
+                [-96, 18.44],
+                [-96, 20.83],
+                [-97, 20.83],
+                [-97, 22.45],
+                [-98, 22.45],
+                [-98, 23.26],
+                [-100, 23.26],
+                [-100, 20.03],
+                [-99, 20.03],
+                [-99, 19.23],
+                [-98, 19.23],
+                [-98, 17.65],
+                [-99, 17.65],
+                [-99, 18.44],
+                [-101, 18.44],
+                [-101, 20.03],
+                [-103, 20.03],
+                [-103, 19.23],
+                [-104, 19.23],
+                [-104, 17.65]
+              ]
+            ],
+            [
+              [
+                [-85, 9.15],
+                [-84, 9.15],
+                [-84, 8.39],
+                [-82, 8.39],
+                [-82, 9.91],
+                [-83, 9.91],
+                [-83, 10.68],
+                [-85, 10.68],
+                [-85, 9.15]
+              ]
+            ],
+            [
+              [
+                [-79, -2.15],
+                [-78, -2.15],
+                [-78, -1.4],
+                [-77, -1.4],
+                [-77, 0.1],
+                [-76, 0.1],
+                [-76, 0.85],
+                [-75, 0.85],
+                [-75, 7.63],
+                [-77, 7.63],
+                [-77, 3.11],
+                [-78, 3.11],
+                [-78, 1.6],
+                [-79, 1.6],
+                [-79, -2.15]
+              ]
+            ]
+          ]
+        }
+      }
+    ]
+  }
+}

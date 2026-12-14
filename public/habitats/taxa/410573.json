@@ -1,0 +1,86 @@
+{
+  "schemaVersion": 1,
+  "taxid": 410573,
+  "scientificName": "Glyphonycteris behnii",
+  "primarySource": "phylacine-1.2",
+  "geometryKind": "expert_polygon",
+  "bbox": [-73, -16.65, -52, -10.47],
+  "centroid": [-61.92, -13.54],
+  "summary": {
+    "areaKm2": 1336891,
+    "bbox": [-73, -16.65, -52, -10.47],
+    "centroid": [-61.92, -13.54],
+    "realms": ["terrestrial"],
+    "realm": "terrestrial",
+    "iucnStatus": null,
+    "quality": "expert"
+  },
+  "provenance": {
+    "sources": [
+      {
+        "sourceId": "phylacine-1.2",
+        "role": "range",
+        "sourceName": "PHYLACINE 1.2.1 (Current Mammal Ranges)",
+        "shortLabel": "PHYLACINE 1.2",
+        "sourceUrl": "https://github.com/MegaPast2Future/PHYLACINE_1.2/blob/master/Data/Ranges/Current/Glyphonycteris_behnii.tif",
+        "license": "CC-BY-4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+        "datasetVersion": "1.2.1",
+        "fetchedAt": "2026-12-14",
+        "matchMethod": "exact_binomial",
+        "externalTaxonKey": "Glyphonycteris_behnii",
+        "matchedName": "Glyphonycteris behnii",
+        "granularity": "96.5 km Behrmann equal-area grid vectorized to WGS84",
+        "citation": "Faurby, S., Davis, M., Pedersen, R. Ø., Schowanek, S. D., Antonelli, A., & Svenning, J.-C. (2018). PHYLACINE 1.2: The Phylogenetic Atlas of Mammal Macroecology. Ecology, 99(11), 2626. [Glyphonycteris behnii; key: Glyphonycteris_behnii]"
+      }
+    ],
+    "method": "96.5 km Behrmann equal-area grid vectorized to WGS84",
+    "updated": "2026-12-14"
+  },
+  "range": {
+    "type": "FeatureCollection",
+    "features": [
+      {
+        "type": "Feature",
+        "properties": {
+          "presence": "native",
+          "origin": "native",
+          "sourceId": "phylacine-1.2",
+          "geometryKind": "expert_polygon"
+        },
+        "geometry": {
+          "type": "Polygon",
+          "coordinates": [
+            [
+              [-73, -13.54],
+              [-72, -13.54],
+              [-72, -14.31],
+              [-71, -14.31],
+              [-71, -15.09],
+              [-69, -15.09],
+              [-69, -15.87],
+              [-67, -15.87],
+              [-67, -16.65],
+              [-53, -16.65],
+              [-53, -15.87],
+              [-52, -15.87],
+              [-52, -12],
+              [-53, -12],
+              [-53, -11.23],
+              [-54, -11.23],
+              [-54, -10.47],
+              [-60, -10.47],
+              [-60, -11.23],
+              [-66, -11.23],
+              [-66, -10.47],
+              [-72, -10.47],
+              [-72, -11.23],
+              [-73, -11.23],
+              [-73, -13.54]
+            ]
+          ]
+        }
+      }
+    ]
+  }
+}

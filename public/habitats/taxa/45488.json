@@ -1,0 +1,114 @@
+{
+  "schemaVersion": 1,
+  "taxid": 45488,
+  "scientificName": "Ammospermophilus leucurus",
+  "primarySource": "phylacine-1.2",
+  "geometryKind": "expert_polygon",
+  "bbox": [-121, 22.45, -106, 44.14],
+  "centroid": [-113.84, 36.04],
+  "summary": {
+    "areaKm2": 1504246,
+    "bbox": [-121, 22.45, -106, 44.14],
+    "centroid": [-113.84, 36.04],
+    "realms": ["terrestrial"],
+    "realm": "terrestrial",
+    "iucnStatus": null,
+    "quality": "expert"
+  },
+  "provenance": {
+    "sources": [
+      {
+        "sourceId": "phylacine-1.2",
+        "role": "range",
+        "sourceName": "PHYLACINE 1.2.1 (Current Mammal Ranges)",
+        "shortLabel": "PHYLACINE 1.2",
+        "sourceUrl": "https://github.com/MegaPast2Future/PHYLACINE_1.2/blob/master/Data/Ranges/Current/Ammospermophilus_leucurus.tif",
+        "license": "CC-BY-4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+        "datasetVersion": "1.2.1",
+        "fetchedAt": "2026-12-14",
+        "matchMethod": "exact_binomial",
+        "externalTaxonKey": "Ammospermophilus_leucurus",
+        "matchedName": "Ammospermophilus leucurus",
+        "granularity": "96.5 km Behrmann equal-area grid vectorized to WGS84",
+        "citation": "Faurby, S., Davis, M., Pedersen, R. Ø., Schowanek, S. D., Antonelli, A., & Svenning, J.-C. (2018). PHYLACINE 1.2: The Phylogenetic Atlas of Mammal Macroecology. Ecology, 99(11), 2626. [Ammospermophilus leucurus; key: Ammospermophilus_leucurus]"
+      }
+    ],
+    "method": "96.5 km Behrmann equal-area grid vectorized to WGS84",
+    "updated": "2026-12-14"
+  },
+  "range": {
+    "type": "FeatureCollection",
+    "features": [
+      {
+        "type": "Feature",
+        "properties": {
+          "presence": "native",
+          "origin": "native",
+          "sourceId": "phylacine-1.2",
+          "geometryKind": "expert_polygon"
+        },
+        "geometry": {
+          "type": "Polygon",
+          "coordinates": [
+            [
+              [-121, 38.15],
+              [-120, 38.15],
+              [-120, 37.2],
+              [-119, 37.2],
+              [-119, 33.52],
+              [-118, 33.52],
+              [-118, 32.62],
+              [-117, 32.62],
+              [-117, 29.99],
+              [-116, 29.99],
+              [-116, 29.12],
+              [-115, 29.12],
+              [-115, 26.57],
+              [-113, 26.57],
+              [-113, 24.08],
+              [-112, 24.08],
+              [-112, 23.26],
+              [-111, 23.26],
+              [-111, 22.45],
+              [-109, 22.45],
+              [-109, 24.08],
+              [-110, 24.08],
+              [-110, 25.74],
+              [-111, 25.74],
+              [-111, 27.42],
+              [-112, 27.42],
+              [-112, 29.12],
+              [-113, 29.12],
+              [-113, 29.99],
+              [-114, 29.99],
+              [-114, 35.34],
+              [-113, 35.34],
+              [-113, 34.42],
+              [-111, 34.42],
+              [-111, 33.52],
+              [-108, 33.52],
+              [-108, 32.62],
+              [-106, 32.62],
+              [-106, 36.26],
+              [-107, 36.26],
+              [-107, 40.09],
+              [-108, 40.09],
+              [-108, 41.07],
+              [-112, 41.07],
+              [-112, 42.08],
+              [-114, 42.08],
+              [-114, 43.1],
+              [-116, 43.1],
+              [-116, 44.14],
+              [-120, 44.14],
+              [-120, 43.1],
+              [-121, 43.1],
+              [-121, 38.15]
+            ]
+          ]
+        }
+      }
+    ]
+  }
+}

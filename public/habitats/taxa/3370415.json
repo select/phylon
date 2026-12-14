@@ -1,0 +1,137 @@
+{
+  "schemaVersion": 1,
+  "taxid": 3370415,
+  "scientificName": "Nycteris intermedia",
+  "primarySource": "phylacine-1.2",
+  "geometryKind": "expert_polygon",
+  "bbox": [-11, -12, 30, 9.15],
+  "centroid": [21.22, -2.17],
+  "summary": {
+    "areaKm2": 3165441,
+    "bbox": [-11, -12, 30, 9.15],
+    "centroid": [21.22, -2.17],
+    "realms": ["terrestrial"],
+    "realm": "terrestrial",
+    "iucnStatus": null,
+    "quality": "expert"
+  },
+  "provenance": {
+    "sources": [
+      {
+        "sourceId": "phylacine-1.2",
+        "role": "range",
+        "sourceName": "PHYLACINE 1.2.1 (Current Mammal Ranges)",
+        "shortLabel": "PHYLACINE 1.2",
+        "sourceUrl": "https://github.com/MegaPast2Future/PHYLACINE_1.2/blob/master/Data/Ranges/Current/Nycteris_intermedia.tif",
+        "license": "CC-BY-4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+        "datasetVersion": "1.2.1",
+        "fetchedAt": "2026-12-14",
+        "matchMethod": "exact_binomial",
+        "externalTaxonKey": "Nycteris_intermedia",
+        "matchedName": "Nycteris intermedia",
+        "granularity": "96.5 km Behrmann equal-area grid vectorized to WGS84",
+        "citation": "Faurby, S., Davis, M., Pedersen, R. Ø., Schowanek, S. D., Antonelli, A., & Svenning, J.-C. (2018). PHYLACINE 1.2: The Phylogenetic Atlas of Mammal Macroecology. Ecology, 99(11), 2626. [Nycteris intermedia; key: Nycteris_intermedia]"
+      }
+    ],
+    "method": "96.5 km Behrmann equal-area grid vectorized to WGS84",
+    "updated": "2026-12-14"
+  },
+  "range": {
+    "type": "FeatureCollection",
+    "features": [
+      {
+        "type": "Feature",
+        "properties": {
+          "presence": "native",
+          "origin": "native",
+          "sourceId": "phylacine-1.2",
+          "geometryKind": "expert_polygon"
+        },
+        "geometry": {
+          "type": "MultiPolygon",
+          "coordinates": [
+            [
+              [
+                [-11, 5.37],
+                [-10, 5.37],
+                [-10, 4.61],
+                [-9, 4.61],
+                [-9, 3.86],
+                [-6, 3.86],
+                [-6, 4.61],
+                [0, 4.61],
+                [0, 5.37],
+                [1, 5.37],
+                [1, 6.12],
+                [0, 6.12],
+                [0, 6.88],
+                [-1, 6.88],
+                [-1, 8.39],
+                [-2, 8.39],
+                [-2, 9.15],
+                [-6, 9.15],
+                [-6, 8.39],
+                [-11, 8.39],
+                [-11, 5.37]
+              ]
+            ],
+            [
+              [
+                [9, 1.6],
+                [10, 1.6],
+                [10, 0.85],
+                [12, 0.85],
+                [12, -0.65],
+                [13, -0.65],
+                [13, -1.4],
+                [14, -1.4],
+                [14, -2.15],
+                [15, -2.15],
+                [15, -3.65],
+                [16, -3.65],
+                [16, -5.16],
+                [17, -5.16],
+                [17, -6.67],
+                [18, -6.67],
+                [18, -8.18],
+                [19, -8.18],
+                [19, -9.7],
+                [20, -9.7],
+                [20, -11.23],
+                [21, -11.23],
+                [21, -12],
+                [23, -12],
+                [23, -11.23],
+                [24, -11.23],
+                [24, -10.47],
+                [25, -10.47],
+                [25, -9.7],
+                [26, -9.7],
+                [26, -8.94],
+                [27, -8.94],
+                [27, -8.18],
+                [28, -8.18],
+                [28, -7.43],
+                [29, -7.43],
+                [29, -5.91],
+                [30, -5.91],
+                [30, 1.6],
+                [29, 1.6],
+                [29, 2.36],
+                [28, 2.36],
+                [28, 3.11],
+                [27, 3.11],
+                [27, 3.86],
+                [14, 3.86],
+                [14, 4.61],
+                [9, 4.61],
+                [9, 1.6]
+              ]
+            ]
+          ]
+        }
+      }
+    ]
+  }
+}

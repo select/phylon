@@ -1,0 +1,118 @@
+{
+  "schemaVersion": 1,
+  "taxid": 94398,
+  "scientificName": "Equus kiang",
+  "primarySource": "phylacine-1.2",
+  "geometryKind": "expert_polygon",
+  "bbox": [74, 26.57, 103, 40.09],
+  "centroid": [88.79, 34.09],
+  "summary": {
+    "areaKm2": 2227856,
+    "bbox": [74, 26.57, 103, 40.09],
+    "centroid": [88.79, 34.09],
+    "realms": ["terrestrial"],
+    "realm": "terrestrial",
+    "iucnStatus": null,
+    "quality": "expert"
+  },
+  "provenance": {
+    "sources": [
+      {
+        "sourceId": "phylacine-1.2",
+        "role": "range",
+        "sourceName": "PHYLACINE 1.2.1 (Current Mammal Ranges)",
+        "shortLabel": "PHYLACINE 1.2",
+        "sourceUrl": "https://github.com/MegaPast2Future/PHYLACINE_1.2/blob/master/Data/Ranges/Current/Equus_kiang.tif",
+        "license": "CC-BY-4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+        "datasetVersion": "1.2.1",
+        "fetchedAt": "2026-12-14",
+        "matchMethod": "exact_binomial",
+        "externalTaxonKey": "Equus_kiang",
+        "matchedName": "Equus kiang",
+        "granularity": "96.5 km Behrmann equal-area grid vectorized to WGS84",
+        "citation": "Faurby, S., Davis, M., Pedersen, R. Ø., Schowanek, S. D., Antonelli, A., & Svenning, J.-C. (2018). PHYLACINE 1.2: The Phylogenetic Atlas of Mammal Macroecology. Ecology, 99(11), 2626. [Equus kiang; key: Equus_kiang]"
+      }
+    ],
+    "method": "96.5 km Behrmann equal-area grid vectorized to WGS84",
+    "updated": "2026-12-14"
+  },
+  "range": {
+    "type": "FeatureCollection",
+    "features": [
+      {
+        "type": "Feature",
+        "properties": {
+          "presence": "native",
+          "origin": "native",
+          "sourceId": "phylacine-1.2",
+          "geometryKind": "expert_polygon"
+        },
+        "geometry": {
+          "type": "Polygon",
+          "coordinates": [
+            [
+              [74, 36.26],
+              [75, 36.26],
+              [75, 33.52],
+              [76, 33.52],
+              [76, 31.74],
+              [78, 31.74],
+              [78, 30.86],
+              [79, 30.86],
+              [79, 29.99],
+              [80, 29.99],
+              [80, 29.12],
+              [84, 29.12],
+              [84, 28.27],
+              [85, 28.27],
+              [85, 27.42],
+              [88, 27.42],
+              [88, 26.57],
+              [90, 26.57],
+              [90, 27.42],
+              [93, 27.42],
+              [93, 29.12],
+              [91, 29.12],
+              [91, 29.99],
+              [92, 29.99],
+              [92, 32.62],
+              [101, 32.62],
+              [101, 33.52],
+              [103, 33.52],
+              [103, 36.26],
+              [102, 36.26],
+              [102, 37.2],
+              [101, 37.2],
+              [101, 38.15],
+              [100, 38.15],
+              [100, 39.11],
+              [99, 39.11],
+              [99, 40.09],
+              [92, 40.09],
+              [92, 39.11],
+              [87, 39.11],
+              [87, 38.15],
+              [86, 38.15],
+              [86, 37.2],
+              [85, 37.2],
+              [85, 36.26],
+              [83, 36.26],
+              [83, 35.34],
+              [82, 35.34],
+              [82, 36.26],
+              [80, 36.26],
+              [80, 37.2],
+              [76, 37.2],
+              [76, 38.15],
+              [75, 38.15],
+              [75, 37.2],
+              [74, 37.2],
+              [74, 36.26]
+            ]
+          ]
+        }
+      }
+    ]
+  }
+}

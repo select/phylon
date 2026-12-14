@@ -1,0 +1,120 @@
+{
+  "schemaVersion": 1,
+  "taxid": 1267394,
+  "scientificName": "Allocricetulus curtatus",
+  "primarySource": "phylacine-1.2",
+  "geometryKind": "expert_polygon",
+  "bbox": [90, 37.2, 119, 54.52],
+  "centroid": [104.17, 45.53],
+  "summary": {
+    "areaKm2": 1958127,
+    "bbox": [90, 37.2, 119, 54.52],
+    "centroid": [104.17, 45.53],
+    "realms": ["terrestrial"],
+    "realm": "terrestrial",
+    "iucnStatus": null,
+    "quality": "expert"
+  },
+  "provenance": {
+    "sources": [
+      {
+        "sourceId": "phylacine-1.2",
+        "role": "range",
+        "sourceName": "PHYLACINE 1.2.1 (Current Mammal Ranges)",
+        "shortLabel": "PHYLACINE 1.2",
+        "sourceUrl": "https://github.com/MegaPast2Future/PHYLACINE_1.2/blob/master/Data/Ranges/Current/Allocricetulus_curtatus.tif",
+        "license": "CC-BY-4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+        "datasetVersion": "1.2.1",
+        "fetchedAt": "2026-12-14",
+        "matchMethod": "exact_binomial",
+        "externalTaxonKey": "Allocricetulus_curtatus",
+        "matchedName": "Allocricetulus curtatus",
+        "granularity": "96.5 km Behrmann equal-area grid vectorized to WGS84",
+        "citation": "Faurby, S., Davis, M., Pedersen, R. Ø., Schowanek, S. D., Antonelli, A., & Svenning, J.-C. (2018). PHYLACINE 1.2: The Phylogenetic Atlas of Mammal Macroecology. Ecology, 99(11), 2626. [Allocricetulus curtatus; key: Allocricetulus_curtatus]"
+      }
+    ],
+    "method": "96.5 km Behrmann equal-area grid vectorized to WGS84",
+    "updated": "2026-12-14"
+  },
+  "range": {
+    "type": "FeatureCollection",
+    "features": [
+      {
+        "type": "Feature",
+        "properties": {
+          "presence": "native",
+          "origin": "native",
+          "sourceId": "phylacine-1.2",
+          "geometryKind": "expert_polygon"
+        },
+        "geometry": {
+          "type": "Polygon",
+          "coordinates": [
+            [
+              [90, 44.14],
+              [93, 44.14],
+              [93, 46.27],
+              [94, 46.27],
+              [94, 45.19],
+              [95, 45.19],
+              [95, 42.08],
+              [99, 42.08],
+              [99, 43.1],
+              [102, 43.1],
+              [102, 42.08],
+              [104, 42.08],
+              [104, 41.07],
+              [106, 41.07],
+              [106, 39.11],
+              [105, 39.11],
+              [105, 37.2],
+              [108, 37.2],
+              [108, 38.15],
+              [109, 38.15],
+              [109, 39.11],
+              [110, 39.11],
+              [110, 40.09],
+              [114, 40.09],
+              [114, 41.07],
+              [117, 41.07],
+              [117, 42.08],
+              [119, 42.08],
+              [119, 46.27],
+              [118, 46.27],
+              [118, 47.36],
+              [116, 47.36],
+              [116, 48.48],
+              [113, 48.48],
+              [113, 47.36],
+              [104, 47.36],
+              [104, 48.48],
+              [103, 48.48],
+              [103, 49.63],
+              [101, 49.63],
+              [101, 53.24],
+              [100, 53.24],
+              [100, 54.52],
+              [98, 54.52],
+              [98, 53.24],
+              [96, 53.24],
+              [96, 52.01],
+              [95, 52.01],
+              [95, 50.8],
+              [96, 50.8],
+              [96, 49.63],
+              [94, 49.63],
+              [94, 50.8],
+              [90, 50.8],
+              [90, 47.36],
+              [91, 47.36],
+              [91, 46.27],
+              [90, 46.27],
+              [90, 44.14]
+            ]
+          ]
+        }
+      }
+    ]
+  }
+}

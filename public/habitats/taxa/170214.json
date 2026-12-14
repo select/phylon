@@ -1,0 +1,106 @@
+{
+  "schemaVersion": 1,
+  "taxid": 170214,
+  "scientificName": "Dobsonia inermis",
+  "primarySource": "phylacine-1.2",
+  "geometryKind": "expert_polygon",
+  "bbox": [152, -12, 163, -4.41],
+  "centroid": [158.44, -8.13],
+  "summary": {
+    "areaKm2": 297188,
+    "bbox": [152, -12, 163, -4.41],
+    "centroid": [158.44, -8.13],
+    "realms": ["terrestrial"],
+    "realm": "terrestrial",
+    "iucnStatus": null,
+    "quality": "expert"
+  },
+  "provenance": {
+    "sources": [
+      {
+        "sourceId": "phylacine-1.2",
+        "role": "range",
+        "sourceName": "PHYLACINE 1.2.1 (Current Mammal Ranges)",
+        "shortLabel": "PHYLACINE 1.2",
+        "sourceUrl": "https://github.com/MegaPast2Future/PHYLACINE_1.2/blob/master/Data/Ranges/Current/Dobsonia_inermis.tif",
+        "license": "CC-BY-4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+        "datasetVersion": "1.2.1",
+        "fetchedAt": "2026-12-14",
+        "matchMethod": "exact_binomial",
+        "externalTaxonKey": "Dobsonia_inermis",
+        "matchedName": "Dobsonia inermis",
+        "granularity": "96.5 km Behrmann equal-area grid vectorized to WGS84",
+        "citation": "Faurby, S., Davis, M., Pedersen, R. Ø., Schowanek, S. D., Antonelli, A., & Svenning, J.-C. (2018). PHYLACINE 1.2: The Phylogenetic Atlas of Mammal Macroecology. Ecology, 99(11), 2626. [Dobsonia inermis; key: Dobsonia_inermis]"
+      }
+    ],
+    "method": "96.5 km Behrmann equal-area grid vectorized to WGS84",
+    "updated": "2026-12-14"
+  },
+  "range": {
+    "type": "FeatureCollection",
+    "features": [
+      {
+        "type": "Feature",
+        "properties": {
+          "presence": "native",
+          "origin": "native",
+          "sourceId": "phylacine-1.2",
+          "geometryKind": "expert_polygon"
+        },
+        "geometry": {
+          "type": "MultiPolygon",
+          "coordinates": [
+            [
+              [
+                [152, -5.16],
+                [153, -5.16],
+                [153, -4.41],
+                [152, -4.41],
+                [152, -5.16]
+              ]
+            ],
+            [
+              [
+                [154, -6.67],
+                [155, -6.67],
+                [155, -7.43],
+                [156, -7.43],
+                [156, -8.94],
+                [159, -8.94],
+                [159, -10.47],
+                [161, -10.47],
+                [161, -11.23],
+                [163, -11.23],
+                [163, -9.7],
+                [162, -9.7],
+                [162, -8.18],
+                [160, -8.18],
+                [160, -7.43],
+                [159, -7.43],
+                [159, -6.67],
+                [157, -6.67],
+                [157, -5.91],
+                [156, -5.91],
+                [156, -5.16],
+                [155, -5.16],
+                [155, -4.41],
+                [154, -4.41],
+                [154, -6.67]
+              ]
+            ],
+            [
+              [
+                [159, -12],
+                [161, -12],
+                [161, -11.23],
+                [159, -11.23],
+                [159, -12]
+              ]
+            ]
+          ]
+        }
+      }
+    ]
+  }
+}

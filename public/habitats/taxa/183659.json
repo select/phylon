@@ -1,0 +1,90 @@
+{
+  "schemaVersion": 1,
+  "taxid": 183659,
+  "scientificName": "Blarina hylophaga",
+  "primarySource": "phylacine-1.2",
+  "geometryKind": "expert_polygon",
+  "bbox": [-101, 31.74, -87, 41.07],
+  "centroid": [-93.98, 37.02],
+  "summary": {
+    "areaKm2": 965239,
+    "bbox": [-101, 31.74, -87, 41.07],
+    "centroid": [-93.98, 37.02],
+    "realms": ["terrestrial"],
+    "realm": "terrestrial",
+    "iucnStatus": null,
+    "quality": "expert"
+  },
+  "provenance": {
+    "sources": [
+      {
+        "sourceId": "phylacine-1.2",
+        "role": "range",
+        "sourceName": "PHYLACINE 1.2.1 (Current Mammal Ranges)",
+        "shortLabel": "PHYLACINE 1.2",
+        "sourceUrl": "https://github.com/MegaPast2Future/PHYLACINE_1.2/blob/master/Data/Ranges/Current/Blarina_hylophaga.tif",
+        "license": "CC-BY-4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+        "datasetVersion": "1.2.1",
+        "fetchedAt": "2026-12-14",
+        "matchMethod": "exact_binomial",
+        "externalTaxonKey": "Blarina_hylophaga",
+        "matchedName": "Blarina hylophaga",
+        "granularity": "96.5 km Behrmann equal-area grid vectorized to WGS84",
+        "citation": "Faurby, S., Davis, M., Pedersen, R. Ø., Schowanek, S. D., Antonelli, A., & Svenning, J.-C. (2018). PHYLACINE 1.2: The Phylogenetic Atlas of Mammal Macroecology. Ecology, 99(11), 2626. [Blarina hylophaga; key: Blarina_hylophaga]"
+      }
+    ],
+    "method": "96.5 km Behrmann equal-area grid vectorized to WGS84",
+    "updated": "2026-12-14"
+  },
+  "range": {
+    "type": "FeatureCollection",
+    "features": [
+      {
+        "type": "Feature",
+        "properties": {
+          "presence": "native",
+          "origin": "native",
+          "sourceId": "phylacine-1.2",
+          "geometryKind": "expert_polygon"
+        },
+        "geometry": {
+          "type": "Polygon",
+          "coordinates": [
+            [
+              [-101, 37.2],
+              [-100, 37.2],
+              [-100, 35.34],
+              [-99, 35.34],
+              [-99, 34.42],
+              [-98, 34.42],
+              [-98, 33.52],
+              [-96, 33.52],
+              [-96, 32.62],
+              [-95, 32.62],
+              [-95, 31.74],
+              [-91, 31.74],
+              [-91, 32.62],
+              [-90, 32.62],
+              [-90, 34.42],
+              [-89, 34.42],
+              [-89, 35.34],
+              [-88, 35.34],
+              [-88, 36.26],
+              [-87, 36.26],
+              [-87, 40.09],
+              [-89, 40.09],
+              [-89, 41.07],
+              [-92, 41.07],
+              [-92, 40.09],
+              [-95, 40.09],
+              [-95, 41.07],
+              [-101, 41.07],
+              [-101, 37.2]
+            ]
+          ]
+        }
+      }
+    ]
+  }
+}

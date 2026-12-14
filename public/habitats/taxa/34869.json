@@ -1,0 +1,174 @@
+{
+  "schemaVersion": 1,
+  "taxid": 34869,
+  "scientificName": "Rupicapra rupicapra",
+  "primarySource": "phylacine-1.2",
+  "geometryKind": "expert_polygon",
+  "bbox": [4, 38.15, 49, 49.63],
+  "centroid": [13.15, 44.8],
+  "summary": {
+    "areaKm2": 1197442,
+    "bbox": [4, 38.15, 49, 49.63],
+    "centroid": [13.15, 44.8],
+    "realms": ["terrestrial"],
+    "realm": "terrestrial",
+    "iucnStatus": null,
+    "quality": "expert"
+  },
+  "provenance": {
+    "sources": [
+      {
+        "sourceId": "phylacine-1.2",
+        "role": "range",
+        "sourceName": "PHYLACINE 1.2.1 (Current Mammal Ranges)",
+        "shortLabel": "PHYLACINE 1.2",
+        "sourceUrl": "https://github.com/MegaPast2Future/PHYLACINE_1.2/blob/master/Data/Ranges/Current/Rupicapra_rupicapra.tif",
+        "license": "CC-BY-4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+        "datasetVersion": "1.2.1",
+        "fetchedAt": "2026-12-14",
+        "matchMethod": "exact_binomial",
+        "externalTaxonKey": "Rupicapra_rupicapra",
+        "matchedName": "Rupicapra rupicapra",
+        "granularity": "96.5 km Behrmann equal-area grid vectorized to WGS84",
+        "citation": "Faurby, S., Davis, M., Pedersen, R. Ø., Schowanek, S. D., Antonelli, A., & Svenning, J.-C. (2018). PHYLACINE 1.2: The Phylogenetic Atlas of Mammal Macroecology. Ecology, 99(11), 2626. [Rupicapra rupicapra; key: Rupicapra_rupicapra]"
+      }
+    ],
+    "method": "96.5 km Behrmann equal-area grid vectorized to WGS84",
+    "updated": "2026-12-14"
+  },
+  "range": {
+    "type": "FeatureCollection",
+    "features": [
+      {
+        "type": "Feature",
+        "properties": {
+          "presence": "native",
+          "origin": "native",
+          "sourceId": "phylacine-1.2",
+          "geometryKind": "expert_polygon"
+        },
+        "geometry": {
+          "type": "MultiPolygon",
+          "coordinates": [
+            [
+              [
+                [4, 44.14],
+                [5, 44.14],
+                [5, 43.1],
+                [9, 43.1],
+                [9, 44.14],
+                [8, 44.14],
+                [8, 45.19],
+                [10, 45.19],
+                [10, 43.1],
+                [11, 43.1],
+                [11, 45.19],
+                [14, 45.19],
+                [14, 44.14],
+                [16, 44.14],
+                [16, 42.08],
+                [19, 42.08],
+                [19, 41.07],
+                [20, 41.07],
+                [20, 40.09],
+                [19, 40.09],
+                [19, 39.11],
+                [21, 39.11],
+                [21, 38.15],
+                [23, 38.15],
+                [23, 40.09],
+                [22, 40.09],
+                [22, 42.08],
+                [21, 42.08],
+                [21, 43.1],
+                [20, 43.1],
+                [20, 44.14],
+                [18, 44.14],
+                [18, 45.19],
+                [16, 45.19],
+                [16, 47.36],
+                [17, 47.36],
+                [17, 48.48],
+                [6, 48.48],
+                [6, 47.36],
+                [5, 47.36],
+                [5, 45.19],
+                [4, 45.19],
+                [4, 44.14]
+              ]
+            ],
+            [
+              [
+                [19, 48.48],
+                [21, 48.48],
+                [21, 49.63],
+                [19, 49.63],
+                [19, 48.48]
+              ]
+            ],
+            [
+              [
+                [21, 43.1],
+                [23, 43.1],
+                [23, 44.14],
+                [24, 44.14],
+                [24, 45.19],
+                [25, 45.19],
+                [25, 44.14],
+                [26, 44.14],
+                [26, 45.19],
+                [27, 45.19],
+                [27, 47.36],
+                [22, 47.36],
+                [22, 44.14],
+                [21, 44.14],
+                [21, 43.1]
+              ]
+            ],
+            [
+              [
+                [23, 41.07],
+                [26, 41.07],
+                [26, 43.1],
+                [24, 43.1],
+                [24, 42.08],
+                [23, 42.08],
+                [23, 41.07]
+              ]
+            ],
+            [
+              [
+                [38, 39.11],
+                [39, 39.11],
+                [39, 38.15],
+                [44, 38.15],
+                [44, 41.07],
+                [47, 41.07],
+                [47, 40.09],
+                [49, 40.09],
+                [49, 41.07],
+                [48, 41.07],
+                [48, 42.08],
+                [47, 42.08],
+                [47, 43.1],
+                [44, 43.1],
+                [44, 44.14],
+                [39, 44.14],
+                [39, 45.19],
+                [38, 45.19],
+                [38, 43.1],
+                [40, 43.1],
+                [40, 42.08],
+                [41, 42.08],
+                [41, 41.07],
+                [38, 41.07],
+                [38, 39.11]
+              ]
+            ]
+          ]
+        }
+      }
+    ]
+  }
+}

@@ -1,0 +1,168 @@
+{
+  "schemaVersion": 1,
+  "taxid": 99840,
+  "scientificName": "Spermophilus erythrogenys",
+  "primarySource": "phylacine-1.2",
+  "geometryKind": "expert_polygon",
+  "bbox": [65, 42.08, 114, 55.83],
+  "centroid": [77.41, 49.39],
+  "summary": {
+    "areaKm2": 2663027,
+    "bbox": [65, 42.08, 114, 55.83],
+    "centroid": [77.41, 49.39],
+    "realms": ["terrestrial"],
+    "realm": "terrestrial",
+    "iucnStatus": null,
+    "quality": "expert"
+  },
+  "provenance": {
+    "sources": [
+      {
+        "sourceId": "phylacine-1.2",
+        "role": "range",
+        "sourceName": "PHYLACINE 1.2.1 (Current Mammal Ranges)",
+        "shortLabel": "PHYLACINE 1.2",
+        "sourceUrl": "https://github.com/MegaPast2Future/PHYLACINE_1.2/blob/master/Data/Ranges/Current/Spermophilus_erythrogenys.tif",
+        "license": "CC-BY-4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+        "datasetVersion": "1.2.1",
+        "fetchedAt": "2026-12-14",
+        "matchMethod": "exact_binomial",
+        "externalTaxonKey": "Spermophilus_erythrogenys",
+        "matchedName": "Spermophilus erythrogenys",
+        "granularity": "96.5 km Behrmann equal-area grid vectorized to WGS84",
+        "citation": "Faurby, S., Davis, M., Pedersen, R. Ø., Schowanek, S. D., Antonelli, A., & Svenning, J.-C. (2018). PHYLACINE 1.2: The Phylogenetic Atlas of Mammal Macroecology. Ecology, 99(11), 2626. [Spermophilus erythrogenys; key: Spermophilus_erythrogenys]"
+      }
+    ],
+    "method": "96.5 km Behrmann equal-area grid vectorized to WGS84",
+    "updated": "2026-12-14"
+  },
+  "range": {
+    "type": "FeatureCollection",
+    "features": [
+      {
+        "type": "Feature",
+        "properties": {
+          "presence": "native",
+          "origin": "native",
+          "sourceId": "phylacine-1.2",
+          "geometryKind": "expert_polygon"
+        },
+        "geometry": {
+          "type": "MultiPolygon",
+          "coordinates": [
+            [
+              [
+                [65, 49.63],
+                [68, 49.63],
+                [68, 48.48],
+                [69, 48.48],
+                [69, 47.36],
+                [68, 47.36],
+                [68, 46.27],
+                [69, 46.27],
+                [69, 45.19],
+                [72, 45.19],
+                [72, 44.14],
+                [73, 44.14],
+                [73, 43.1],
+                [74, 43.1],
+                [74, 42.08],
+                [79, 42.08],
+                [79, 43.1],
+                [80, 43.1],
+                [80, 44.14],
+                [87, 44.14],
+                [87, 43.1],
+                [90, 43.1],
+                [90, 44.14],
+                [91, 44.14],
+                [91, 46.27],
+                [90, 46.27],
+                [90, 47.36],
+                [88, 47.36],
+                [88, 48.48],
+                [85, 48.48],
+                [85, 49.63],
+                [84, 49.63],
+                [84, 50.8],
+                [85, 50.8],
+                [85, 52.01],
+                [86, 52.01],
+                [86, 53.24],
+                [88, 53.24],
+                [88, 54.52],
+                [87, 54.52],
+                [87, 55.83],
+                [84, 55.83],
+                [84, 54.52],
+                [78, 54.52],
+                [78, 55.83],
+                [68, 55.83],
+                [68, 54.52],
+                [66, 54.52],
+                [66, 53.24],
+                [65, 53.24],
+                [65, 49.63]
+              ],
+              [
+                [74, 45.19],
+                [74, 46.27],
+                [77, 46.27],
+                [77, 45.19],
+                [74, 45.19]
+              ]
+            ],
+            [
+              [
+                [89, 48.48],
+                [91, 48.48],
+                [91, 46.27],
+                [94, 46.27],
+                [94, 45.19],
+                [97, 45.19],
+                [97, 44.14],
+                [99, 44.14],
+                [99, 43.1],
+                [100, 43.1],
+                [100, 44.14],
+                [102, 44.14],
+                [102, 43.1],
+                [109, 43.1],
+                [109, 42.08],
+                [112, 42.08],
+                [112, 44.14],
+                [114, 44.14],
+                [114, 46.27],
+                [112, 46.27],
+                [112, 47.36],
+                [111, 47.36],
+                [111, 46.27],
+                [108, 46.27],
+                [108, 47.36],
+                [106, 47.36],
+                [106, 46.27],
+                [104, 46.27],
+                [104, 47.36],
+                [103, 47.36],
+                [103, 46.27],
+                [101, 46.27],
+                [101, 47.36],
+                [100, 47.36],
+                [100, 46.27],
+                [99, 46.27],
+                [99, 47.36],
+                [96, 47.36],
+                [96, 49.63],
+                [94, 49.63],
+                [94, 50.8],
+                [89, 50.8],
+                [89, 48.48]
+              ]
+            ]
+          ]
+        }
+      }
+    ]
+  }
+}

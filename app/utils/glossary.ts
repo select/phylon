@@ -10,6 +10,7 @@ export type GlossaryTermId =
   | 'geologic-timescale'
   | 'biomass'
   | 'body-size'
+  | 'species-range'
 
 export interface GlossaryTerm {
   id: GlossaryTermId
@@ -284,6 +285,24 @@ export const GLOSSARY_TERMS: GlossaryTerm[] = [
       { label: 'Drosophila melanogaster', value: '~2.5 mm', note: '~1 mg (~1 mm³)' },
       { label: 'Homo sapiens', value: '~1.7 m', note: '~62–70 kg (~65 L)' },
       { label: 'Sequoia sempervirens', value: '~100 m', note: 'Tallest living trees' },
+    ],
+  },
+  {
+    id: 'species-range',
+    title: 'Species Range & Distribution',
+    category: 'Biogeography',
+    shortSummary:
+      'Where a species lives: expert range polygons and georeferenced occurrence records.',
+    summary:
+      'Geographic distribution of a species, combining expert extent-of-occurrence polygons (where populations are known or expected to live) with georeferenced occurrence records, distinguishing native, reintroduced, introduced, and seasonal ranges.',
+    details: [
+      'When multiple datasets cover the same species, native range polygons are merged (union) while retaining per-feature provenance.',
+      'Occurrence records are de-duplicated and thinned for display; reported range areas use the WGS84 spherical area of native polygons.',
+    ],
+    examples: [
+      { label: 'Homo sapiens', value: 'Global', note: 'Cosmopolitan distribution' },
+      { label: 'Panthera tigris', value: '~1.2M km²', note: 'Fragmented native range' },
+      { label: 'Single-island endemic', value: '<1,000 km²', note: 'Restricted to one island' },
     ],
   },
 ]

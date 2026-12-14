@@ -1,0 +1,122 @@
+{
+  "schemaVersion": 1,
+  "taxid": 59542,
+  "scientificName": "Pseudois nayaur",
+  "primarySource": "phylacine-1.2",
+  "geometryKind": "expert_polygon",
+  "bbox": [75, 26.57, 107, 40.09],
+  "centroid": [92.54, 33.29],
+  "summary": {
+    "areaKm2": 3360676,
+    "bbox": [75, 26.57, 107, 40.09],
+    "centroid": [92.54, 33.29],
+    "realms": ["terrestrial"],
+    "realm": "terrestrial",
+    "iucnStatus": null,
+    "quality": "expert"
+  },
+  "provenance": {
+    "sources": [
+      {
+        "sourceId": "phylacine-1.2",
+        "role": "range",
+        "sourceName": "PHYLACINE 1.2.1 (Current Mammal Ranges)",
+        "shortLabel": "PHYLACINE 1.2",
+        "sourceUrl": "https://github.com/MegaPast2Future/PHYLACINE_1.2/blob/master/Data/Ranges/Current/Pseudois_nayaur.tif",
+        "license": "CC-BY-4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+        "datasetVersion": "1.2.1",
+        "fetchedAt": "2026-12-14",
+        "matchMethod": "exact_binomial",
+        "externalTaxonKey": "Pseudois_nayaur",
+        "matchedName": "Pseudois nayaur",
+        "granularity": "96.5 km Behrmann equal-area grid vectorized to WGS84",
+        "citation": "Faurby, S., Davis, M., Pedersen, R. Ø., Schowanek, S. D., Antonelli, A., & Svenning, J.-C. (2018). PHYLACINE 1.2: The Phylogenetic Atlas of Mammal Macroecology. Ecology, 99(11), 2626. [Pseudois nayaur; key: Pseudois_nayaur]"
+      }
+    ],
+    "method": "96.5 km Behrmann equal-area grid vectorized to WGS84",
+    "updated": "2026-12-14"
+  },
+  "range": {
+    "type": "FeatureCollection",
+    "features": [
+      {
+        "type": "Feature",
+        "properties": {
+          "presence": "native",
+          "origin": "native",
+          "sourceId": "phylacine-1.2",
+          "geometryKind": "expert_polygon"
+        },
+        "geometry": {
+          "type": "Polygon",
+          "coordinates": [
+            [
+              [75, 35.34],
+              [77, 35.34],
+              [77, 34.42],
+              [76, 34.42],
+              [76, 32.62],
+              [77, 32.62],
+              [77, 31.74],
+              [78, 31.74],
+              [78, 29.99],
+              [79, 29.99],
+              [79, 29.12],
+              [81, 29.12],
+              [81, 28.27],
+              [84, 28.27],
+              [84, 27.42],
+              [87, 27.42],
+              [87, 26.57],
+              [90, 26.57],
+              [90, 27.42],
+              [91, 27.42],
+              [91, 26.57],
+              [93, 26.57],
+              [93, 27.42],
+              [97, 27.42],
+              [97, 26.57],
+              [103, 26.57],
+              [103, 27.42],
+              [104, 27.42],
+              [104, 30.86],
+              [105, 30.86],
+              [105, 31.74],
+              [107, 31.74],
+              [107, 34.42],
+              [106, 34.42],
+              [106, 35.34],
+              [107, 35.34],
+              [107, 37.2],
+              [106, 37.2],
+              [106, 38.15],
+              [107, 38.15],
+              [107, 40.09],
+              [105, 40.09],
+              [105, 39.11],
+              [104, 39.11],
+              [104, 38.15],
+              [102, 38.15],
+              [102, 39.11],
+              [100, 39.11],
+              [100, 40.09],
+              [91, 40.09],
+              [91, 39.11],
+              [88, 39.11],
+              [88, 38.15],
+              [85, 38.15],
+              [85, 37.2],
+              [84, 37.2],
+              [84, 36.26],
+              [80, 36.26],
+              [80, 37.2],
+              [75, 37.2],
+              [75, 35.34]
+            ]
+          ]
+        }
+      }
+    ]
+  }
+}

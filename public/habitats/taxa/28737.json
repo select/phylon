@@ -1,0 +1,82 @@
+{
+  "schemaVersion": 1,
+  "taxid": 28737,
+  "scientificName": "Elephantulus edwardii",
+  "primarySource": "phylacine-1.2",
+  "geometryKind": "expert_polygon",
+  "bbox": [16, -34.17, 26, -27.19],
+  "centroid": [21.23, -31.64],
+  "summary": {
+    "areaKm2": 380159,
+    "bbox": [16, -34.17, 26, -27.19],
+    "centroid": [21.23, -31.64],
+    "realms": ["terrestrial"],
+    "realm": "terrestrial",
+    "iucnStatus": null,
+    "quality": "expert"
+  },
+  "provenance": {
+    "sources": [
+      {
+        "sourceId": "phylacine-1.2",
+        "role": "range",
+        "sourceName": "PHYLACINE 1.2.1 (Current Mammal Ranges)",
+        "shortLabel": "PHYLACINE 1.2",
+        "sourceUrl": "https://github.com/MegaPast2Future/PHYLACINE_1.2/blob/master/Data/Ranges/Current/Elephantulus_edwardii.tif",
+        "license": "CC-BY-4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+        "datasetVersion": "1.2.1",
+        "fetchedAt": "2026-12-14",
+        "matchMethod": "exact_binomial",
+        "externalTaxonKey": "Elephantulus_edwardii",
+        "matchedName": "Elephantulus edwardii",
+        "granularity": "96.5 km Behrmann equal-area grid vectorized to WGS84",
+        "citation": "Faurby, S., Davis, M., Pedersen, R. Ø., Schowanek, S. D., Antonelli, A., & Svenning, J.-C. (2018). PHYLACINE 1.2: The Phylogenetic Atlas of Mammal Macroecology. Ecology, 99(11), 2626. [Elephantulus edwardii; key: Elephantulus_edwardii]"
+      }
+    ],
+    "method": "96.5 km Behrmann equal-area grid vectorized to WGS84",
+    "updated": "2026-12-14"
+  },
+  "range": {
+    "type": "FeatureCollection",
+    "features": [
+      {
+        "type": "Feature",
+        "properties": {
+          "presence": "native",
+          "origin": "native",
+          "sourceId": "phylacine-1.2",
+          "geometryKind": "expert_polygon"
+        },
+        "geometry": {
+          "type": "Polygon",
+          "coordinates": [
+            [
+              [16, -28.89],
+              [17, -28.89],
+              [17, -30.62],
+              [18, -30.62],
+              [18, -34.17],
+              [26, -34.17],
+              [26, -30.62],
+              [25, -30.62],
+              [25, -29.75],
+              [23, -29.75],
+              [23, -30.62],
+              [22, -30.62],
+              [22, -31.49],
+              [20, -31.49],
+              [20, -29.75],
+              [19, -29.75],
+              [19, -28.89],
+              [18, -28.89],
+              [18, -27.19],
+              [16, -27.19],
+              [16, -28.89]
+            ]
+          ]
+        }
+      }
+    ]
+  }
+}

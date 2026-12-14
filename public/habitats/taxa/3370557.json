@@ -1,0 +1,110 @@
+{
+  "schemaVersion": 1,
+  "taxid": 3370557,
+  "scientificName": "Phoniscus atrox",
+  "primarySource": "phylacine-1.2",
+  "geometryKind": "expert_polygon",
+  "bbox": [98, -5.91, 119, 11.44],
+  "centroid": [101.56, 5.01],
+  "summary": {
+    "areaKm2": 492089,
+    "bbox": [98, -5.91, 119, 11.44],
+    "centroid": [101.56, 5.01],
+    "realms": ["terrestrial"],
+    "realm": "terrestrial",
+    "iucnStatus": null,
+    "quality": "expert"
+  },
+  "provenance": {
+    "sources": [
+      {
+        "sourceId": "phylacine-1.2",
+        "role": "range",
+        "sourceName": "PHYLACINE 1.2.1 (Current Mammal Ranges)",
+        "shortLabel": "PHYLACINE 1.2",
+        "sourceUrl": "https://github.com/MegaPast2Future/PHYLACINE_1.2/blob/master/Data/Ranges/Current/Phoniscus_atrox.tif",
+        "license": "CC-BY-4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+        "datasetVersion": "1.2.1",
+        "fetchedAt": "2026-12-14",
+        "matchMethod": "exact_binomial",
+        "externalTaxonKey": "Phoniscus_atrox",
+        "matchedName": "Phoniscus atrox",
+        "granularity": "96.5 km Behrmann equal-area grid vectorized to WGS84",
+        "citation": "Faurby, S., Davis, M., Pedersen, R. Ø., Schowanek, S. D., Antonelli, A., & Svenning, J.-C. (2018). PHYLACINE 1.2: The Phylogenetic Atlas of Mammal Macroecology. Ecology, 99(11), 2626. [Phoniscus atrox; key: Phoniscus_atrox]"
+      }
+    ],
+    "method": "96.5 km Behrmann equal-area grid vectorized to WGS84",
+    "updated": "2026-12-14"
+  },
+  "range": {
+    "type": "FeatureCollection",
+    "features": [
+      {
+        "type": "Feature",
+        "properties": {
+          "presence": "native",
+          "origin": "native",
+          "sourceId": "phylacine-1.2",
+          "geometryKind": "expert_polygon"
+        },
+        "geometry": {
+          "type": "MultiPolygon",
+          "coordinates": [
+            [
+              [
+                [98, 8.39],
+                [99, 8.39],
+                [99, 6.12],
+                [100, 6.12],
+                [100, 3.11],
+                [101, 3.11],
+                [101, 1.6],
+                [103, 1.6],
+                [103, 0.85],
+                [102, 0.85],
+                [102, -0.65],
+                [104, -0.65],
+                [104, 0.85],
+                [105, 0.85],
+                [105, 2.36],
+                [104, 2.36],
+                [104, 6.12],
+                [103, 6.12],
+                [103, 6.88],
+                [102, 6.88],
+                [102, 7.63],
+                [101, 7.63],
+                [101, 8.39],
+                [100, 8.39],
+                [100, 11.44],
+                [99, 11.44],
+                [99, 10.68],
+                [98, 10.68],
+                [98, 8.39]
+              ]
+            ],
+            [
+              [
+                [103, -5.91],
+                [105, -5.91],
+                [105, -4.41],
+                [103, -4.41],
+                [103, -5.91]
+              ]
+            ],
+            [
+              [
+                [117, 4.61],
+                [119, 4.61],
+                [119, 6.12],
+                [117, 6.12],
+                [117, 4.61]
+              ]
+            ]
+          ]
+        }
+      }
+    ]
+  }
+}

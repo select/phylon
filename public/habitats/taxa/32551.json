@@ -1,0 +1,82 @@
+{
+  "schemaVersion": 1,
+  "taxid": 32551,
+  "scientificName": "Neophascogale lorentzii",
+  "primarySource": "phylacine-1.2",
+  "geometryKind": "expert_polygon",
+  "bbox": [135, -7.43, 146, -2.9],
+  "centroid": [140.47, -4.91],
+  "summary": {
+    "areaKm2": 269242,
+    "bbox": [135, -7.43, 146, -2.9],
+    "centroid": [140.47, -4.91],
+    "realms": ["terrestrial"],
+    "realm": "terrestrial",
+    "iucnStatus": null,
+    "quality": "expert"
+  },
+  "provenance": {
+    "sources": [
+      {
+        "sourceId": "phylacine-1.2",
+        "role": "range",
+        "sourceName": "PHYLACINE 1.2.1 (Current Mammal Ranges)",
+        "shortLabel": "PHYLACINE 1.2",
+        "sourceUrl": "https://github.com/MegaPast2Future/PHYLACINE_1.2/blob/master/Data/Ranges/Current/Neophascogale_lorentzii.tif",
+        "license": "CC-BY-4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+        "datasetVersion": "1.2.1",
+        "fetchedAt": "2026-12-14",
+        "matchMethod": "exact_binomial",
+        "externalTaxonKey": "Neophascogale_lorentzii",
+        "matchedName": "Neophascogale lorentzii",
+        "granularity": "96.5 km Behrmann equal-area grid vectorized to WGS84",
+        "citation": "Faurby, S., Davis, M., Pedersen, R. Ø., Schowanek, S. D., Antonelli, A., & Svenning, J.-C. (2018). PHYLACINE 1.2: The Phylogenetic Atlas of Mammal Macroecology. Ecology, 99(11), 2626. [Neophascogale lorentzii; key: Neophascogale_lorentzii]"
+      }
+    ],
+    "method": "96.5 km Behrmann equal-area grid vectorized to WGS84",
+    "updated": "2026-12-14"
+  },
+  "range": {
+    "type": "FeatureCollection",
+    "features": [
+      {
+        "type": "Feature",
+        "properties": {
+          "presence": "native",
+          "origin": "native",
+          "sourceId": "phylacine-1.2",
+          "geometryKind": "expert_polygon"
+        },
+        "geometry": {
+          "type": "Polygon",
+          "coordinates": [
+            [
+              [135, -4.41],
+              [137, -4.41],
+              [137, -5.16],
+              [138, -5.16],
+              [138, -5.91],
+              [143, -5.91],
+              [143, -6.67],
+              [144, -6.67],
+              [144, -7.43],
+              [146, -7.43],
+              [146, -5.91],
+              [145, -5.91],
+              [145, -5.16],
+              [144, -5.16],
+              [144, -4.41],
+              [141, -4.41],
+              [141, -3.65],
+              [139, -3.65],
+              [139, -2.9],
+              [135, -2.9],
+              [135, -4.41]
+            ]
+          ]
+        }
+      }
+    ]
+  }
+}

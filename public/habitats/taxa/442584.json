@@ -1,0 +1,99 @@
+{
+  "schemaVersion": 1,
+  "taxid": 442584,
+  "scientificName": "Mammelomys rattoides",
+  "primarySource": "phylacine-1.2",
+  "geometryKind": "expert_polygon",
+  "bbox": [135, -7.43, 148, -1.4],
+  "centroid": [141.42, -4.12],
+  "summary": {
+    "areaKm2": 315488,
+    "bbox": [135, -7.43, 148, -1.4],
+    "centroid": [141.42, -4.12],
+    "realms": ["terrestrial"],
+    "realm": "terrestrial",
+    "iucnStatus": null,
+    "quality": "expert"
+  },
+  "provenance": {
+    "sources": [
+      {
+        "sourceId": "phylacine-1.2",
+        "role": "range",
+        "sourceName": "PHYLACINE 1.2.1 (Current Mammal Ranges)",
+        "shortLabel": "PHYLACINE 1.2",
+        "sourceUrl": "https://github.com/MegaPast2Future/PHYLACINE_1.2/blob/master/Data/Ranges/Current/Mammelomys_rattoides.tif",
+        "license": "CC-BY-4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+        "datasetVersion": "1.2.1",
+        "fetchedAt": "2026-12-14",
+        "matchMethod": "exact_binomial",
+        "externalTaxonKey": "Mammelomys_rattoides",
+        "matchedName": "Mammelomys rattoides",
+        "granularity": "96.5 km Behrmann equal-area grid vectorized to WGS84",
+        "citation": "Faurby, S., Davis, M., Pedersen, R. Ø., Schowanek, S. D., Antonelli, A., & Svenning, J.-C. (2018). PHYLACINE 1.2: The Phylogenetic Atlas of Mammal Macroecology. Ecology, 99(11), 2626. [Mammelomys rattoides; key: Mammelomys_rattoides]"
+      }
+    ],
+    "method": "96.5 km Behrmann equal-area grid vectorized to WGS84",
+    "updated": "2026-12-14"
+  },
+  "range": {
+    "type": "FeatureCollection",
+    "features": [
+      {
+        "type": "Feature",
+        "properties": {
+          "presence": "native",
+          "origin": "native",
+          "sourceId": "phylacine-1.2",
+          "geometryKind": "expert_polygon"
+        },
+        "geometry": {
+          "type": "Polygon",
+          "coordinates": [
+            [
+              [135, -2.15],
+              [136, -2.15],
+              [136, -3.65],
+              [138, -3.65],
+              [138, -4.41],
+              [140, -4.41],
+              [140, -5.16],
+              [141, -5.16],
+              [141, -5.91],
+              [142, -5.91],
+              [142, -5.16],
+              [143, -5.16],
+              [143, -5.91],
+              [145, -5.91],
+              [145, -6.67],
+              [146, -6.67],
+              [146, -7.43],
+              [148, -7.43],
+              [148, -6.67],
+              [147, -6.67],
+              [147, -5.91],
+              [146, -5.91],
+              [146, -4.41],
+              [144, -4.41],
+              [144, -2.9],
+              [141, -2.9],
+              [141, -2.15],
+              [137, -2.15],
+              [137, -1.4],
+              [135, -1.4],
+              [135, -2.15]
+            ],
+            [
+              [142, -4.41],
+              [142, -3.65],
+              [143, -3.65],
+              [143, -4.41],
+              [142, -4.41]
+            ]
+          ]
+        }
+      }
+    ]
+  }
+}

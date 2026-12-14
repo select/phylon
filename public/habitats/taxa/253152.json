@@ -1,0 +1,113 @@
+{
+  "schemaVersion": 1,
+  "taxid": 253152,
+  "scientificName": "Leporillus conditor",
+  "primarySource": "phylacine-1.2",
+  "geometryKind": "expert_polygon",
+  "bbox": [113, -35.09, 142, -25.51],
+  "centroid": [113.5, -26.35],
+  "summary": {
+    "areaKm2": 65104,
+    "bbox": [113, -35.09, 142, -25.51],
+    "centroid": [113.5, -26.35],
+    "realms": ["terrestrial"],
+    "realm": "terrestrial",
+    "iucnStatus": null,
+    "quality": "expert"
+  },
+  "provenance": {
+    "sources": [
+      {
+        "sourceId": "phylacine-1.2",
+        "role": "range",
+        "sourceName": "PHYLACINE 1.2.1 (Current Mammal Ranges)",
+        "shortLabel": "PHYLACINE 1.2",
+        "sourceUrl": "https://github.com/MegaPast2Future/PHYLACINE_1.2/blob/master/Data/Ranges/Current/Leporillus_conditor.tif",
+        "license": "CC-BY-4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+        "datasetVersion": "1.2.1",
+        "fetchedAt": "2026-12-14",
+        "matchMethod": "exact_binomial",
+        "externalTaxonKey": "Leporillus_conditor",
+        "matchedName": "Leporillus conditor",
+        "granularity": "96.5 km Behrmann equal-area grid vectorized to WGS84",
+        "citation": "Faurby, S., Davis, M., Pedersen, R. Ø., Schowanek, S. D., Antonelli, A., & Svenning, J.-C. (2018). PHYLACINE 1.2: The Phylogenetic Atlas of Mammal Macroecology. Ecology, 99(11), 2626. [Leporillus conditor; key: Leporillus_conditor]"
+      }
+    ],
+    "method": "96.5 km Behrmann equal-area grid vectorized to WGS84",
+    "updated": "2026-12-14"
+  },
+  "range": {
+    "type": "FeatureCollection",
+    "features": [
+      {
+        "type": "Feature",
+        "properties": {
+          "presence": "native",
+          "origin": "native",
+          "sourceId": "phylacine-1.2",
+          "geometryKind": "expert_polygon"
+        },
+        "geometry": {
+          "type": "MultiPolygon",
+          "coordinates": [
+            [
+              [
+                [113, -27.19],
+                [114, -27.19],
+                [114, -25.51],
+                [113, -25.51],
+                [113, -27.19]
+              ]
+            ],
+            [
+              [
+                [133, -32.38],
+                [134, -32.38],
+                [134, -31.49],
+                [133, -31.49],
+                [133, -32.38]
+              ]
+            ],
+            [
+              [
+                [134, -33.27],
+                [135, -33.27],
+                [135, -32.38],
+                [134, -32.38],
+                [134, -33.27]
+              ]
+            ],
+            [
+              [
+                [136, -35.09],
+                [137, -35.09],
+                [137, -34.17],
+                [136, -34.17],
+                [136, -35.09]
+              ]
+            ],
+            [
+              [
+                [136, -30.62],
+                [137, -30.62],
+                [137, -29.75],
+                [136, -29.75],
+                [136, -30.62]
+              ]
+            ],
+            [
+              [
+                [141, -33.27],
+                [142, -33.27],
+                [142, -32.38],
+                [141, -32.38],
+                [141, -33.27]
+              ]
+            ]
+          ]
+        }
+      }
+    ]
+  }
+}

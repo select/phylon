@@ -1,0 +1,90 @@
+{
+  "schemaVersion": 1,
+  "taxid": 257881,
+  "scientificName": "Myotis keenii",
+  "primarySource": "phylacine-1.2",
+  "geometryKind": "expert_polygon",
+  "bbox": [-134, 46.27, -121, 54.52],
+  "centroid": [-127.2, 50.65],
+  "summary": {
+    "areaKm2": 343589,
+    "bbox": [-134, 46.27, -121, 54.52],
+    "centroid": [-127.2, 50.65],
+    "realms": ["terrestrial"],
+    "realm": "terrestrial",
+    "iucnStatus": null,
+    "quality": "expert"
+  },
+  "provenance": {
+    "sources": [
+      {
+        "sourceId": "phylacine-1.2",
+        "role": "range",
+        "sourceName": "PHYLACINE 1.2.1 (Current Mammal Ranges)",
+        "shortLabel": "PHYLACINE 1.2",
+        "sourceUrl": "https://github.com/MegaPast2Future/PHYLACINE_1.2/blob/master/Data/Ranges/Current/Myotis_keenii.tif",
+        "license": "CC-BY-4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+        "datasetVersion": "1.2.1",
+        "fetchedAt": "2026-12-14",
+        "matchMethod": "exact_binomial",
+        "externalTaxonKey": "Myotis_keenii",
+        "matchedName": "Myotis keenii",
+        "granularity": "96.5 km Behrmann equal-area grid vectorized to WGS84",
+        "citation": "Faurby, S., Davis, M., Pedersen, R. Ø., Schowanek, S. D., Antonelli, A., & Svenning, J.-C. (2018). PHYLACINE 1.2: The Phylogenetic Atlas of Mammal Macroecology. Ecology, 99(11), 2626. [Myotis keenii; key: Myotis_keenii]"
+      }
+    ],
+    "method": "96.5 km Behrmann equal-area grid vectorized to WGS84",
+    "updated": "2026-12-14"
+  },
+  "range": {
+    "type": "FeatureCollection",
+    "features": [
+      {
+        "type": "Feature",
+        "properties": {
+          "presence": "native",
+          "origin": "native",
+          "sourceId": "phylacine-1.2",
+          "geometryKind": "expert_polygon"
+        },
+        "geometry": {
+          "type": "Polygon",
+          "coordinates": [
+            [
+              [-134, 53.24],
+              [-133, 53.24],
+              [-133, 52.01],
+              [-132, 52.01],
+              [-132, 50.8],
+              [-130, 50.8],
+              [-130, 52.01],
+              [-129, 52.01],
+              [-129, 49.63],
+              [-128, 49.63],
+              [-128, 48.48],
+              [-126, 48.48],
+              [-126, 47.36],
+              [-125, 47.36],
+              [-125, 46.27],
+              [-122, 46.27],
+              [-122, 48.48],
+              [-121, 48.48],
+              [-121, 49.63],
+              [-123, 49.63],
+              [-123, 50.8],
+              [-125, 50.8],
+              [-125, 52.01],
+              [-127, 52.01],
+              [-127, 53.24],
+              [-129, 53.24],
+              [-129, 54.52],
+              [-134, 54.52],
+              [-134, 53.24]
+            ]
+          ]
+        }
+      }
+    ]
+  }
+}

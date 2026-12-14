@@ -1,0 +1,110 @@
+{
+  "schemaVersion": 1,
+  "taxid": 371826,
+  "scientificName": "Thallomys nigricauda",
+  "primarySource": "phylacine-1.2",
+  "geometryKind": "expert_polygon",
+  "bbox": [12, -29.75, 26, -8.18],
+  "centroid": [18.48, -21.49],
+  "summary": {
+    "areaKm2": 1606526,
+    "bbox": [12, -29.75, 26, -8.18],
+    "centroid": [18.48, -21.49],
+    "realms": ["terrestrial"],
+    "realm": "terrestrial",
+    "iucnStatus": null,
+    "quality": "expert"
+  },
+  "provenance": {
+    "sources": [
+      {
+        "sourceId": "phylacine-1.2",
+        "role": "range",
+        "sourceName": "PHYLACINE 1.2.1 (Current Mammal Ranges)",
+        "shortLabel": "PHYLACINE 1.2",
+        "sourceUrl": "https://github.com/MegaPast2Future/PHYLACINE_1.2/blob/master/Data/Ranges/Current/Thallomys_nigricauda.tif",
+        "license": "CC-BY-4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+        "datasetVersion": "1.2.1",
+        "fetchedAt": "2026-12-14",
+        "matchMethod": "exact_binomial",
+        "externalTaxonKey": "Thallomys_nigricauda",
+        "matchedName": "Thallomys nigricauda",
+        "granularity": "96.5 km Behrmann equal-area grid vectorized to WGS84",
+        "citation": "Faurby, S., Davis, M., Pedersen, R. Ø., Schowanek, S. D., Antonelli, A., & Svenning, J.-C. (2018). PHYLACINE 1.2: The Phylogenetic Atlas of Mammal Macroecology. Ecology, 99(11), 2626. [Thallomys nigricauda; key: Thallomys_nigricauda]"
+      }
+    ],
+    "method": "96.5 km Behrmann equal-area grid vectorized to WGS84",
+    "updated": "2026-12-14"
+  },
+  "range": {
+    "type": "FeatureCollection",
+    "features": [
+      {
+        "type": "Feature",
+        "properties": {
+          "presence": "native",
+          "origin": "native",
+          "sourceId": "phylacine-1.2",
+          "geometryKind": "expert_polygon"
+        },
+        "geometry": {
+          "type": "Polygon",
+          "coordinates": [
+            [
+              [12, -19.02],
+              [13, -19.02],
+              [13, -20.61],
+              [14, -20.61],
+              [14, -23.04],
+              [15, -23.04],
+              [15, -27.19],
+              [16, -27.19],
+              [16, -28.89],
+              [18, -28.89],
+              [18, -29.75],
+              [21, -29.75],
+              [21, -28.89],
+              [22, -28.89],
+              [22, -28.03],
+              [23, -28.03],
+              [23, -27.19],
+              [24, -27.19],
+              [24, -26.34],
+              [25, -26.34],
+              [25, -25.51],
+              [26, -25.51],
+              [26, -20.61],
+              [25, -20.61],
+              [25, -19.81],
+              [24, -19.81],
+              [24, -19.02],
+              [22, -19.02],
+              [22, -18.22],
+              [19, -18.22],
+              [19, -17.43],
+              [17, -17.43],
+              [17, -16.65],
+              [15, -16.65],
+              [15, -15.87],
+              [14, -15.87],
+              [14, -12.77],
+              [15, -12.77],
+              [15, -8.94],
+              [14, -8.94],
+              [14, -8.18],
+              [13, -8.18],
+              [13, -8.94],
+              [12, -8.94],
+              [12, -9.7],
+              [13, -9.7],
+              [13, -12],
+              [12, -12],
+              [12, -19.02]
+            ]
+          ]
+        }
+      }
+    ]
+  }
+}

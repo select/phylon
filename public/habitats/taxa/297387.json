@@ -1,0 +1,86 @@
+{
+  "schemaVersion": 1,
+  "taxid": 297387,
+  "scientificName": "Cavia magna",
+  "primarySource": "phylacine-1.2",
+  "geometryKind": "expert_polygon",
+  "bbox": [-55, -35.09, -48, -26.34],
+  "centroid": [-51.61, -30.71],
+  "summary": {
+    "areaKm2": 250775,
+    "bbox": [-55, -35.09, -48, -26.34],
+    "centroid": [-51.61, -30.71],
+    "realms": ["terrestrial"],
+    "realm": "terrestrial",
+    "iucnStatus": null,
+    "quality": "expert"
+  },
+  "provenance": {
+    "sources": [
+      {
+        "sourceId": "phylacine-1.2",
+        "role": "range",
+        "sourceName": "PHYLACINE 1.2.1 (Current Mammal Ranges)",
+        "shortLabel": "PHYLACINE 1.2",
+        "sourceUrl": "https://github.com/MegaPast2Future/PHYLACINE_1.2/blob/master/Data/Ranges/Current/Cavia_magna.tif",
+        "license": "CC-BY-4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+        "datasetVersion": "1.2.1",
+        "fetchedAt": "2026-12-14",
+        "matchMethod": "exact_binomial",
+        "externalTaxonKey": "Cavia_magna",
+        "matchedName": "Cavia magna",
+        "granularity": "96.5 km Behrmann equal-area grid vectorized to WGS84",
+        "citation": "Faurby, S., Davis, M., Pedersen, R. Ø., Schowanek, S. D., Antonelli, A., & Svenning, J.-C. (2018). PHYLACINE 1.2: The Phylogenetic Atlas of Mammal Macroecology. Ecology, 99(11), 2626. [Cavia magna; key: Cavia_magna]"
+      }
+    ],
+    "method": "96.5 km Behrmann equal-area grid vectorized to WGS84",
+    "updated": "2026-12-14"
+  },
+  "range": {
+    "type": "FeatureCollection",
+    "features": [
+      {
+        "type": "Feature",
+        "properties": {
+          "presence": "native",
+          "origin": "native",
+          "sourceId": "phylacine-1.2",
+          "geometryKind": "expert_polygon"
+        },
+        "geometry": {
+          "type": "Polygon",
+          "coordinates": [
+            [
+              [-55, -35.09],
+              [-53, -35.09],
+              [-53, -33.27],
+              [-52, -33.27],
+              [-52, -32.38],
+              [-51, -32.38],
+              [-51, -31.49],
+              [-50, -31.49],
+              [-50, -29.75],
+              [-49, -29.75],
+              [-49, -28.89],
+              [-48, -28.89],
+              [-48, -26.34],
+              [-50, -26.34],
+              [-50, -28.03],
+              [-51, -28.03],
+              [-51, -28.89],
+              [-52, -28.89],
+              [-52, -29.75],
+              [-53, -29.75],
+              [-53, -30.62],
+              [-54, -30.62],
+              [-54, -32.38],
+              [-55, -32.38],
+              [-55, -35.09]
+            ]
+          ]
+        }
+      }
+    ]
+  }
+}

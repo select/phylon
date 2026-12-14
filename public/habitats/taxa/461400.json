@@ -1,0 +1,123 @@
+{
+  "schemaVersion": 1,
+  "taxid": 461400,
+  "scientificName": "Lasiurus egregius",
+  "primarySource": "phylacine-1.2",
+  "geometryKind": "expert_polygon",
+  "bbox": [-80, -31.49, -48, 12.98],
+  "centroid": [-73, 3.93],
+  "summary": {
+    "areaKm2": 1866516,
+    "bbox": [-80, -31.49, -48, 12.98],
+    "centroid": [-73, 3.93],
+    "realms": ["terrestrial"],
+    "realm": "terrestrial",
+    "iucnStatus": null,
+    "quality": "expert"
+  },
+  "provenance": {
+    "sources": [
+      {
+        "sourceId": "phylacine-1.2",
+        "role": "range",
+        "sourceName": "PHYLACINE 1.2.1 (Current Mammal Ranges)",
+        "shortLabel": "PHYLACINE 1.2",
+        "sourceUrl": "https://github.com/MegaPast2Future/PHYLACINE_1.2/blob/master/Data/Ranges/Current/Lasiurus_egregius.tif",
+        "license": "CC-BY-4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+        "datasetVersion": "1.2.1",
+        "fetchedAt": "2026-12-14",
+        "matchMethod": "exact_binomial",
+        "externalTaxonKey": "Lasiurus_egregius",
+        "matchedName": "Lasiurus egregius",
+        "granularity": "96.5 km Behrmann equal-area grid vectorized to WGS84",
+        "citation": "Faurby, S., Davis, M., Pedersen, R. Ø., Schowanek, S. D., Antonelli, A., & Svenning, J.-C. (2018). PHYLACINE 1.2: The Phylogenetic Atlas of Mammal Macroecology. Ecology, 99(11), 2626. [Lasiurus egregius; key: Lasiurus_egregius]"
+      }
+    ],
+    "method": "96.5 km Behrmann equal-area grid vectorized to WGS84",
+    "updated": "2026-12-14"
+  },
+  "range": {
+    "type": "FeatureCollection",
+    "features": [
+      {
+        "type": "Feature",
+        "properties": {
+          "presence": "native",
+          "origin": "native",
+          "sourceId": "phylacine-1.2",
+          "geometryKind": "expert_polygon"
+        },
+        "geometry": {
+          "type": "MultiPolygon",
+          "coordinates": [
+            [
+              [
+                [-80, 0.85],
+                [-78, 0.85],
+                [-78, 0.1],
+                [-76, 0.1],
+                [-76, -0.65],
+                [-75, -0.65],
+                [-75, -1.4],
+                [-74, -1.4],
+                [-74, -2.9],
+                [-71, -2.9],
+                [-71, -4.41],
+                [-69, -4.41],
+                [-69, 1.6],
+                [-68, 1.6],
+                [-68, 0.85],
+                [-66, 0.85],
+                [-66, 2.36],
+                [-67, 2.36],
+                [-67, 6.88],
+                [-70, 6.88],
+                [-70, 7.63],
+                [-72, 7.63],
+                [-72, 11.44],
+                [-71, 11.44],
+                [-71, 12.98],
+                [-72, 12.98],
+                [-72, 12.21],
+                [-73, 12.21],
+                [-73, 11.44],
+                [-76, 11.44],
+                [-76, 9.91],
+                [-77, 9.91],
+                [-77, 9.15],
+                [-78, 9.15],
+                [-78, 9.91],
+                [-79, 9.91],
+                [-79, 8.39],
+                [-78, 8.39],
+                [-78, 3.11],
+                [-79, 3.11],
+                [-79, 2.36],
+                [-80, 2.36],
+                [-80, 0.85]
+              ]
+            ],
+            [
+              [
+                [-53, -30.62],
+                [-52, -30.62],
+                [-52, -31.49],
+                [-50, -31.49],
+                [-50, -29.75],
+                [-49, -29.75],
+                [-49, -28.89],
+                [-48, -28.89],
+                [-48, -24.68],
+                [-52, -24.68],
+                [-52, -25.51],
+                [-53, -25.51],
+                [-53, -30.62]
+              ]
+            ]
+          ]
+        }
+      }
+    ]
+  }
+}

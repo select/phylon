@@ -1,0 +1,76 @@
+{
+  "schemaVersion": 1,
+  "taxid": 167045,
+  "scientificName": "Crocidura watasei",
+  "primarySource": "phylacine-1.2",
+  "geometryKind": "expert_polygon",
+  "bbox": [126, 25.74, 131, 29.12],
+  "centroid": [128.51, 27.2],
+  "summary": {
+    "areaKm2": 83461,
+    "bbox": [126, 25.74, 131, 29.12],
+    "centroid": [128.51, 27.2],
+    "realms": ["terrestrial"],
+    "realm": "terrestrial",
+    "iucnStatus": null,
+    "quality": "expert"
+  },
+  "provenance": {
+    "sources": [
+      {
+        "sourceId": "phylacine-1.2",
+        "role": "range",
+        "sourceName": "PHYLACINE 1.2.1 (Current Mammal Ranges)",
+        "shortLabel": "PHYLACINE 1.2",
+        "sourceUrl": "https://github.com/MegaPast2Future/PHYLACINE_1.2/blob/master/Data/Ranges/Current/Crocidura_watasei.tif",
+        "license": "CC-BY-4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+        "datasetVersion": "1.2.1",
+        "fetchedAt": "2026-12-14",
+        "matchMethod": "exact_binomial",
+        "externalTaxonKey": "Crocidura_watasei",
+        "matchedName": "Crocidura watasei",
+        "granularity": "96.5 km Behrmann equal-area grid vectorized to WGS84",
+        "citation": "Faurby, S., Davis, M., Pedersen, R. Ø., Schowanek, S. D., Antonelli, A., & Svenning, J.-C. (2018). PHYLACINE 1.2: The Phylogenetic Atlas of Mammal Macroecology. Ecology, 99(11), 2626. [Crocidura watasei; key: Crocidura_watasei]"
+      }
+    ],
+    "method": "96.5 km Behrmann equal-area grid vectorized to WGS84",
+    "updated": "2026-12-14"
+  },
+  "range": {
+    "type": "FeatureCollection",
+    "features": [
+      {
+        "type": "Feature",
+        "properties": {
+          "presence": "native",
+          "origin": "native",
+          "sourceId": "phylacine-1.2",
+          "geometryKind": "expert_polygon"
+        },
+        "geometry": {
+          "type": "Polygon",
+          "coordinates": [
+            [
+              [126, 25.74],
+              [129, 25.74],
+              [129, 27.42],
+              [131, 27.42],
+              [131, 28.27],
+              [130, 28.27],
+              [130, 29.12],
+              [129, 29.12],
+              [129, 28.27],
+              [128, 28.27],
+              [128, 27.42],
+              [127, 27.42],
+              [127, 26.57],
+              [126, 26.57],
+              [126, 25.74]
+            ]
+          ]
+        }
+      }
+    ]
+  }
+}

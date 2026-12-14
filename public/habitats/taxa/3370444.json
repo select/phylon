@@ -1,0 +1,119 @@
+{
+  "schemaVersion": 1,
+  "taxid": 3370444,
+  "scientificName": "Oecomys speciosus",
+  "primarySource": "phylacine-1.2",
+  "geometryKind": "expert_polygon",
+  "bbox": [-76, 4.61, -59, 11.44],
+  "centroid": [-65.13, 8.41],
+  "summary": {
+    "areaKm2": 788961,
+    "bbox": [-76, 4.61, -59, 11.44],
+    "centroid": [-65.13, 8.41],
+    "realms": ["terrestrial"],
+    "realm": "terrestrial",
+    "iucnStatus": null,
+    "quality": "expert"
+  },
+  "provenance": {
+    "sources": [
+      {
+        "sourceId": "phylacine-1.2",
+        "role": "range",
+        "sourceName": "PHYLACINE 1.2.1 (Current Mammal Ranges)",
+        "shortLabel": "PHYLACINE 1.2",
+        "sourceUrl": "https://github.com/MegaPast2Future/PHYLACINE_1.2/blob/master/Data/Ranges/Current/Oecomys_speciosus.tif",
+        "license": "CC-BY-4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+        "datasetVersion": "1.2.1",
+        "fetchedAt": "2026-12-14",
+        "matchMethod": "exact_binomial",
+        "externalTaxonKey": "Oecomys_speciosus",
+        "matchedName": "Oecomys speciosus",
+        "granularity": "96.5 km Behrmann equal-area grid vectorized to WGS84",
+        "citation": "Faurby, S., Davis, M., Pedersen, R. Ø., Schowanek, S. D., Antonelli, A., & Svenning, J.-C. (2018). PHYLACINE 1.2: The Phylogenetic Atlas of Mammal Macroecology. Ecology, 99(11), 2626. [Oecomys speciosus; key: Oecomys_speciosus]"
+      }
+    ],
+    "method": "96.5 km Behrmann equal-area grid vectorized to WGS84",
+    "updated": "2026-12-14"
+  },
+  "range": {
+    "type": "FeatureCollection",
+    "features": [
+      {
+        "type": "Feature",
+        "properties": {
+          "presence": "native",
+          "origin": "native",
+          "sourceId": "phylacine-1.2",
+          "geometryKind": "expert_polygon"
+        },
+        "geometry": {
+          "type": "MultiPolygon",
+          "coordinates": [
+            [
+              [
+                [-76, 9.91],
+                [-75, 9.91],
+                [-75, 8.39],
+                [-73, 8.39],
+                [-73, 11.44],
+                [-76, 11.44],
+                [-76, 9.91]
+              ]
+            ],
+            [
+              [
+                [-72, 9.15],
+                [-71, 9.15],
+                [-71, 8.39],
+                [-69, 8.39],
+                [-69, 7.63],
+                [-71, 7.63],
+                [-71, 6.88],
+                [-70, 6.88],
+                [-70, 6.12],
+                [-68, 6.12],
+                [-68, 5.37],
+                [-66, 5.37],
+                [-66, 6.12],
+                [-65, 6.12],
+                [-65, 6.88],
+                [-63, 6.88],
+                [-63, 4.61],
+                [-60, 4.61],
+                [-60, 7.63],
+                [-59, 7.63],
+                [-59, 9.15],
+                [-60, 9.15],
+                [-60, 11.44],
+                [-63, 11.44],
+                [-63, 10.68],
+                [-66, 10.68],
+                [-66, 9.91],
+                [-68, 9.91],
+                [-68, 11.44],
+                [-72, 11.44],
+                [-72, 9.15]
+              ],
+              [
+                [-70, 9.91],
+                [-70, 10.68],
+                [-69, 10.68],
+                [-69, 9.91],
+                [-70, 9.91]
+              ],
+              [
+                [-67, 8.39],
+                [-67, 9.15],
+                [-65, 9.15],
+                [-65, 8.39],
+                [-67, 8.39]
+              ]
+            ]
+          ]
+        }
+      }
+    ]
+  }
+}

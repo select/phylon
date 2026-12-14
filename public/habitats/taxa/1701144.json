@@ -1,0 +1,133 @@
+{
+  "schemaVersion": 1,
+  "taxid": 1701144,
+  "scientificName": "Lepus tibetanus",
+  "primarySource": "phylacine-1.2",
+  "geometryKind": "expert_polygon",
+  "bbox": [74, 36.26, 119, 49.63],
+  "centroid": [91.07, 42.32],
+  "summary": {
+    "areaKm2": 1708563,
+    "bbox": [74, 36.26, 119, 49.63],
+    "centroid": [91.07, 42.32],
+    "realms": ["terrestrial"],
+    "realm": "terrestrial",
+    "iucnStatus": null,
+    "quality": "expert"
+  },
+  "provenance": {
+    "sources": [
+      {
+        "sourceId": "phylacine-1.2",
+        "role": "range",
+        "sourceName": "PHYLACINE 1.2.1 (Current Mammal Ranges)",
+        "shortLabel": "PHYLACINE 1.2",
+        "sourceUrl": "https://github.com/MegaPast2Future/PHYLACINE_1.2/blob/master/Data/Ranges/Current/Lepus_tibetanus.tif",
+        "license": "CC-BY-4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+        "datasetVersion": "1.2.1",
+        "fetchedAt": "2026-12-14",
+        "matchMethod": "exact_binomial",
+        "externalTaxonKey": "Lepus_tibetanus",
+        "matchedName": "Lepus tibetanus",
+        "granularity": "96.5 km Behrmann equal-area grid vectorized to WGS84",
+        "citation": "Faurby, S., Davis, M., Pedersen, R. Ø., Schowanek, S. D., Antonelli, A., & Svenning, J.-C. (2018). PHYLACINE 1.2: The Phylogenetic Atlas of Mammal Macroecology. Ecology, 99(11), 2626. [Lepus tibetanus; key: Lepus_tibetanus]"
+      }
+    ],
+    "method": "96.5 km Behrmann equal-area grid vectorized to WGS84",
+    "updated": "2026-12-14"
+  },
+  "range": {
+    "type": "FeatureCollection",
+    "features": [
+      {
+        "type": "Feature",
+        "properties": {
+          "presence": "native",
+          "origin": "native",
+          "sourceId": "phylacine-1.2",
+          "geometryKind": "expert_polygon"
+        },
+        "geometry": {
+          "type": "MultiPolygon",
+          "coordinates": [
+            [
+              [
+                [74, 37.2],
+                [75, 37.2],
+                [75, 36.26],
+                [77, 36.26],
+                [77, 37.2],
+                [78, 37.2],
+                [78, 38.15],
+                [79, 38.15],
+                [79, 39.11],
+                [80, 39.11],
+                [80, 40.09],
+                [83, 40.09],
+                [83, 41.07],
+                [85, 41.07],
+                [85, 40.09],
+                [86, 40.09],
+                [86, 41.07],
+                [93, 41.07],
+                [93, 39.11],
+                [96, 39.11],
+                [96, 38.15],
+                [103, 38.15],
+                [103, 37.2],
+                [106, 37.2],
+                [106, 39.11],
+                [107, 39.11],
+                [107, 40.09],
+                [109, 40.09],
+                [109, 42.08],
+                [108, 42.08],
+                [108, 43.1],
+                [106, 43.1],
+                [106, 42.08],
+                [102, 42.08],
+                [102, 43.1],
+                [96, 43.1],
+                [96, 44.14],
+                [95, 44.14],
+                [95, 45.19],
+                [92, 45.19],
+                [92, 47.36],
+                [90, 47.36],
+                [90, 48.48],
+                [89, 48.48],
+                [89, 49.63],
+                [86, 49.63],
+                [86, 48.48],
+                [85, 48.48],
+                [85, 47.36],
+                [82, 47.36],
+                [82, 45.19],
+                [80, 45.19],
+                [80, 42.08],
+                [78, 42.08],
+                [78, 41.07],
+                [76, 41.07],
+                [76, 40.09],
+                [75, 40.09],
+                [75, 38.15],
+                [74, 38.15],
+                [74, 37.2]
+              ]
+            ],
+            [
+              [
+                [117, 44.14],
+                [119, 44.14],
+                [119, 46.27],
+                [117, 46.27],
+                [117, 44.14]
+              ]
+            ]
+          ]
+        }
+      }
+    ]
+  }
+}

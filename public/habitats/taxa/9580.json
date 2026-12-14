@@ -1,0 +1,114 @@
+{
+  "schemaVersion": 1,
+  "taxid": 9580,
+  "scientificName": "Hylobates lar",
+  "primarySource": "phylacine-1.2",
+  "geometryKind": "expert_polygon",
+  "bbox": [95, 0.85, 105, 23.26],
+  "centroid": [100.02, 11.53],
+  "summary": {
+    "areaKm2": 1161023,
+    "bbox": [95, 0.85, 105, 23.26],
+    "centroid": [100.02, 11.53],
+    "realms": ["terrestrial"],
+    "realm": "terrestrial",
+    "iucnStatus": null,
+    "quality": "expert"
+  },
+  "provenance": {
+    "sources": [
+      {
+        "sourceId": "phylacine-1.2",
+        "role": "range",
+        "sourceName": "PHYLACINE 1.2.1 (Current Mammal Ranges)",
+        "shortLabel": "PHYLACINE 1.2",
+        "sourceUrl": "https://github.com/MegaPast2Future/PHYLACINE_1.2/blob/master/Data/Ranges/Current/Hylobates_lar.tif",
+        "license": "CC-BY-4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+        "datasetVersion": "1.2.1",
+        "fetchedAt": "2026-12-14",
+        "matchMethod": "exact_binomial",
+        "externalTaxonKey": "Hylobates_lar",
+        "matchedName": "Hylobates lar",
+        "granularity": "96.5 km Behrmann equal-area grid vectorized to WGS84",
+        "citation": "Faurby, S., Davis, M., Pedersen, R. Ø., Schowanek, S. D., Antonelli, A., & Svenning, J.-C. (2018). PHYLACINE 1.2: The Phylogenetic Atlas of Mammal Macroecology. Ecology, 99(11), 2626. [Hylobates lar; key: Hylobates_lar]"
+      }
+    ],
+    "method": "96.5 km Behrmann equal-area grid vectorized to WGS84",
+    "updated": "2026-12-14"
+  },
+  "range": {
+    "type": "FeatureCollection",
+    "features": [
+      {
+        "type": "Feature",
+        "properties": {
+          "presence": "native",
+          "origin": "native",
+          "sourceId": "phylacine-1.2",
+          "geometryKind": "expert_polygon"
+        },
+        "geometry": {
+          "type": "Polygon",
+          "coordinates": [
+            [
+              [95, 3.86],
+              [96, 3.86],
+              [96, 3.11],
+              [97, 3.11],
+              [97, 1.6],
+              [100, 1.6],
+              [100, 3.11],
+              [101, 3.11],
+              [101, 1.6],
+              [103, 1.6],
+              [103, 0.85],
+              [105, 0.85],
+              [105, 2.36],
+              [104, 2.36],
+              [104, 6.12],
+              [103, 6.12],
+              [103, 6.88],
+              [101, 6.88],
+              [101, 9.15],
+              [100, 9.15],
+              [100, 11.44],
+              [101, 11.44],
+              [101, 12.98],
+              [102, 12.98],
+              [102, 15.3],
+              [103, 15.3],
+              [103, 18.44],
+              [102, 18.44],
+              [102, 19.23],
+              [103, 19.23],
+              [103, 20.03],
+              [101, 20.03],
+              [101, 23.26],
+              [98, 23.26],
+              [98, 20.03],
+              [97, 20.03],
+              [97, 16.86],
+              [98, 16.86],
+              [98, 15.3],
+              [97, 15.3],
+              [97, 13.75],
+              [98, 13.75],
+              [98, 7.63],
+              [99, 7.63],
+              [99, 6.12],
+              [100, 6.12],
+              [100, 3.86],
+              [99, 3.86],
+              [99, 4.61],
+              [98, 4.61],
+              [98, 5.37],
+              [95, 5.37],
+              [95, 3.86]
+            ]
+          ]
+        }
+      }
+    ]
+  }
+}

@@ -12,7 +12,9 @@ import {
 } from './format'
 import { GEO_ERAS, GEO_PERIODS, findGeoSpanSelection } from './geology'
 import type { GlossaryTermId } from './glossary'
+import { formatAreaKm2, formatLatitude } from './habitat'
 import type { GeoSpanSelection, SpeciesRow } from '#shared/types/genomes'
+import type { HabitatProvenance, HabitatSummary } from '#shared/types/habitats'
 
 export const LIFE_AGE_MYA = 4200
 const HUMAN_BIOMASS_GTC = 0.06
@@ -23,6 +25,7 @@ export type StoryToken =
   | { kind: 'num'; text: string }
   | { kind: 'term'; text: string; glossary: GlossaryTermId }
   | { kind: 'geo'; text: string; span: GeoSpanSelection }
+  | { kind: 'place'; text: string; lonLat: [number, number] }
 
 const num = (text: string): StoryToken => ({ kind: 'num', text })
 const term = (text: string, glossary: GlossaryTermId): StoryToken => ({
@@ -175,6 +178,212 @@ export function buildCladeSizeStory(s: CladeSizeInput): StoryToken[] {
       '.'
     )
   }
+  return t
+}
+
+// ---------------------------------------------------------------------------
+// Habitat
+// ---------------------------------------------------------------------------
+
+export interface HabitatStoryInput {
+  summary: HabitatSummary
+  sources: HabitatProvenance[]
+}
+
+const AREA_YARDSTICKS: ReadonlyArray<{ name: string; km2: number }> = [
+  { name: 'Luxembourg', km2: 2_586 },
+  { name: 'Wales', km2: 20_779 },
+  { name: 'Switzerland', km2: 41_285 },
+  { name: 'the United Kingdom', km2: 243_610 },
+  { name: 'France', km2: 551_695 },
+  { name: 'India', km2: 3_287_263 },
+  { name: 'the United States', km2: 9_833_520 },
+  { name: 'Africa', km2: 30_370_000 },
+  { name: 'all land on Earth', km2: 148_940_000 },
+]
+
+function pickAreaYardstick(areaKm2: number): { name: string; ratio: number } | null {
+  let best: { name: string; ratio: number } | null = null
+  for (const ref of AREA_YARDSTICKS) {
+    const ratio = areaKm2 / ref.km2
+    if (ratio >= 0.8 && ratio < 10) return { name: ref.name, ratio }
+    if (ratio >= 0.8) best = { name: ref.name, ratio }
+  }
+  return best
+}
+
+export function buildHabitatStory({ summary }: HabitatStoryInput): StoryToken[] {
+  const place = (name: string): StoryToken => {
+    const lonLat = summary.regionCentroids?.[name]
+    return lonLat ? { kind: 'place', text: name, lonLat } : name
+  }
+
+  const listJoin = (items: readonly string[], max = 3): StoryToken[] => {
+    const shown = items.slice(0, max)
+    const rest = items.length - shown.length
+    const out: StoryToken[] = []
+    shown.forEach((item, idx) => {
+      if (idx > 0) {
+        out.push(idx === shown.length - 1 && rest === 0 ? ' and ' : ', ')
+      }
+      out.push(place(item))
+    })
+    if (rest > 0) {
+      out.push(` and ${rest} more ${rest === 1 ? 'region' : 'regions'}`)
+    }
+    return out
+  }
+
+  const areaKm2 = summary.areaKm2 != null && summary.areaKm2 > 0 ? summary.areaKm2 : null
+  const pointCount =
+    summary.pointCount != null && summary.pointCount > 0 ? summary.pointCount : null
+  const regions = summary.regions?.length ? summary.regions : null
+  const introducedRegions = summary.introducedRegions?.length ? summary.introducedRegions : null
+
+  const t: StoryToken[] = []
+  let pointsOnly = false
+  let introducedOnly = false
+
+  if (areaKm2 != null) {
+    if (summary.endemicTo) {
+      t.push(
+        'Endemic to ',
+        place(summary.endemicTo),
+        ', where its range covers just ',
+        num(`~${formatAreaKm2(areaKm2)}`)
+      )
+    } else if (regions) {
+      const leadVerb = summary.realm === 'marine' ? 'Ranges across ' : 'Native to '
+      t.push(
+        leadVerb,
+        ...listJoin(regions),
+        ', across a ',
+        term('range', 'species-range'),
+        ' of ',
+        num(`~${formatAreaKm2(areaKm2)}`)
+      )
+    } else {
+      t.push(
+        'Its native ',
+        term('range', 'species-range'),
+        ' covers ',
+        num(`~${formatAreaKm2(areaKm2)}`)
+      )
+    }
+
+    // 2. Area yardstick
+    const allLandKm2 = 148_940_000
+    if (areaKm2 > 0.6 * allLandKm2) {
+      t.push(
+        summary.realm === 'marine'
+          ? " — spanning most of Earth's oceans."
+          : " — spanning most of Earth's land."
+      )
+    } else if (areaKm2 < 2_586) {
+      t.push(' — smaller than Luxembourg.')
+    } else {
+      const ref = pickAreaYardstick(areaKm2)
+      if (ref) {
+        if (ref.ratio >= 0.8 && ref.ratio <= 1.25) {
+          t.push(` — roughly the size of ${ref.name}.`)
+        } else {
+          t.push(' — about ', num(`${formatRatio(ref.ratio)}×`), ` the size of ${ref.name}.`)
+        }
+      } else {
+        t.push('.')
+      }
+    }
+
+    // 3. Latitude / climate clause
+    const [, south, , north] = summary.bbox
+    if (Number.isFinite(south) && Number.isFinite(north) && south <= north) {
+      const arctic =
+        north > 66.56
+          ? ', reaching into the Arctic'
+          : south < -66.56
+            ? ', reaching into the Antarctic'
+            : ''
+      if (south >= -23.44 && north <= 23.44) {
+        t.push(' It lives entirely within the tropics.')
+      } else if (south > 0) {
+        t.push(
+          ' Found only in the northern hemisphere, between ',
+          num(formatLatitude(south)),
+          ' and ',
+          num(formatLatitude(north)),
+          arctic,
+          '.'
+        )
+      } else if (north < 0) {
+        t.push(
+          ' Found only in the southern hemisphere, between ',
+          num(formatLatitude(south)),
+          ' and ',
+          num(formatLatitude(north)),
+          arctic,
+          '.'
+        )
+      } else {
+        t.push(
+          ' It spans both hemispheres, from ',
+          num(formatLatitude(south)),
+          ' to ',
+          num(formatLatitude(north)),
+          arctic,
+          '.'
+        )
+      }
+    }
+  } else if (introducedRegions) {
+    introducedOnly = true
+    t.push(
+      'Known in the wild only from introduced populations in ',
+      ...listJoin(introducedRegions),
+      '.'
+    )
+  } else if (pointCount != null) {
+    pointsOnly = true
+    const places = summary.continents?.length ? summary.continents : regions
+    if (places) {
+      t.push(
+        'Known from ',
+        num(formatNumber(pointCount)),
+        ' ',
+        term('occurrence records', 'species-range'),
+        ' across ',
+        ...listJoin(places),
+        '; no expert range map exists yet.'
+      )
+    } else {
+      t.push(
+        'Known from ',
+        num(formatNumber(pointCount)),
+        ' ',
+        term('occurrence records', 'species-range'),
+        '; no expert range map exists yet.'
+      )
+    }
+  } else {
+    return []
+  }
+
+  // 4. Realm clause
+  if (!pointsOnly && summary.realm === 'freshwater') {
+    t.push(' Lives in fresh water.')
+  } else if (!pointsOnly && summary.realm === 'marine' && !regions && !summary.endemicTo) {
+    t.push(' A marine species.')
+  }
+
+  // 5. Introduced clause
+  if (!introducedOnly && introducedRegions) {
+    t.push(' It has also been introduced to ', ...listJoin(introducedRegions, 2), '.')
+  }
+
+  // 6. Quality clause
+  if (summary.quality === 'approximate' || summary.quality === 'modelled') {
+    t.push(' Boundaries are approximate.')
+  }
+
   return t
 }
 

@@ -1,0 +1,96 @@
+{
+  "schemaVersion": 1,
+  "taxid": 1357733,
+  "scientificName": "Sciurus aureogaster",
+  "primarySource": "phylacine-1.2",
+  "geometryKind": "expert_polygon",
+  "bbox": [-105, 13.75, -89, 25.74],
+  "centroid": [-97.61, 18.87],
+  "summary": {
+    "areaKm2": 947340,
+    "bbox": [-105, 13.75, -89, 25.74],
+    "centroid": [-97.61, 18.87],
+    "realms": ["terrestrial"],
+    "realm": "terrestrial",
+    "iucnStatus": null,
+    "quality": "expert"
+  },
+  "provenance": {
+    "sources": [
+      {
+        "sourceId": "phylacine-1.2",
+        "role": "range",
+        "sourceName": "PHYLACINE 1.2.1 (Current Mammal Ranges)",
+        "shortLabel": "PHYLACINE 1.2",
+        "sourceUrl": "https://github.com/MegaPast2Future/PHYLACINE_1.2/blob/master/Data/Ranges/Current/Sciurus_aureogaster.tif",
+        "license": "CC-BY-4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+        "datasetVersion": "1.2.1",
+        "fetchedAt": "2026-12-14",
+        "matchMethod": "exact_binomial",
+        "externalTaxonKey": "Sciurus_aureogaster",
+        "matchedName": "Sciurus aureogaster",
+        "granularity": "96.5 km Behrmann equal-area grid vectorized to WGS84",
+        "citation": "Faurby, S., Davis, M., Pedersen, R. Ø., Schowanek, S. D., Antonelli, A., & Svenning, J.-C. (2018). PHYLACINE 1.2: The Phylogenetic Atlas of Mammal Macroecology. Ecology, 99(11), 2626. [Sciurus aureogaster; key: Sciurus_aureogaster]"
+      }
+    ],
+    "method": "96.5 km Behrmann equal-area grid vectorized to WGS84",
+    "updated": "2026-12-14"
+  },
+  "range": {
+    "type": "FeatureCollection",
+    "features": [
+      {
+        "type": "Feature",
+        "properties": {
+          "presence": "native",
+          "origin": "native",
+          "sourceId": "phylacine-1.2",
+          "geometryKind": "expert_polygon"
+        },
+        "geometry": {
+          "type": "Polygon",
+          "coordinates": [
+            [
+              [-105, 18.44],
+              [-104, 18.44],
+              [-104, 17.65],
+              [-102, 17.65],
+              [-102, 16.86],
+              [-101, 16.86],
+              [-101, 16.08],
+              [-99, 16.08],
+              [-99, 15.3],
+              [-94, 15.3],
+              [-94, 14.52],
+              [-92, 14.52],
+              [-92, 13.75],
+              [-89, 13.75],
+              [-89, 16.08],
+              [-91, 16.08],
+              [-91, 18.44],
+              [-95, 18.44],
+              [-95, 19.23],
+              [-96, 19.23],
+              [-96, 20.83],
+              [-97, 20.83],
+              [-97, 24.91],
+              [-98, 24.91],
+              [-98, 25.74],
+              [-101, 25.74],
+              [-101, 24.08],
+              [-100, 24.08],
+              [-100, 21.64],
+              [-101, 21.64],
+              [-101, 20.03],
+              [-102, 20.03],
+              [-102, 21.64],
+              [-105, 21.64],
+              [-105, 18.44]
+            ]
+          ]
+        }
+      }
+    ]
+  }
+}

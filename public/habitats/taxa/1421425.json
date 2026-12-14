@@ -1,0 +1,78 @@
+{
+  "schemaVersion": 1,
+  "taxid": 1421425,
+  "scientificName": "Gerbillus nancillus",
+  "primarySource": "phylacine-1.2",
+  "geometryKind": "expert_polygon",
+  "bbox": [-10, 12.98, 27, 17.65],
+  "centroid": [7.71, 15.16],
+  "summary": {
+    "areaKm2": 1715876,
+    "bbox": [-10, 12.98, 27, 17.65],
+    "centroid": [7.71, 15.16],
+    "realms": ["terrestrial"],
+    "realm": "terrestrial",
+    "iucnStatus": null,
+    "quality": "expert"
+  },
+  "provenance": {
+    "sources": [
+      {
+        "sourceId": "phylacine-1.2",
+        "role": "range",
+        "sourceName": "PHYLACINE 1.2.1 (Current Mammal Ranges)",
+        "shortLabel": "PHYLACINE 1.2",
+        "sourceUrl": "https://github.com/MegaPast2Future/PHYLACINE_1.2/blob/master/Data/Ranges/Current/Gerbillus_nancillus.tif",
+        "license": "CC-BY-4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+        "datasetVersion": "1.2.1",
+        "fetchedAt": "2026-12-14",
+        "matchMethod": "exact_binomial",
+        "externalTaxonKey": "Gerbillus_nancillus",
+        "matchedName": "Gerbillus nancillus",
+        "granularity": "96.5 km Behrmann equal-area grid vectorized to WGS84",
+        "citation": "Faurby, S., Davis, M., Pedersen, R. Ø., Schowanek, S. D., Antonelli, A., & Svenning, J.-C. (2018). PHYLACINE 1.2: The Phylogenetic Atlas of Mammal Macroecology. Ecology, 99(11), 2626. [Gerbillus nancillus; key: Gerbillus_nancillus]"
+      }
+    ],
+    "method": "96.5 km Behrmann equal-area grid vectorized to WGS84",
+    "updated": "2026-12-14"
+  },
+  "range": {
+    "type": "FeatureCollection",
+    "features": [
+      {
+        "type": "Feature",
+        "properties": {
+          "presence": "native",
+          "origin": "native",
+          "sourceId": "phylacine-1.2",
+          "geometryKind": "expert_polygon"
+        },
+        "geometry": {
+          "type": "Polygon",
+          "coordinates": [
+            [
+              [-10, 14.52],
+              [-9, 14.52],
+              [-9, 13.75],
+              [-3, 13.75],
+              [-3, 12.98],
+              [25, 12.98],
+              [25, 13.75],
+              [26, 13.75],
+              [26, 14.52],
+              [27, 14.52],
+              [27, 16.08],
+              [24, 16.08],
+              [24, 16.86],
+              [4, 16.86],
+              [4, 17.65],
+              [-10, 17.65],
+              [-10, 14.52]
+            ]
+          ]
+        }
+      }
+    ]
+  }
+}

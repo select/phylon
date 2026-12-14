@@ -1,0 +1,150 @@
+{
+  "schemaVersion": 1,
+  "taxid": 10093,
+  "scientificName": "Mus pahari",
+  "primarySource": "phylacine-1.2",
+  "geometryKind": "expert_polygon",
+  "bbox": [88, 10.68, 110, 29.99],
+  "centroid": [100.74, 22.79],
+  "summary": {
+    "areaKm2": 2265262,
+    "bbox": [88, 10.68, 110, 29.99],
+    "centroid": [100.74, 22.79],
+    "realms": ["terrestrial"],
+    "realm": "terrestrial",
+    "iucnStatus": null,
+    "quality": "expert"
+  },
+  "provenance": {
+    "sources": [
+      {
+        "sourceId": "phylacine-1.2",
+        "role": "range",
+        "sourceName": "PHYLACINE 1.2.1 (Current Mammal Ranges)",
+        "shortLabel": "PHYLACINE 1.2",
+        "sourceUrl": "https://github.com/MegaPast2Future/PHYLACINE_1.2/blob/master/Data/Ranges/Current/Mus_pahari.tif",
+        "license": "CC-BY-4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+        "datasetVersion": "1.2.1",
+        "fetchedAt": "2026-12-14",
+        "matchMethod": "exact_binomial",
+        "externalTaxonKey": "Mus_pahari",
+        "matchedName": "Mus pahari",
+        "granularity": "96.5 km Behrmann equal-area grid vectorized to WGS84",
+        "citation": "Faurby, S., Davis, M., Pedersen, R. Ø., Schowanek, S. D., Antonelli, A., & Svenning, J.-C. (2018). PHYLACINE 1.2: The Phylogenetic Atlas of Mammal Macroecology. Ecology, 99(11), 2626. [Mus pahari; key: Mus_pahari]"
+      }
+    ],
+    "method": "96.5 km Behrmann equal-area grid vectorized to WGS84",
+    "updated": "2026-12-14"
+  },
+  "range": {
+    "type": "FeatureCollection",
+    "features": [
+      {
+        "type": "Feature",
+        "properties": {
+          "presence": "native",
+          "origin": "native",
+          "sourceId": "phylacine-1.2",
+          "geometryKind": "expert_polygon"
+        },
+        "geometry": {
+          "type": "MultiPolygon",
+          "coordinates": [
+            [
+              [
+                [88, 25.74],
+                [89, 25.74],
+                [89, 24.91],
+                [92, 24.91],
+                [92, 20.83],
+                [93, 20.83],
+                [93, 20.03],
+                [95, 20.03],
+                [95, 23.26],
+                [96, 23.26],
+                [96, 17.65],
+                [97, 17.65],
+                [97, 16.86],
+                [98, 16.86],
+                [98, 16.08],
+                [101, 16.08],
+                [101, 15.3],
+                [102, 15.3],
+                [102, 17.65],
+                [104, 17.65],
+                [104, 16.86],
+                [105, 16.86],
+                [105, 16.08],
+                [106, 16.08],
+                [106, 14.52],
+                [107, 14.52],
+                [107, 10.68],
+                [109, 10.68],
+                [109, 16.08],
+                [108, 16.08],
+                [108, 16.86],
+                [107, 16.86],
+                [107, 17.65],
+                [106, 17.65],
+                [106, 19.23],
+                [105, 19.23],
+                [105, 20.03],
+                [106, 20.03],
+                [106, 22.45],
+                [108, 22.45],
+                [108, 24.08],
+                [109, 24.08],
+                [109, 24.91],
+                [110, 24.91],
+                [110, 29.12],
+                [103, 29.12],
+                [103, 28.27],
+                [102, 28.27],
+                [102, 27.42],
+                [100, 27.42],
+                [100, 28.27],
+                [99, 28.27],
+                [99, 29.12],
+                [97, 29.12],
+                [97, 28.27],
+                [95, 28.27],
+                [95, 27.42],
+                [94, 27.42],
+                [94, 26.57],
+                [92, 26.57],
+                [92, 27.42],
+                [91, 27.42],
+                [91, 28.27],
+                [88, 28.27],
+                [88, 25.74]
+              ]
+            ],
+            [
+              [
+                [93, 28.27],
+                [94, 28.27],
+                [94, 29.99],
+                [93, 29.99],
+                [93, 28.27]
+              ]
+            ],
+            [
+              [
+                [102, 11.44],
+                [103, 11.44],
+                [103, 10.68],
+                [105, 10.68],
+                [105, 12.21],
+                [104, 12.21],
+                [104, 12.98],
+                [102, 12.98],
+                [102, 11.44]
+              ]
+            ]
+          ]
+        }
+      }
+    ]
+  }
+}

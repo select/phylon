@@ -1,0 +1,135 @@
+{
+  "schemaVersion": 1,
+  "taxid": 226697,
+  "scientificName": "Aeromys tephromelas",
+  "primarySource": "phylacine-1.2",
+  "geometryKind": "expert_polygon",
+  "bbox": [98, -2.15, 118, 8.39],
+  "centroid": [101.29, 4.26],
+  "summary": {
+    "areaKm2": 770710,
+    "bbox": [98, -2.15, 118, 8.39],
+    "centroid": [101.29, 4.26],
+    "realms": ["terrestrial"],
+    "realm": "terrestrial",
+    "iucnStatus": null,
+    "quality": "expert"
+  },
+  "provenance": {
+    "sources": [
+      {
+        "sourceId": "phylacine-1.2",
+        "role": "range",
+        "sourceName": "PHYLACINE 1.2.1 (Current Mammal Ranges)",
+        "shortLabel": "PHYLACINE 1.2",
+        "sourceUrl": "https://github.com/MegaPast2Future/PHYLACINE_1.2/blob/master/Data/Ranges/Current/Aeromys_tephromelas.tif",
+        "license": "CC-BY-4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+        "datasetVersion": "1.2.1",
+        "fetchedAt": "2026-12-14",
+        "matchMethod": "exact_binomial",
+        "externalTaxonKey": "Aeromys_tephromelas",
+        "matchedName": "Aeromys tephromelas",
+        "granularity": "96.5 km Behrmann equal-area grid vectorized to WGS84",
+        "citation": "Faurby, S., Davis, M., Pedersen, R. Ø., Schowanek, S. D., Antonelli, A., & Svenning, J.-C. (2018). PHYLACINE 1.2: The Phylogenetic Atlas of Mammal Macroecology. Ecology, 99(11), 2626. [Aeromys tephromelas; key: Aeromys_tephromelas]"
+      }
+    ],
+    "method": "96.5 km Behrmann equal-area grid vectorized to WGS84",
+    "updated": "2026-12-14"
+  },
+  "range": {
+    "type": "FeatureCollection",
+    "features": [
+      {
+        "type": "Feature",
+        "properties": {
+          "presence": "native",
+          "origin": "native",
+          "sourceId": "phylacine-1.2",
+          "geometryKind": "expert_polygon"
+        },
+        "geometry": {
+          "type": "MultiPolygon",
+          "coordinates": [
+            [
+              [
+                [98, 0.85],
+                [100, 0.85],
+                [100, 3.11],
+                [101, 3.11],
+                [101, 1.6],
+                [103, 1.6],
+                [103, 0.85],
+                [105, 0.85],
+                [105, 2.36],
+                [104, 2.36],
+                [104, 6.12],
+                [103, 6.12],
+                [103, 6.88],
+                [102, 6.88],
+                [102, 7.63],
+                [101, 7.63],
+                [101, 8.39],
+                [98, 8.39],
+                [98, 7.63],
+                [99, 7.63],
+                [99, 6.12],
+                [100, 6.12],
+                [100, 3.86],
+                [98, 3.86],
+                [98, 0.85]
+              ]
+            ],
+            [
+              [
+                [109, 0.85],
+                [110, 0.85],
+                [110, 0.1],
+                [112, 0.1],
+                [112, 2.36],
+                [109, 2.36],
+                [109, 0.85]
+              ]
+            ],
+            [
+              [
+                [112, 3.11],
+                [113, 3.11],
+                [113, 2.36],
+                [114, 2.36],
+                [114, 3.11],
+                [117, 3.11],
+                [117, 3.86],
+                [118, 3.86],
+                [118, 7.63],
+                [116, 7.63],
+                [116, 6.12],
+                [115, 6.12],
+                [115, 5.37],
+                [114, 5.37],
+                [114, 4.61],
+                [113, 4.61],
+                [113, 3.86],
+                [112, 3.86],
+                [112, 3.11]
+              ]
+            ],
+            [
+              [
+                [115, -2.15],
+                [117, -2.15],
+                [117, -1.4],
+                [118, -1.4],
+                [118, 0.85],
+                [116, 0.85],
+                [116, 0.1],
+                [115, 0.1],
+                [115, -2.15]
+              ]
+            ]
+          ]
+        }
+      }
+    ]
+  }
+}

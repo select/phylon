@@ -1,0 +1,96 @@
+{
+  "schemaVersion": 1,
+  "taxid": 185215,
+  "scientificName": "Hipposideros turpis",
+  "primarySource": "phylacine-1.2",
+  "geometryKind": "expert_polygon",
+  "bbox": [98, 7.63, 125, 24.91],
+  "centroid": [105.83, 21.31],
+  "summary": {
+    "areaKm2": 176712,
+    "bbox": [98, 7.63, 125, 24.91],
+    "centroid": [105.83, 21.31],
+    "realms": ["terrestrial"],
+    "realm": "terrestrial",
+    "iucnStatus": null,
+    "quality": "expert"
+  },
+  "provenance": {
+    "sources": [
+      {
+        "sourceId": "phylacine-1.2",
+        "role": "range",
+        "sourceName": "PHYLACINE 1.2.1 (Current Mammal Ranges)",
+        "shortLabel": "PHYLACINE 1.2",
+        "sourceUrl": "https://github.com/MegaPast2Future/PHYLACINE_1.2/blob/master/Data/Ranges/Current/Hipposideros_turpis.tif",
+        "license": "CC-BY-4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+        "datasetVersion": "1.2.1",
+        "fetchedAt": "2026-12-14",
+        "matchMethod": "exact_binomial",
+        "externalTaxonKey": "Hipposideros_turpis",
+        "matchedName": "Hipposideros turpis",
+        "granularity": "96.5 km Behrmann equal-area grid vectorized to WGS84",
+        "citation": "Faurby, S., Davis, M., Pedersen, R. Ø., Schowanek, S. D., Antonelli, A., & Svenning, J.-C. (2018). PHYLACINE 1.2: The Phylogenetic Atlas of Mammal Macroecology. Ecology, 99(11), 2626. [Hipposideros turpis; key: Hipposideros_turpis]"
+      }
+    ],
+    "method": "96.5 km Behrmann equal-area grid vectorized to WGS84",
+    "updated": "2026-12-14"
+  },
+  "range": {
+    "type": "FeatureCollection",
+    "features": [
+      {
+        "type": "Feature",
+        "properties": {
+          "presence": "native",
+          "origin": "native",
+          "sourceId": "phylacine-1.2",
+          "geometryKind": "expert_polygon"
+        },
+        "geometry": {
+          "type": "MultiPolygon",
+          "coordinates": [
+            [
+              [
+                [98, 7.63],
+                [101, 7.63],
+                [101, 8.39],
+                [98, 8.39],
+                [98, 7.63]
+              ]
+            ],
+            [
+              [
+                [104, 20.03],
+                [108, 20.03],
+                [108, 21.64],
+                [107, 21.64],
+                [107, 22.45],
+                [106, 22.45],
+                [106, 23.26],
+                [105, 23.26],
+                [105, 22.45],
+                [104, 22.45],
+                [104, 20.03]
+              ]
+            ],
+            [
+              [
+                [122, 24.08],
+                [123, 24.08],
+                [123, 23.26],
+                [124, 23.26],
+                [124, 24.08],
+                [125, 24.08],
+                [125, 24.91],
+                [122, 24.91],
+                [122, 24.08]
+              ]
+            ]
+          ]
+        }
+      }
+    ]
+  }
+}

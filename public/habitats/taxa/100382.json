@@ -1,0 +1,111 @@
+{
+  "schemaVersion": 1,
+  "taxid": 100382,
+  "scientificName": "Apodemus mystacinus",
+  "primarySource": "phylacine-1.2",
+  "geometryKind": "expert_polygon",
+  "bbox": [23, 29.99, 45, 43.1],
+  "centroid": [35.54, 38.11],
+  "summary": {
+    "areaKm2": 1243839,
+    "bbox": [23, 29.99, 45, 43.1],
+    "centroid": [35.54, 38.11],
+    "realms": ["terrestrial"],
+    "realm": "terrestrial",
+    "iucnStatus": null,
+    "quality": "expert"
+  },
+  "provenance": {
+    "sources": [
+      {
+        "sourceId": "phylacine-1.2",
+        "role": "range",
+        "sourceName": "PHYLACINE 1.2.1 (Current Mammal Ranges)",
+        "shortLabel": "PHYLACINE 1.2",
+        "sourceUrl": "https://github.com/MegaPast2Future/PHYLACINE_1.2/blob/master/Data/Ranges/Current/Apodemus_mystacinus.tif",
+        "license": "CC-BY-4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+        "datasetVersion": "1.2.1",
+        "fetchedAt": "2026-12-14",
+        "matchMethod": "exact_binomial",
+        "externalTaxonKey": "Apodemus_mystacinus",
+        "matchedName": "Apodemus mystacinus",
+        "granularity": "96.5 km Behrmann equal-area grid vectorized to WGS84",
+        "citation": "Faurby, S., Davis, M., Pedersen, R. Ø., Schowanek, S. D., Antonelli, A., & Svenning, J.-C. (2018). PHYLACINE 1.2: The Phylogenetic Atlas of Mammal Macroecology. Ecology, 99(11), 2626. [Apodemus mystacinus; key: Apodemus_mystacinus]"
+      }
+    ],
+    "method": "96.5 km Behrmann equal-area grid vectorized to WGS84",
+    "updated": "2026-12-14"
+  },
+  "range": {
+    "type": "FeatureCollection",
+    "features": [
+      {
+        "type": "Feature",
+        "properties": {
+          "presence": "native",
+          "origin": "native",
+          "sourceId": "phylacine-1.2",
+          "geometryKind": "expert_polygon"
+        },
+        "geometry": {
+          "type": "MultiPolygon",
+          "coordinates": [
+            [
+              [
+                [23, 34.42],
+                [27, 34.42],
+                [27, 35.34],
+                [25, 35.34],
+                [25, 36.26],
+                [23, 36.26],
+                [23, 34.42]
+              ]
+            ],
+            [
+              [
+                [26, 37.2],
+                [27, 37.2],
+                [27, 35.34],
+                [31, 35.34],
+                [31, 36.26],
+                [32, 36.26],
+                [32, 35.34],
+                [35, 35.34],
+                [35, 32.62],
+                [34, 32.62],
+                [34, 30.86],
+                [35, 30.86],
+                [35, 29.99],
+                [36, 29.99],
+                [36, 31.74],
+                [38, 31.74],
+                [38, 33.52],
+                [37, 33.52],
+                [37, 34.42],
+                [38, 34.42],
+                [38, 37.2],
+                [40, 37.2],
+                [40, 36.26],
+                [43, 36.26],
+                [43, 35.34],
+                [45, 35.34],
+                [45, 38.15],
+                [44, 38.15],
+                [44, 43.1],
+                [41, 43.1],
+                [41, 41.07],
+                [37, 41.07],
+                [37, 42.08],
+                [31, 42.08],
+                [31, 41.07],
+                [26, 41.07],
+                [26, 37.2]
+              ]
+            ]
+          ]
+        }
+      }
+    ]
+  }
+}

@@ -1,0 +1,111 @@
+{
+  "schemaVersion": 1,
+  "taxid": 3370261,
+  "scientificName": "Miniopterus shortridgei",
+  "primarySource": "phylacine-1.2",
+  "geometryKind": "expert_polygon",
+  "bbox": [105, -11.23, 128, -5.16],
+  "centroid": [111.76, -7.5],
+  "summary": {
+    "areaKm2": 556518,
+    "bbox": [105, -11.23, 128, -5.16],
+    "centroid": [111.76, -7.5],
+    "realms": ["terrestrial"],
+    "realm": "terrestrial",
+    "iucnStatus": null,
+    "quality": "expert"
+  },
+  "provenance": {
+    "sources": [
+      {
+        "sourceId": "phylacine-1.2",
+        "role": "range",
+        "sourceName": "PHYLACINE 1.2.1 (Current Mammal Ranges)",
+        "shortLabel": "PHYLACINE 1.2",
+        "sourceUrl": "https://github.com/MegaPast2Future/PHYLACINE_1.2/blob/master/Data/Ranges/Current/Miniopterus_shortridgei.tif",
+        "license": "CC-BY-4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+        "datasetVersion": "1.2.1",
+        "fetchedAt": "2026-12-14",
+        "matchMethod": "exact_binomial",
+        "externalTaxonKey": "Miniopterus_shortridgei",
+        "matchedName": "Miniopterus shortridgei",
+        "granularity": "96.5 km Behrmann equal-area grid vectorized to WGS84",
+        "citation": "Faurby, S., Davis, M., Pedersen, R. Ø., Schowanek, S. D., Antonelli, A., & Svenning, J.-C. (2018). PHYLACINE 1.2: The Phylogenetic Atlas of Mammal Macroecology. Ecology, 99(11), 2626. [Miniopterus shortridgei; key: Miniopterus_shortridgei]"
+      }
+    ],
+    "method": "96.5 km Behrmann equal-area grid vectorized to WGS84",
+    "updated": "2026-12-14"
+  },
+  "range": {
+    "type": "FeatureCollection",
+    "features": [
+      {
+        "type": "Feature",
+        "properties": {
+          "presence": "native",
+          "origin": "native",
+          "sourceId": "phylacine-1.2",
+          "geometryKind": "expert_polygon"
+        },
+        "geometry": {
+          "type": "MultiPolygon",
+          "coordinates": [
+            [
+              [
+                [105, -7.43],
+                [107, -7.43],
+                [107, -8.18],
+                [110, -8.18],
+                [110, -8.94],
+                [116, -8.94],
+                [116, -9.7],
+                [118, -9.7],
+                [118, -8.94],
+                [120, -8.94],
+                [120, -8.18],
+                [119, -8.18],
+                [119, -7.43],
+                [116, -7.43],
+                [116, -8.18],
+                [115, -8.18],
+                [115, -6.67],
+                [112, -6.67],
+                [112, -5.91],
+                [110, -5.91],
+                [110, -6.67],
+                [109, -6.67],
+                [109, -5.91],
+                [108, -5.91],
+                [108, -5.16],
+                [105, -5.16],
+                [105, -7.43]
+              ]
+            ],
+            [
+              [
+                [121, -11.23],
+                [124, -11.23],
+                [124, -10.47],
+                [125, -10.47],
+                [125, -9.7],
+                [127, -9.7],
+                [127, -8.94],
+                [128, -8.94],
+                [128, -8.18],
+                [127, -8.18],
+                [127, -7.43],
+                [124, -7.43],
+                [124, -8.94],
+                [123, -8.94],
+                [123, -9.7],
+                [121, -9.7],
+                [121, -11.23]
+              ]
+            ]
+          ]
+        }
+      }
+    ]
+  }
+}

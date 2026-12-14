@@ -1,0 +1,92 @@
+{
+  "schemaVersion": 1,
+  "taxid": 3369991,
+  "scientificName": "Funisciurus leucogenys",
+  "primarySource": "phylacine-1.2",
+  "geometryKind": "expert_polygon",
+  "bbox": [0, 1.6, 18, 8.39],
+  "centroid": [8.64, 5.2],
+  "summary": {
+    "areaKm2": 695695,
+    "bbox": [0, 1.6, 18, 8.39],
+    "centroid": [8.64, 5.2],
+    "realms": ["terrestrial"],
+    "realm": "terrestrial",
+    "iucnStatus": null,
+    "quality": "expert"
+  },
+  "provenance": {
+    "sources": [
+      {
+        "sourceId": "phylacine-1.2",
+        "role": "range",
+        "sourceName": "PHYLACINE 1.2.1 (Current Mammal Ranges)",
+        "shortLabel": "PHYLACINE 1.2",
+        "sourceUrl": "https://github.com/MegaPast2Future/PHYLACINE_1.2/blob/master/Data/Ranges/Current/Funisciurus_leucogenys.tif",
+        "license": "CC-BY-4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+        "datasetVersion": "1.2.1",
+        "fetchedAt": "2026-12-14",
+        "matchMethod": "exact_binomial",
+        "externalTaxonKey": "Funisciurus_leucogenys",
+        "matchedName": "Funisciurus leucogenys",
+        "granularity": "96.5 km Behrmann equal-area grid vectorized to WGS84",
+        "citation": "Faurby, S., Davis, M., Pedersen, R. Ø., Schowanek, S. D., Antonelli, A., & Svenning, J.-C. (2018). PHYLACINE 1.2: The Phylogenetic Atlas of Mammal Macroecology. Ecology, 99(11), 2626. [Funisciurus leucogenys; key: Funisciurus_leucogenys]"
+      }
+    ],
+    "method": "96.5 km Behrmann equal-area grid vectorized to WGS84",
+    "updated": "2026-12-14"
+  },
+  "range": {
+    "type": "FeatureCollection",
+    "features": [
+      {
+        "type": "Feature",
+        "properties": {
+          "presence": "native",
+          "origin": "native",
+          "sourceId": "phylacine-1.2",
+          "geometryKind": "expert_polygon"
+        },
+        "geometry": {
+          "type": "Polygon",
+          "coordinates": [
+            [
+              [0, 5.37],
+              [2, 5.37],
+              [2, 6.12],
+              [4, 6.12],
+              [4, 5.37],
+              [5, 5.37],
+              [5, 3.86],
+              [8, 3.86],
+              [8, 3.11],
+              [9, 3.11],
+              [9, 1.6],
+              [11, 1.6],
+              [11, 2.36],
+              [14, 2.36],
+              [14, 3.11],
+              [18, 3.11],
+              [18, 4.61],
+              [15, 4.61],
+              [15, 5.37],
+              [13, 5.37],
+              [13, 6.12],
+              [11, 6.12],
+              [11, 6.88],
+              [9, 6.88],
+              [9, 7.63],
+              [5, 7.63],
+              [5, 8.39],
+              [1, 8.39],
+              [1, 7.63],
+              [0, 7.63],
+              [0, 5.37]
+            ]
+          ]
+        }
+      }
+    ]
+  }
+}

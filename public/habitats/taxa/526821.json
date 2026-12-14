@@ -1,0 +1,148 @@
+{
+  "schemaVersion": 1,
+  "taxid": 526821,
+  "scientificName": "Pipistrellus stenopterus",
+  "primarySource": "phylacine-1.2",
+  "geometryKind": "expert_polygon",
+  "bbox": [95, -5.91, 124, 8.39],
+  "centroid": [101.59, 0.73],
+  "summary": {
+    "areaKm2": 1169980,
+    "bbox": [95, -5.91, 124, 8.39],
+    "centroid": [101.59, 0.73],
+    "realms": ["terrestrial"],
+    "realm": "terrestrial",
+    "iucnStatus": null,
+    "quality": "expert"
+  },
+  "provenance": {
+    "sources": [
+      {
+        "sourceId": "phylacine-1.2",
+        "role": "range",
+        "sourceName": "PHYLACINE 1.2.1 (Current Mammal Ranges)",
+        "shortLabel": "PHYLACINE 1.2",
+        "sourceUrl": "https://github.com/MegaPast2Future/PHYLACINE_1.2/blob/master/Data/Ranges/Current/Pipistrellus_stenopterus.tif",
+        "license": "CC-BY-4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+        "datasetVersion": "1.2.1",
+        "fetchedAt": "2026-12-14",
+        "matchMethod": "exact_binomial",
+        "externalTaxonKey": "Pipistrellus_stenopterus",
+        "matchedName": "Pipistrellus stenopterus",
+        "granularity": "96.5 km Behrmann equal-area grid vectorized to WGS84",
+        "citation": "Faurby, S., Davis, M., Pedersen, R. Ø., Schowanek, S. D., Antonelli, A., & Svenning, J.-C. (2018). PHYLACINE 1.2: The Phylogenetic Atlas of Mammal Macroecology. Ecology, 99(11), 2626. [Pipistrellus stenopterus; key: Pipistrellus_stenopterus]"
+      }
+    ],
+    "method": "96.5 km Behrmann equal-area grid vectorized to WGS84",
+    "updated": "2026-12-14"
+  },
+  "range": {
+    "type": "FeatureCollection",
+    "features": [
+      {
+        "type": "Feature",
+        "properties": {
+          "presence": "native",
+          "origin": "native",
+          "sourceId": "phylacine-1.2",
+          "geometryKind": "expert_polygon"
+        },
+        "geometry": {
+          "type": "MultiPolygon",
+          "coordinates": [
+            [
+              [
+                [95, 3.86],
+                [96, 3.86],
+                [96, 3.11],
+                [97, 3.11],
+                [97, 1.6],
+                [98, 1.6],
+                [98, 0.1],
+                [99, 0.1],
+                [99, -0.65],
+                [100, -0.65],
+                [100, -2.9],
+                [101, -2.9],
+                [101, -3.65],
+                [102, -3.65],
+                [102, -5.16],
+                [103, -5.16],
+                [103, -5.91],
+                [106, -5.91],
+                [106, -3.65],
+                [107, -3.65],
+                [107, -2.9],
+                [106, -2.9],
+                [106, -2.15],
+                [105, -2.15],
+                [105, -0.65],
+                [104, -0.65],
+                [104, 0.85],
+                [105, 0.85],
+                [105, 2.36],
+                [104, 2.36],
+                [104, 6.12],
+                [103, 6.12],
+                [103, 6.88],
+                [101, 6.88],
+                [101, 3.86],
+                [99, 3.86],
+                [99, 4.61],
+                [98, 4.61],
+                [98, 5.37],
+                [96, 5.37],
+                [96, 6.12],
+                [95, 6.12],
+                [95, 3.86]
+              ]
+            ],
+            [
+              [
+                [110, -0.65],
+                [112, -0.65],
+                [112, 2.36],
+                [110, 2.36],
+                [110, -0.65]
+              ]
+            ],
+            [
+              [
+                [113, 0.85],
+                [115, 0.85],
+                [115, 3.86],
+                [113, 3.86],
+                [113, 0.85]
+              ]
+            ],
+            [
+              [
+                [115, 4.61],
+                [120, 4.61],
+                [120, 6.12],
+                [118, 6.12],
+                [118, 7.63],
+                [116, 7.63],
+                [116, 6.12],
+                [115, 6.12],
+                [115, 4.61]
+              ]
+            ],
+            [
+              [
+                [122, 7.63],
+                [123, 7.63],
+                [123, 6.88],
+                [124, 6.88],
+                [124, 8.39],
+                [122, 8.39],
+                [122, 7.63]
+              ]
+            ]
+          ]
+        }
+      }
+    ]
+  }
+}

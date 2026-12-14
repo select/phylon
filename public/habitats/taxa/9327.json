@@ -1,0 +1,76 @@
+{
+  "schemaVersion": 1,
+  "taxid": 9327,
+  "scientificName": "Thylogale billardierii",
+  "primarySource": "phylacine-1.2",
+  "geometryKind": "expert_polygon",
+  "bbox": [143, -43.85, 149, -38.85],
+  "centroid": [146.37, -41.16],
+  "summary": {
+    "areaKm2": 204082,
+    "bbox": [143, -43.85, 149, -38.85],
+    "centroid": [146.37, -41.16],
+    "realms": ["terrestrial"],
+    "realm": "terrestrial",
+    "iucnStatus": null,
+    "quality": "expert"
+  },
+  "provenance": {
+    "sources": [
+      {
+        "sourceId": "phylacine-1.2",
+        "role": "range",
+        "sourceName": "PHYLACINE 1.2.1 (Current Mammal Ranges)",
+        "shortLabel": "PHYLACINE 1.2",
+        "sourceUrl": "https://github.com/MegaPast2Future/PHYLACINE_1.2/blob/master/Data/Ranges/Current/Thylogale_billardierii.tif",
+        "license": "CC-BY-4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+        "datasetVersion": "1.2.1",
+        "fetchedAt": "2026-12-14",
+        "matchMethod": "exact_binomial",
+        "externalTaxonKey": "Thylogale_billardierii",
+        "matchedName": "Thylogale billardierii",
+        "granularity": "96.5 km Behrmann equal-area grid vectorized to WGS84",
+        "citation": "Faurby, S., Davis, M., Pedersen, R. Ø., Schowanek, S. D., Antonelli, A., & Svenning, J.-C. (2018). PHYLACINE 1.2: The Phylogenetic Atlas of Mammal Macroecology. Ecology, 99(11), 2626. [Thylogale billardierii; key: Thylogale_billardierii]"
+      }
+    ],
+    "method": "96.5 km Behrmann equal-area grid vectorized to WGS84",
+    "updated": "2026-12-14"
+  },
+  "range": {
+    "type": "FeatureCollection",
+    "features": [
+      {
+        "type": "Feature",
+        "properties": {
+          "presence": "native",
+          "origin": "native",
+          "sourceId": "phylacine-1.2",
+          "geometryKind": "expert_polygon"
+        },
+        "geometry": {
+          "type": "Polygon",
+          "coordinates": [
+            [
+              [143, -40.8],
+              [144, -40.8],
+              [144, -41.8],
+              [145, -41.8],
+              [145, -43.85],
+              [148, -43.85],
+              [148, -42.82],
+              [149, -42.82],
+              [149, -38.85],
+              [147, -38.85],
+              [147, -39.82],
+              [145, -39.82],
+              [145, -38.85],
+              [143, -38.85],
+              [143, -40.8]
+            ]
+          ]
+        }
+      }
+    ]
+  }
+}

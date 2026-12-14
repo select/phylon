@@ -1,0 +1,128 @@
+{
+  "schemaVersion": 1,
+  "taxid": 34846,
+  "scientificName": "Dasyprocta punctata",
+  "primarySource": "phylacine-1.2",
+  "geometryKind": "expert_polygon",
+  "bbox": [-94, -2.9, -71, 21.64],
+  "centroid": [-81.71, 10.28],
+  "summary": {
+    "areaKm2": 2005114,
+    "bbox": [-94, -2.9, -71, 21.64],
+    "centroid": [-81.71, 10.28],
+    "realms": ["terrestrial"],
+    "realm": "terrestrial",
+    "iucnStatus": null,
+    "quality": "expert"
+  },
+  "provenance": {
+    "sources": [
+      {
+        "sourceId": "phylacine-1.2",
+        "role": "range",
+        "sourceName": "PHYLACINE 1.2.1 (Current Mammal Ranges)",
+        "shortLabel": "PHYLACINE 1.2",
+        "sourceUrl": "https://github.com/MegaPast2Future/PHYLACINE_1.2/blob/master/Data/Ranges/Current/Dasyprocta_punctata.tif",
+        "license": "CC-BY-4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+        "datasetVersion": "1.2.1",
+        "fetchedAt": "2026-12-14",
+        "matchMethod": "exact_binomial",
+        "externalTaxonKey": "Dasyprocta_punctata",
+        "matchedName": "Dasyprocta punctata",
+        "granularity": "96.5 km Behrmann equal-area grid vectorized to WGS84",
+        "citation": "Faurby, S., Davis, M., Pedersen, R. Ø., Schowanek, S. D., Antonelli, A., & Svenning, J.-C. (2018). PHYLACINE 1.2: The Phylogenetic Atlas of Mammal Macroecology. Ecology, 99(11), 2626. [Dasyprocta punctata; key: Dasyprocta_punctata]"
+      }
+    ],
+    "method": "96.5 km Behrmann equal-area grid vectorized to WGS84",
+    "updated": "2026-12-14"
+  },
+  "range": {
+    "type": "FeatureCollection",
+    "features": [
+      {
+        "type": "Feature",
+        "properties": {
+          "presence": "native",
+          "origin": "native",
+          "sourceId": "phylacine-1.2",
+          "geometryKind": "expert_polygon"
+        },
+        "geometry": {
+          "type": "Polygon",
+          "coordinates": [
+            [
+              [-94, 14.52],
+              [-93, 14.52],
+              [-93, 13.75],
+              [-91, 13.75],
+              [-91, 12.98],
+              [-88, 12.98],
+              [-88, 12.21],
+              [-87, 12.21],
+              [-87, 10.68],
+              [-86, 10.68],
+              [-86, 9.15],
+              [-84, 9.15],
+              [-84, 7.63],
+              [-82, 7.63],
+              [-82, 6.88],
+              [-78, 6.88],
+              [-78, 3.11],
+              [-79, 3.11],
+              [-79, 2.36],
+              [-80, 2.36],
+              [-80, 0.85],
+              [-81, 0.85],
+              [-81, -2.9],
+              [-79, -2.9],
+              [-79, -2.15],
+              [-78, -2.15],
+              [-78, 0.1],
+              [-77, 0.1],
+              [-77, 0.85],
+              [-75, 0.85],
+              [-75, 1.6],
+              [-74, 1.6],
+              [-74, 3.11],
+              [-73, 3.11],
+              [-73, 4.61],
+              [-72, 4.61],
+              [-72, 6.12],
+              [-71, 6.12],
+              [-71, 12.98],
+              [-72, 12.98],
+              [-72, 12.21],
+              [-73, 12.21],
+              [-73, 11.44],
+              [-76, 11.44],
+              [-76, 9.91],
+              [-77, 9.91],
+              [-77, 9.15],
+              [-78, 9.15],
+              [-78, 9.91],
+              [-81, 9.91],
+              [-81, 9.15],
+              [-82, 9.15],
+              [-82, 9.91],
+              [-83, 9.91],
+              [-83, 16.08],
+              [-88, 16.08],
+              [-88, 17.65],
+              [-87, 17.65],
+              [-87, 20.03],
+              [-86, 20.03],
+              [-86, 21.64],
+              [-91, 21.64],
+              [-91, 19.23],
+              [-93, 19.23],
+              [-93, 16.86],
+              [-94, 16.86],
+              [-94, 14.52]
+            ]
+          ]
+        }
+      }
+    ]
+  }
+}

@@ -1,0 +1,92 @@
+{
+  "schemaVersion": 1,
+  "taxid": 191034,
+  "scientificName": "Meles anakuma",
+  "primarySource": "phylacine-1.2",
+  "geometryKind": "expert_polygon",
+  "bbox": [130, 29.99, 143, 41.07],
+  "centroid": [136.61, 35.63],
+  "summary": {
+    "areaKm2": 566055,
+    "bbox": [130, 29.99, 143, 41.07],
+    "centroid": [136.61, 35.63],
+    "realms": ["terrestrial"],
+    "realm": "terrestrial",
+    "iucnStatus": null,
+    "quality": "expert"
+  },
+  "provenance": {
+    "sources": [
+      {
+        "sourceId": "phylacine-1.2",
+        "role": "range",
+        "sourceName": "PHYLACINE 1.2.1 (Current Mammal Ranges)",
+        "shortLabel": "PHYLACINE 1.2",
+        "sourceUrl": "https://github.com/MegaPast2Future/PHYLACINE_1.2/blob/master/Data/Ranges/Current/Meles_anakuma.tif",
+        "license": "CC-BY-4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+        "datasetVersion": "1.2.1",
+        "fetchedAt": "2026-12-14",
+        "matchMethod": "exact_binomial",
+        "externalTaxonKey": "Meles_anakuma",
+        "matchedName": "Meles anakuma",
+        "granularity": "96.5 km Behrmann equal-area grid vectorized to WGS84",
+        "citation": "Faurby, S., Davis, M., Pedersen, R. Ø., Schowanek, S. D., Antonelli, A., & Svenning, J.-C. (2018). PHYLACINE 1.2: The Phylogenetic Atlas of Mammal Macroecology. Ecology, 99(11), 2626. [Meles anakuma; key: Meles_anakuma]"
+      }
+    ],
+    "method": "96.5 km Behrmann equal-area grid vectorized to WGS84",
+    "updated": "2026-12-14"
+  },
+  "range": {
+    "type": "FeatureCollection",
+    "features": [
+      {
+        "type": "Feature",
+        "properties": {
+          "presence": "native",
+          "origin": "native",
+          "sourceId": "phylacine-1.2",
+          "geometryKind": "expert_polygon"
+        },
+        "geometry": {
+          "type": "Polygon",
+          "coordinates": [
+            [
+              [130, 29.99],
+              [131, 29.99],
+              [131, 30.86],
+              [132, 30.86],
+              [132, 31.74],
+              [133, 31.74],
+              [133, 32.62],
+              [137, 32.62],
+              [137, 33.52],
+              [139, 33.52],
+              [139, 34.42],
+              [141, 34.42],
+              [141, 37.2],
+              [142, 37.2],
+              [142, 38.15],
+              [143, 38.15],
+              [143, 40.09],
+              [142, 40.09],
+              [142, 41.07],
+              [139, 41.07],
+              [139, 38.15],
+              [137, 38.15],
+              [137, 37.2],
+              [136, 37.2],
+              [136, 36.26],
+              [133, 36.26],
+              [133, 35.34],
+              [131, 35.34],
+              [131, 34.42],
+              [130, 34.42],
+              [130, 29.99]
+            ]
+          ]
+        }
+      }
+    ]
+  }
+}

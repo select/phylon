@@ -1,0 +1,107 @@
+{
+  "schemaVersion": 1,
+  "taxid": 62619,
+  "scientificName": "Lepus callotis",
+  "primarySource": "phylacine-1.2",
+  "geometryKind": "expert_polygon",
+  "bbox": [-110, 16.08, -96, 32.62],
+  "centroid": [-101.18, 20.6],
+  "summary": {
+    "areaKm2": 724126,
+    "bbox": [-110, 16.08, -96, 32.62],
+    "centroid": [-101.18, 20.6],
+    "realms": ["terrestrial"],
+    "realm": "terrestrial",
+    "iucnStatus": null,
+    "quality": "expert"
+  },
+  "provenance": {
+    "sources": [
+      {
+        "sourceId": "phylacine-1.2",
+        "role": "range",
+        "sourceName": "PHYLACINE 1.2.1 (Current Mammal Ranges)",
+        "shortLabel": "PHYLACINE 1.2",
+        "sourceUrl": "https://github.com/MegaPast2Future/PHYLACINE_1.2/blob/master/Data/Ranges/Current/Lepus_callotis.tif",
+        "license": "CC-BY-4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+        "datasetVersion": "1.2.1",
+        "fetchedAt": "2026-12-14",
+        "matchMethod": "exact_binomial",
+        "externalTaxonKey": "Lepus_callotis",
+        "matchedName": "Lepus callotis",
+        "granularity": "96.5 km Behrmann equal-area grid vectorized to WGS84",
+        "citation": "Faurby, S., Davis, M., Pedersen, R. Ø., Schowanek, S. D., Antonelli, A., & Svenning, J.-C. (2018). PHYLACINE 1.2: The Phylogenetic Atlas of Mammal Macroecology. Ecology, 99(11), 2626. [Lepus callotis; key: Lepus_callotis]"
+      }
+    ],
+    "method": "96.5 km Behrmann equal-area grid vectorized to WGS84",
+    "updated": "2026-12-14"
+  },
+  "range": {
+    "type": "FeatureCollection",
+    "features": [
+      {
+        "type": "Feature",
+        "properties": {
+          "presence": "native",
+          "origin": "native",
+          "sourceId": "phylacine-1.2",
+          "geometryKind": "expert_polygon"
+        },
+        "geometry": {
+          "type": "MultiPolygon",
+          "coordinates": [
+            [
+              [
+                [-110, 29.12],
+                [-109, 29.12],
+                [-109, 28.27],
+                [-107, 28.27],
+                [-107, 26.57],
+                [-106, 26.57],
+                [-106, 29.12],
+                [-107, 29.12],
+                [-107, 31.74],
+                [-108, 31.74],
+                [-108, 32.62],
+                [-110, 32.62],
+                [-110, 29.12]
+              ]
+            ],
+            [
+              [
+                [-106, 23.26],
+                [-105, 23.26],
+                [-105, 19.23],
+                [-104, 19.23],
+                [-104, 18.44],
+                [-101, 18.44],
+                [-101, 17.65],
+                [-100, 17.65],
+                [-100, 16.86],
+                [-99, 16.86],
+                [-99, 16.08],
+                [-96, 16.08],
+                [-96, 19.23],
+                [-97, 19.23],
+                [-97, 20.83],
+                [-98, 20.83],
+                [-98, 21.64],
+                [-99, 21.64],
+                [-99, 22.45],
+                [-101, 22.45],
+                [-101, 23.26],
+                [-103, 23.26],
+                [-103, 24.08],
+                [-104, 24.08],
+                [-104, 26.57],
+                [-106, 26.57],
+                [-106, 23.26]
+              ]
+            ]
+          ]
+        }
+      }
+    ]
+  }
+}

@@ -1,0 +1,176 @@
+{
+  "schemaVersion": 1,
+  "taxid": 134742,
+  "scientificName": "Sigmodon alstoni",
+  "primarySource": "phylacine-1.2",
+  "geometryKind": "expert_polygon",
+  "bbox": [-76, -2.15, -49, 11.44],
+  "centroid": [-67.7, 7.96],
+  "summary": {
+    "areaKm2": 1596990,
+    "bbox": [-76, -2.15, -49, 11.44],
+    "centroid": [-67.7, 7.96],
+    "realms": ["terrestrial"],
+    "realm": "terrestrial",
+    "iucnStatus": null,
+    "quality": "expert"
+  },
+  "provenance": {
+    "sources": [
+      {
+        "sourceId": "phylacine-1.2",
+        "role": "range",
+        "sourceName": "PHYLACINE 1.2.1 (Current Mammal Ranges)",
+        "shortLabel": "PHYLACINE 1.2",
+        "sourceUrl": "https://github.com/MegaPast2Future/PHYLACINE_1.2/blob/master/Data/Ranges/Current/Sigmodon_alstoni.tif",
+        "license": "CC-BY-4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+        "datasetVersion": "1.2.1",
+        "fetchedAt": "2026-12-14",
+        "matchMethod": "exact_binomial",
+        "externalTaxonKey": "Sigmodon_alstoni",
+        "matchedName": "Sigmodon alstoni",
+        "granularity": "96.5 km Behrmann equal-area grid vectorized to WGS84",
+        "citation": "Faurby, S., Davis, M., Pedersen, R. Ø., Schowanek, S. D., Antonelli, A., & Svenning, J.-C. (2018). PHYLACINE 1.2: The Phylogenetic Atlas of Mammal Macroecology. Ecology, 99(11), 2626. [Sigmodon alstoni; key: Sigmodon_alstoni]"
+      }
+    ],
+    "method": "96.5 km Behrmann equal-area grid vectorized to WGS84",
+    "updated": "2026-12-14"
+  },
+  "range": {
+    "type": "FeatureCollection",
+    "features": [
+      {
+        "type": "Feature",
+        "properties": {
+          "presence": "native",
+          "origin": "native",
+          "sourceId": "phylacine-1.2",
+          "geometryKind": "expert_polygon"
+        },
+        "geometry": {
+          "type": "MultiPolygon",
+          "coordinates": [
+            [
+              [
+                [-76, 5.37],
+                [-74, 5.37],
+                [-74, 6.88],
+                [-76, 6.88],
+                [-76, 5.37]
+              ]
+            ],
+            [
+              [
+                [-75, 2.36],
+                [-72, 2.36],
+                [-72, 3.86],
+                [-73, 3.86],
+                [-73, 4.61],
+                [-74, 4.61],
+                [-74, 3.86],
+                [-75, 3.86],
+                [-75, 2.36]
+              ]
+            ],
+            [
+              [
+                [-74, 9.15],
+                [-73, 9.15],
+                [-73, 8.39],
+                [-72, 8.39],
+                [-72, 6.88],
+                [-73, 6.88],
+                [-73, 5.37],
+                [-68, 5.37],
+                [-68, 3.11],
+                [-66, 3.11],
+                [-66, 3.86],
+                [-65, 3.86],
+                [-65, 6.12],
+                [-66, 6.12],
+                [-66, 6.88],
+                [-63, 6.88],
+                [-63, 7.63],
+                [-61, 7.63],
+                [-61, 9.15],
+                [-62, 9.15],
+                [-62, 9.91],
+                [-61, 9.91],
+                [-61, 10.68],
+                [-62, 10.68],
+                [-62, 11.44],
+                [-63, 11.44],
+                [-63, 10.68],
+                [-66, 10.68],
+                [-66, 9.91],
+                [-70, 9.91],
+                [-70, 10.68],
+                [-71, 10.68],
+                [-71, 11.44],
+                [-74, 11.44],
+                [-74, 9.15]
+              ]
+            ],
+            [
+              [
+                [-63, 3.86],
+                [-62, 3.86],
+                [-62, 1.6],
+                [-61, 1.6],
+                [-61, 0.85],
+                [-60, 0.85],
+                [-60, 0.1],
+                [-57, 0.1],
+                [-57, 0.85],
+                [-55, 0.85],
+                [-55, 0.1],
+                [-54, 0.1],
+                [-54, -0.65],
+                [-53, -0.65],
+                [-53, -2.15],
+                [-52, -2.15],
+                [-52, -1.4],
+                [-51, -1.4],
+                [-51, -0.65],
+                [-50, -0.65],
+                [-50, 0.85],
+                [-49, 0.85],
+                [-49, 2.36],
+                [-50, 2.36],
+                [-50, 3.11],
+                [-51, 3.11],
+                [-51, 4.61],
+                [-52, 4.61],
+                [-52, 3.86],
+                [-53, 3.86],
+                [-53, 2.36],
+                [-54, 2.36],
+                [-54, 3.11],
+                [-55, 3.11],
+                [-55, 3.86],
+                [-59, 3.86],
+                [-59, 5.37],
+                [-60, 5.37],
+                [-60, 6.12],
+                [-63, 6.12],
+                [-63, 3.86]
+              ]
+            ],
+            [
+              [
+                [-58, 4.61],
+                [-54, 4.61],
+                [-54, 5.37],
+                [-53, 5.37],
+                [-53, 6.12],
+                [-58, 6.12],
+                [-58, 4.61]
+              ]
+            ]
+          ]
+        }
+      }
+    ]
+  }
+}

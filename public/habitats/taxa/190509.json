@@ -1,0 +1,135 @@
+{
+  "schemaVersion": 1,
+  "taxid": 190509,
+  "scientificName": "Lonchophylla robusta",
+  "primarySource": "phylacine-1.2",
+  "geometryKind": "expert_polygon",
+  "bbox": [-87, -5.91, -68, 13.75],
+  "centroid": [-76.04, 5.25],
+  "summary": {
+    "areaKm2": 1679970,
+    "bbox": [-87, -5.91, -68, 13.75],
+    "centroid": [-76.04, 5.25],
+    "realms": ["terrestrial"],
+    "realm": "terrestrial",
+    "iucnStatus": null,
+    "quality": "expert"
+  },
+  "provenance": {
+    "sources": [
+      {
+        "sourceId": "phylacine-1.2",
+        "role": "range",
+        "sourceName": "PHYLACINE 1.2.1 (Current Mammal Ranges)",
+        "shortLabel": "PHYLACINE 1.2",
+        "sourceUrl": "https://github.com/MegaPast2Future/PHYLACINE_1.2/blob/master/Data/Ranges/Current/Lonchophylla_robusta.tif",
+        "license": "CC-BY-4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+        "datasetVersion": "1.2.1",
+        "fetchedAt": "2026-12-14",
+        "matchMethod": "exact_binomial",
+        "externalTaxonKey": "Lonchophylla_robusta",
+        "matchedName": "Lonchophylla robusta",
+        "granularity": "96.5 km Behrmann equal-area grid vectorized to WGS84",
+        "citation": "Faurby, S., Davis, M., Pedersen, R. Ø., Schowanek, S. D., Antonelli, A., & Svenning, J.-C. (2018). PHYLACINE 1.2: The Phylogenetic Atlas of Mammal Macroecology. Ecology, 99(11), 2626. [Lonchophylla robusta; key: Lonchophylla_robusta]"
+      }
+    ],
+    "method": "96.5 km Behrmann equal-area grid vectorized to WGS84",
+    "updated": "2026-12-14"
+  },
+  "range": {
+    "type": "FeatureCollection",
+    "features": [
+      {
+        "type": "Feature",
+        "properties": {
+          "presence": "native",
+          "origin": "native",
+          "sourceId": "phylacine-1.2",
+          "geometryKind": "expert_polygon"
+        },
+        "geometry": {
+          "type": "MultiPolygon",
+          "coordinates": [
+            [
+              [
+                [-87, 12.98],
+                [-85, 12.98],
+                [-85, 13.75],
+                [-87, 13.75],
+                [-87, 12.98]
+              ]
+            ],
+            [
+              [
+                [-85, 9.15],
+                [-84, 9.15],
+                [-84, 7.63],
+                [-82, 7.63],
+                [-82, 6.88],
+                [-78, 6.88],
+                [-78, 3.11],
+                [-79, 3.11],
+                [-79, 2.36],
+                [-80, 2.36],
+                [-80, 0.85],
+                [-81, 0.85],
+                [-81, -2.15],
+                [-82, -2.15],
+                [-82, -2.9],
+                [-80, -2.9],
+                [-80, -4.41],
+                [-79, -4.41],
+                [-79, -5.91],
+                [-78, -5.91],
+                [-78, -5.16],
+                [-77, -5.16],
+                [-77, -4.41],
+                [-78, -4.41],
+                [-78, -3.65],
+                [-77, -3.65],
+                [-77, -2.9],
+                [-76, -2.9],
+                [-76, -2.15],
+                [-75, -2.15],
+                [-75, 0.85],
+                [-73, 0.85],
+                [-73, 2.36],
+                [-71, 2.36],
+                [-71, 6.88],
+                [-70, 6.88],
+                [-70, 7.63],
+                [-69, 7.63],
+                [-69, 9.15],
+                [-68, 9.15],
+                [-68, 11.44],
+                [-69, 11.44],
+                [-69, 12.21],
+                [-71, 12.21],
+                [-71, 12.98],
+                [-72, 12.98],
+                [-72, 12.21],
+                [-73, 12.21],
+                [-73, 11.44],
+                [-76, 11.44],
+                [-76, 9.91],
+                [-77, 9.91],
+                [-77, 9.15],
+                [-78, 9.15],
+                [-78, 9.91],
+                [-81, 9.91],
+                [-81, 9.15],
+                [-82, 9.15],
+                [-82, 9.91],
+                [-83, 9.91],
+                [-83, 12.21],
+                [-85, 12.21],
+                [-85, 9.15]
+              ]
+            ]
+          ]
+        }
+      }
+    ]
+  }
+}

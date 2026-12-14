@@ -1,0 +1,88 @@
+{
+  "schemaVersion": 1,
+  "taxid": 3369713,
+  "scientificName": "Anourosorex schmidi",
+  "primarySource": "phylacine-1.2",
+  "geometryKind": "expert_polygon",
+  "bbox": [88, 26.57, 97, 28.27],
+  "centroid": [96.17, 27.56],
+  "summary": {
+    "areaKm2": 65265,
+    "bbox": [88, 26.57, 97, 28.27],
+    "centroid": [96.17, 27.56],
+    "realms": ["terrestrial"],
+    "realm": "terrestrial",
+    "iucnStatus": null,
+    "quality": "expert"
+  },
+  "provenance": {
+    "sources": [
+      {
+        "sourceId": "phylacine-1.2",
+        "role": "range",
+        "sourceName": "PHYLACINE 1.2.1 (Current Mammal Ranges)",
+        "shortLabel": "PHYLACINE 1.2",
+        "sourceUrl": "https://github.com/MegaPast2Future/PHYLACINE_1.2/blob/master/Data/Ranges/Current/Anourosorex_schmidi.tif",
+        "license": "CC-BY-4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+        "datasetVersion": "1.2.1",
+        "fetchedAt": "2026-12-14",
+        "matchMethod": "exact_binomial",
+        "externalTaxonKey": "Anourosorex_schmidi",
+        "matchedName": "Anourosorex schmidi",
+        "granularity": "96.5 km Behrmann equal-area grid vectorized to WGS84",
+        "citation": "Faurby, S., Davis, M., Pedersen, R. Ø., Schowanek, S. D., Antonelli, A., & Svenning, J.-C. (2018). PHYLACINE 1.2: The Phylogenetic Atlas of Mammal Macroecology. Ecology, 99(11), 2626. [Anourosorex schmidi; key: Anourosorex_schmidi]"
+      }
+    ],
+    "method": "96.5 km Behrmann equal-area grid vectorized to WGS84",
+    "updated": "2026-12-14"
+  },
+  "range": {
+    "type": "FeatureCollection",
+    "features": [
+      {
+        "type": "Feature",
+        "properties": {
+          "presence": "native",
+          "origin": "native",
+          "sourceId": "phylacine-1.2",
+          "geometryKind": "expert_polygon"
+        },
+        "geometry": {
+          "type": "MultiPolygon",
+          "coordinates": [
+            [
+              [
+                [88, 26.57],
+                [89, 26.57],
+                [89, 28.27],
+                [88, 28.27],
+                [88, 26.57]
+              ]
+            ],
+            [
+              [
+                [90, 26.57],
+                [91, 26.57],
+                [91, 28.27],
+                [90, 28.27],
+                [90, 26.57]
+              ]
+            ],
+            [
+              [
+                [95, 27.42],
+                [96, 27.42],
+                [96, 26.57],
+                [97, 26.57],
+                [97, 28.27],
+                [95, 28.27],
+                [95, 27.42]
+              ]
+            ]
+          ]
+        }
+      }
+    ]
+  }
+}

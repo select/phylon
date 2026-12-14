@@ -1,0 +1,100 @@
+{
+  "schemaVersion": 1,
+  "taxid": 226835,
+  "scientificName": "Rheithrosciurus macrotis",
+  "primarySource": "phylacine-1.2",
+  "geometryKind": "expert_polygon",
+  "bbox": [108, -4.41, 120, 7.63],
+  "centroid": [114.37, 1.09],
+  "summary": {
+    "areaKm2": 1011847,
+    "bbox": [108, -4.41, 120, 7.63],
+    "centroid": [114.37, 1.09],
+    "realms": ["terrestrial"],
+    "realm": "terrestrial",
+    "iucnStatus": null,
+    "quality": "expert"
+  },
+  "provenance": {
+    "sources": [
+      {
+        "sourceId": "phylacine-1.2",
+        "role": "range",
+        "sourceName": "PHYLACINE 1.2.1 (Current Mammal Ranges)",
+        "shortLabel": "PHYLACINE 1.2",
+        "sourceUrl": "https://github.com/MegaPast2Future/PHYLACINE_1.2/blob/master/Data/Ranges/Current/Rheithrosciurus_macrotis.tif",
+        "license": "CC-BY-4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+        "datasetVersion": "1.2.1",
+        "fetchedAt": "2026-12-14",
+        "matchMethod": "exact_binomial",
+        "externalTaxonKey": "Rheithrosciurus_macrotis",
+        "matchedName": "Rheithrosciurus macrotis",
+        "granularity": "96.5 km Behrmann equal-area grid vectorized to WGS84",
+        "citation": "Faurby, S., Davis, M., Pedersen, R. Ø., Schowanek, S. D., Antonelli, A., & Svenning, J.-C. (2018). PHYLACINE 1.2: The Phylogenetic Atlas of Mammal Macroecology. Ecology, 99(11), 2626. [Rheithrosciurus macrotis; key: Rheithrosciurus_macrotis]"
+      }
+    ],
+    "method": "96.5 km Behrmann equal-area grid vectorized to WGS84",
+    "updated": "2026-12-14"
+  },
+  "range": {
+    "type": "FeatureCollection",
+    "features": [
+      {
+        "type": "Feature",
+        "properties": {
+          "presence": "native",
+          "origin": "native",
+          "sourceId": "phylacine-1.2",
+          "geometryKind": "expert_polygon"
+        },
+        "geometry": {
+          "type": "Polygon",
+          "coordinates": [
+            [
+              [108, 0.1],
+              [109, 0.1],
+              [109, -2.15],
+              [110, -2.15],
+              [110, -3.65],
+              [114, -3.65],
+              [114, -4.41],
+              [116, -4.41],
+              [116, -3.65],
+              [117, -3.65],
+              [117, -1.4],
+              [118, -1.4],
+              [118, 0.1],
+              [119, 0.1],
+              [119, 3.11],
+              [118, 3.11],
+              [118, 3.86],
+              [119, 3.86],
+              [119, 4.61],
+              [120, 4.61],
+              [120, 6.12],
+              [118, 6.12],
+              [118, 7.63],
+              [116, 7.63],
+              [116, 6.12],
+              [115, 6.12],
+              [115, 5.37],
+              [114, 5.37],
+              [114, 4.61],
+              [113, 4.61],
+              [113, 3.86],
+              [112, 3.86],
+              [112, 3.11],
+              [111, 3.11],
+              [111, 2.36],
+              [109, 2.36],
+              [109, 1.6],
+              [108, 1.6],
+              [108, 0.1]
+            ]
+          ]
+        }
+      }
+    ]
+  }
+}

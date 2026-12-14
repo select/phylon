@@ -1,0 +1,88 @@
+{
+  "schemaVersion": 1,
+  "taxid": 3371115,
+  "scientificName": "Microdillus peeli",
+  "primarySource": "phylacine-1.2",
+  "geometryKind": "expert_polygon",
+  "bbox": [41, 3.11, 47, 9.91],
+  "centroid": [46, 4.61],
+  "summary": {
+    "areaKm2": 83532,
+    "bbox": [41, 3.11, 47, 9.91],
+    "centroid": [46, 4.61],
+    "realms": ["terrestrial"],
+    "realm": "terrestrial",
+    "iucnStatus": null,
+    "quality": "expert"
+  },
+  "provenance": {
+    "sources": [
+      {
+        "sourceId": "phylacine-1.2",
+        "role": "range",
+        "sourceName": "PHYLACINE 1.2.1 (Current Mammal Ranges)",
+        "shortLabel": "PHYLACINE 1.2",
+        "sourceUrl": "https://github.com/MegaPast2Future/PHYLACINE_1.2/blob/master/Data/Ranges/Current/Microdillus_peeli.tif",
+        "license": "CC-BY-4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+        "datasetVersion": "1.2.1",
+        "fetchedAt": "2026-12-14",
+        "matchMethod": "exact_binomial",
+        "externalTaxonKey": "Microdillus_peeli",
+        "matchedName": "Microdillus peeli",
+        "granularity": "96.5 km Behrmann equal-area grid vectorized to WGS84",
+        "citation": "Faurby, S., Davis, M., Pedersen, R. Ø., Schowanek, S. D., Antonelli, A., & Svenning, J.-C. (2018). PHYLACINE 1.2: The Phylogenetic Atlas of Mammal Macroecology. Ecology, 99(11), 2626. [Microdillus peeli; key: Microdillus_peeli]"
+      }
+    ],
+    "method": "96.5 km Behrmann equal-area grid vectorized to WGS84",
+    "updated": "2026-12-14"
+  },
+  "range": {
+    "type": "FeatureCollection",
+    "features": [
+      {
+        "type": "Feature",
+        "properties": {
+          "presence": "native",
+          "origin": "native",
+          "sourceId": "phylacine-1.2",
+          "geometryKind": "expert_polygon"
+        },
+        "geometry": {
+          "type": "MultiPolygon",
+          "coordinates": [
+            [
+              [
+                [41, 3.11],
+                [43, 3.11],
+                [43, 4.61],
+                [42, 4.61],
+                [42, 3.86],
+                [41, 3.86],
+                [41, 3.11]
+              ]
+            ],
+            [
+              [
+                [45, 3.86],
+                [47, 3.86],
+                [47, 5.37],
+                [45, 5.37],
+                [45, 3.86]
+              ]
+            ],
+            [
+              [
+                [45, 8.39],
+                [46, 8.39],
+                [46, 9.91],
+                [45, 9.91],
+                [45, 8.39]
+              ]
+            ]
+          ]
+        }
+      }
+    ]
+  }
+}

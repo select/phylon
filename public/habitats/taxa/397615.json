@@ -1,0 +1,82 @@
+{
+  "schemaVersion": 1,
+  "taxid": 397615,
+  "scientificName": "Mazama bororo",
+  "primarySource": "phylacine-1.2",
+  "geometryKind": "expert_polygon",
+  "bbox": [-51, -29.75, -41, -20.61],
+  "centroid": [-47.11, -24.43],
+  "summary": {
+    "areaKm2": 427064,
+    "bbox": [-51, -29.75, -41, -20.61],
+    "centroid": [-47.11, -24.43],
+    "realms": ["terrestrial"],
+    "realm": "terrestrial",
+    "iucnStatus": null,
+    "quality": "expert"
+  },
+  "provenance": {
+    "sources": [
+      {
+        "sourceId": "phylacine-1.2",
+        "role": "range",
+        "sourceName": "PHYLACINE 1.2.1 (Current Mammal Ranges)",
+        "shortLabel": "PHYLACINE 1.2",
+        "sourceUrl": "https://github.com/MegaPast2Future/PHYLACINE_1.2/blob/master/Data/Ranges/Current/Mazama_bororo.tif",
+        "license": "CC-BY-4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+        "datasetVersion": "1.2.1",
+        "fetchedAt": "2026-12-14",
+        "matchMethod": "exact_binomial",
+        "externalTaxonKey": "Mazama_bororo",
+        "matchedName": "Mazama bororo",
+        "granularity": "96.5 km Behrmann equal-area grid vectorized to WGS84",
+        "citation": "Faurby, S., Davis, M., Pedersen, R. Ø., Schowanek, S. D., Antonelli, A., & Svenning, J.-C. (2018). PHYLACINE 1.2: The Phylogenetic Atlas of Mammal Macroecology. Ecology, 99(11), 2626. [Mazama bororo; key: Mazama_bororo]"
+      }
+    ],
+    "method": "96.5 km Behrmann equal-area grid vectorized to WGS84",
+    "updated": "2026-12-14"
+  },
+  "range": {
+    "type": "FeatureCollection",
+    "features": [
+      {
+        "type": "Feature",
+        "properties": {
+          "presence": "native",
+          "origin": "native",
+          "sourceId": "phylacine-1.2",
+          "geometryKind": "expert_polygon"
+        },
+        "geometry": {
+          "type": "Polygon",
+          "coordinates": [
+            [
+              [-51, -29.75],
+              [-49, -29.75],
+              [-49, -28.89],
+              [-48, -28.89],
+              [-48, -25.51],
+              [-47, -25.51],
+              [-47, -24.68],
+              [-46, -24.68],
+              [-46, -23.86],
+              [-44, -23.86],
+              [-44, -23.04],
+              [-41, -23.04],
+              [-41, -20.61],
+              [-44, -20.61],
+              [-44, -21.42],
+              [-48, -21.42],
+              [-48, -23.04],
+              [-50, -23.04],
+              [-50, -23.86],
+              [-51, -23.86],
+              [-51, -29.75]
+            ]
+          ]
+        }
+      }
+    ]
+  }
+}

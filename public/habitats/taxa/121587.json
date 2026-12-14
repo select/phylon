@@ -1,0 +1,88 @@
+{
+  "schemaVersion": 1,
+  "taxid": 121587,
+  "scientificName": "Desmomys harringtoni",
+  "primarySource": "phylacine-1.2",
+  "geometryKind": "expert_polygon",
+  "bbox": [34, 5.37, 41, 13.75],
+  "centroid": [37.57, 9.54],
+  "summary": {
+    "areaKm2": 445518,
+    "bbox": [34, 5.37, 41, 13.75],
+    "centroid": [37.57, 9.54],
+    "realms": ["terrestrial"],
+    "realm": "terrestrial",
+    "iucnStatus": null,
+    "quality": "expert"
+  },
+  "provenance": {
+    "sources": [
+      {
+        "sourceId": "phylacine-1.2",
+        "role": "range",
+        "sourceName": "PHYLACINE 1.2.1 (Current Mammal Ranges)",
+        "shortLabel": "PHYLACINE 1.2",
+        "sourceUrl": "https://github.com/MegaPast2Future/PHYLACINE_1.2/blob/master/Data/Ranges/Current/Desmomys_harringtoni.tif",
+        "license": "CC-BY-4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+        "datasetVersion": "1.2.1",
+        "fetchedAt": "2026-12-14",
+        "matchMethod": "exact_binomial",
+        "externalTaxonKey": "Desmomys_harringtoni",
+        "matchedName": "Desmomys harringtoni",
+        "granularity": "96.5 km Behrmann equal-area grid vectorized to WGS84",
+        "citation": "Faurby, S., Davis, M., Pedersen, R. Ø., Schowanek, S. D., Antonelli, A., & Svenning, J.-C. (2018). PHYLACINE 1.2: The Phylogenetic Atlas of Mammal Macroecology. Ecology, 99(11), 2626. [Desmomys harringtoni; key: Desmomys_harringtoni]"
+      }
+    ],
+    "method": "96.5 km Behrmann equal-area grid vectorized to WGS84",
+    "updated": "2026-12-14"
+  },
+  "range": {
+    "type": "FeatureCollection",
+    "features": [
+      {
+        "type": "Feature",
+        "properties": {
+          "presence": "native",
+          "origin": "native",
+          "sourceId": "phylacine-1.2",
+          "geometryKind": "expert_polygon"
+        },
+        "geometry": {
+          "type": "Polygon",
+          "coordinates": [
+            [
+              [34, 6.88],
+              [35, 6.88],
+              [35, 6.12],
+              [36, 6.12],
+              [36, 5.37],
+              [38, 5.37],
+              [38, 6.88],
+              [39, 6.88],
+              [39, 8.39],
+              [40, 8.39],
+              [40, 9.15],
+              [41, 9.15],
+              [41, 11.44],
+              [40, 11.44],
+              [40, 12.21],
+              [41, 12.21],
+              [41, 13.75],
+              [39, 13.75],
+              [39, 12.98],
+              [38, 12.98],
+              [38, 11.44],
+              [37, 11.44],
+              [37, 12.21],
+              [35, 12.21],
+              [35, 9.15],
+              [34, 9.15],
+              [34, 6.88]
+            ]
+          ]
+        }
+      }
+    ]
+  }
+}

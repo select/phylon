@@ -1,0 +1,133 @@
+{
+  "schemaVersion": 1,
+  "taxid": 10101,
+  "scientificName": "Mus platythrix",
+  "primarySource": "phylacine-1.2",
+  "geometryKind": "expert_polygon",
+  "bbox": [72, 7.63, 87, 24.91],
+  "centroid": [77.66, 16.02],
+  "summary": {
+    "areaKm2": 1021352,
+    "bbox": [72, 7.63, 87, 24.91],
+    "centroid": [77.66, 16.02],
+    "realms": ["terrestrial"],
+    "realm": "terrestrial",
+    "iucnStatus": null,
+    "quality": "expert"
+  },
+  "provenance": {
+    "sources": [
+      {
+        "sourceId": "phylacine-1.2",
+        "role": "range",
+        "sourceName": "PHYLACINE 1.2.1 (Current Mammal Ranges)",
+        "shortLabel": "PHYLACINE 1.2",
+        "sourceUrl": "https://github.com/MegaPast2Future/PHYLACINE_1.2/blob/master/Data/Ranges/Current/Mus_platythrix.tif",
+        "license": "CC-BY-4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+        "datasetVersion": "1.2.1",
+        "fetchedAt": "2026-12-14",
+        "matchMethod": "exact_binomial",
+        "externalTaxonKey": "Mus_platythrix",
+        "matchedName": "Mus platythrix",
+        "granularity": "96.5 km Behrmann equal-area grid vectorized to WGS84",
+        "citation": "Faurby, S., Davis, M., Pedersen, R. Ø., Schowanek, S. D., Antonelli, A., & Svenning, J.-C. (2018). PHYLACINE 1.2: The Phylogenetic Atlas of Mammal Macroecology. Ecology, 99(11), 2626. [Mus platythrix; key: Mus_platythrix]"
+      }
+    ],
+    "method": "96.5 km Behrmann equal-area grid vectorized to WGS84",
+    "updated": "2026-12-14"
+  },
+  "range": {
+    "type": "FeatureCollection",
+    "features": [
+      {
+        "type": "Feature",
+        "properties": {
+          "presence": "native",
+          "origin": "native",
+          "sourceId": "phylacine-1.2",
+          "geometryKind": "expert_polygon"
+        },
+        "geometry": {
+          "type": "MultiPolygon",
+          "coordinates": [
+            [
+              [
+                [72, 24.08],
+                [74, 24.08],
+                [74, 24.91],
+                [72, 24.91],
+                [72, 24.08]
+              ]
+            ],
+            [
+              [
+                [73, 15.3],
+                [74, 15.3],
+                [74, 12.98],
+                [75, 12.98],
+                [75, 9.91],
+                [76, 9.91],
+                [76, 7.63],
+                [78, 7.63],
+                [78, 11.44],
+                [79, 11.44],
+                [79, 12.21],
+                [80, 12.21],
+                [80, 12.98],
+                [81, 12.98],
+                [81, 15.3],
+                [82, 15.3],
+                [82, 16.08],
+                [83, 16.08],
+                [83, 16.86],
+                [84, 16.86],
+                [84, 19.23],
+                [82, 19.23],
+                [82, 18.44],
+                [81, 18.44],
+                [81, 20.03],
+                [80, 20.03],
+                [80, 21.64],
+                [77, 21.64],
+                [77, 17.65],
+                [78, 17.65],
+                [78, 16.08],
+                [77, 16.08],
+                [77, 15.3],
+                [76, 15.3],
+                [76, 16.08],
+                [75, 16.08],
+                [75, 20.03],
+                [76, 20.03],
+                [76, 21.64],
+                [75, 21.64],
+                [75, 22.45],
+                [73, 22.45],
+                [73, 15.3]
+              ]
+            ],
+            [
+              [
+                [80, 21.64],
+                [82, 21.64],
+                [82, 23.26],
+                [80, 23.26],
+                [80, 21.64]
+              ]
+            ],
+            [
+              [
+                [85, 22.45],
+                [87, 22.45],
+                [87, 23.26],
+                [85, 23.26],
+                [85, 22.45]
+              ]
+            ]
+          ]
+        }
+      }
+    ]
+  }
+}

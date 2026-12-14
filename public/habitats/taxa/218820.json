@@ -1,0 +1,119 @@
+{
+  "schemaVersion": 1,
+  "taxid": 218820,
+  "scientificName": "Oecomys mamorae",
+  "primarySource": "phylacine-1.2",
+  "geometryKind": "expert_polygon",
+  "bbox": [-68, -28.03, -55, -12],
+  "centroid": [-61.32, -17.04],
+  "summary": {
+    "areaKm2": 993181,
+    "bbox": [-68, -28.03, -55, -12],
+    "centroid": [-61.32, -17.04],
+    "realms": ["terrestrial"],
+    "realm": "terrestrial",
+    "iucnStatus": null,
+    "quality": "expert"
+  },
+  "provenance": {
+    "sources": [
+      {
+        "sourceId": "phylacine-1.2",
+        "role": "range",
+        "sourceName": "PHYLACINE 1.2.1 (Current Mammal Ranges)",
+        "shortLabel": "PHYLACINE 1.2",
+        "sourceUrl": "https://github.com/MegaPast2Future/PHYLACINE_1.2/blob/master/Data/Ranges/Current/Oecomys_mamorae.tif",
+        "license": "CC-BY-4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+        "datasetVersion": "1.2.1",
+        "fetchedAt": "2026-12-14",
+        "matchMethod": "exact_binomial",
+        "externalTaxonKey": "Oecomys_mamorae",
+        "matchedName": "Oecomys mamorae",
+        "granularity": "96.5 km Behrmann equal-area grid vectorized to WGS84",
+        "citation": "Faurby, S., Davis, M., Pedersen, R. Ø., Schowanek, S. D., Antonelli, A., & Svenning, J.-C. (2018). PHYLACINE 1.2: The Phylogenetic Atlas of Mammal Macroecology. Ecology, 99(11), 2626. [Oecomys mamorae; key: Oecomys_mamorae]"
+      }
+    ],
+    "method": "96.5 km Behrmann equal-area grid vectorized to WGS84",
+    "updated": "2026-12-14"
+  },
+  "range": {
+    "type": "FeatureCollection",
+    "features": [
+      {
+        "type": "Feature",
+        "properties": {
+          "presence": "native",
+          "origin": "native",
+          "sourceId": "phylacine-1.2",
+          "geometryKind": "expert_polygon"
+        },
+        "geometry": {
+          "type": "MultiPolygon",
+          "coordinates": [
+            [
+              [
+                [-68, -15.87],
+                [-67, -15.87],
+                [-67, -16.65],
+                [-66, -16.65],
+                [-66, -17.43],
+                [-65, -17.43],
+                [-65, -20.61],
+                [-64, -20.61],
+                [-64, -21.42],
+                [-59, -21.42],
+                [-59, -20.61],
+                [-57, -20.61],
+                [-57, -19.81],
+                [-56, -19.81],
+                [-56, -16.65],
+                [-55, -16.65],
+                [-55, -15.09],
+                [-56, -15.09],
+                [-56, -13.54],
+                [-59, -13.54],
+                [-59, -14.31],
+                [-60, -14.31],
+                [-60, -15.09],
+                [-61, -15.09],
+                [-61, -15.87],
+                [-62, -15.87],
+                [-62, -15.09],
+                [-63, -15.09],
+                [-63, -12.77],
+                [-64, -12.77],
+                [-64, -12],
+                [-65, -12],
+                [-65, -12.77],
+                [-66, -12.77],
+                [-66, -13.54],
+                [-68, -13.54],
+                [-68, -15.87]
+              ]
+            ],
+            [
+              [
+                [-60, -28.03],
+                [-59, -28.03],
+                [-59, -27.19],
+                [-58, -27.19],
+                [-58, -26.34],
+                [-56, -26.34],
+                [-56, -27.19],
+                [-55, -27.19],
+                [-55, -25.51],
+                [-56, -25.51],
+                [-56, -24.68],
+                [-59, -24.68],
+                [-59, -25.51],
+                [-60, -25.51],
+                [-60, -28.03]
+              ]
+            ]
+          ]
+        }
+      }
+    ]
+  }
+}

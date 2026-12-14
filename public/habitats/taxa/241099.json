@@ -1,0 +1,72 @@
+{
+  "schemaVersion": 1,
+  "taxid": 241099,
+  "scientificName": "Brucepattersonius soricinus",
+  "primarySource": "phylacine-1.2",
+  "geometryKind": "expert_polygon",
+  "bbox": [-49, -25.51, -46, -23.04],
+  "centroid": [-47.67, -24.14],
+  "summary": {
+    "areaKm2": 55624,
+    "bbox": [-49, -25.51, -46, -23.04],
+    "centroid": [-47.67, -24.14],
+    "realms": ["terrestrial"],
+    "realm": "terrestrial",
+    "iucnStatus": null,
+    "quality": "expert"
+  },
+  "provenance": {
+    "sources": [
+      {
+        "sourceId": "phylacine-1.2",
+        "role": "range",
+        "sourceName": "PHYLACINE 1.2.1 (Current Mammal Ranges)",
+        "shortLabel": "PHYLACINE 1.2",
+        "sourceUrl": "https://github.com/MegaPast2Future/PHYLACINE_1.2/blob/master/Data/Ranges/Current/Brucepattersonius_soricinus.tif",
+        "license": "CC-BY-4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+        "datasetVersion": "1.2.1",
+        "fetchedAt": "2026-12-14",
+        "matchMethod": "exact_binomial",
+        "externalTaxonKey": "Brucepattersonius_soricinus",
+        "matchedName": "Brucepattersonius soricinus",
+        "granularity": "96.5 km Behrmann equal-area grid vectorized to WGS84",
+        "citation": "Faurby, S., Davis, M., Pedersen, R. Ø., Schowanek, S. D., Antonelli, A., & Svenning, J.-C. (2018). PHYLACINE 1.2: The Phylogenetic Atlas of Mammal Macroecology. Ecology, 99(11), 2626. [Brucepattersonius soricinus; key: Brucepattersonius_soricinus]"
+      }
+    ],
+    "method": "96.5 km Behrmann equal-area grid vectorized to WGS84",
+    "updated": "2026-12-14"
+  },
+  "range": {
+    "type": "FeatureCollection",
+    "features": [
+      {
+        "type": "Feature",
+        "properties": {
+          "presence": "native",
+          "origin": "native",
+          "sourceId": "phylacine-1.2",
+          "geometryKind": "expert_polygon"
+        },
+        "geometry": {
+          "type": "Polygon",
+          "coordinates": [
+            [
+              [-49, -24.68],
+              [-48, -24.68],
+              [-48, -25.51],
+              [-47, -25.51],
+              [-47, -24.68],
+              [-46, -24.68],
+              [-46, -23.86],
+              [-47, -23.86],
+              [-47, -23.04],
+              [-49, -23.04],
+              [-49, -24.68]
+            ]
+          ]
+        }
+      }
+    ]
+  }
+}

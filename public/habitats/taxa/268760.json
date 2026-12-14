@@ -1,0 +1,109 @@
+{
+  "schemaVersion": 1,
+  "taxid": 268760,
+  "scientificName": "Episoriculus macrurus",
+  "primarySource": "phylacine-1.2",
+  "geometryKind": "expert_polygon",
+  "bbox": [84, 20.83, 105, 31.74],
+  "centroid": [101.29, 26.37],
+  "summary": {
+    "areaKm2": 659661,
+    "bbox": [84, 20.83, 105, 31.74],
+    "centroid": [101.29, 26.37],
+    "realms": ["terrestrial"],
+    "realm": "terrestrial",
+    "iucnStatus": null,
+    "quality": "expert"
+  },
+  "provenance": {
+    "sources": [
+      {
+        "sourceId": "phylacine-1.2",
+        "role": "range",
+        "sourceName": "PHYLACINE 1.2.1 (Current Mammal Ranges)",
+        "shortLabel": "PHYLACINE 1.2",
+        "sourceUrl": "https://github.com/MegaPast2Future/PHYLACINE_1.2/blob/master/Data/Ranges/Current/Episoriculus_macrurus.tif",
+        "license": "CC-BY-4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+        "datasetVersion": "1.2.1",
+        "fetchedAt": "2026-12-14",
+        "matchMethod": "exact_binomial",
+        "externalTaxonKey": "Episoriculus_macrurus",
+        "matchedName": "Episoriculus macrurus",
+        "granularity": "96.5 km Behrmann equal-area grid vectorized to WGS84",
+        "citation": "Faurby, S., Davis, M., Pedersen, R. Ø., Schowanek, S. D., Antonelli, A., & Svenning, J.-C. (2018). PHYLACINE 1.2: The Phylogenetic Atlas of Mammal Macroecology. Ecology, 99(11), 2626. [Episoriculus macrurus; key: Episoriculus_macrurus]"
+      }
+    ],
+    "method": "96.5 km Behrmann equal-area grid vectorized to WGS84",
+    "updated": "2026-12-14"
+  },
+  "range": {
+    "type": "FeatureCollection",
+    "features": [
+      {
+        "type": "Feature",
+        "properties": {
+          "presence": "native",
+          "origin": "native",
+          "sourceId": "phylacine-1.2",
+          "geometryKind": "expert_polygon"
+        },
+        "geometry": {
+          "type": "MultiPolygon",
+          "coordinates": [
+            [
+              [
+                [84, 26.57],
+                [87, 26.57],
+                [87, 25.74],
+                [89, 25.74],
+                [89, 27.42],
+                [87, 27.42],
+                [87, 28.27],
+                [84, 28.27],
+                [84, 26.57]
+              ]
+            ],
+            [
+              [
+                [97, 24.91],
+                [98, 24.91],
+                [98, 23.26],
+                [99, 23.26],
+                [99, 22.45],
+                [102, 22.45],
+                [102, 21.64],
+                [103, 21.64],
+                [103, 20.83],
+                [105, 20.83],
+                [105, 22.45],
+                [104, 22.45],
+                [104, 24.08],
+                [103, 24.08],
+                [103, 27.42],
+                [104, 27.42],
+                [104, 29.99],
+                [105, 29.99],
+                [105, 31.74],
+                [102, 31.74],
+                [102, 30.86],
+                [101, 30.86],
+                [101, 29.99],
+                [100, 29.99],
+                [100, 29.12],
+                [99, 29.12],
+                [99, 28.27],
+                [97, 28.27],
+                [97, 26.57],
+                [98, 26.57],
+                [98, 25.74],
+                [97, 25.74],
+                [97, 24.91]
+              ]
+            ]
+          ]
+        }
+      }
+    ]
+  }
+}

@@ -1,0 +1,74 @@
+{
+  "schemaVersion": 1,
+  "taxid": 248813,
+  "scientificName": "Phloeomys cumingi",
+  "primarySource": "phylacine-1.2",
+  "geometryKind": "expert_polygon",
+  "bbox": [120, 12.21, 125, 15.3],
+  "centroid": [122.83, 13.69],
+  "summary": {
+    "areaKm2": 111114,
+    "bbox": [120, 12.21, 125, 15.3],
+    "centroid": [122.83, 13.69],
+    "realms": ["terrestrial"],
+    "realm": "terrestrial",
+    "iucnStatus": null,
+    "quality": "expert"
+  },
+  "provenance": {
+    "sources": [
+      {
+        "sourceId": "phylacine-1.2",
+        "role": "range",
+        "sourceName": "PHYLACINE 1.2.1 (Current Mammal Ranges)",
+        "shortLabel": "PHYLACINE 1.2",
+        "sourceUrl": "https://github.com/MegaPast2Future/PHYLACINE_1.2/blob/master/Data/Ranges/Current/Phloeomys_cumingi.tif",
+        "license": "CC-BY-4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+        "datasetVersion": "1.2.1",
+        "fetchedAt": "2026-12-14",
+        "matchMethod": "exact_binomial",
+        "externalTaxonKey": "Phloeomys_cumingi",
+        "matchedName": "Phloeomys cumingi",
+        "granularity": "96.5 km Behrmann equal-area grid vectorized to WGS84",
+        "citation": "Faurby, S., Davis, M., Pedersen, R. Ø., Schowanek, S. D., Antonelli, A., & Svenning, J.-C. (2018). PHYLACINE 1.2: The Phylogenetic Atlas of Mammal Macroecology. Ecology, 99(11), 2626. [Phloeomys cumingi; key: Phloeomys_cumingi]"
+      }
+    ],
+    "method": "96.5 km Behrmann equal-area grid vectorized to WGS84",
+    "updated": "2026-12-14"
+  },
+  "range": {
+    "type": "FeatureCollection",
+    "features": [
+      {
+        "type": "Feature",
+        "properties": {
+          "presence": "native",
+          "origin": "native",
+          "sourceId": "phylacine-1.2",
+          "geometryKind": "expert_polygon"
+        },
+        "geometry": {
+          "type": "Polygon",
+          "coordinates": [
+            [
+              [120, 13.75],
+              [121, 13.75],
+              [121, 12.98],
+              [123, 12.98],
+              [123, 12.21],
+              [125, 12.21],
+              [125, 14.52],
+              [122, 14.52],
+              [122, 15.3],
+              [121, 15.3],
+              [121, 14.52],
+              [120, 14.52],
+              [120, 13.75]
+            ]
+          ]
+        }
+      }
+    ]
+  }
+}

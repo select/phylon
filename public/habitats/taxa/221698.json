@@ -1,0 +1,90 @@
+{
+  "schemaVersion": 1,
+  "taxid": 221698,
+  "scientificName": "Graphiurus ocularis",
+  "primarySource": "phylacine-1.2",
+  "geometryKind": "expert_polygon",
+  "bbox": [17, -35.09, 29, -28.89],
+  "centroid": [22.4, -32.11],
+  "summary": {
+    "areaKm2": 510165,
+    "bbox": [17, -35.09, 29, -28.89],
+    "centroid": [22.4, -32.11],
+    "realms": ["terrestrial"],
+    "realm": "terrestrial",
+    "iucnStatus": null,
+    "quality": "expert"
+  },
+  "provenance": {
+    "sources": [
+      {
+        "sourceId": "phylacine-1.2",
+        "role": "range",
+        "sourceName": "PHYLACINE 1.2.1 (Current Mammal Ranges)",
+        "shortLabel": "PHYLACINE 1.2",
+        "sourceUrl": "https://github.com/MegaPast2Future/PHYLACINE_1.2/blob/master/Data/Ranges/Current/Graphiurus_ocularis.tif",
+        "license": "CC-BY-4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+        "datasetVersion": "1.2.1",
+        "fetchedAt": "2026-12-14",
+        "matchMethod": "exact_binomial",
+        "externalTaxonKey": "Graphiurus_ocularis",
+        "matchedName": "Graphiurus ocularis",
+        "granularity": "96.5 km Behrmann equal-area grid vectorized to WGS84",
+        "citation": "Faurby, S., Davis, M., Pedersen, R. Ø., Schowanek, S. D., Antonelli, A., & Svenning, J.-C. (2018). PHYLACINE 1.2: The Phylogenetic Atlas of Mammal Macroecology. Ecology, 99(11), 2626. [Graphiurus ocularis; key: Graphiurus_ocularis]"
+      }
+    ],
+    "method": "96.5 km Behrmann equal-area grid vectorized to WGS84",
+    "updated": "2026-12-14"
+  },
+  "range": {
+    "type": "FeatureCollection",
+    "features": [
+      {
+        "type": "Feature",
+        "properties": {
+          "presence": "native",
+          "origin": "native",
+          "sourceId": "phylacine-1.2",
+          "geometryKind": "expert_polygon"
+        },
+        "geometry": {
+          "type": "Polygon",
+          "coordinates": [
+            [
+              [17, -33.27],
+              [18, -33.27],
+              [18, -34.17],
+              [19, -34.17],
+              [19, -35.09],
+              [22, -35.09],
+              [22, -34.17],
+              [28, -34.17],
+              [28, -33.27],
+              [29, -33.27],
+              [29, -31.49],
+              [27, -31.49],
+              [27, -29.75],
+              [24, -29.75],
+              [24, -30.62],
+              [23, -30.62],
+              [23, -31.49],
+              [22, -31.49],
+              [22, -30.62],
+              [21, -30.62],
+              [21, -29.75],
+              [20, -29.75],
+              [20, -28.89],
+              [17, -28.89],
+              [17, -31.49],
+              [18, -31.49],
+              [18, -32.38],
+              [17, -32.38],
+              [17, -33.27]
+            ]
+          ]
+        }
+      }
+    ]
+  }
+}

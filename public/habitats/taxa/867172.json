@@ -1,0 +1,70 @@
+{
+  "schemaVersion": 1,
+  "taxid": 867172,
+  "scientificName": "Marmosa xerophila",
+  "primarySource": "phylacine-1.2",
+  "geometryKind": "expert_polygon",
+  "bbox": [-73, 10.68, -69, 12.98],
+  "centroid": [-71.06, 11.57],
+  "summary": {
+    "areaKm2": 83454,
+    "bbox": [-73, 10.68, -69, 12.98],
+    "centroid": [-71.06, 11.57],
+    "realms": ["terrestrial"],
+    "realm": "terrestrial",
+    "iucnStatus": null,
+    "quality": "expert"
+  },
+  "provenance": {
+    "sources": [
+      {
+        "sourceId": "phylacine-1.2",
+        "role": "range",
+        "sourceName": "PHYLACINE 1.2.1 (Current Mammal Ranges)",
+        "shortLabel": "PHYLACINE 1.2",
+        "sourceUrl": "https://github.com/MegaPast2Future/PHYLACINE_1.2/blob/master/Data/Ranges/Current/Marmosa_xerophila.tif",
+        "license": "CC-BY-4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+        "datasetVersion": "1.2.1",
+        "fetchedAt": "2026-12-14",
+        "matchMethod": "exact_binomial",
+        "externalTaxonKey": "Marmosa_xerophila",
+        "matchedName": "Marmosa xerophila",
+        "granularity": "96.5 km Behrmann equal-area grid vectorized to WGS84",
+        "citation": "Faurby, S., Davis, M., Pedersen, R. Ø., Schowanek, S. D., Antonelli, A., & Svenning, J.-C. (2018). PHYLACINE 1.2: The Phylogenetic Atlas of Mammal Macroecology. Ecology, 99(11), 2626. [Marmosa xerophila; key: Marmosa_xerophila]"
+      }
+    ],
+    "method": "96.5 km Behrmann equal-area grid vectorized to WGS84",
+    "updated": "2026-12-14"
+  },
+  "range": {
+    "type": "FeatureCollection",
+    "features": [
+      {
+        "type": "Feature",
+        "properties": {
+          "presence": "native",
+          "origin": "native",
+          "sourceId": "phylacine-1.2",
+          "geometryKind": "expert_polygon"
+        },
+        "geometry": {
+          "type": "Polygon",
+          "coordinates": [
+            [
+              [-73, 10.68],
+              [-69, 10.68],
+              [-69, 12.21],
+              [-71, 12.21],
+              [-71, 12.98],
+              [-72, 12.98],
+              [-72, 12.21],
+              [-73, 12.21],
+              [-73, 10.68]
+            ]
+          ]
+        }
+      }
+    ]
+  }
+}

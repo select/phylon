@@ -1,0 +1,72 @@
+{
+  "schemaVersion": 1,
+  "taxid": 2491181,
+  "scientificName": "Sorex buchariensis",
+  "primarySource": "phylacine-1.2",
+  "geometryKind": "expert_polygon",
+  "bbox": [67, 37.2, 73, 40.09],
+  "centroid": [70.33, 38.96],
+  "summary": {
+    "areaKm2": 111613,
+    "bbox": [67, 37.2, 73, 40.09],
+    "centroid": [70.33, 38.96],
+    "realms": ["terrestrial"],
+    "realm": "terrestrial",
+    "iucnStatus": null,
+    "quality": "expert"
+  },
+  "provenance": {
+    "sources": [
+      {
+        "sourceId": "phylacine-1.2",
+        "role": "range",
+        "sourceName": "PHYLACINE 1.2.1 (Current Mammal Ranges)",
+        "shortLabel": "PHYLACINE 1.2",
+        "sourceUrl": "https://github.com/MegaPast2Future/PHYLACINE_1.2/blob/master/Data/Ranges/Current/Sorex_buchariensis.tif",
+        "license": "CC-BY-4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+        "datasetVersion": "1.2.1",
+        "fetchedAt": "2026-12-14",
+        "matchMethod": "exact_binomial",
+        "externalTaxonKey": "Sorex_buchariensis",
+        "matchedName": "Sorex buchariensis",
+        "granularity": "96.5 km Behrmann equal-area grid vectorized to WGS84",
+        "citation": "Faurby, S., Davis, M., Pedersen, R. Ø., Schowanek, S. D., Antonelli, A., & Svenning, J.-C. (2018). PHYLACINE 1.2: The Phylogenetic Atlas of Mammal Macroecology. Ecology, 99(11), 2626. [Sorex buchariensis; key: Sorex_buchariensis]"
+      }
+    ],
+    "method": "96.5 km Behrmann equal-area grid vectorized to WGS84",
+    "updated": "2026-12-14"
+  },
+  "range": {
+    "type": "FeatureCollection",
+    "features": [
+      {
+        "type": "Feature",
+        "properties": {
+          "presence": "native",
+          "origin": "native",
+          "sourceId": "phylacine-1.2",
+          "geometryKind": "expert_polygon"
+        },
+        "geometry": {
+          "type": "Polygon",
+          "coordinates": [
+            [
+              [67, 38.15],
+              [71, 38.15],
+              [71, 37.2],
+              [72, 37.2],
+              [72, 38.15],
+              [73, 38.15],
+              [73, 40.09],
+              [68, 40.09],
+              [68, 39.11],
+              [67, 39.11],
+              [67, 38.15]
+            ]
+          ]
+        }
+      }
+    ]
+  }
+}

@@ -1,0 +1,86 @@
+{
+  "schemaVersion": 1,
+  "taxid": 3369966,
+  "scientificName": "Epomophorus angolensis",
+  "primarySource": "phylacine-1.2",
+  "geometryKind": "expert_polygon",
+  "bbox": [11, -18.22, 18, -7.43],
+  "centroid": [14.64, -12.93],
+  "summary": {
+    "areaKm2": 584862,
+    "bbox": [11, -18.22, 18, -7.43],
+    "centroid": [14.64, -12.93],
+    "realms": ["terrestrial"],
+    "realm": "terrestrial",
+    "iucnStatus": null,
+    "quality": "expert"
+  },
+  "provenance": {
+    "sources": [
+      {
+        "sourceId": "phylacine-1.2",
+        "role": "range",
+        "sourceName": "PHYLACINE 1.2.1 (Current Mammal Ranges)",
+        "shortLabel": "PHYLACINE 1.2",
+        "sourceUrl": "https://github.com/MegaPast2Future/PHYLACINE_1.2/blob/master/Data/Ranges/Current/Epomophorus_angolensis.tif",
+        "license": "CC-BY-4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+        "datasetVersion": "1.2.1",
+        "fetchedAt": "2026-12-14",
+        "matchMethod": "exact_binomial",
+        "externalTaxonKey": "Epomophorus_angolensis",
+        "matchedName": "Epomophorus angolensis",
+        "granularity": "96.5 km Behrmann equal-area grid vectorized to WGS84",
+        "citation": "Faurby, S., Davis, M., Pedersen, R. Ø., Schowanek, S. D., Antonelli, A., & Svenning, J.-C. (2018). PHYLACINE 1.2: The Phylogenetic Atlas of Mammal Macroecology. Ecology, 99(11), 2626. [Epomophorus angolensis; key: Epomophorus_angolensis]"
+      }
+    ],
+    "method": "96.5 km Behrmann equal-area grid vectorized to WGS84",
+    "updated": "2026-12-14"
+  },
+  "range": {
+    "type": "FeatureCollection",
+    "features": [
+      {
+        "type": "Feature",
+        "properties": {
+          "presence": "native",
+          "origin": "native",
+          "sourceId": "phylacine-1.2",
+          "geometryKind": "expert_polygon"
+        },
+        "geometry": {
+          "type": "Polygon",
+          "coordinates": [
+            [
+              [11, -16.65],
+              [13, -16.65],
+              [13, -18.22],
+              [16, -18.22],
+              [16, -15.87],
+              [17, -15.87],
+              [17, -12.77],
+              [18, -12.77],
+              [18, -9.7],
+              [17, -9.7],
+              [17, -8.94],
+              [16, -8.94],
+              [16, -8.18],
+              [15, -8.18],
+              [15, -7.43],
+              [13, -7.43],
+              [13, -8.94],
+              [12, -8.94],
+              [12, -9.7],
+              [13, -9.7],
+              [13, -12],
+              [12, -12],
+              [12, -15.09],
+              [11, -15.09],
+              [11, -16.65]
+            ]
+          ]
+        }
+      }
+    ]
+  }
+}

@@ -1,0 +1,118 @@
+{
+  "schemaVersion": 1,
+  "taxid": 863430,
+  "scientificName": "Rhipidomys macrurus",
+  "primarySource": "phylacine-1.2",
+  "geometryKind": "expert_polygon",
+  "bbox": [-55, -21.42, -40, -2.15],
+  "centroid": [-47.13, -13.44],
+  "summary": {
+    "areaKm2": 2005224,
+    "bbox": [-55, -21.42, -40, -2.15],
+    "centroid": [-47.13, -13.44],
+    "realms": ["terrestrial"],
+    "realm": "terrestrial",
+    "iucnStatus": null,
+    "quality": "expert"
+  },
+  "provenance": {
+    "sources": [
+      {
+        "sourceId": "phylacine-1.2",
+        "role": "range",
+        "sourceName": "PHYLACINE 1.2.1 (Current Mammal Ranges)",
+        "shortLabel": "PHYLACINE 1.2",
+        "sourceUrl": "https://github.com/MegaPast2Future/PHYLACINE_1.2/blob/master/Data/Ranges/Current/Rhipidomys_macrurus.tif",
+        "license": "CC-BY-4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+        "datasetVersion": "1.2.1",
+        "fetchedAt": "2026-12-14",
+        "matchMethod": "exact_binomial",
+        "externalTaxonKey": "Rhipidomys_macrurus",
+        "matchedName": "Rhipidomys macrurus",
+        "granularity": "96.5 km Behrmann equal-area grid vectorized to WGS84",
+        "citation": "Faurby, S., Davis, M., Pedersen, R. Ø., Schowanek, S. D., Antonelli, A., & Svenning, J.-C. (2018). PHYLACINE 1.2: The Phylogenetic Atlas of Mammal Macroecology. Ecology, 99(11), 2626. [Rhipidomys macrurus; key: Rhipidomys_macrurus]"
+      }
+    ],
+    "method": "96.5 km Behrmann equal-area grid vectorized to WGS84",
+    "updated": "2026-12-14"
+  },
+  "range": {
+    "type": "FeatureCollection",
+    "features": [
+      {
+        "type": "Feature",
+        "properties": {
+          "presence": "native",
+          "origin": "native",
+          "sourceId": "phylacine-1.2",
+          "geometryKind": "expert_polygon"
+        },
+        "geometry": {
+          "type": "Polygon",
+          "coordinates": [
+            [
+              [-55, -16.65],
+              [-54, -16.65],
+              [-54, -18.22],
+              [-53, -18.22],
+              [-53, -19.81],
+              [-52, -19.81],
+              [-52, -20.61],
+              [-49, -20.61],
+              [-49, -21.42],
+              [-46, -21.42],
+              [-46, -20.61],
+              [-43, -20.61],
+              [-43, -19.81],
+              [-42, -19.81],
+              [-42, -18.22],
+              [-41, -18.22],
+              [-41, -15.09],
+              [-40, -15.09],
+              [-40, -12],
+              [-41, -12],
+              [-41, -11.23],
+              [-45, -11.23],
+              [-45, -10.47],
+              [-46, -10.47],
+              [-46, -9.7],
+              [-45, -9.7],
+              [-45, -7.43],
+              [-44, -7.43],
+              [-44, -5.91],
+              [-43, -5.91],
+              [-43, -4.41],
+              [-42, -4.41],
+              [-42, -3.65],
+              [-41, -3.65],
+              [-41, -2.15],
+              [-45, -2.15],
+              [-45, -2.9],
+              [-46, -2.9],
+              [-46, -4.41],
+              [-47, -4.41],
+              [-47, -5.16],
+              [-48, -5.16],
+              [-48, -6.67],
+              [-49, -6.67],
+              [-49, -7.43],
+              [-50, -7.43],
+              [-50, -8.94],
+              [-51, -8.94],
+              [-51, -9.7],
+              [-52, -9.7],
+              [-52, -11.23],
+              [-53, -11.23],
+              [-53, -12.77],
+              [-54, -12.77],
+              [-54, -14.31],
+              [-55, -14.31],
+              [-55, -16.65]
+            ]
+          ]
+        }
+      }
+    ]
+  }
+}

@@ -1,0 +1,105 @@
+{
+  "schemaVersion": 1,
+  "taxid": 80419,
+  "scientificName": "Capra pyrenaica",
+  "primarySource": "phylacine-1.2",
+  "geometryKind": "expert_polygon",
+  "bbox": [-9, 35.34, 2, 43.1],
+  "centroid": [-3.05, 39.59],
+  "summary": {
+    "areaKm2": 371456,
+    "bbox": [-9, 35.34, 2, 43.1],
+    "centroid": [-3.05, 39.59],
+    "realms": ["terrestrial"],
+    "realm": "terrestrial",
+    "iucnStatus": null,
+    "quality": "expert"
+  },
+  "provenance": {
+    "sources": [
+      {
+        "sourceId": "phylacine-1.2",
+        "role": "range",
+        "sourceName": "PHYLACINE 1.2.1 (Current Mammal Ranges)",
+        "shortLabel": "PHYLACINE 1.2",
+        "sourceUrl": "https://github.com/MegaPast2Future/PHYLACINE_1.2/blob/master/Data/Ranges/Current/Capra_pyrenaica.tif",
+        "license": "CC-BY-4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+        "datasetVersion": "1.2.1",
+        "fetchedAt": "2026-12-14",
+        "matchMethod": "exact_binomial",
+        "externalTaxonKey": "Capra_pyrenaica",
+        "matchedName": "Capra pyrenaica",
+        "granularity": "96.5 km Behrmann equal-area grid vectorized to WGS84",
+        "citation": "Faurby, S., Davis, M., Pedersen, R. Ø., Schowanek, S. D., Antonelli, A., & Svenning, J.-C. (2018). PHYLACINE 1.2: The Phylogenetic Atlas of Mammal Macroecology. Ecology, 99(11), 2626. [Capra pyrenaica; key: Capra_pyrenaica]"
+      }
+    ],
+    "method": "96.5 km Behrmann equal-area grid vectorized to WGS84",
+    "updated": "2026-12-14"
+  },
+  "range": {
+    "type": "FeatureCollection",
+    "features": [
+      {
+        "type": "Feature",
+        "properties": {
+          "presence": "native",
+          "origin": "native",
+          "sourceId": "phylacine-1.2",
+          "geometryKind": "expert_polygon"
+        },
+        "geometry": {
+          "type": "MultiPolygon",
+          "coordinates": [
+            [
+              [
+                [-9, 41.07],
+                [-7, 41.07],
+                [-7, 42.08],
+                [-9, 42.08],
+                [-9, 41.07]
+              ]
+            ],
+            [
+              [
+                [-7, 39.11],
+                [-5, 39.11],
+                [-5, 37.2],
+                [-6, 37.2],
+                [-6, 35.34],
+                [-5, 35.34],
+                [-5, 36.26],
+                [-2, 36.26],
+                [-2, 37.2],
+                [-1, 37.2],
+                [-1, 38.15],
+                [0, 38.15],
+                [0, 39.11],
+                [1, 39.11],
+                [1, 40.09],
+                [2, 40.09],
+                [2, 42.08],
+                [1, 42.08],
+                [1, 41.07],
+                [0, 41.07],
+                [0, 42.08],
+                [-1, 42.08],
+                [-1, 41.07],
+                [-3, 41.07],
+                [-3, 42.08],
+                [-4, 42.08],
+                [-4, 43.1],
+                [-7, 43.1],
+                [-7, 42.08],
+                [-5, 42.08],
+                [-5, 41.07],
+                [-7, 41.07],
+                [-7, 39.11]
+              ]
+            ]
+          ]
+        }
+      }
+    ]
+  }
+}

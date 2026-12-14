@@ -1,0 +1,102 @@
+{
+  "schemaVersion": 1,
+  "taxid": 112021,
+  "scientificName": "Lepus mandshuricus",
+  "primarySource": "phylacine-1.2",
+  "geometryKind": "expert_polygon",
+  "bbox": [116, 39.11, 140, 52.01],
+  "centroid": [129.09, 46.22],
+  "summary": {
+    "areaKm2": 1410913,
+    "bbox": [116, 39.11, 140, 52.01],
+    "centroid": [129.09, 46.22],
+    "realms": ["terrestrial"],
+    "realm": "terrestrial",
+    "iucnStatus": null,
+    "quality": "expert"
+  },
+  "provenance": {
+    "sources": [
+      {
+        "sourceId": "phylacine-1.2",
+        "role": "range",
+        "sourceName": "PHYLACINE 1.2.1 (Current Mammal Ranges)",
+        "shortLabel": "PHYLACINE 1.2",
+        "sourceUrl": "https://github.com/MegaPast2Future/PHYLACINE_1.2/blob/master/Data/Ranges/Current/Lepus_mandshuricus.tif",
+        "license": "CC-BY-4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+        "datasetVersion": "1.2.1",
+        "fetchedAt": "2026-12-14",
+        "matchMethod": "exact_binomial",
+        "externalTaxonKey": "Lepus_mandshuricus",
+        "matchedName": "Lepus mandshuricus",
+        "granularity": "96.5 km Behrmann equal-area grid vectorized to WGS84",
+        "citation": "Faurby, S., Davis, M., Pedersen, R. Ø., Schowanek, S. D., Antonelli, A., & Svenning, J.-C. (2018). PHYLACINE 1.2: The Phylogenetic Atlas of Mammal Macroecology. Ecology, 99(11), 2626. [Lepus mandshuricus; key: Lepus_mandshuricus]"
+      }
+    ],
+    "method": "96.5 km Behrmann equal-area grid vectorized to WGS84",
+    "updated": "2026-12-14"
+  },
+  "range": {
+    "type": "FeatureCollection",
+    "features": [
+      {
+        "type": "Feature",
+        "properties": {
+          "presence": "native",
+          "origin": "native",
+          "sourceId": "phylacine-1.2",
+          "geometryKind": "expert_polygon"
+        },
+        "geometry": {
+          "type": "Polygon",
+          "coordinates": [
+            [
+              [116, 48.48],
+              [120, 48.48],
+              [120, 47.36],
+              [121, 47.36],
+              [121, 46.27],
+              [122, 46.27],
+              [122, 45.19],
+              [123, 45.19],
+              [123, 41.07],
+              [122, 41.07],
+              [122, 39.11],
+              [125, 39.11],
+              [125, 40.09],
+              [126, 40.09],
+              [126, 41.07],
+              [127, 41.07],
+              [127, 40.09],
+              [129, 40.09],
+              [129, 41.07],
+              [131, 41.07],
+              [131, 42.08],
+              [135, 42.08],
+              [135, 43.1],
+              [136, 43.1],
+              [136, 44.14],
+              [138, 44.14],
+              [138, 45.19],
+              [139, 45.19],
+              [139, 46.27],
+              [140, 46.27],
+              [140, 49.63],
+              [134, 49.63],
+              [134, 50.8],
+              [130, 50.8],
+              [130, 52.01],
+              [127, 52.01],
+              [127, 50.8],
+              [122, 50.8],
+              [122, 49.63],
+              [116, 49.63],
+              [116, 48.48]
+            ]
+          ]
+        }
+      }
+    ]
+  }
+}

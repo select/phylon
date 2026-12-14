@@ -1,0 +1,76 @@
+{
+  "schemaVersion": 1,
+  "taxid": 235649,
+  "scientificName": "Caprolagus hispidus",
+  "primarySource": "phylacine-1.2",
+  "geometryKind": "expert_polygon",
+  "bbox": [79, 25.74, 93, 29.12],
+  "centroid": [85.88, 27.12],
+  "summary": {
+    "areaKm2": 278617,
+    "bbox": [79, 25.74, 93, 29.12],
+    "centroid": [85.88, 27.12],
+    "realms": ["terrestrial"],
+    "realm": "terrestrial",
+    "iucnStatus": null,
+    "quality": "expert"
+  },
+  "provenance": {
+    "sources": [
+      {
+        "sourceId": "phylacine-1.2",
+        "role": "range",
+        "sourceName": "PHYLACINE 1.2.1 (Current Mammal Ranges)",
+        "shortLabel": "PHYLACINE 1.2",
+        "sourceUrl": "https://github.com/MegaPast2Future/PHYLACINE_1.2/blob/master/Data/Ranges/Current/Caprolagus_hispidus.tif",
+        "license": "CC-BY-4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+        "datasetVersion": "1.2.1",
+        "fetchedAt": "2026-12-14",
+        "matchMethod": "exact_binomial",
+        "externalTaxonKey": "Caprolagus_hispidus",
+        "matchedName": "Caprolagus hispidus",
+        "granularity": "96.5 km Behrmann equal-area grid vectorized to WGS84",
+        "citation": "Faurby, S., Davis, M., Pedersen, R. Ø., Schowanek, S. D., Antonelli, A., & Svenning, J.-C. (2018). PHYLACINE 1.2: The Phylogenetic Atlas of Mammal Macroecology. Ecology, 99(11), 2626. [Caprolagus hispidus; key: Caprolagus_hispidus]"
+      }
+    ],
+    "method": "96.5 km Behrmann equal-area grid vectorized to WGS84",
+    "updated": "2026-12-14"
+  },
+  "range": {
+    "type": "FeatureCollection",
+    "features": [
+      {
+        "type": "Feature",
+        "properties": {
+          "presence": "native",
+          "origin": "native",
+          "sourceId": "phylacine-1.2",
+          "geometryKind": "expert_polygon"
+        },
+        "geometry": {
+          "type": "Polygon",
+          "coordinates": [
+            [
+              [79, 28.27],
+              [80, 28.27],
+              [80, 27.42],
+              [81, 27.42],
+              [81, 26.57],
+              [84, 26.57],
+              [84, 25.74],
+              [93, 25.74],
+              [93, 27.42],
+              [85, 27.42],
+              [85, 28.27],
+              [83, 28.27],
+              [83, 29.12],
+              [79, 29.12],
+              [79, 28.27]
+            ]
+          ]
+        }
+      }
+    ]
+  }
+}

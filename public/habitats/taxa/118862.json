@@ -1,0 +1,84 @@
+{
+  "schemaVersion": 1,
+  "taxid": 118862,
+  "scientificName": "Eligmodontia puerulus",
+  "primarySource": "phylacine-1.2",
+  "geometryKind": "expert_polygon",
+  "bbox": [-72, -28.03, -65, -13.54],
+  "centroid": [-67.96, -20.29],
+  "summary": {
+    "areaKm2": 677668,
+    "bbox": [-72, -28.03, -65, -13.54],
+    "centroid": [-67.96, -20.29],
+    "realms": ["terrestrial"],
+    "realm": "terrestrial",
+    "iucnStatus": null,
+    "quality": "expert"
+  },
+  "provenance": {
+    "sources": [
+      {
+        "sourceId": "phylacine-1.2",
+        "role": "range",
+        "sourceName": "PHYLACINE 1.2.1 (Current Mammal Ranges)",
+        "shortLabel": "PHYLACINE 1.2",
+        "sourceUrl": "https://github.com/MegaPast2Future/PHYLACINE_1.2/blob/master/Data/Ranges/Current/Eligmodontia_puerulus.tif",
+        "license": "CC-BY-4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+        "datasetVersion": "1.2.1",
+        "fetchedAt": "2026-12-14",
+        "matchMethod": "exact_binomial",
+        "externalTaxonKey": "Eligmodontia_puerulus",
+        "matchedName": "Eligmodontia puerulus",
+        "granularity": "96.5 km Behrmann equal-area grid vectorized to WGS84",
+        "citation": "Faurby, S., Davis, M., Pedersen, R. Ø., Schowanek, S. D., Antonelli, A., & Svenning, J.-C. (2018). PHYLACINE 1.2: The Phylogenetic Atlas of Mammal Macroecology. Ecology, 99(11), 2626. [Eligmodontia puerulus; key: Eligmodontia_puerulus]"
+      }
+    ],
+    "method": "96.5 km Behrmann equal-area grid vectorized to WGS84",
+    "updated": "2026-12-14"
+  },
+  "range": {
+    "type": "FeatureCollection",
+    "features": [
+      {
+        "type": "Feature",
+        "properties": {
+          "presence": "native",
+          "origin": "native",
+          "sourceId": "phylacine-1.2",
+          "geometryKind": "expert_polygon"
+        },
+        "geometry": {
+          "type": "Polygon",
+          "coordinates": [
+            [
+              [-72, -16.65],
+              [-71, -16.65],
+              [-71, -19.02],
+              [-70, -19.02],
+              [-70, -20.61],
+              [-69, -20.61],
+              [-69, -27.19],
+              [-68, -27.19],
+              [-68, -28.03],
+              [-66, -28.03],
+              [-66, -24.68],
+              [-65, -24.68],
+              [-65, -17.43],
+              [-66, -17.43],
+              [-66, -15.87],
+              [-68, -15.87],
+              [-68, -15.09],
+              [-69, -15.09],
+              [-69, -14.31],
+              [-70, -14.31],
+              [-70, -13.54],
+              [-72, -13.54],
+              [-72, -16.65]
+            ]
+          ]
+        }
+      }
+    ]
+  }
+}

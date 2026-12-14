@@ -1,0 +1,90 @@
+{
+  "schemaVersion": 1,
+  "taxid": 1078804,
+  "scientificName": "Rhinolophus inops",
+  "primarySource": "phylacine-1.2",
+  "geometryKind": "expert_polygon",
+  "bbox": [119, 6.12, 126, 19.23],
+  "centroid": [122.62, 13.31],
+  "summary": {
+    "areaKm2": 473288,
+    "bbox": [119, 6.12, 126, 19.23],
+    "centroid": [122.62, 13.31],
+    "realms": ["terrestrial"],
+    "realm": "terrestrial",
+    "iucnStatus": null,
+    "quality": "expert"
+  },
+  "provenance": {
+    "sources": [
+      {
+        "sourceId": "phylacine-1.2",
+        "role": "range",
+        "sourceName": "PHYLACINE 1.2.1 (Current Mammal Ranges)",
+        "shortLabel": "PHYLACINE 1.2",
+        "sourceUrl": "https://github.com/MegaPast2Future/PHYLACINE_1.2/blob/master/Data/Ranges/Current/Rhinolophus_inops.tif",
+        "license": "CC-BY-4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+        "datasetVersion": "1.2.1",
+        "fetchedAt": "2026-12-14",
+        "matchMethod": "exact_binomial",
+        "externalTaxonKey": "Rhinolophus_inops",
+        "matchedName": "Rhinolophus inops",
+        "granularity": "96.5 km Behrmann equal-area grid vectorized to WGS84",
+        "citation": "Faurby, S., Davis, M., Pedersen, R. Ø., Schowanek, S. D., Antonelli, A., & Svenning, J.-C. (2018). PHYLACINE 1.2: The Phylogenetic Atlas of Mammal Macroecology. Ecology, 99(11), 2626. [Rhinolophus inops; key: Rhinolophus_inops]"
+      }
+    ],
+    "method": "96.5 km Behrmann equal-area grid vectorized to WGS84",
+    "updated": "2026-12-14"
+  },
+  "range": {
+    "type": "FeatureCollection",
+    "features": [
+      {
+        "type": "Feature",
+        "properties": {
+          "presence": "native",
+          "origin": "native",
+          "sourceId": "phylacine-1.2",
+          "geometryKind": "expert_polygon"
+        },
+        "geometry": {
+          "type": "Polygon",
+          "coordinates": [
+            [
+              [119, 14.52],
+              [120, 14.52],
+              [120, 12.98],
+              [123, 12.98],
+              [123, 12.21],
+              [124, 12.21],
+              [124, 11.44],
+              [122, 11.44],
+              [122, 8.39],
+              [124, 8.39],
+              [124, 7.63],
+              [125, 7.63],
+              [125, 6.12],
+              [126, 6.12],
+              [126, 8.39],
+              [125, 8.39],
+              [125, 9.91],
+              [126, 9.91],
+              [126, 11.44],
+              [125, 11.44],
+              [125, 14.52],
+              [123, 14.52],
+              [123, 18.44],
+              [122, 18.44],
+              [122, 19.23],
+              [120, 19.23],
+              [120, 16.86],
+              [119, 16.86],
+              [119, 14.52]
+            ]
+          ]
+        }
+      }
+    ]
+  }
+}

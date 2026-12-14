@@ -1,0 +1,117 @@
+{
+  "schemaVersion": 1,
+  "taxid": 81935,
+  "scientificName": "Leggadina forresti",
+  "primarySource": "phylacine-1.2",
+  "geometryKind": "expert_polygon",
+  "bbox": [128, -32.38, 147, -17.43],
+  "centroid": [137.67, -24.63],
+  "summary": {
+    "areaKm2": 2386540,
+    "bbox": [128, -32.38, 147, -17.43],
+    "centroid": [137.67, -24.63],
+    "realms": ["terrestrial"],
+    "realm": "terrestrial",
+    "iucnStatus": null,
+    "quality": "expert"
+  },
+  "provenance": {
+    "sources": [
+      {
+        "sourceId": "phylacine-1.2",
+        "role": "range",
+        "sourceName": "PHYLACINE 1.2.1 (Current Mammal Ranges)",
+        "shortLabel": "PHYLACINE 1.2",
+        "sourceUrl": "https://github.com/MegaPast2Future/PHYLACINE_1.2/blob/master/Data/Ranges/Current/Leggadina_forresti.tif",
+        "license": "CC-BY-4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+        "datasetVersion": "1.2.1",
+        "fetchedAt": "2026-12-14",
+        "matchMethod": "exact_binomial",
+        "externalTaxonKey": "Leggadina_forresti",
+        "matchedName": "Leggadina forresti",
+        "granularity": "96.5 km Behrmann equal-area grid vectorized to WGS84",
+        "citation": "Faurby, S., Davis, M., Pedersen, R. Ø., Schowanek, S. D., Antonelli, A., & Svenning, J.-C. (2018). PHYLACINE 1.2: The Phylogenetic Atlas of Mammal Macroecology. Ecology, 99(11), 2626. [Leggadina forresti; key: Leggadina_forresti]"
+      }
+    ],
+    "method": "96.5 km Behrmann equal-area grid vectorized to WGS84",
+    "updated": "2026-12-14"
+  },
+  "range": {
+    "type": "FeatureCollection",
+    "features": [
+      {
+        "type": "Feature",
+        "properties": {
+          "presence": "native",
+          "origin": "native",
+          "sourceId": "phylacine-1.2",
+          "geometryKind": "expert_polygon"
+        },
+        "geometry": {
+          "type": "Polygon",
+          "coordinates": [
+            [
+              [128, -27.19],
+              [129, -27.19],
+              [129, -28.03],
+              [130, -28.03],
+              [130, -28.89],
+              [132, -28.89],
+              [132, -29.75],
+              [134, -29.75],
+              [134, -30.62],
+              [136, -30.62],
+              [136, -31.49],
+              [138, -31.49],
+              [138, -32.38],
+              [144, -32.38],
+              [144, -29.75],
+              [145, -29.75],
+              [145, -28.03],
+              [146, -28.03],
+              [146, -25.51],
+              [147, -25.51],
+              [147, -23.04],
+              [146, -23.04],
+              [146, -20.61],
+              [145, -20.61],
+              [145, -19.81],
+              [144, -19.81],
+              [144, -19.02],
+              [143, -19.02],
+              [143, -18.22],
+              [142, -18.22],
+              [142, -17.43],
+              [138, -17.43],
+              [138, -18.22],
+              [137, -18.22],
+              [137, -19.02],
+              [136, -19.02],
+              [136, -18.22],
+              [134, -18.22],
+              [134, -17.43],
+              [132, -17.43],
+              [132, -18.22],
+              [131, -18.22],
+              [131, -19.02],
+              [130, -19.02],
+              [130, -20.61],
+              [129, -20.61],
+              [129, -23.04],
+              [128, -23.04],
+              [128, -27.19]
+            ],
+            [
+              [137, -28.03],
+              [137, -26.34],
+              [138, -26.34],
+              [138, -28.03],
+              [137, -28.03]
+            ]
+          ]
+        }
+      }
+    ]
+  }
+}

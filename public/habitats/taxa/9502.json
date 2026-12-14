@@ -1,0 +1,130 @@
+{
+  "schemaVersion": 1,
+  "taxid": 9502,
+  "scientificName": "Alouatta caraya",
+  "primarySource": "phylacine-1.2",
+  "geometryKind": "expert_polygon",
+  "bbox": [-68, -31.49, -41, -8.18],
+  "centroid": [-53.42, -17.7],
+  "summary": {
+    "areaKm2": 3676284,
+    "bbox": [-68, -31.49, -41, -8.18],
+    "centroid": [-53.42, -17.7],
+    "realms": ["terrestrial"],
+    "realm": "terrestrial",
+    "iucnStatus": null,
+    "quality": "expert"
+  },
+  "provenance": {
+    "sources": [
+      {
+        "sourceId": "phylacine-1.2",
+        "role": "range",
+        "sourceName": "PHYLACINE 1.2.1 (Current Mammal Ranges)",
+        "shortLabel": "PHYLACINE 1.2",
+        "sourceUrl": "https://github.com/MegaPast2Future/PHYLACINE_1.2/blob/master/Data/Ranges/Current/Alouatta_caraya.tif",
+        "license": "CC-BY-4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+        "datasetVersion": "1.2.1",
+        "fetchedAt": "2026-12-14",
+        "matchMethod": "exact_binomial",
+        "externalTaxonKey": "Alouatta_caraya",
+        "matchedName": "Alouatta caraya",
+        "granularity": "96.5 km Behrmann equal-area grid vectorized to WGS84",
+        "citation": "Faurby, S., Davis, M., Pedersen, R. Ø., Schowanek, S. D., Antonelli, A., & Svenning, J.-C. (2018). PHYLACINE 1.2: The Phylogenetic Atlas of Mammal Macroecology. Ecology, 99(11), 2626. [Alouatta caraya; key: Alouatta_caraya]"
+      }
+    ],
+    "method": "96.5 km Behrmann equal-area grid vectorized to WGS84",
+    "updated": "2026-12-14"
+  },
+  "range": {
+    "type": "FeatureCollection",
+    "features": [
+      {
+        "type": "Feature",
+        "properties": {
+          "presence": "native",
+          "origin": "native",
+          "sourceId": "phylacine-1.2",
+          "geometryKind": "expert_polygon"
+        },
+        "geometry": {
+          "type": "Polygon",
+          "coordinates": [
+            [
+              [-68, -15.87],
+              [-67, -15.87],
+              [-67, -16.65],
+              [-66, -16.65],
+              [-66, -17.43],
+              [-64, -17.43],
+              [-64, -18.22],
+              [-63, -18.22],
+              [-63, -20.61],
+              [-61, -20.61],
+              [-61, -19.81],
+              [-59, -19.81],
+              [-59, -23.04],
+              [-62, -23.04],
+              [-62, -23.86],
+              [-61, -23.86],
+              [-61, -25.51],
+              [-60, -25.51],
+              [-60, -29.75],
+              [-59, -29.75],
+              [-59, -31.49],
+              [-56, -31.49],
+              [-56, -30.62],
+              [-54, -30.62],
+              [-54, -29.75],
+              [-53, -29.75],
+              [-53, -28.03],
+              [-54, -28.03],
+              [-54, -23.86],
+              [-53, -23.86],
+              [-53, -23.04],
+              [-52, -23.04],
+              [-52, -22.22],
+              [-45, -22.22],
+              [-45, -21.42],
+              [-44, -21.42],
+              [-44, -19.81],
+              [-43, -19.81],
+              [-43, -17.43],
+              [-42, -17.43],
+              [-42, -15.09],
+              [-41, -15.09],
+              [-41, -13.54],
+              [-42, -13.54],
+              [-42, -8.94],
+              [-45, -8.94],
+              [-45, -8.18],
+              [-51, -8.18],
+              [-51, -8.94],
+              [-52, -8.94],
+              [-52, -9.7],
+              [-55, -9.7],
+              [-55, -11.23],
+              [-56, -11.23],
+              [-56, -12.77],
+              [-57, -12.77],
+              [-57, -15.09],
+              [-59, -15.09],
+              [-59, -14.31],
+              [-60, -14.31],
+              [-60, -12.77],
+              [-63, -12.77],
+              [-63, -12],
+              [-65, -12],
+              [-65, -11.23],
+              [-66, -11.23],
+              [-66, -13.54],
+              [-68, -13.54],
+              [-68, -15.87]
+            ]
+          ]
+        }
+      }
+    ]
+  }
+}

@@ -1,0 +1,112 @@
+{
+  "schemaVersion": 1,
+  "taxid": 56229,
+  "scientificName": "Ochrotomys nuttalli",
+  "primarySource": "phylacine-1.2",
+  "geometryKind": "expert_polygon",
+  "bbox": [-97, 25.74, -75, 40.09],
+  "centroid": [-86.09, 34.02],
+  "summary": {
+    "areaKm2": 1847011,
+    "bbox": [-97, 25.74, -75, 40.09],
+    "centroid": [-86.09, 34.02],
+    "realms": ["terrestrial"],
+    "realm": "terrestrial",
+    "iucnStatus": null,
+    "quality": "expert"
+  },
+  "provenance": {
+    "sources": [
+      {
+        "sourceId": "phylacine-1.2",
+        "role": "range",
+        "sourceName": "PHYLACINE 1.2.1 (Current Mammal Ranges)",
+        "shortLabel": "PHYLACINE 1.2",
+        "sourceUrl": "https://github.com/MegaPast2Future/PHYLACINE_1.2/blob/master/Data/Ranges/Current/Ochrotomys_nuttalli.tif",
+        "license": "CC-BY-4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+        "datasetVersion": "1.2.1",
+        "fetchedAt": "2026-12-14",
+        "matchMethod": "exact_binomial",
+        "externalTaxonKey": "Ochrotomys_nuttalli",
+        "matchedName": "Ochrotomys nuttalli",
+        "granularity": "96.5 km Behrmann equal-area grid vectorized to WGS84",
+        "citation": "Faurby, S., Davis, M., Pedersen, R. Ø., Schowanek, S. D., Antonelli, A., & Svenning, J.-C. (2018). PHYLACINE 1.2: The Phylogenetic Atlas of Mammal Macroecology. Ecology, 99(11), 2626. [Ochrotomys nuttalli; key: Ochrotomys_nuttalli]"
+      }
+    ],
+    "method": "96.5 km Behrmann equal-area grid vectorized to WGS84",
+    "updated": "2026-12-14"
+  },
+  "range": {
+    "type": "FeatureCollection",
+    "features": [
+      {
+        "type": "Feature",
+        "properties": {
+          "presence": "native",
+          "origin": "native",
+          "sourceId": "phylacine-1.2",
+          "geometryKind": "expert_polygon"
+        },
+        "geometry": {
+          "type": "Polygon",
+          "coordinates": [
+            [
+              [-97, 30.86],
+              [-96, 30.86],
+              [-96, 29.99],
+              [-92, 29.99],
+              [-92, 29.12],
+              [-89, 29.12],
+              [-89, 29.99],
+              [-86, 29.99],
+              [-86, 29.12],
+              [-84, 29.12],
+              [-84, 28.27],
+              [-83, 28.27],
+              [-83, 26.57],
+              [-82, 26.57],
+              [-82, 25.74],
+              [-81, 25.74],
+              [-81, 26.57],
+              [-80, 26.57],
+              [-80, 29.12],
+              [-81, 29.12],
+              [-81, 30.86],
+              [-80, 30.86],
+              [-80, 31.74],
+              [-79, 31.74],
+              [-79, 32.62],
+              [-78, 32.62],
+              [-78, 33.52],
+              [-77, 33.52],
+              [-77, 34.42],
+              [-75, 34.42],
+              [-75, 37.2],
+              [-76, 37.2],
+              [-76, 38.15],
+              [-78, 38.15],
+              [-78, 40.09],
+              [-79, 40.09],
+              [-79, 39.11],
+              [-85, 39.11],
+              [-85, 38.15],
+              [-88, 38.15],
+              [-88, 39.11],
+              [-93, 39.11],
+              [-93, 38.15],
+              [-94, 38.15],
+              [-94, 37.2],
+              [-95, 37.2],
+              [-95, 36.26],
+              [-96, 36.26],
+              [-96, 32.62],
+              [-97, 32.62],
+              [-97, 30.86]
+            ]
+          ]
+        }
+      }
+    ]
+  }
+}

@@ -1,0 +1,116 @@
+{
+  "schemaVersion": 1,
+  "taxid": 3369987,
+  "scientificName": "Funisciurus congicus",
+  "primarySource": "phylacine-1.2",
+  "geometryKind": "expert_polygon",
+  "bbox": [12, -21.42, 27, 2.36],
+  "centroid": [18.66, -7.63],
+  "summary": {
+    "areaKm2": 2190489,
+    "bbox": [12, -21.42, 27, 2.36],
+    "centroid": [18.66, -7.63],
+    "realms": ["terrestrial"],
+    "realm": "terrestrial",
+    "iucnStatus": null,
+    "quality": "expert"
+  },
+  "provenance": {
+    "sources": [
+      {
+        "sourceId": "phylacine-1.2",
+        "role": "range",
+        "sourceName": "PHYLACINE 1.2.1 (Current Mammal Ranges)",
+        "shortLabel": "PHYLACINE 1.2",
+        "sourceUrl": "https://github.com/MegaPast2Future/PHYLACINE_1.2/blob/master/Data/Ranges/Current/Funisciurus_congicus.tif",
+        "license": "CC-BY-4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+        "datasetVersion": "1.2.1",
+        "fetchedAt": "2026-12-14",
+        "matchMethod": "exact_binomial",
+        "externalTaxonKey": "Funisciurus_congicus",
+        "matchedName": "Funisciurus congicus",
+        "granularity": "96.5 km Behrmann equal-area grid vectorized to WGS84",
+        "citation": "Faurby, S., Davis, M., Pedersen, R. Ø., Schowanek, S. D., Antonelli, A., & Svenning, J.-C. (2018). PHYLACINE 1.2: The Phylogenetic Atlas of Mammal Macroecology. Ecology, 99(11), 2626. [Funisciurus congicus; key: Funisciurus_congicus]"
+      }
+    ],
+    "method": "96.5 km Behrmann equal-area grid vectorized to WGS84",
+    "updated": "2026-12-14"
+  },
+  "range": {
+    "type": "FeatureCollection",
+    "features": [
+      {
+        "type": "Feature",
+        "properties": {
+          "presence": "native",
+          "origin": "native",
+          "sourceId": "phylacine-1.2",
+          "geometryKind": "expert_polygon"
+        },
+        "geometry": {
+          "type": "Polygon",
+          "coordinates": [
+            [
+              [12, -17.43],
+              [13, -17.43],
+              [13, -19.81],
+              [14, -19.81],
+              [14, -21.42],
+              [15, -21.42],
+              [15, -20.61],
+              [18, -20.61],
+              [18, -19.81],
+              [19, -19.81],
+              [19, -18.22],
+              [18, -18.22],
+              [18, -15.87],
+              [17, -15.87],
+              [17, -9.7],
+              [18, -9.7],
+              [18, -8.18],
+              [21, -8.18],
+              [21, -7.43],
+              [22, -7.43],
+              [22, -8.18],
+              [25, -8.18],
+              [25, -8.94],
+              [27, -8.94],
+              [27, -3.65],
+              [26, -3.65],
+              [26, 0.85],
+              [25, 0.85],
+              [25, 1.6],
+              [24, 1.6],
+              [24, 2.36],
+              [19, 2.36],
+              [19, 1.6],
+              [18, 1.6],
+              [18, 0.1],
+              [17, 0.1],
+              [17, -0.65],
+              [16, -0.65],
+              [16, -3.65],
+              [15, -3.65],
+              [15, -4.41],
+              [14, -4.41],
+              [14, -5.16],
+              [13, -5.16],
+              [13, -5.91],
+              [12, -5.91],
+              [12, -8.18],
+              [13, -8.18],
+              [13, -8.94],
+              [12, -8.94],
+              [12, -9.7],
+              [13, -9.7],
+              [13, -12],
+              [12, -12],
+              [12, -17.43]
+            ]
+          ]
+        }
+      }
+    ]
+  }
+}

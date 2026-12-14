@@ -1,0 +1,92 @@
+{
+  "schemaVersion": 1,
+  "taxid": 3370418,
+  "scientificName": "Nycteris woodi",
+  "primarySource": "phylacine-1.2",
+  "geometryKind": "expert_polygon",
+  "bbox": [26, -23.04, 36, -12],
+  "centroid": [30.78, -17.41],
+  "summary": {
+    "areaKm2": 835318,
+    "bbox": [26, -23.04, 36, -12],
+    "centroid": [30.78, -17.41],
+    "realms": ["terrestrial"],
+    "realm": "terrestrial",
+    "iucnStatus": null,
+    "quality": "expert"
+  },
+  "provenance": {
+    "sources": [
+      {
+        "sourceId": "phylacine-1.2",
+        "role": "range",
+        "sourceName": "PHYLACINE 1.2.1 (Current Mammal Ranges)",
+        "shortLabel": "PHYLACINE 1.2",
+        "sourceUrl": "https://github.com/MegaPast2Future/PHYLACINE_1.2/blob/master/Data/Ranges/Current/Nycteris_woodi.tif",
+        "license": "CC-BY-4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+        "datasetVersion": "1.2.1",
+        "fetchedAt": "2026-12-14",
+        "matchMethod": "exact_binomial",
+        "externalTaxonKey": "Nycteris_woodi",
+        "matchedName": "Nycteris woodi",
+        "granularity": "96.5 km Behrmann equal-area grid vectorized to WGS84",
+        "citation": "Faurby, S., Davis, M., Pedersen, R. Ø., Schowanek, S. D., Antonelli, A., & Svenning, J.-C. (2018). PHYLACINE 1.2: The Phylogenetic Atlas of Mammal Macroecology. Ecology, 99(11), 2626. [Nycteris woodi; key: Nycteris_woodi]"
+      }
+    ],
+    "method": "96.5 km Behrmann equal-area grid vectorized to WGS84",
+    "updated": "2026-12-14"
+  },
+  "range": {
+    "type": "FeatureCollection",
+    "features": [
+      {
+        "type": "Feature",
+        "properties": {
+          "presence": "native",
+          "origin": "native",
+          "sourceId": "phylacine-1.2",
+          "geometryKind": "expert_polygon"
+        },
+        "geometry": {
+          "type": "Polygon",
+          "coordinates": [
+            [
+              [26, -19.81],
+              [27, -19.81],
+              [27, -21.42],
+              [28, -21.42],
+              [28, -23.04],
+              [32, -23.04],
+              [32, -22.22],
+              [33, -22.22],
+              [33, -18.22],
+              [34, -18.22],
+              [34, -17.43],
+              [35, -17.43],
+              [35, -16.65],
+              [36, -16.65],
+              [36, -15.87],
+              [35, -15.87],
+              [35, -12],
+              [32, -12],
+              [32, -12.77],
+              [29, -12.77],
+              [29, -13.54],
+              [28, -13.54],
+              [28, -15.09],
+              [27, -15.09],
+              [27, -15.87],
+              [28, -15.87],
+              [28, -16.65],
+              [27, -16.65],
+              [27, -17.43],
+              [26, -17.43],
+              [26, -19.81]
+            ]
+          ]
+        }
+      }
+    ]
+  }
+}

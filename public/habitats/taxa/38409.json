@@ -1,0 +1,76 @@
+{
+  "schemaVersion": 1,
+  "taxid": 38409,
+  "scientificName": "Perognathus inornatus",
+  "primarySource": "phylacine-1.2",
+  "geometryKind": "expert_polygon",
+  "bbox": [-123, 34.42, -117, 40.09],
+  "centroid": [-120.42, 36.87],
+  "summary": {
+    "areaKm2": 185781,
+    "bbox": [-123, 34.42, -117, 40.09],
+    "centroid": [-120.42, 36.87],
+    "realms": ["terrestrial"],
+    "realm": "terrestrial",
+    "iucnStatus": null,
+    "quality": "expert"
+  },
+  "provenance": {
+    "sources": [
+      {
+        "sourceId": "phylacine-1.2",
+        "role": "range",
+        "sourceName": "PHYLACINE 1.2.1 (Current Mammal Ranges)",
+        "shortLabel": "PHYLACINE 1.2",
+        "sourceUrl": "https://github.com/MegaPast2Future/PHYLACINE_1.2/blob/master/Data/Ranges/Current/Perognathus_inornatus.tif",
+        "license": "CC-BY-4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+        "datasetVersion": "1.2.1",
+        "fetchedAt": "2026-12-14",
+        "matchMethod": "exact_binomial",
+        "externalTaxonKey": "Perognathus_inornatus",
+        "matchedName": "Perognathus inornatus",
+        "granularity": "96.5 km Behrmann equal-area grid vectorized to WGS84",
+        "citation": "Faurby, S., Davis, M., Pedersen, R. Ø., Schowanek, S. D., Antonelli, A., & Svenning, J.-C. (2018). PHYLACINE 1.2: The Phylogenetic Atlas of Mammal Macroecology. Ecology, 99(11), 2626. [Perognathus inornatus; key: Perognathus_inornatus]"
+      }
+    ],
+    "method": "96.5 km Behrmann equal-area grid vectorized to WGS84",
+    "updated": "2026-12-14"
+  },
+  "range": {
+    "type": "FeatureCollection",
+    "features": [
+      {
+        "type": "Feature",
+        "properties": {
+          "presence": "native",
+          "origin": "native",
+          "sourceId": "phylacine-1.2",
+          "geometryKind": "expert_polygon"
+        },
+        "geometry": {
+          "type": "Polygon",
+          "coordinates": [
+            [
+              [-123, 37.2],
+              [-122, 37.2],
+              [-122, 35.34],
+              [-121, 35.34],
+              [-121, 34.42],
+              [-117, 34.42],
+              [-117, 36.26],
+              [-119, 36.26],
+              [-119, 37.2],
+              [-120, 37.2],
+              [-120, 39.11],
+              [-121, 39.11],
+              [-121, 40.09],
+              [-123, 40.09],
+              [-123, 37.2]
+            ]
+          ]
+        }
+      }
+    ]
+  }
+}

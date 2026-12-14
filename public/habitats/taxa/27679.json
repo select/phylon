@@ -1,0 +1,112 @@
+{
+  "schemaVersion": 1,
+  "taxid": 27679,
+  "scientificName": "Saimiri boliviensis",
+  "primarySource": "phylacine-1.2",
+  "geometryKind": "expert_polygon",
+  "bbox": [-78, -18.22, -61, -2.15],
+  "centroid": [-69.08, -10.1],
+  "summary": {
+    "areaKm2": 1800936,
+    "bbox": [-78, -18.22, -61, -2.15],
+    "centroid": [-69.08, -10.1],
+    "realms": ["terrestrial"],
+    "realm": "terrestrial",
+    "iucnStatus": null,
+    "quality": "expert"
+  },
+  "provenance": {
+    "sources": [
+      {
+        "sourceId": "phylacine-1.2",
+        "role": "range",
+        "sourceName": "PHYLACINE 1.2.1 (Current Mammal Ranges)",
+        "shortLabel": "PHYLACINE 1.2",
+        "sourceUrl": "https://github.com/MegaPast2Future/PHYLACINE_1.2/blob/master/Data/Ranges/Current/Saimiri_boliviensis.tif",
+        "license": "CC-BY-4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+        "datasetVersion": "1.2.1",
+        "fetchedAt": "2026-12-14",
+        "matchMethod": "exact_binomial",
+        "externalTaxonKey": "Saimiri_boliviensis",
+        "matchedName": "Saimiri boliviensis",
+        "granularity": "96.5 km Behrmann equal-area grid vectorized to WGS84",
+        "citation": "Faurby, S., Davis, M., Pedersen, R. Ø., Schowanek, S. D., Antonelli, A., & Svenning, J.-C. (2018). PHYLACINE 1.2: The Phylogenetic Atlas of Mammal Macroecology. Ecology, 99(11), 2626. [Saimiri boliviensis; key: Saimiri_boliviensis]"
+      }
+    ],
+    "method": "96.5 km Behrmann equal-area grid vectorized to WGS84",
+    "updated": "2026-12-14"
+  },
+  "range": {
+    "type": "FeatureCollection",
+    "features": [
+      {
+        "type": "Feature",
+        "properties": {
+          "presence": "native",
+          "origin": "native",
+          "sourceId": "phylacine-1.2",
+          "geometryKind": "expert_polygon"
+        },
+        "geometry": {
+          "type": "Polygon",
+          "coordinates": [
+            [
+              [-78, -8.94],
+              [-77, -8.94],
+              [-77, -10.47],
+              [-76, -10.47],
+              [-76, -12],
+              [-75, -12],
+              [-75, -12.77],
+              [-74, -12.77],
+              [-74, -13.54],
+              [-73, -13.54],
+              [-73, -14.31],
+              [-72, -14.31],
+              [-72, -15.09],
+              [-70, -15.09],
+              [-70, -15.87],
+              [-69, -15.87],
+              [-69, -16.65],
+              [-67, -16.65],
+              [-67, -17.43],
+              [-65, -17.43],
+              [-65, -18.22],
+              [-62, -18.22],
+              [-62, -15.87],
+              [-63, -15.87],
+              [-63, -12],
+              [-65, -12],
+              [-65, -9.7],
+              [-64, -9.7],
+              [-64, -5.91],
+              [-63, -5.91],
+              [-63, -5.16],
+              [-61, -5.16],
+              [-61, -3.65],
+              [-64, -3.65],
+              [-64, -2.9],
+              [-65, -2.9],
+              [-65, -2.15],
+              [-66, -2.15],
+              [-66, -2.9],
+              [-67, -2.9],
+              [-67, -4.41],
+              [-68, -4.41],
+              [-68, -5.91],
+              [-71, -5.91],
+              [-71, -6.67],
+              [-73, -6.67],
+              [-73, -4.41],
+              [-77, -4.41],
+              [-77, -6.67],
+              [-78, -6.67],
+              [-78, -8.94]
+            ]
+          ]
+        }
+      }
+    ]
+  }
+}

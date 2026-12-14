@@ -1,0 +1,79 @@
+{
+  "schemaVersion": 1,
+  "taxid": 148967,
+  "scientificName": "Paracrocidura maxima",
+  "primarySource": "phylacine-1.2",
+  "geometryKind": "expert_polygon",
+  "bbox": [28, -3.65, 31, 0.85],
+  "centroid": [29.07, -1.99],
+  "summary": {
+    "areaKm2": 83413,
+    "bbox": [28, -3.65, 31, 0.85],
+    "centroid": [29.07, -1.99],
+    "realms": ["terrestrial"],
+    "realm": "terrestrial",
+    "iucnStatus": null,
+    "quality": "expert"
+  },
+  "provenance": {
+    "sources": [
+      {
+        "sourceId": "phylacine-1.2",
+        "role": "range",
+        "sourceName": "PHYLACINE 1.2.1 (Current Mammal Ranges)",
+        "shortLabel": "PHYLACINE 1.2",
+        "sourceUrl": "https://github.com/MegaPast2Future/PHYLACINE_1.2/blob/master/Data/Ranges/Current/Paracrocidura_maxima.tif",
+        "license": "CC-BY-4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+        "datasetVersion": "1.2.1",
+        "fetchedAt": "2026-12-14",
+        "matchMethod": "exact_binomial",
+        "externalTaxonKey": "Paracrocidura_maxima",
+        "matchedName": "Paracrocidura maxima",
+        "granularity": "96.5 km Behrmann equal-area grid vectorized to WGS84",
+        "citation": "Faurby, S., Davis, M., Pedersen, R. Ø., Schowanek, S. D., Antonelli, A., & Svenning, J.-C. (2018). PHYLACINE 1.2: The Phylogenetic Atlas of Mammal Macroecology. Ecology, 99(11), 2626. [Paracrocidura maxima; key: Paracrocidura_maxima]"
+      }
+    ],
+    "method": "96.5 km Behrmann equal-area grid vectorized to WGS84",
+    "updated": "2026-12-14"
+  },
+  "range": {
+    "type": "FeatureCollection",
+    "features": [
+      {
+        "type": "Feature",
+        "properties": {
+          "presence": "native",
+          "origin": "native",
+          "sourceId": "phylacine-1.2",
+          "geometryKind": "expert_polygon"
+        },
+        "geometry": {
+          "type": "MultiPolygon",
+          "coordinates": [
+            [
+              [
+                [28, -2.9],
+                [29, -2.9],
+                [29, -3.65],
+                [30, -3.65],
+                [30, -0.65],
+                [28, -0.65],
+                [28, -2.9]
+              ]
+            ],
+            [
+              [
+                [29, 0.1],
+                [31, 0.1],
+                [31, 0.85],
+                [29, 0.85],
+                [29, 0.1]
+              ]
+            ]
+          ]
+        }
+      }
+    ]
+  }
+}

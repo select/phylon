@@ -1,0 +1,98 @@
+{
+  "schemaVersion": 1,
+  "taxid": 218789,
+  "scientificName": "Juliomys pictipes",
+  "primarySource": "phylacine-1.2",
+  "geometryKind": "expert_polygon",
+  "bbox": [-56, -28.89, -42, -19.81],
+  "centroid": [-48.93, -23.96],
+  "summary": {
+    "areaKm2": 696747,
+    "bbox": [-56, -28.89, -42, -19.81],
+    "centroid": [-48.93, -23.96],
+    "realms": ["terrestrial"],
+    "realm": "terrestrial",
+    "iucnStatus": null,
+    "quality": "expert"
+  },
+  "provenance": {
+    "sources": [
+      {
+        "sourceId": "phylacine-1.2",
+        "role": "range",
+        "sourceName": "PHYLACINE 1.2.1 (Current Mammal Ranges)",
+        "shortLabel": "PHYLACINE 1.2",
+        "sourceUrl": "https://github.com/MegaPast2Future/PHYLACINE_1.2/blob/master/Data/Ranges/Current/Juliomys_pictipes.tif",
+        "license": "CC-BY-4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+        "datasetVersion": "1.2.1",
+        "fetchedAt": "2026-12-14",
+        "matchMethod": "exact_binomial",
+        "externalTaxonKey": "Juliomys_pictipes",
+        "matchedName": "Juliomys pictipes",
+        "granularity": "96.5 km Behrmann equal-area grid vectorized to WGS84",
+        "citation": "Faurby, S., Davis, M., Pedersen, R. Ø., Schowanek, S. D., Antonelli, A., & Svenning, J.-C. (2018). PHYLACINE 1.2: The Phylogenetic Atlas of Mammal Macroecology. Ecology, 99(11), 2626. [Juliomys pictipes; key: Juliomys_pictipes]"
+      }
+    ],
+    "method": "96.5 km Behrmann equal-area grid vectorized to WGS84",
+    "updated": "2026-12-14"
+  },
+  "range": {
+    "type": "FeatureCollection",
+    "features": [
+      {
+        "type": "Feature",
+        "properties": {
+          "presence": "native",
+          "origin": "native",
+          "sourceId": "phylacine-1.2",
+          "geometryKind": "expert_polygon"
+        },
+        "geometry": {
+          "type": "Polygon",
+          "coordinates": [
+            [
+              [-56, -28.03],
+              [-54, -28.03],
+              [-54, -27.19],
+              [-52, -27.19],
+              [-52, -28.03],
+              [-51, -28.03],
+              [-51, -28.89],
+              [-48, -28.89],
+              [-48, -26.34],
+              [-49, -26.34],
+              [-49, -25.51],
+              [-48, -25.51],
+              [-48, -24.68],
+              [-47, -24.68],
+              [-47, -23.86],
+              [-45, -23.86],
+              [-45, -23.04],
+              [-42, -23.04],
+              [-42, -19.81],
+              [-46, -19.81],
+              [-46, -20.61],
+              [-49, -20.61],
+              [-49, -19.81],
+              [-50, -19.81],
+              [-50, -20.61],
+              [-51, -20.61],
+              [-51, -21.42],
+              [-52, -21.42],
+              [-52, -23.04],
+              [-51, -23.04],
+              [-51, -23.86],
+              [-52, -23.86],
+              [-52, -24.68],
+              [-55, -24.68],
+              [-55, -26.34],
+              [-56, -26.34],
+              [-56, -28.03]
+            ]
+          ]
+        }
+      }
+    ]
+  }
+}

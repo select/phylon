@@ -1,0 +1,130 @@
+{
+  "schemaVersion": 1,
+  "taxid": 302400,
+  "scientificName": "Cloeotis percivali",
+  "primarySource": "phylacine-1.2",
+  "geometryKind": "expert_polygon",
+  "bbox": [25, -28.89, 41, -2.15],
+  "centroid": [29.53, -22.24],
+  "summary": {
+    "areaKm2": 826170,
+    "bbox": [25, -28.89, 41, -2.15],
+    "centroid": [29.53, -22.24],
+    "realms": ["terrestrial"],
+    "realm": "terrestrial",
+    "iucnStatus": null,
+    "quality": "expert"
+  },
+  "provenance": {
+    "sources": [
+      {
+        "sourceId": "phylacine-1.2",
+        "role": "range",
+        "sourceName": "PHYLACINE 1.2.1 (Current Mammal Ranges)",
+        "shortLabel": "PHYLACINE 1.2",
+        "sourceUrl": "https://github.com/MegaPast2Future/PHYLACINE_1.2/blob/master/Data/Ranges/Current/Cloeotis_percivali.tif",
+        "license": "CC-BY-4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+        "datasetVersion": "1.2.1",
+        "fetchedAt": "2026-12-14",
+        "matchMethod": "exact_binomial",
+        "externalTaxonKey": "Cloeotis_percivali",
+        "matchedName": "Cloeotis percivali",
+        "granularity": "96.5 km Behrmann equal-area grid vectorized to WGS84",
+        "citation": "Faurby, S., Davis, M., Pedersen, R. Ø., Schowanek, S. D., Antonelli, A., & Svenning, J.-C. (2018). PHYLACINE 1.2: The Phylogenetic Atlas of Mammal Macroecology. Ecology, 99(11), 2626. [Cloeotis percivali; key: Cloeotis_percivali]"
+      }
+    ],
+    "method": "96.5 km Behrmann equal-area grid vectorized to WGS84",
+    "updated": "2026-12-14"
+  },
+  "range": {
+    "type": "FeatureCollection",
+    "features": [
+      {
+        "type": "Feature",
+        "properties": {
+          "presence": "native",
+          "origin": "native",
+          "sourceId": "phylacine-1.2",
+          "geometryKind": "expert_polygon"
+        },
+        "geometry": {
+          "type": "MultiPolygon",
+          "coordinates": [
+            [
+              [
+                [25, -25.51],
+                [27, -25.51],
+                [27, -26.34],
+                [30, -26.34],
+                [30, -28.03],
+                [31, -28.03],
+                [31, -28.89],
+                [33, -28.89],
+                [33, -25.51],
+                [32, -25.51],
+                [32, -20.61],
+                [33, -20.61],
+                [33, -19.81],
+                [34, -19.81],
+                [34, -18.22],
+                [32, -18.22],
+                [32, -17.43],
+                [31, -17.43],
+                [31, -16.65],
+                [29, -16.65],
+                [29, -15.87],
+                [27, -15.87],
+                [27, -18.22],
+                [28, -18.22],
+                [28, -19.81],
+                [27, -19.81],
+                [27, -20.61],
+                [26, -20.61],
+                [26, -22.22],
+                [25, -22.22],
+                [25, -25.51]
+              ]
+            ],
+            [
+              [
+                [26, -12],
+                [28, -12],
+                [28, -11.23],
+                [26, -11.23],
+                [26, -12]
+              ]
+            ],
+            [
+              [
+                [32, -15.09],
+                [33, -15.09],
+                [33, -13.54],
+                [32, -13.54],
+                [32, -15.09]
+              ]
+            ],
+            [
+              [
+                [39, -8.18],
+                [40, -8.18],
+                [40, -7.43],
+                [39, -7.43],
+                [39, -8.18]
+              ]
+            ],
+            [
+              [
+                [40, -2.9],
+                [41, -2.9],
+                [41, -2.15],
+                [40, -2.15],
+                [40, -2.9]
+              ]
+            ]
+          ]
+        }
+      }
+    ]
+  }
+}

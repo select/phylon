@@ -1,0 +1,76 @@
+{
+  "schemaVersion": 1,
+  "taxid": 480986,
+  "scientificName": "Thomomys idahoensis",
+  "primarySource": "phylacine-1.2",
+  "geometryKind": "expert_polygon",
+  "bbox": [-116, 41.07, -109, 47.36],
+  "centroid": [-112.18, 44.02],
+  "summary": {
+    "areaKm2": 222915,
+    "bbox": [-116, 41.07, -109, 47.36],
+    "centroid": [-112.18, 44.02],
+    "realms": ["terrestrial"],
+    "realm": "terrestrial",
+    "iucnStatus": null,
+    "quality": "expert"
+  },
+  "provenance": {
+    "sources": [
+      {
+        "sourceId": "phylacine-1.2",
+        "role": "range",
+        "sourceName": "PHYLACINE 1.2.1 (Current Mammal Ranges)",
+        "shortLabel": "PHYLACINE 1.2",
+        "sourceUrl": "https://github.com/MegaPast2Future/PHYLACINE_1.2/blob/master/Data/Ranges/Current/Thomomys_idahoensis.tif",
+        "license": "CC-BY-4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+        "datasetVersion": "1.2.1",
+        "fetchedAt": "2026-12-14",
+        "matchMethod": "exact_binomial",
+        "externalTaxonKey": "Thomomys_idahoensis",
+        "matchedName": "Thomomys idahoensis",
+        "granularity": "96.5 km Behrmann equal-area grid vectorized to WGS84",
+        "citation": "Faurby, S., Davis, M., Pedersen, R. Ø., Schowanek, S. D., Antonelli, A., & Svenning, J.-C. (2018). PHYLACINE 1.2: The Phylogenetic Atlas of Mammal Macroecology. Ecology, 99(11), 2626. [Thomomys idahoensis; key: Thomomys_idahoensis]"
+      }
+    ],
+    "method": "96.5 km Behrmann equal-area grid vectorized to WGS84",
+    "updated": "2026-12-14"
+  },
+  "range": {
+    "type": "FeatureCollection",
+    "features": [
+      {
+        "type": "Feature",
+        "properties": {
+          "presence": "native",
+          "origin": "native",
+          "sourceId": "phylacine-1.2",
+          "geometryKind": "expert_polygon"
+        },
+        "geometry": {
+          "type": "Polygon",
+          "coordinates": [
+            [
+              [-116, 44.14],
+              [-114, 44.14],
+              [-114, 42.08],
+              [-112, 42.08],
+              [-112, 41.07],
+              [-109, 41.07],
+              [-109, 43.1],
+              [-110, 43.1],
+              [-110, 46.27],
+              [-114, 46.27],
+              [-114, 47.36],
+              [-115, 47.36],
+              [-115, 45.19],
+              [-116, 45.19],
+              [-116, 44.14]
+            ]
+          ]
+        }
+      }
+    ]
+  }
+}

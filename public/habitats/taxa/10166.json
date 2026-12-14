@@ -1,0 +1,86 @@
+{
+  "schemaVersion": 1,
+  "taxid": 10166,
+  "scientificName": "Ctenodactylus gundi",
+  "primarySource": "phylacine-1.2",
+  "geometryKind": "expert_polygon",
+  "bbox": [-5, 30.86, 13, 36.26],
+  "centroid": [4.79, 33.02],
+  "summary": {
+    "areaKm2": 342680,
+    "bbox": [-5, 30.86, 13, 36.26],
+    "centroid": [4.79, 33.02],
+    "realms": ["terrestrial"],
+    "realm": "terrestrial",
+    "iucnStatus": null,
+    "quality": "expert"
+  },
+  "provenance": {
+    "sources": [
+      {
+        "sourceId": "phylacine-1.2",
+        "role": "range",
+        "sourceName": "PHYLACINE 1.2.1 (Current Mammal Ranges)",
+        "shortLabel": "PHYLACINE 1.2",
+        "sourceUrl": "https://github.com/MegaPast2Future/PHYLACINE_1.2/blob/master/Data/Ranges/Current/Ctenodactylus_gundi.tif",
+        "license": "CC-BY-4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+        "datasetVersion": "1.2.1",
+        "fetchedAt": "2026-12-14",
+        "matchMethod": "exact_binomial",
+        "externalTaxonKey": "Ctenodactylus_gundi",
+        "matchedName": "Ctenodactylus gundi",
+        "granularity": "96.5 km Behrmann equal-area grid vectorized to WGS84",
+        "citation": "Faurby, S., Davis, M., Pedersen, R. Ø., Schowanek, S. D., Antonelli, A., & Svenning, J.-C. (2018). PHYLACINE 1.2: The Phylogenetic Atlas of Mammal Macroecology. Ecology, 99(11), 2626. [Ctenodactylus gundi; key: Ctenodactylus_gundi]"
+      }
+    ],
+    "method": "96.5 km Behrmann equal-area grid vectorized to WGS84",
+    "updated": "2026-12-14"
+  },
+  "range": {
+    "type": "FeatureCollection",
+    "features": [
+      {
+        "type": "Feature",
+        "properties": {
+          "presence": "native",
+          "origin": "native",
+          "sourceId": "phylacine-1.2",
+          "geometryKind": "expert_polygon"
+        },
+        "geometry": {
+          "type": "Polygon",
+          "coordinates": [
+            [
+              [-5, 31.74],
+              [5, 31.74],
+              [5, 32.62],
+              [9, 32.62],
+              [9, 31.74],
+              [10, 31.74],
+              [10, 30.86],
+              [12, 30.86],
+              [12, 31.74],
+              [13, 31.74],
+              [13, 32.62],
+              [11, 32.62],
+              [11, 36.26],
+              [9, 36.26],
+              [9, 34.42],
+              [8, 34.42],
+              [8, 33.52],
+              [2, 33.52],
+              [2, 32.62],
+              [-2, 32.62],
+              [-2, 34.42],
+              [-4, 34.42],
+              [-4, 33.52],
+              [-5, 33.52],
+              [-5, 31.74]
+            ]
+          ]
+        }
+      }
+    ]
+  }
+}

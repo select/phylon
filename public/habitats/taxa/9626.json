@@ -1,0 +1,124 @@
+{
+  "schemaVersion": 1,
+  "taxid": 9626,
+  "scientificName": "Vulpes chama",
+  "primarySource": "phylacine-1.2",
+  "geometryKind": "expert_polygon",
+  "bbox": [11, -35.09, 32, -14.31],
+  "centroid": [21.91, -25.74],
+  "summary": {
+    "areaKm2": 2543604,
+    "bbox": [11, -35.09, 32, -14.31],
+    "centroid": [21.91, -25.74],
+    "realms": ["terrestrial"],
+    "realm": "terrestrial",
+    "iucnStatus": null,
+    "quality": "expert"
+  },
+  "provenance": {
+    "sources": [
+      {
+        "sourceId": "phylacine-1.2",
+        "role": "range",
+        "sourceName": "PHYLACINE 1.2.1 (Current Mammal Ranges)",
+        "shortLabel": "PHYLACINE 1.2",
+        "sourceUrl": "https://github.com/MegaPast2Future/PHYLACINE_1.2/blob/master/Data/Ranges/Current/Vulpes_chama.tif",
+        "license": "CC-BY-4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+        "datasetVersion": "1.2.1",
+        "fetchedAt": "2026-12-14",
+        "matchMethod": "exact_binomial",
+        "externalTaxonKey": "Vulpes_chama",
+        "matchedName": "Vulpes chama",
+        "granularity": "96.5 km Behrmann equal-area grid vectorized to WGS84",
+        "citation": "Faurby, S., Davis, M., Pedersen, R. Ø., Schowanek, S. D., Antonelli, A., & Svenning, J.-C. (2018). PHYLACINE 1.2: The Phylogenetic Atlas of Mammal Macroecology. Ecology, 99(11), 2626. [Vulpes chama; key: Vulpes_chama]"
+      }
+    ],
+    "method": "96.5 km Behrmann equal-area grid vectorized to WGS84",
+    "updated": "2026-12-14"
+  },
+  "range": {
+    "type": "FeatureCollection",
+    "features": [
+      {
+        "type": "Feature",
+        "properties": {
+          "presence": "native",
+          "origin": "native",
+          "sourceId": "phylacine-1.2",
+          "geometryKind": "expert_polygon"
+        },
+        "geometry": {
+          "type": "Polygon",
+          "coordinates": [
+            [
+              [11, -17.43],
+              [12, -17.43],
+              [12, -19.02],
+              [13, -19.02],
+              [13, -20.61],
+              [14, -20.61],
+              [14, -22.22],
+              [15, -22.22],
+              [15, -27.19],
+              [16, -27.19],
+              [16, -29.75],
+              [17, -29.75],
+              [17, -31.49],
+              [18, -31.49],
+              [18, -32.38],
+              [17, -32.38],
+              [17, -33.27],
+              [18, -33.27],
+              [18, -34.17],
+              [19, -34.17],
+              [19, -35.09],
+              [22, -35.09],
+              [22, -34.17],
+              [25, -34.17],
+              [25, -33.27],
+              [26, -33.27],
+              [26, -34.17],
+              [27, -34.17],
+              [27, -33.27],
+              [28, -33.27],
+              [28, -32.38],
+              [29, -32.38],
+              [29, -30.62],
+              [30, -30.62],
+              [30, -29.75],
+              [31, -29.75],
+              [31, -28.89],
+              [32, -28.89],
+              [32, -24.68],
+              [31, -24.68],
+              [31, -23.86],
+              [30, -23.86],
+              [30, -23.04],
+              [29, -23.04],
+              [29, -21.42],
+              [26, -21.42],
+              [26, -19.81],
+              [23, -19.81],
+              [23, -19.02],
+              [21, -19.02],
+              [21, -18.22],
+              [16, -18.22],
+              [16, -17.43],
+              [15, -17.43],
+              [15, -16.65],
+              [14, -16.65],
+              [14, -15.87],
+              [13, -15.87],
+              [13, -14.31],
+              [12, -14.31],
+              [12, -15.09],
+              [11, -15.09],
+              [11, -17.43]
+            ]
+          ]
+        }
+      }
+    ]
+  }
+}

@@ -1,0 +1,80 @@
+{
+  "schemaVersion": 1,
+  "taxid": 258242,
+  "scientificName": "Lepus coreanus",
+  "primarySource": "phylacine-1.2",
+  "geometryKind": "expert_polygon",
+  "bbox": [124, 33.52, 131, 43.1],
+  "centroid": [127.48, 38.48],
+  "summary": {
+    "areaKm2": 399267,
+    "bbox": [124, 33.52, 131, 43.1],
+    "centroid": [127.48, 38.48],
+    "realms": ["terrestrial"],
+    "realm": "terrestrial",
+    "iucnStatus": null,
+    "quality": "expert"
+  },
+  "provenance": {
+    "sources": [
+      {
+        "sourceId": "phylacine-1.2",
+        "role": "range",
+        "sourceName": "PHYLACINE 1.2.1 (Current Mammal Ranges)",
+        "shortLabel": "PHYLACINE 1.2",
+        "sourceUrl": "https://github.com/MegaPast2Future/PHYLACINE_1.2/blob/master/Data/Ranges/Current/Lepus_coreanus.tif",
+        "license": "CC-BY-4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+        "datasetVersion": "1.2.1",
+        "fetchedAt": "2026-12-14",
+        "matchMethod": "exact_binomial",
+        "externalTaxonKey": "Lepus_coreanus",
+        "matchedName": "Lepus coreanus",
+        "granularity": "96.5 km Behrmann equal-area grid vectorized to WGS84",
+        "citation": "Faurby, S., Davis, M., Pedersen, R. Ø., Schowanek, S. D., Antonelli, A., & Svenning, J.-C. (2018). PHYLACINE 1.2: The Phylogenetic Atlas of Mammal Macroecology. Ecology, 99(11), 2626. [Lepus coreanus; key: Lepus_coreanus]"
+      }
+    ],
+    "method": "96.5 km Behrmann equal-area grid vectorized to WGS84",
+    "updated": "2026-12-14"
+  },
+  "range": {
+    "type": "FeatureCollection",
+    "features": [
+      {
+        "type": "Feature",
+        "properties": {
+          "presence": "native",
+          "origin": "native",
+          "sourceId": "phylacine-1.2",
+          "geometryKind": "expert_polygon"
+        },
+        "geometry": {
+          "type": "Polygon",
+          "coordinates": [
+            [
+              [124, 37.2],
+              [126, 37.2],
+              [126, 33.52],
+              [128, 33.52],
+              [128, 34.42],
+              [130, 34.42],
+              [130, 38.15],
+              [129, 38.15],
+              [129, 40.09],
+              [130, 40.09],
+              [130, 41.07],
+              [131, 41.07],
+              [131, 43.1],
+              [129, 43.1],
+              [129, 42.08],
+              [126, 42.08],
+              [126, 41.07],
+              [124, 41.07],
+              [124, 37.2]
+            ]
+          ]
+        }
+      }
+    ]
+  }
+}

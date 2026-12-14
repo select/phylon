@@ -1,0 +1,110 @@
+{
+  "schemaVersion": 1,
+  "taxid": 9284,
+  "scientificName": "Antechinus swainsonii",
+  "primarySource": "phylacine-1.2",
+  "geometryKind": "expert_polygon",
+  "bbox": [141, -43.85, 154, -27.19],
+  "centroid": [148.28, -36],
+  "summary": {
+    "areaKm2": 705605,
+    "bbox": [141, -43.85, 154, -27.19],
+    "centroid": [148.28, -36],
+    "realms": ["terrestrial"],
+    "realm": "terrestrial",
+    "iucnStatus": null,
+    "quality": "expert"
+  },
+  "provenance": {
+    "sources": [
+      {
+        "sourceId": "phylacine-1.2",
+        "role": "range",
+        "sourceName": "PHYLACINE 1.2.1 (Current Mammal Ranges)",
+        "shortLabel": "PHYLACINE 1.2",
+        "sourceUrl": "https://github.com/MegaPast2Future/PHYLACINE_1.2/blob/master/Data/Ranges/Current/Antechinus_swainsonii.tif",
+        "license": "CC-BY-4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+        "datasetVersion": "1.2.1",
+        "fetchedAt": "2026-12-14",
+        "matchMethod": "exact_binomial",
+        "externalTaxonKey": "Antechinus_swainsonii",
+        "matchedName": "Antechinus swainsonii",
+        "granularity": "96.5 km Behrmann equal-area grid vectorized to WGS84",
+        "citation": "Faurby, S., Davis, M., Pedersen, R. Ø., Schowanek, S. D., Antonelli, A., & Svenning, J.-C. (2018). PHYLACINE 1.2: The Phylogenetic Atlas of Mammal Macroecology. Ecology, 99(11), 2626. [Antechinus swainsonii; key: Antechinus_swainsonii]"
+      }
+    ],
+    "method": "96.5 km Behrmann equal-area grid vectorized to WGS84",
+    "updated": "2026-12-14"
+  },
+  "range": {
+    "type": "FeatureCollection",
+    "features": [
+      {
+        "type": "Feature",
+        "properties": {
+          "presence": "native",
+          "origin": "native",
+          "sourceId": "phylacine-1.2",
+          "geometryKind": "expert_polygon"
+        },
+        "geometry": {
+          "type": "Polygon",
+          "coordinates": [
+            [
+              [141, -38.85],
+              [144, -38.85],
+              [144, -37.89],
+              [145, -37.89],
+              [145, -38.85],
+              [146, -38.85],
+              [146, -39.82],
+              [144, -39.82],
+              [144, -41.8],
+              [145, -41.8],
+              [145, -43.85],
+              [148, -43.85],
+              [148, -42.82],
+              [149, -42.82],
+              [149, -40.8],
+              [148, -40.8],
+              [148, -39.82],
+              [147, -39.82],
+              [147, -38.85],
+              [148, -38.85],
+              [148, -37.89],
+              [151, -37.89],
+              [151, -34.17],
+              [152, -34.17],
+              [152, -33.27],
+              [153, -33.27],
+              [153, -31.49],
+              [154, -31.49],
+              [154, -27.19],
+              [152, -27.19],
+              [152, -28.03],
+              [151, -28.03],
+              [151, -30.62],
+              [150, -30.62],
+              [150, -31.49],
+              [149, -31.49],
+              [149, -32.38],
+              [148, -32.38],
+              [148, -35.09],
+              [147, -35.09],
+              [147, -36.01],
+              [145, -36.01],
+              [145, -36.94],
+              [144, -36.94],
+              [144, -36.01],
+              [142, -36.01],
+              [142, -36.94],
+              [141, -36.94],
+              [141, -38.85]
+            ]
+          ]
+        }
+      }
+    ]
+  }
+}

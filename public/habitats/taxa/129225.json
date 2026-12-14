@@ -1,0 +1,82 @@
+{
+  "schemaVersion": 1,
+  "taxid": 129225,
+  "scientificName": "Cephalophus jentinki",
+  "primarySource": "phylacine-1.2",
+  "geometryKind": "expert_polygon",
+  "bbox": [-14, 4.61, -6, 9.91],
+  "centroid": [-9.7, 7.08],
+  "summary": {
+    "areaKm2": 241402,
+    "bbox": [-14, 4.61, -6, 9.91],
+    "centroid": [-9.7, 7.08],
+    "realms": ["terrestrial"],
+    "realm": "terrestrial",
+    "iucnStatus": null,
+    "quality": "expert"
+  },
+  "provenance": {
+    "sources": [
+      {
+        "sourceId": "phylacine-1.2",
+        "role": "range",
+        "sourceName": "PHYLACINE 1.2.1 (Current Mammal Ranges)",
+        "shortLabel": "PHYLACINE 1.2",
+        "sourceUrl": "https://github.com/MegaPast2Future/PHYLACINE_1.2/blob/master/Data/Ranges/Current/Cephalophus_jentinki.tif",
+        "license": "CC-BY-4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+        "datasetVersion": "1.2.1",
+        "fetchedAt": "2026-12-14",
+        "matchMethod": "exact_binomial",
+        "externalTaxonKey": "Cephalophus_jentinki",
+        "matchedName": "Cephalophus jentinki",
+        "granularity": "96.5 km Behrmann equal-area grid vectorized to WGS84",
+        "citation": "Faurby, S., Davis, M., Pedersen, R. Ø., Schowanek, S. D., Antonelli, A., & Svenning, J.-C. (2018). PHYLACINE 1.2: The Phylogenetic Atlas of Mammal Macroecology. Ecology, 99(11), 2626. [Cephalophus jentinki; key: Cephalophus_jentinki]"
+      }
+    ],
+    "method": "96.5 km Behrmann equal-area grid vectorized to WGS84",
+    "updated": "2026-12-14"
+  },
+  "range": {
+    "type": "FeatureCollection",
+    "features": [
+      {
+        "type": "Feature",
+        "properties": {
+          "presence": "native",
+          "origin": "native",
+          "sourceId": "phylacine-1.2",
+          "geometryKind": "expert_polygon"
+        },
+        "geometry": {
+          "type": "Polygon",
+          "coordinates": [
+            [
+              [-14, 7.63],
+              [-12, 7.63],
+              [-12, 6.88],
+              [-10, 6.88],
+              [-10, 4.61],
+              [-6, 4.61],
+              [-6, 6.12],
+              [-7, 6.12],
+              [-7, 6.88],
+              [-8, 6.88],
+              [-8, 8.39],
+              [-9, 8.39],
+              [-9, 9.15],
+              [-11, 9.15],
+              [-11, 9.91],
+              [-12, 9.91],
+              [-12, 8.39],
+              [-13, 8.39],
+              [-13, 9.15],
+              [-14, 9.15],
+              [-14, 7.63]
+            ]
+          ]
+        }
+      }
+    ]
+  }
+}

@@ -1,0 +1,108 @@
+{
+  "schemaVersion": 1,
+  "taxid": 1267393,
+  "scientificName": "Eolagurus przewalskii",
+  "primarySource": "phylacine-1.2",
+  "geometryKind": "expert_polygon",
+  "bbox": [90, 35.34, 116, 49.63],
+  "centroid": [100.8, 42.38],
+  "summary": {
+    "areaKm2": 1476605,
+    "bbox": [90, 35.34, 116, 49.63],
+    "centroid": [100.8, 42.38],
+    "realms": ["terrestrial"],
+    "realm": "terrestrial",
+    "iucnStatus": null,
+    "quality": "expert"
+  },
+  "provenance": {
+    "sources": [
+      {
+        "sourceId": "phylacine-1.2",
+        "role": "range",
+        "sourceName": "PHYLACINE 1.2.1 (Current Mammal Ranges)",
+        "shortLabel": "PHYLACINE 1.2",
+        "sourceUrl": "https://github.com/MegaPast2Future/PHYLACINE_1.2/blob/master/Data/Ranges/Current/Eolagurus_przewalskii.tif",
+        "license": "CC-BY-4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+        "datasetVersion": "1.2.1",
+        "fetchedAt": "2026-12-14",
+        "matchMethod": "exact_binomial",
+        "externalTaxonKey": "Eolagurus_przewalskii",
+        "matchedName": "Eolagurus przewalskii",
+        "granularity": "96.5 km Behrmann equal-area grid vectorized to WGS84",
+        "citation": "Faurby, S., Davis, M., Pedersen, R. Ø., Schowanek, S. D., Antonelli, A., & Svenning, J.-C. (2018). PHYLACINE 1.2: The Phylogenetic Atlas of Mammal Macroecology. Ecology, 99(11), 2626. [Eolagurus przewalskii; key: Eolagurus_przewalskii]"
+      }
+    ],
+    "method": "96.5 km Behrmann equal-area grid vectorized to WGS84",
+    "updated": "2026-12-14"
+  },
+  "range": {
+    "type": "FeatureCollection",
+    "features": [
+      {
+        "type": "Feature",
+        "properties": {
+          "presence": "native",
+          "origin": "native",
+          "sourceId": "phylacine-1.2",
+          "geometryKind": "expert_polygon"
+        },
+        "geometry": {
+          "type": "Polygon",
+          "coordinates": [
+            [
+              [90, 37.2],
+              [91, 37.2],
+              [91, 36.26],
+              [93, 36.26],
+              [93, 35.34],
+              [99, 35.34],
+              [99, 37.2],
+              [97, 37.2],
+              [97, 38.15],
+              [96, 38.15],
+              [96, 39.11],
+              [100, 39.11],
+              [100, 42.08],
+              [101, 42.08],
+              [101, 41.07],
+              [105, 41.07],
+              [105, 40.09],
+              [111, 40.09],
+              [111, 41.07],
+              [115, 41.07],
+              [115, 43.1],
+              [116, 43.1],
+              [116, 44.14],
+              [113, 44.14],
+              [113, 45.19],
+              [110, 45.19],
+              [110, 46.27],
+              [107, 46.27],
+              [107, 45.19],
+              [104, 45.19],
+              [104, 46.27],
+              [98, 46.27],
+              [98, 47.36],
+              [96, 47.36],
+              [96, 48.48],
+              [95, 48.48],
+              [95, 49.63],
+              [92, 49.63],
+              [92, 46.27],
+              [93, 46.27],
+              [93, 45.19],
+              [95, 45.19],
+              [95, 42.08],
+              [92, 42.08],
+              [92, 40.09],
+              [90, 40.09],
+              [90, 37.2]
+            ]
+          ]
+        }
+      }
+    ]
+  }
+}

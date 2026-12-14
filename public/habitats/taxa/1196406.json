@@ -1,0 +1,74 @@
+{
+  "schemaVersion": 1,
+  "taxid": 1196406,
+  "scientificName": "Sorex emarginatus",
+  "primarySource": "phylacine-1.2",
+  "geometryKind": "expert_polygon",
+  "bbox": [-106, 20.03, -102, 24.08],
+  "centroid": [-103.89, 22.05],
+  "summary": {
+    "areaKm2": 120650,
+    "bbox": [-106, 20.03, -102, 24.08],
+    "centroid": [-103.89, 22.05],
+    "realms": ["terrestrial"],
+    "realm": "terrestrial",
+    "iucnStatus": null,
+    "quality": "expert"
+  },
+  "provenance": {
+    "sources": [
+      {
+        "sourceId": "phylacine-1.2",
+        "role": "range",
+        "sourceName": "PHYLACINE 1.2.1 (Current Mammal Ranges)",
+        "shortLabel": "PHYLACINE 1.2",
+        "sourceUrl": "https://github.com/MegaPast2Future/PHYLACINE_1.2/blob/master/Data/Ranges/Current/Sorex_emarginatus.tif",
+        "license": "CC-BY-4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+        "datasetVersion": "1.2.1",
+        "fetchedAt": "2026-12-14",
+        "matchMethod": "exact_binomial",
+        "externalTaxonKey": "Sorex_emarginatus",
+        "matchedName": "Sorex emarginatus",
+        "granularity": "96.5 km Behrmann equal-area grid vectorized to WGS84",
+        "citation": "Faurby, S., Davis, M., Pedersen, R. Ø., Schowanek, S. D., Antonelli, A., & Svenning, J.-C. (2018). PHYLACINE 1.2: The Phylogenetic Atlas of Mammal Macroecology. Ecology, 99(11), 2626. [Sorex emarginatus; key: Sorex_emarginatus]"
+      }
+    ],
+    "method": "96.5 km Behrmann equal-area grid vectorized to WGS84",
+    "updated": "2026-12-14"
+  },
+  "range": {
+    "type": "FeatureCollection",
+    "features": [
+      {
+        "type": "Feature",
+        "properties": {
+          "presence": "native",
+          "origin": "native",
+          "sourceId": "phylacine-1.2",
+          "geometryKind": "expert_polygon"
+        },
+        "geometry": {
+          "type": "Polygon",
+          "coordinates": [
+            [
+              [-106, 22.45],
+              [-105, 22.45],
+              [-105, 20.83],
+              [-104, 20.83],
+              [-104, 20.03],
+              [-102, 20.03],
+              [-102, 22.45],
+              [-103, 22.45],
+              [-103, 23.26],
+              [-104, 23.26],
+              [-104, 24.08],
+              [-106, 24.08],
+              [-106, 22.45]
+            ]
+          ]
+        }
+      }
+    ]
+  }
+}

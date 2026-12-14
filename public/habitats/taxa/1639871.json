@@ -1,0 +1,128 @@
+{
+  "schemaVersion": 1,
+  "taxid": 1639871,
+  "scientificName": "Ratufa indica",
+  "primarySource": "phylacine-1.2",
+  "geometryKind": "expert_polygon",
+  "bbox": [72, 7.63, 87, 23.26],
+  "centroid": [80.97, 20.22],
+  "summary": {
+    "areaKm2": 891510,
+    "bbox": [72, 7.63, 87, 23.26],
+    "centroid": [80.97, 20.22],
+    "realms": ["terrestrial"],
+    "realm": "terrestrial",
+    "iucnStatus": null,
+    "quality": "expert"
+  },
+  "provenance": {
+    "sources": [
+      {
+        "sourceId": "phylacine-1.2",
+        "role": "range",
+        "sourceName": "PHYLACINE 1.2.1 (Current Mammal Ranges)",
+        "shortLabel": "PHYLACINE 1.2",
+        "sourceUrl": "https://github.com/MegaPast2Future/PHYLACINE_1.2/blob/master/Data/Ranges/Current/Ratufa_indica.tif",
+        "license": "CC-BY-4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+        "datasetVersion": "1.2.1",
+        "fetchedAt": "2026-12-14",
+        "matchMethod": "exact_binomial",
+        "externalTaxonKey": "Ratufa_indica",
+        "matchedName": "Ratufa indica",
+        "granularity": "96.5 km Behrmann equal-area grid vectorized to WGS84",
+        "citation": "Faurby, S., Davis, M., Pedersen, R. Ø., Schowanek, S. D., Antonelli, A., & Svenning, J.-C. (2018). PHYLACINE 1.2: The Phylogenetic Atlas of Mammal Macroecology. Ecology, 99(11), 2626. [Ratufa indica; key: Ratufa_indica]"
+      }
+    ],
+    "method": "96.5 km Behrmann equal-area grid vectorized to WGS84",
+    "updated": "2026-12-14"
+  },
+  "range": {
+    "type": "FeatureCollection",
+    "features": [
+      {
+        "type": "Feature",
+        "properties": {
+          "presence": "native",
+          "origin": "native",
+          "sourceId": "phylacine-1.2",
+          "geometryKind": "expert_polygon"
+        },
+        "geometry": {
+          "type": "MultiPolygon",
+          "coordinates": [
+            [
+              [
+                [72, 20.03],
+                [73, 20.03],
+                [73, 15.3],
+                [74, 15.3],
+                [74, 12.98],
+                [75, 12.98],
+                [75, 9.91],
+                [76, 9.91],
+                [76, 7.63],
+                [78, 7.63],
+                [78, 12.21],
+                [76, 12.21],
+                [76, 16.08],
+                [75, 16.08],
+                [75, 20.03],
+                [74, 20.03],
+                [74, 20.83],
+                [72, 20.83],
+                [72, 20.03]
+              ]
+            ],
+            [
+              [
+                [75, 20.03],
+                [78, 20.03],
+                [78, 18.44],
+                [79, 18.44],
+                [79, 17.65],
+                [80, 17.65],
+                [80, 16.86],
+                [83, 16.86],
+                [83, 17.65],
+                [84, 17.65],
+                [84, 19.23],
+                [86, 19.23],
+                [86, 20.03],
+                [87, 20.03],
+                [87, 22.45],
+                [84, 22.45],
+                [84, 20.83],
+                [83, 20.83],
+                [83, 19.23],
+                [82, 19.23],
+                [82, 20.03],
+                [80, 20.03],
+                [80, 20.83],
+                [81, 20.83],
+                [81, 21.64],
+                [80, 21.64],
+                [80, 23.26],
+                [77, 23.26],
+                [77, 22.45],
+                [76, 22.45],
+                [76, 21.64],
+                [75, 21.64],
+                [75, 20.03]
+              ]
+            ],
+            [
+              [
+                [78, 12.98],
+                [80, 12.98],
+                [80, 16.86],
+                [78, 16.86],
+                [78, 12.98]
+              ]
+            ]
+          ]
+        }
+      }
+    ]
+  }
+}

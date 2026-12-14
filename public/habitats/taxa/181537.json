@@ -1,0 +1,108 @@
+{
+  "schemaVersion": 1,
+  "taxid": 181537,
+  "scientificName": "Galea spixii",
+  "primarySource": "phylacine-1.2",
+  "geometryKind": "expert_polygon",
+  "bbox": [-50, -16.65, -34, 0.1],
+  "centroid": [-42.51, -7.82],
+  "summary": {
+    "areaKm2": 2051729,
+    "bbox": [-50, -16.65, -34, 0.1],
+    "centroid": [-42.51, -7.82],
+    "realms": ["terrestrial"],
+    "realm": "terrestrial",
+    "iucnStatus": null,
+    "quality": "expert"
+  },
+  "provenance": {
+    "sources": [
+      {
+        "sourceId": "phylacine-1.2",
+        "role": "range",
+        "sourceName": "PHYLACINE 1.2.1 (Current Mammal Ranges)",
+        "shortLabel": "PHYLACINE 1.2",
+        "sourceUrl": "https://github.com/MegaPast2Future/PHYLACINE_1.2/blob/master/Data/Ranges/Current/Galea_spixii.tif",
+        "license": "CC-BY-4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+        "datasetVersion": "1.2.1",
+        "fetchedAt": "2026-12-14",
+        "matchMethod": "exact_binomial",
+        "externalTaxonKey": "Galea_spixii",
+        "matchedName": "Galea spixii",
+        "granularity": "96.5 km Behrmann equal-area grid vectorized to WGS84",
+        "citation": "Faurby, S., Davis, M., Pedersen, R. Ø., Schowanek, S. D., Antonelli, A., & Svenning, J.-C. (2018). PHYLACINE 1.2: The Phylogenetic Atlas of Mammal Macroecology. Ecology, 99(11), 2626. [Galea spixii; key: Galea_spixii]"
+      }
+    ],
+    "method": "96.5 km Behrmann equal-area grid vectorized to WGS84",
+    "updated": "2026-12-14"
+  },
+  "range": {
+    "type": "FeatureCollection",
+    "features": [
+      {
+        "type": "Feature",
+        "properties": {
+          "presence": "native",
+          "origin": "native",
+          "sourceId": "phylacine-1.2",
+          "geometryKind": "expert_polygon"
+        },
+        "geometry": {
+          "type": "Polygon",
+          "coordinates": [
+            [
+              [-50, -6.67],
+              [-49, -6.67],
+              [-49, -8.18],
+              [-48, -8.18],
+              [-48, -9.7],
+              [-47, -9.7],
+              [-47, -13.54],
+              [-46, -13.54],
+              [-46, -15.09],
+              [-45, -15.09],
+              [-45, -15.87],
+              [-44, -15.87],
+              [-44, -16.65],
+              [-42, -16.65],
+              [-42, -15.87],
+              [-41, -15.87],
+              [-41, -15.09],
+              [-40, -15.09],
+              [-40, -13.54],
+              [-38, -13.54],
+              [-38, -12.77],
+              [-37, -12.77],
+              [-37, -11.23],
+              [-36, -11.23],
+              [-36, -10.47],
+              [-35, -10.47],
+              [-35, -8.94],
+              [-34, -8.94],
+              [-34, -5.91],
+              [-35, -5.91],
+              [-35, -4.41],
+              [-37, -4.41],
+              [-37, -3.65],
+              [-38, -3.65],
+              [-38, -2.9],
+              [-39, -2.9],
+              [-39, -2.15],
+              [-44, -2.15],
+              [-44, -0.65],
+              [-47, -0.65],
+              [-47, 0.1],
+              [-48, 0.1],
+              [-48, -0.65],
+              [-49, -0.65],
+              [-49, -1.4],
+              [-50, -1.4],
+              [-50, -6.67]
+            ]
+          ]
+        }
+      }
+    ]
+  }
+}

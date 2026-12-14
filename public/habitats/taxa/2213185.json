@@ -1,0 +1,76 @@
+{
+  "schemaVersion": 1,
+  "taxid": 2213185,
+  "scientificName": "Mastomys shortridgei",
+  "primarySource": "phylacine-1.2",
+  "geometryKind": "expert_polygon",
+  "bbox": [17, -19.02, 23, -14.31],
+  "centroid": [19.7, -16.9],
+  "summary": {
+    "areaKm2": 195034,
+    "bbox": [17, -19.02, 23, -14.31],
+    "centroid": [19.7, -16.9],
+    "realms": ["terrestrial"],
+    "realm": "terrestrial",
+    "iucnStatus": null,
+    "quality": "expert"
+  },
+  "provenance": {
+    "sources": [
+      {
+        "sourceId": "phylacine-1.2",
+        "role": "range",
+        "sourceName": "PHYLACINE 1.2.1 (Current Mammal Ranges)",
+        "shortLabel": "PHYLACINE 1.2",
+        "sourceUrl": "https://github.com/MegaPast2Future/PHYLACINE_1.2/blob/master/Data/Ranges/Current/Mastomys_shortridgei.tif",
+        "license": "CC-BY-4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+        "datasetVersion": "1.2.1",
+        "fetchedAt": "2026-12-14",
+        "matchMethod": "exact_binomial",
+        "externalTaxonKey": "Mastomys_shortridgei",
+        "matchedName": "Mastomys shortridgei",
+        "granularity": "96.5 km Behrmann equal-area grid vectorized to WGS84",
+        "citation": "Faurby, S., Davis, M., Pedersen, R. Ø., Schowanek, S. D., Antonelli, A., & Svenning, J.-C. (2018). PHYLACINE 1.2: The Phylogenetic Atlas of Mammal Macroecology. Ecology, 99(11), 2626. [Mastomys shortridgei; key: Mastomys_shortridgei]"
+      }
+    ],
+    "method": "96.5 km Behrmann equal-area grid vectorized to WGS84",
+    "updated": "2026-12-14"
+  },
+  "range": {
+    "type": "FeatureCollection",
+    "features": [
+      {
+        "type": "Feature",
+        "properties": {
+          "presence": "native",
+          "origin": "native",
+          "sourceId": "phylacine-1.2",
+          "geometryKind": "expert_polygon"
+        },
+        "geometry": {
+          "type": "Polygon",
+          "coordinates": [
+            [
+              [17, -17.43],
+              [18, -17.43],
+              [18, -18.22],
+              [20, -18.22],
+              [20, -19.02],
+              [23, -19.02],
+              [23, -17.43],
+              [22, -17.43],
+              [22, -16.65],
+              [20, -16.65],
+              [20, -14.31],
+              [18, -14.31],
+              [18, -15.09],
+              [17, -15.09],
+              [17, -17.43]
+            ]
+          ]
+        }
+      }
+    ]
+  }
+}

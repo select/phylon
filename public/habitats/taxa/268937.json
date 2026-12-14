@@ -1,0 +1,108 @@
+{
+  "schemaVersion": 1,
+  "taxid": 268937,
+  "scientificName": "Neotoma leucodon",
+  "primarySource": "phylacine-1.2",
+  "geometryKind": "expert_polygon",
+  "bbox": [-108, 19.23, -98, 39.11],
+  "centroid": [-102.69, 29.2],
+  "summary": {
+    "areaKm2": 1466945,
+    "bbox": [-108, 19.23, -98, 39.11],
+    "centroid": [-102.69, 29.2],
+    "realms": ["terrestrial"],
+    "realm": "terrestrial",
+    "iucnStatus": null,
+    "quality": "expert"
+  },
+  "provenance": {
+    "sources": [
+      {
+        "sourceId": "phylacine-1.2",
+        "role": "range",
+        "sourceName": "PHYLACINE 1.2.1 (Current Mammal Ranges)",
+        "shortLabel": "PHYLACINE 1.2",
+        "sourceUrl": "https://github.com/MegaPast2Future/PHYLACINE_1.2/blob/master/Data/Ranges/Current/Neotoma_leucodon.tif",
+        "license": "CC-BY-4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+        "datasetVersion": "1.2.1",
+        "fetchedAt": "2026-12-14",
+        "matchMethod": "exact_binomial",
+        "externalTaxonKey": "Neotoma_leucodon",
+        "matchedName": "Neotoma leucodon",
+        "granularity": "96.5 km Behrmann equal-area grid vectorized to WGS84",
+        "citation": "Faurby, S., Davis, M., Pedersen, R. Ø., Schowanek, S. D., Antonelli, A., & Svenning, J.-C. (2018). PHYLACINE 1.2: The Phylogenetic Atlas of Mammal Macroecology. Ecology, 99(11), 2626. [Neotoma leucodon; key: Neotoma_leucodon]"
+      }
+    ],
+    "method": "96.5 km Behrmann equal-area grid vectorized to WGS84",
+    "updated": "2026-12-14"
+  },
+  "range": {
+    "type": "FeatureCollection",
+    "features": [
+      {
+        "type": "Feature",
+        "properties": {
+          "presence": "native",
+          "origin": "native",
+          "sourceId": "phylacine-1.2",
+          "geometryKind": "expert_polygon"
+        },
+        "geometry": {
+          "type": "Polygon",
+          "coordinates": [
+            [
+              [-108, 31.74],
+              [-107, 31.74],
+              [-107, 30.86],
+              [-106, 30.86],
+              [-106, 27.42],
+              [-107, 27.42],
+              [-107, 24.08],
+              [-106, 24.08],
+              [-106, 23.26],
+              [-105, 23.26],
+              [-105, 20.83],
+              [-103, 20.83],
+              [-103, 20.03],
+              [-102, 20.03],
+              [-102, 19.23],
+              [-100, 19.23],
+              [-100, 20.03],
+              [-99, 20.03],
+              [-99, 20.83],
+              [-98, 20.83],
+              [-98, 23.26],
+              [-99, 23.26],
+              [-99, 27.42],
+              [-100, 27.42],
+              [-100, 29.12],
+              [-98, 29.12],
+              [-98, 31.74],
+              [-99, 31.74],
+              [-99, 32.62],
+              [-98, 32.62],
+              [-98, 34.42],
+              [-99, 34.42],
+              [-99, 35.34],
+              [-100, 35.34],
+              [-100, 36.26],
+              [-101, 36.26],
+              [-101, 37.2],
+              [-102, 37.2],
+              [-102, 39.11],
+              [-104, 39.11],
+              [-104, 38.15],
+              [-105, 38.15],
+              [-105, 37.2],
+              [-107, 37.2],
+              [-107, 34.42],
+              [-108, 34.42],
+              [-108, 31.74]
+            ]
+          ]
+        }
+      }
+    ]
+  }
+}

@@ -1,0 +1,117 @@
+{
+  "schemaVersion": 1,
+  "taxid": 62286,
+  "scientificName": "Sorex shinto",
+  "primarySource": "phylacine-1.2",
+  "geometryKind": "expert_polygon",
+  "bbox": [133, 32.62, 142, 42.08],
+  "centroid": [138.2, 36.09],
+  "summary": {
+    "areaKm2": 231914,
+    "bbox": [133, 32.62, 142, 42.08],
+    "centroid": [138.2, 36.09],
+    "realms": ["terrestrial"],
+    "realm": "terrestrial",
+    "iucnStatus": null,
+    "quality": "expert"
+  },
+  "provenance": {
+    "sources": [
+      {
+        "sourceId": "phylacine-1.2",
+        "role": "range",
+        "sourceName": "PHYLACINE 1.2.1 (Current Mammal Ranges)",
+        "shortLabel": "PHYLACINE 1.2",
+        "sourceUrl": "https://github.com/MegaPast2Future/PHYLACINE_1.2/blob/master/Data/Ranges/Current/Sorex_shinto.tif",
+        "license": "CC-BY-4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+        "datasetVersion": "1.2.1",
+        "fetchedAt": "2026-12-14",
+        "matchMethod": "exact_binomial",
+        "externalTaxonKey": "Sorex_shinto",
+        "matchedName": "Sorex shinto",
+        "granularity": "96.5 km Behrmann equal-area grid vectorized to WGS84",
+        "citation": "Faurby, S., Davis, M., Pedersen, R. Ø., Schowanek, S. D., Antonelli, A., & Svenning, J.-C. (2018). PHYLACINE 1.2: The Phylogenetic Atlas of Mammal Macroecology. Ecology, 99(11), 2626. [Sorex shinto; key: Sorex_shinto]"
+      }
+    ],
+    "method": "96.5 km Behrmann equal-area grid vectorized to WGS84",
+    "updated": "2026-12-14"
+  },
+  "range": {
+    "type": "FeatureCollection",
+    "features": [
+      {
+        "type": "Feature",
+        "properties": {
+          "presence": "native",
+          "origin": "native",
+          "sourceId": "phylacine-1.2",
+          "geometryKind": "expert_polygon"
+        },
+        "geometry": {
+          "type": "MultiPolygon",
+          "coordinates": [
+            [
+              [
+                [133, 32.62],
+                [134, 32.62],
+                [134, 33.52],
+                [137, 33.52],
+                [137, 34.42],
+                [136, 34.42],
+                [136, 35.34],
+                [135, 35.34],
+                [135, 34.42],
+                [133, 34.42],
+                [133, 32.62]
+              ]
+            ],
+            [
+              [
+                [136, 35.34],
+                [137, 35.34],
+                [137, 34.42],
+                [139, 34.42],
+                [139, 35.34],
+                [140, 35.34],
+                [140, 37.2],
+                [139, 37.2],
+                [139, 38.15],
+                [138, 38.15],
+                [138, 37.2],
+                [137, 37.2],
+                [137, 36.26],
+                [136, 36.26],
+                [136, 35.34]
+              ]
+            ],
+            [
+              [
+                [139, 40.09],
+                [140, 40.09],
+                [140, 39.11],
+                [141, 39.11],
+                [141, 38.15],
+                [142, 38.15],
+                [142, 42.08],
+                [140, 42.08],
+                [140, 41.07],
+                [139, 41.07],
+                [139, 40.09]
+              ]
+            ],
+            [
+              [
+                [140, 37.2],
+                [141, 37.2],
+                [141, 38.15],
+                [140, 38.15],
+                [140, 37.2]
+              ]
+            ]
+          ]
+        }
+      }
+    ]
+  }
+}

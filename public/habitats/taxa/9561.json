@@ -1,0 +1,86 @@
+{
+  "schemaVersion": 1,
+  "taxid": 9561,
+  "scientificName": "Mandrillus sphinx",
+  "primarySource": "phylacine-1.2",
+  "geometryKind": "expert_polygon",
+  "bbox": [8, -5.16, 15, 4.61],
+  "centroid": [11.52, 0.11],
+  "summary": {
+    "areaKm2": 556937,
+    "bbox": [8, -5.16, 15, 4.61],
+    "centroid": [11.52, 0.11],
+    "realms": ["terrestrial"],
+    "realm": "terrestrial",
+    "iucnStatus": null,
+    "quality": "expert"
+  },
+  "provenance": {
+    "sources": [
+      {
+        "sourceId": "phylacine-1.2",
+        "role": "range",
+        "sourceName": "PHYLACINE 1.2.1 (Current Mammal Ranges)",
+        "shortLabel": "PHYLACINE 1.2",
+        "sourceUrl": "https://github.com/MegaPast2Future/PHYLACINE_1.2/blob/master/Data/Ranges/Current/Mandrillus_sphinx.tif",
+        "license": "CC-BY-4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+        "datasetVersion": "1.2.1",
+        "fetchedAt": "2026-12-14",
+        "matchMethod": "exact_binomial",
+        "externalTaxonKey": "Mandrillus_sphinx",
+        "matchedName": "Mandrillus sphinx",
+        "granularity": "96.5 km Behrmann equal-area grid vectorized to WGS84",
+        "citation": "Faurby, S., Davis, M., Pedersen, R. Ø., Schowanek, S. D., Antonelli, A., & Svenning, J.-C. (2018). PHYLACINE 1.2: The Phylogenetic Atlas of Mammal Macroecology. Ecology, 99(11), 2626. [Mandrillus sphinx; key: Mandrillus_sphinx]"
+      }
+    ],
+    "method": "96.5 km Behrmann equal-area grid vectorized to WGS84",
+    "updated": "2026-12-14"
+  },
+  "range": {
+    "type": "FeatureCollection",
+    "features": [
+      {
+        "type": "Feature",
+        "properties": {
+          "presence": "native",
+          "origin": "native",
+          "sourceId": "phylacine-1.2",
+          "geometryKind": "expert_polygon"
+        },
+        "geometry": {
+          "type": "Polygon",
+          "coordinates": [
+            [
+              [8, -1.4],
+              [9, -1.4],
+              [9, -2.9],
+              [10, -2.9],
+              [10, -4.41],
+              [11, -4.41],
+              [11, -5.16],
+              [13, -5.16],
+              [13, -3.65],
+              [14, -3.65],
+              [14, -0.65],
+              [13, -0.65],
+              [13, 0.85],
+              [14, 0.85],
+              [14, 1.6],
+              [15, 1.6],
+              [15, 3.11],
+              [14, 3.11],
+              [14, 4.61],
+              [10, 4.61],
+              [10, 3.86],
+              [9, 3.86],
+              [9, 0.1],
+              [8, 0.1],
+              [8, -1.4]
+            ]
+          ]
+        }
+      }
+    ]
+  }
+}

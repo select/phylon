@@ -1,0 +1,90 @@
+{
+  "schemaVersion": 1,
+  "taxid": 2703643,
+  "scientificName": "Nyctimene rabori",
+  "primarySource": "phylacine-1.2",
+  "geometryKind": "expert_polygon",
+  "bbox": [122, 2.36, 127, 12.98],
+  "centroid": [123.17, 10.43],
+  "summary": {
+    "areaKm2": 139253,
+    "bbox": [122, 2.36, 127, 12.98],
+    "centroid": [123.17, 10.43],
+    "realms": ["terrestrial"],
+    "realm": "terrestrial",
+    "iucnStatus": null,
+    "quality": "expert"
+  },
+  "provenance": {
+    "sources": [
+      {
+        "sourceId": "phylacine-1.2",
+        "role": "range",
+        "sourceName": "PHYLACINE 1.2.1 (Current Mammal Ranges)",
+        "shortLabel": "PHYLACINE 1.2",
+        "sourceUrl": "https://github.com/MegaPast2Future/PHYLACINE_1.2/blob/master/Data/Ranges/Current/Nyctimene_rabori.tif",
+        "license": "CC-BY-4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+        "datasetVersion": "1.2.1",
+        "fetchedAt": "2026-12-14",
+        "matchMethod": "exact_binomial",
+        "externalTaxonKey": "Nyctimene_rabori",
+        "matchedName": "Nyctimene rabori",
+        "granularity": "96.5 km Behrmann equal-area grid vectorized to WGS84",
+        "citation": "Faurby, S., Davis, M., Pedersen, R. Ø., Schowanek, S. D., Antonelli, A., & Svenning, J.-C. (2018). PHYLACINE 1.2: The Phylogenetic Atlas of Mammal Macroecology. Ecology, 99(11), 2626. [Nyctimene rabori; key: Nyctimene_rabori]"
+      }
+    ],
+    "method": "96.5 km Behrmann equal-area grid vectorized to WGS84",
+    "updated": "2026-12-14"
+  },
+  "range": {
+    "type": "FeatureCollection",
+    "features": [
+      {
+        "type": "Feature",
+        "properties": {
+          "presence": "native",
+          "origin": "native",
+          "sourceId": "phylacine-1.2",
+          "geometryKind": "expert_polygon"
+        },
+        "geometry": {
+          "type": "MultiPolygon",
+          "coordinates": [
+            [
+              [
+                [122, 8.39],
+                [124, 8.39],
+                [124, 9.91],
+                [125, 9.91],
+                [125, 11.44],
+                [123, 11.44],
+                [123, 12.98],
+                [122, 12.98],
+                [122, 8.39]
+              ]
+            ],
+            [
+              [
+                [125, 2.36],
+                [126, 2.36],
+                [126, 3.86],
+                [125, 3.86],
+                [125, 2.36]
+              ]
+            ],
+            [
+              [
+                [126, 3.86],
+                [127, 3.86],
+                [127, 4.61],
+                [126, 4.61],
+                [126, 3.86]
+              ]
+            ]
+          ]
+        }
+      }
+    ]
+  }
+}

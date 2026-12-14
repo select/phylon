@@ -1,0 +1,123 @@
+{
+  "schemaVersion": 1,
+  "taxid": 9328,
+  "scientificName": "Thylogale stigmatica",
+  "primarySource": "phylacine-1.2",
+  "geometryKind": "expert_polygon",
+  "bbox": [140, -33.27, 154, -8.18],
+  "centroid": [151.64, -26.55],
+  "summary": {
+    "areaKm2": 621574,
+    "bbox": [140, -33.27, 154, -8.18],
+    "centroid": [151.64, -26.55],
+    "realms": ["terrestrial"],
+    "realm": "terrestrial",
+    "iucnStatus": null,
+    "quality": "expert"
+  },
+  "provenance": {
+    "sources": [
+      {
+        "sourceId": "phylacine-1.2",
+        "role": "range",
+        "sourceName": "PHYLACINE 1.2.1 (Current Mammal Ranges)",
+        "shortLabel": "PHYLACINE 1.2",
+        "sourceUrl": "https://github.com/MegaPast2Future/PHYLACINE_1.2/blob/master/Data/Ranges/Current/Thylogale_stigmatica.tif",
+        "license": "CC-BY-4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+        "datasetVersion": "1.2.1",
+        "fetchedAt": "2026-12-14",
+        "matchMethod": "exact_binomial",
+        "externalTaxonKey": "Thylogale_stigmatica",
+        "matchedName": "Thylogale stigmatica",
+        "granularity": "96.5 km Behrmann equal-area grid vectorized to WGS84",
+        "citation": "Faurby, S., Davis, M., Pedersen, R. Ø., Schowanek, S. D., Antonelli, A., & Svenning, J.-C. (2018). PHYLACINE 1.2: The Phylogenetic Atlas of Mammal Macroecology. Ecology, 99(11), 2626. [Thylogale stigmatica; key: Thylogale_stigmatica]"
+      }
+    ],
+    "method": "96.5 km Behrmann equal-area grid vectorized to WGS84",
+    "updated": "2026-12-14"
+  },
+  "range": {
+    "type": "FeatureCollection",
+    "features": [
+      {
+        "type": "Feature",
+        "properties": {
+          "presence": "native",
+          "origin": "native",
+          "sourceId": "phylacine-1.2",
+          "geometryKind": "expert_polygon"
+        },
+        "geometry": {
+          "type": "MultiPolygon",
+          "coordinates": [
+            [
+              [
+                [140, -9.7],
+                [144, -9.7],
+                [144, -8.18],
+                [140, -8.18],
+                [140, -9.7]
+              ]
+            ],
+            [
+              [
+                [142, -14.31],
+                [144, -14.31],
+                [144, -11.23],
+                [143, -11.23],
+                [143, -10.47],
+                [142, -10.47],
+                [142, -14.31]
+              ]
+            ],
+            [
+              [
+                [144, -18.22],
+                [145, -18.22],
+                [145, -19.81],
+                [147, -19.81],
+                [147, -16.65],
+                [146, -16.65],
+                [146, -15.09],
+                [144, -15.09],
+                [144, -18.22]
+              ]
+            ],
+            [
+              [
+                [148, -22.22],
+                [149, -22.22],
+                [149, -23.86],
+                [150, -23.86],
+                [150, -24.68],
+                [151, -24.68],
+                [151, -26.34],
+                [152, -26.34],
+                [152, -30.62],
+                [151, -30.62],
+                [151, -33.27],
+                [153, -33.27],
+                [153, -31.49],
+                [154, -31.49],
+                [154, -25.51],
+                [153, -25.51],
+                [153, -23.86],
+                [152, -23.86],
+                [152, -23.04],
+                [151, -23.04],
+                [151, -21.42],
+                [150, -21.42],
+                [150, -20.61],
+                [149, -20.61],
+                [149, -19.81],
+                [148, -19.81],
+                [148, -22.22]
+              ]
+            ]
+          ]
+        }
+      }
+    ]
+  }
+}

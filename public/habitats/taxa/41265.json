@@ -1,0 +1,123 @@
+{
+  "schemaVersion": 1,
+  "taxid": 41265,
+  "scientificName": "Hylomyscus stella",
+  "primarySource": "phylacine-1.2",
+  "geometryKind": "expert_polygon",
+  "bbox": [6, -4.41, 36, 7.63],
+  "centroid": [20.21, 1.26],
+  "summary": {
+    "areaKm2": 1856830,
+    "bbox": [6, -4.41, 36, 7.63],
+    "centroid": [20.21, 1.26],
+    "realms": ["terrestrial"],
+    "realm": "terrestrial",
+    "iucnStatus": null,
+    "quality": "expert"
+  },
+  "provenance": {
+    "sources": [
+      {
+        "sourceId": "phylacine-1.2",
+        "role": "range",
+        "sourceName": "PHYLACINE 1.2.1 (Current Mammal Ranges)",
+        "shortLabel": "PHYLACINE 1.2",
+        "sourceUrl": "https://github.com/MegaPast2Future/PHYLACINE_1.2/blob/master/Data/Ranges/Current/Hylomyscus_stella.tif",
+        "license": "CC-BY-4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+        "datasetVersion": "1.2.1",
+        "fetchedAt": "2026-12-14",
+        "matchMethod": "exact_binomial",
+        "externalTaxonKey": "Hylomyscus_stella",
+        "matchedName": "Hylomyscus stella",
+        "granularity": "96.5 km Behrmann equal-area grid vectorized to WGS84",
+        "citation": "Faurby, S., Davis, M., Pedersen, R. Ø., Schowanek, S. D., Antonelli, A., & Svenning, J.-C. (2018). PHYLACINE 1.2: The Phylogenetic Atlas of Mammal Macroecology. Ecology, 99(11), 2626. [Hylomyscus stella; key: Hylomyscus_stella]"
+      }
+    ],
+    "method": "96.5 km Behrmann equal-area grid vectorized to WGS84",
+    "updated": "2026-12-14"
+  },
+  "range": {
+    "type": "FeatureCollection",
+    "features": [
+      {
+        "type": "Feature",
+        "properties": {
+          "presence": "native",
+          "origin": "native",
+          "sourceId": "phylacine-1.2",
+          "geometryKind": "expert_polygon"
+        },
+        "geometry": {
+          "type": "MultiPolygon",
+          "coordinates": [
+            [
+              [
+                [6, 3.86],
+                [9, 3.86],
+                [9, 0.1],
+                [11, 0.1],
+                [11, -0.65],
+                [14, -0.65],
+                [14, -2.15],
+                [19, -2.15],
+                [19, -1.4],
+                [21, -1.4],
+                [21, -0.65],
+                [23, -0.65],
+                [23, 0.1],
+                [24, 0.1],
+                [24, -0.65],
+                [25, -0.65],
+                [25, -1.4],
+                [26, -1.4],
+                [26, -3.65],
+                [27, -3.65],
+                [27, -4.41],
+                [29, -4.41],
+                [29, -3.65],
+                [31, -3.65],
+                [31, -0.65],
+                [34, -0.65],
+                [34, -1.4],
+                [36, -1.4],
+                [36, 0.85],
+                [35, 0.85],
+                [35, 1.6],
+                [32, 1.6],
+                [32, 0.85],
+                [31, 0.85],
+                [31, 2.36],
+                [28, 2.36],
+                [28, 3.11],
+                [23, 3.11],
+                [23, 3.86],
+                [17, 3.86],
+                [17, 4.61],
+                [12, 4.61],
+                [12, 5.37],
+                [11, 5.37],
+                [11, 6.12],
+                [12, 6.12],
+                [12, 7.63],
+                [10, 7.63],
+                [10, 6.12],
+                [6, 6.12],
+                [6, 3.86]
+              ]
+            ],
+            [
+              [
+                [32, 3.11],
+                [34, 3.11],
+                [34, 5.37],
+                [32, 5.37],
+                [32, 3.11]
+              ]
+            ]
+          ]
+        }
+      }
+    ]
+  }
+}

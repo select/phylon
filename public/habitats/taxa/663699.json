@@ -1,0 +1,112 @@
+{
+  "schemaVersion": 1,
+  "taxid": 663699,
+  "scientificName": "Lemmiscus curtatus",
+  "primarySource": "phylacine-1.2",
+  "geometryKind": "expert_polygon",
+  "bbox": [-123, 35.34, -101, 53.24],
+  "centroid": [-112.31, 44.08],
+  "summary": {
+    "areaKm2": 2163359,
+    "bbox": [-123, 35.34, -101, 53.24],
+    "centroid": [-112.31, 44.08],
+    "realms": ["terrestrial"],
+    "realm": "terrestrial",
+    "iucnStatus": null,
+    "quality": "expert"
+  },
+  "provenance": {
+    "sources": [
+      {
+        "sourceId": "phylacine-1.2",
+        "role": "range",
+        "sourceName": "PHYLACINE 1.2.1 (Current Mammal Ranges)",
+        "shortLabel": "PHYLACINE 1.2",
+        "sourceUrl": "https://github.com/MegaPast2Future/PHYLACINE_1.2/blob/master/Data/Ranges/Current/Lemmiscus_curtatus.tif",
+        "license": "CC-BY-4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+        "datasetVersion": "1.2.1",
+        "fetchedAt": "2026-12-14",
+        "matchMethod": "exact_binomial",
+        "externalTaxonKey": "Lemmiscus_curtatus",
+        "matchedName": "Lemmiscus curtatus",
+        "granularity": "96.5 km Behrmann equal-area grid vectorized to WGS84",
+        "citation": "Faurby, S., Davis, M., Pedersen, R. Ø., Schowanek, S. D., Antonelli, A., & Svenning, J.-C. (2018). PHYLACINE 1.2: The Phylogenetic Atlas of Mammal Macroecology. Ecology, 99(11), 2626. [Lemmiscus curtatus; key: Lemmiscus_curtatus]"
+      }
+    ],
+    "method": "96.5 km Behrmann equal-area grid vectorized to WGS84",
+    "updated": "2026-12-14"
+  },
+  "range": {
+    "type": "FeatureCollection",
+    "features": [
+      {
+        "type": "Feature",
+        "properties": {
+          "presence": "native",
+          "origin": "native",
+          "sourceId": "phylacine-1.2",
+          "geometryKind": "expert_polygon"
+        },
+        "geometry": {
+          "type": "Polygon",
+          "coordinates": [
+            [
+              [-123, 41.07],
+              [-122, 41.07],
+              [-122, 39.11],
+              [-121, 39.11],
+              [-121, 38.15],
+              [-120, 38.15],
+              [-120, 36.26],
+              [-119, 36.26],
+              [-119, 35.34],
+              [-115, 35.34],
+              [-115, 36.26],
+              [-111, 36.26],
+              [-111, 37.2],
+              [-110, 37.2],
+              [-110, 39.11],
+              [-104, 39.11],
+              [-104, 44.14],
+              [-103, 44.14],
+              [-103, 45.19],
+              [-101, 45.19],
+              [-101, 47.36],
+              [-102, 47.36],
+              [-102, 48.48],
+              [-103, 48.48],
+              [-103, 50.8],
+              [-106, 50.8],
+              [-106, 52.01],
+              [-109, 52.01],
+              [-109, 53.24],
+              [-113, 53.24],
+              [-113, 52.01],
+              [-115, 52.01],
+              [-115, 48.48],
+              [-114, 48.48],
+              [-114, 47.36],
+              [-112, 47.36],
+              [-112, 46.27],
+              [-115, 46.27],
+              [-115, 45.19],
+              [-116, 45.19],
+              [-116, 44.14],
+              [-118, 44.14],
+              [-118, 45.19],
+              [-117, 45.19],
+              [-117, 48.48],
+              [-121, 48.48],
+              [-121, 47.36],
+              [-122, 47.36],
+              [-122, 45.19],
+              [-123, 45.19],
+              [-123, 41.07]
+            ]
+          ]
+        }
+      }
+    ]
+  }
+}

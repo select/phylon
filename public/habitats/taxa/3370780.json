@@ -1,0 +1,105 @@
+{
+  "schemaVersion": 1,
+  "taxid": 3370780,
+  "scientificName": "Scotorepens orion",
+  "primarySource": "phylacine-1.2",
+  "geometryKind": "expert_polygon",
+  "bbox": [144, -39.82, 154, -15.87],
+  "centroid": [150.08, -33.49],
+  "summary": {
+    "areaKm2": 575657,
+    "bbox": [144, -39.82, 154, -15.87],
+    "centroid": [150.08, -33.49],
+    "realms": ["terrestrial"],
+    "realm": "terrestrial",
+    "iucnStatus": null,
+    "quality": "expert"
+  },
+  "provenance": {
+    "sources": [
+      {
+        "sourceId": "phylacine-1.2",
+        "role": "range",
+        "sourceName": "PHYLACINE 1.2.1 (Current Mammal Ranges)",
+        "shortLabel": "PHYLACINE 1.2",
+        "sourceUrl": "https://github.com/MegaPast2Future/PHYLACINE_1.2/blob/master/Data/Ranges/Current/Scotorepens_orion.tif",
+        "license": "CC-BY-4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+        "datasetVersion": "1.2.1",
+        "fetchedAt": "2026-12-14",
+        "matchMethod": "exact_binomial",
+        "externalTaxonKey": "Scotorepens_orion",
+        "matchedName": "Scotorepens orion",
+        "granularity": "96.5 km Behrmann equal-area grid vectorized to WGS84",
+        "citation": "Faurby, S., Davis, M., Pedersen, R. Ø., Schowanek, S. D., Antonelli, A., & Svenning, J.-C. (2018). PHYLACINE 1.2: The Phylogenetic Atlas of Mammal Macroecology. Ecology, 99(11), 2626. [Scotorepens orion; key: Scotorepens_orion]"
+      }
+    ],
+    "method": "96.5 km Behrmann equal-area grid vectorized to WGS84",
+    "updated": "2026-12-14"
+  },
+  "range": {
+    "type": "FeatureCollection",
+    "features": [
+      {
+        "type": "Feature",
+        "properties": {
+          "presence": "native",
+          "origin": "native",
+          "sourceId": "phylacine-1.2",
+          "geometryKind": "expert_polygon"
+        },
+        "geometry": {
+          "type": "MultiPolygon",
+          "coordinates": [
+            [
+              [
+                [144, -38.85],
+                [146, -38.85],
+                [146, -39.82],
+                [147, -39.82],
+                [147, -38.85],
+                [148, -38.85],
+                [148, -37.89],
+                [151, -37.89],
+                [151, -34.17],
+                [152, -34.17],
+                [152, -33.27],
+                [153, -33.27],
+                [153, -31.49],
+                [154, -31.49],
+                [154, -26.34],
+                [152, -26.34],
+                [152, -27.19],
+                [151, -27.19],
+                [151, -30.62],
+                [150, -30.62],
+                [150, -33.27],
+                [149, -33.27],
+                [149, -35.09],
+                [148, -35.09],
+                [148, -36.01],
+                [146, -36.01],
+                [146, -36.94],
+                [144, -36.94],
+                [144, -38.85]
+              ]
+            ],
+            [
+              [
+                [144, -19.02],
+                [145, -19.02],
+                [145, -19.81],
+                [147, -19.81],
+                [147, -16.65],
+                [146, -16.65],
+                [146, -15.87],
+                [144, -15.87],
+                [144, -19.02]
+              ]
+            ]
+          ]
+        }
+      }
+    ]
+  }
+}

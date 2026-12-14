@@ -1,0 +1,86 @@
+{
+  "schemaVersion": 1,
+  "taxid": 1207990,
+  "scientificName": "Hipposideros pygmaeus",
+  "primarySource": "phylacine-1.2",
+  "geometryKind": "expert_polygon",
+  "bbox": [121, 8.39, 127, 15.3],
+  "centroid": [123.25, 11.43],
+  "summary": {
+    "areaKm2": 259937,
+    "bbox": [121, 8.39, 127, 15.3],
+    "centroid": [123.25, 11.43],
+    "realms": ["terrestrial"],
+    "realm": "terrestrial",
+    "iucnStatus": null,
+    "quality": "expert"
+  },
+  "provenance": {
+    "sources": [
+      {
+        "sourceId": "phylacine-1.2",
+        "role": "range",
+        "sourceName": "PHYLACINE 1.2.1 (Current Mammal Ranges)",
+        "shortLabel": "PHYLACINE 1.2",
+        "sourceUrl": "https://github.com/MegaPast2Future/PHYLACINE_1.2/blob/master/Data/Ranges/Current/Hipposideros_pygmaeus.tif",
+        "license": "CC-BY-4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+        "datasetVersion": "1.2.1",
+        "fetchedAt": "2026-12-14",
+        "matchMethod": "exact_binomial",
+        "externalTaxonKey": "Hipposideros_pygmaeus",
+        "matchedName": "Hipposideros pygmaeus",
+        "granularity": "96.5 km Behrmann equal-area grid vectorized to WGS84",
+        "citation": "Faurby, S., Davis, M., Pedersen, R. Ø., Schowanek, S. D., Antonelli, A., & Svenning, J.-C. (2018). PHYLACINE 1.2: The Phylogenetic Atlas of Mammal Macroecology. Ecology, 99(11), 2626. [Hipposideros pygmaeus; key: Hipposideros_pygmaeus]"
+      }
+    ],
+    "method": "96.5 km Behrmann equal-area grid vectorized to WGS84",
+    "updated": "2026-12-14"
+  },
+  "range": {
+    "type": "FeatureCollection",
+    "features": [
+      {
+        "type": "Feature",
+        "properties": {
+          "presence": "native",
+          "origin": "native",
+          "sourceId": "phylacine-1.2",
+          "geometryKind": "expert_polygon"
+        },
+        "geometry": {
+          "type": "Polygon",
+          "coordinates": [
+            [
+              [121, 9.91],
+              [122, 9.91],
+              [122, 8.39],
+              [124, 8.39],
+              [124, 9.15],
+              [126, 9.15],
+              [126, 8.39],
+              [127, 8.39],
+              [127, 9.91],
+              [125, 9.91],
+              [125, 10.68],
+              [124, 10.68],
+              [124, 12.21],
+              [125, 12.21],
+              [125, 13.75],
+              [124, 13.75],
+              [124, 14.52],
+              [122, 14.52],
+              [122, 15.3],
+              [121, 15.3],
+              [121, 12.98],
+              [123, 12.98],
+              [123, 12.21],
+              [121, 12.21],
+              [121, 9.91]
+            ]
+          ]
+        }
+      }
+    ]
+  }
+}

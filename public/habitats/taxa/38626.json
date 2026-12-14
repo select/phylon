@@ -1,0 +1,129 @@
+{
+  "schemaVersion": 1,
+  "taxid": 38626,
+  "scientificName": "Phascolarctos cinereus",
+  "primarySource": "phylacine-1.2",
+  "geometryKind": "expert_polygon",
+  "bbox": [139, -39.82, 154, -15.87],
+  "centroid": [147.73, -28.4],
+  "summary": {
+    "areaKm2": 1754601,
+    "bbox": [139, -39.82, 154, -15.87],
+    "centroid": [147.73, -28.4],
+    "realms": ["terrestrial"],
+    "realm": "terrestrial",
+    "iucnStatus": null,
+    "quality": "expert"
+  },
+  "provenance": {
+    "sources": [
+      {
+        "sourceId": "phylacine-1.2",
+        "role": "range",
+        "sourceName": "PHYLACINE 1.2.1 (Current Mammal Ranges)",
+        "shortLabel": "PHYLACINE 1.2",
+        "sourceUrl": "https://github.com/MegaPast2Future/PHYLACINE_1.2/blob/master/Data/Ranges/Current/Phascolarctos_cinereus.tif",
+        "license": "CC-BY-4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+        "datasetVersion": "1.2.1",
+        "fetchedAt": "2026-12-14",
+        "matchMethod": "exact_binomial",
+        "externalTaxonKey": "Phascolarctos_cinereus",
+        "matchedName": "Phascolarctos cinereus",
+        "granularity": "96.5 km Behrmann equal-area grid vectorized to WGS84",
+        "citation": "Faurby, S., Davis, M., Pedersen, R. Ø., Schowanek, S. D., Antonelli, A., & Svenning, J.-C. (2018). PHYLACINE 1.2: The Phylogenetic Atlas of Mammal Macroecology. Ecology, 99(11), 2626. [Phascolarctos cinereus; key: Phascolarctos_cinereus]"
+      }
+    ],
+    "method": "96.5 km Behrmann equal-area grid vectorized to WGS84",
+    "updated": "2026-12-14"
+  },
+  "range": {
+    "type": "FeatureCollection",
+    "features": [
+      {
+        "type": "Feature",
+        "properties": {
+          "presence": "native",
+          "origin": "native",
+          "sourceId": "phylacine-1.2",
+          "geometryKind": "expert_polygon"
+        },
+        "geometry": {
+          "type": "Polygon",
+          "coordinates": [
+            [
+              [139, -36.94],
+              [140, -36.94],
+              [140, -37.89],
+              [141, -37.89],
+              [141, -38.85],
+              [146, -38.85],
+              [146, -39.82],
+              [147, -39.82],
+              [147, -38.85],
+              [148, -38.85],
+              [148, -37.89],
+              [151, -37.89],
+              [151, -34.17],
+              [152, -34.17],
+              [152, -33.27],
+              [153, -33.27],
+              [153, -31.49],
+              [154, -31.49],
+              [154, -25.51],
+              [153, -25.51],
+              [153, -23.86],
+              [152, -23.86],
+              [152, -23.04],
+              [151, -23.04],
+              [151, -21.42],
+              [150, -21.42],
+              [150, -20.61],
+              [149, -20.61],
+              [149, -19.02],
+              [147, -19.02],
+              [147, -18.22],
+              [146, -18.22],
+              [146, -15.87],
+              [144, -15.87],
+              [144, -16.65],
+              [143, -16.65],
+              [143, -20.61],
+              [144, -20.61],
+              [144, -22.22],
+              [143, -22.22],
+              [143, -23.04],
+              [142, -23.04],
+              [142, -25.51],
+              [146, -25.51],
+              [146, -27.19],
+              [147, -27.19],
+              [147, -28.03],
+              [146, -28.03],
+              [146, -28.89],
+              [145, -28.89],
+              [145, -30.62],
+              [147, -30.62],
+              [147, -29.75],
+              [148, -29.75],
+              [148, -33.27],
+              [146, -33.27],
+              [146, -35.09],
+              [144, -35.09],
+              [144, -36.01],
+              [139, -36.01],
+              [139, -36.94]
+            ],
+            [
+              [148, -35.09],
+              [148, -34.17],
+              [149, -34.17],
+              [149, -35.09],
+              [148, -35.09]
+            ]
+          ]
+        }
+      }
+    ]
+  }
+}

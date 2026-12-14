@@ -1,0 +1,80 @@
+{
+  "schemaVersion": 1,
+  "taxid": 593543,
+  "scientificName": "Hoolock leuconedys",
+  "primarySource": "phylacine-1.2",
+  "geometryKind": "expert_polygon",
+  "bbox": [94, 16.86, 100, 28.27],
+  "centroid": [97.15, 23.45],
+  "summary": {
+    "areaKm2": 473668,
+    "bbox": [94, 16.86, 100, 28.27],
+    "centroid": [97.15, 23.45],
+    "realms": ["terrestrial"],
+    "realm": "terrestrial",
+    "iucnStatus": null,
+    "quality": "expert"
+  },
+  "provenance": {
+    "sources": [
+      {
+        "sourceId": "phylacine-1.2",
+        "role": "range",
+        "sourceName": "PHYLACINE 1.2.1 (Current Mammal Ranges)",
+        "shortLabel": "PHYLACINE 1.2",
+        "sourceUrl": "https://github.com/MegaPast2Future/PHYLACINE_1.2/blob/master/Data/Ranges/Current/Hoolock_leuconedys.tif",
+        "license": "CC-BY-4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+        "datasetVersion": "1.2.1",
+        "fetchedAt": "2026-12-14",
+        "matchMethod": "exact_binomial",
+        "externalTaxonKey": "Hoolock_leuconedys",
+        "matchedName": "Hoolock leuconedys",
+        "granularity": "96.5 km Behrmann equal-area grid vectorized to WGS84",
+        "citation": "Faurby, S., Davis, M., Pedersen, R. Ø., Schowanek, S. D., Antonelli, A., & Svenning, J.-C. (2018). PHYLACINE 1.2: The Phylogenetic Atlas of Mammal Macroecology. Ecology, 99(11), 2626. [Hoolock leuconedys; key: Hoolock_leuconedys]"
+      }
+    ],
+    "method": "96.5 km Behrmann equal-area grid vectorized to WGS84",
+    "updated": "2026-12-14"
+  },
+  "range": {
+    "type": "FeatureCollection",
+    "features": [
+      {
+        "type": "Feature",
+        "properties": {
+          "presence": "native",
+          "origin": "native",
+          "sourceId": "phylacine-1.2",
+          "geometryKind": "expert_polygon"
+        },
+        "geometry": {
+          "type": "Polygon",
+          "coordinates": [
+            [
+              [94, 22.45],
+              [96, 22.45],
+              [96, 17.65],
+              [97, 17.65],
+              [97, 16.86],
+              [98, 16.86],
+              [98, 19.23],
+              [99, 19.23],
+              [99, 23.26],
+              [100, 23.26],
+              [100, 26.57],
+              [99, 26.57],
+              [99, 27.42],
+              [98, 27.42],
+              [98, 28.27],
+              [95, 28.27],
+              [95, 24.91],
+              [94, 24.91],
+              [94, 22.45]
+            ]
+          ]
+        }
+      }
+    ]
+  }
+}

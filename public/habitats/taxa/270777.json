@@ -1,0 +1,133 @@
+{
+  "schemaVersion": 1,
+  "taxid": 270777,
+  "scientificName": "Nyctophilus arnhemensis",
+  "primarySource": "phylacine-1.2",
+  "geometryKind": "expert_polygon",
+  "bbox": [114, -23.04, 144, -10.47],
+  "centroid": [129.52, -15.91],
+  "summary": {
+    "areaKm2": 1261897,
+    "bbox": [114, -23.04, 144, -10.47],
+    "centroid": [129.52, -15.91],
+    "realms": ["terrestrial"],
+    "realm": "terrestrial",
+    "iucnStatus": null,
+    "quality": "expert"
+  },
+  "provenance": {
+    "sources": [
+      {
+        "sourceId": "phylacine-1.2",
+        "role": "range",
+        "sourceName": "PHYLACINE 1.2.1 (Current Mammal Ranges)",
+        "shortLabel": "PHYLACINE 1.2",
+        "sourceUrl": "https://github.com/MegaPast2Future/PHYLACINE_1.2/blob/master/Data/Ranges/Current/Nyctophilus_arnhemensis.tif",
+        "license": "CC-BY-4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+        "datasetVersion": "1.2.1",
+        "fetchedAt": "2026-12-14",
+        "matchMethod": "exact_binomial",
+        "externalTaxonKey": "Nyctophilus_arnhemensis",
+        "matchedName": "Nyctophilus arnhemensis",
+        "granularity": "96.5 km Behrmann equal-area grid vectorized to WGS84",
+        "citation": "Faurby, S., Davis, M., Pedersen, R. Ø., Schowanek, S. D., Antonelli, A., & Svenning, J.-C. (2018). PHYLACINE 1.2: The Phylogenetic Atlas of Mammal Macroecology. Ecology, 99(11), 2626. [Nyctophilus arnhemensis; key: Nyctophilus_arnhemensis]"
+      }
+    ],
+    "method": "96.5 km Behrmann equal-area grid vectorized to WGS84",
+    "updated": "2026-12-14"
+  },
+  "range": {
+    "type": "FeatureCollection",
+    "features": [
+      {
+        "type": "Feature",
+        "properties": {
+          "presence": "native",
+          "origin": "native",
+          "sourceId": "phylacine-1.2",
+          "geometryKind": "expert_polygon"
+        },
+        "geometry": {
+          "type": "MultiPolygon",
+          "coordinates": [
+            [
+              [
+                [114, -23.04],
+                [115, -23.04],
+                [115, -22.22],
+                [116, -22.22],
+                [116, -21.42],
+                [118, -21.42],
+                [118, -20.61],
+                [121, -20.61],
+                [121, -19.81],
+                [122, -19.81],
+                [122, -19.02],
+                [123, -19.02],
+                [123, -18.22],
+                [124, -18.22],
+                [124, -19.02],
+                [126, -19.02],
+                [126, -18.22],
+                [131, -18.22],
+                [131, -17.43],
+                [136, -17.43],
+                [136, -18.22],
+                [141, -18.22],
+                [141, -17.43],
+                [140, -17.43],
+                [140, -16.65],
+                [139, -16.65],
+                [139, -15.87],
+                [138, -15.87],
+                [138, -15.09],
+                [136, -15.09],
+                [136, -14.31],
+                [137, -14.31],
+                [137, -11.23],
+                [133, -11.23],
+                [133, -10.47],
+                [130, -10.47],
+                [130, -12.77],
+                [129, -12.77],
+                [129, -14.31],
+                [128, -14.31],
+                [128, -13.54],
+                [125, -13.54],
+                [125, -14.31],
+                [124, -14.31],
+                [124, -15.87],
+                [122, -15.87],
+                [122, -18.22],
+                [121, -18.22],
+                [121, -19.02],
+                [119, -19.02],
+                [119, -19.81],
+                [116, -19.81],
+                [116, -20.61],
+                [115, -20.61],
+                [115, -21.42],
+                [114, -21.42],
+                [114, -23.04]
+              ]
+            ],
+            [
+              [
+                [141, -12.77],
+                [144, -12.77],
+                [144, -11.23],
+                [143, -11.23],
+                [143, -10.47],
+                [142, -10.47],
+                [142, -11.23],
+                [141, -11.23],
+                [141, -12.77]
+              ]
+            ]
+          ]
+        }
+      }
+    ]
+  }
+}

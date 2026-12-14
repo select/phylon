@@ -1,0 +1,82 @@
+{
+  "schemaVersion": 1,
+  "taxid": 490306,
+  "scientificName": "Toromys grandis",
+  "primarySource": "phylacine-1.2",
+  "geometryKind": "expert_polygon",
+  "bbox": [-61, -4.41, -48, 0.1],
+  "centroid": [-54.69, -2.24],
+  "summary": {
+    "areaKm2": 343279,
+    "bbox": [-61, -4.41, -48, 0.1],
+    "centroid": [-54.69, -2.24],
+    "realms": ["terrestrial"],
+    "realm": "terrestrial",
+    "iucnStatus": null,
+    "quality": "expert"
+  },
+  "provenance": {
+    "sources": [
+      {
+        "sourceId": "phylacine-1.2",
+        "role": "range",
+        "sourceName": "PHYLACINE 1.2.1 (Current Mammal Ranges)",
+        "shortLabel": "PHYLACINE 1.2",
+        "sourceUrl": "https://github.com/MegaPast2Future/PHYLACINE_1.2/blob/master/Data/Ranges/Current/Toromys_grandis.tif",
+        "license": "CC-BY-4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+        "datasetVersion": "1.2.1",
+        "fetchedAt": "2026-12-14",
+        "matchMethod": "exact_binomial",
+        "externalTaxonKey": "Toromys_grandis",
+        "matchedName": "Toromys grandis",
+        "granularity": "96.5 km Behrmann equal-area grid vectorized to WGS84",
+        "citation": "Faurby, S., Davis, M., Pedersen, R. Ø., Schowanek, S. D., Antonelli, A., & Svenning, J.-C. (2018). PHYLACINE 1.2: The Phylogenetic Atlas of Mammal Macroecology. Ecology, 99(11), 2626. [Toromys grandis; key: Toromys_grandis]"
+      }
+    ],
+    "method": "96.5 km Behrmann equal-area grid vectorized to WGS84",
+    "updated": "2026-12-14"
+  },
+  "range": {
+    "type": "FeatureCollection",
+    "features": [
+      {
+        "type": "Feature",
+        "properties": {
+          "presence": "native",
+          "origin": "native",
+          "sourceId": "phylacine-1.2",
+          "geometryKind": "expert_polygon"
+        },
+        "geometry": {
+          "type": "Polygon",
+          "coordinates": [
+            [
+              [-61, -4.41],
+              [-58, -4.41],
+              [-58, -3.65],
+              [-56, -3.65],
+              [-56, -4.41],
+              [-55, -4.41],
+              [-55, -3.65],
+              [-54, -3.65],
+              [-54, -2.9],
+              [-53, -2.9],
+              [-53, -2.15],
+              [-48, -2.15],
+              [-48, 0.1],
+              [-51, 0.1],
+              [-51, -0.65],
+              [-53, -0.65],
+              [-53, -1.4],
+              [-58, -1.4],
+              [-58, -2.15],
+              [-61, -2.15],
+              [-61, -4.41]
+            ]
+          ]
+        }
+      }
+    ]
+  }
+}

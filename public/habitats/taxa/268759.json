@@ -1,0 +1,86 @@
+{
+  "schemaVersion": 1,
+  "taxid": 268759,
+  "scientificName": "Chodsigoa parca",
+  "primarySource": "phylacine-1.2",
+  "geometryKind": "expert_polygon",
+  "bbox": [98, 19.23, 107, 29.99],
+  "centroid": [102.04, 24.82],
+  "summary": {
+    "areaKm2": 779971,
+    "bbox": [98, 19.23, 107, 29.99],
+    "centroid": [102.04, 24.82],
+    "realms": ["terrestrial"],
+    "realm": "terrestrial",
+    "iucnStatus": null,
+    "quality": "expert"
+  },
+  "provenance": {
+    "sources": [
+      {
+        "sourceId": "phylacine-1.2",
+        "role": "range",
+        "sourceName": "PHYLACINE 1.2.1 (Current Mammal Ranges)",
+        "shortLabel": "PHYLACINE 1.2",
+        "sourceUrl": "https://github.com/MegaPast2Future/PHYLACINE_1.2/blob/master/Data/Ranges/Current/Chodsigoa_parca.tif",
+        "license": "CC-BY-4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+        "datasetVersion": "1.2.1",
+        "fetchedAt": "2026-12-14",
+        "matchMethod": "exact_binomial",
+        "externalTaxonKey": "Chodsigoa_parca",
+        "matchedName": "Chodsigoa parca",
+        "granularity": "96.5 km Behrmann equal-area grid vectorized to WGS84",
+        "citation": "Faurby, S., Davis, M., Pedersen, R. Ø., Schowanek, S. D., Antonelli, A., & Svenning, J.-C. (2018). PHYLACINE 1.2: The Phylogenetic Atlas of Mammal Macroecology. Ecology, 99(11), 2626. [Chodsigoa parca; key: Chodsigoa_parca]"
+      }
+    ],
+    "method": "96.5 km Behrmann equal-area grid vectorized to WGS84",
+    "updated": "2026-12-14"
+  },
+  "range": {
+    "type": "FeatureCollection",
+    "features": [
+      {
+        "type": "Feature",
+        "properties": {
+          "presence": "native",
+          "origin": "native",
+          "sourceId": "phylacine-1.2",
+          "geometryKind": "expert_polygon"
+        },
+        "geometry": {
+          "type": "Polygon",
+          "coordinates": [
+            [
+              [98, 20.83],
+              [99, 20.83],
+              [99, 19.23],
+              [101, 19.23],
+              [101, 20.83],
+              [102, 20.83],
+              [102, 21.64],
+              [103, 21.64],
+              [103, 20.83],
+              [105, 20.83],
+              [105, 21.64],
+              [106, 21.64],
+              [106, 22.45],
+              [107, 22.45],
+              [107, 24.08],
+              [106, 24.08],
+              [106, 29.12],
+              [103, 29.12],
+              [103, 29.99],
+              [101, 29.99],
+              [101, 29.12],
+              [100, 29.12],
+              [100, 28.27],
+              [98, 28.27],
+              [98, 20.83]
+            ]
+          ]
+        }
+      }
+    ]
+  }
+}

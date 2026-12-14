@@ -1,0 +1,122 @@
+{
+  "schemaVersion": 1,
+  "taxid": 130454,
+  "scientificName": "Arachis ipaensis",
+  "primarySource": "kew-wcvp-tdwg",
+  "geometryKind": "region_polygon",
+  "bbox": [-69.66, -22.88, -57.52, -9.68],
+  "centroid": [-64.67, -16.7],
+  "summary": {
+    "areaKm2": 1089533,
+    "bbox": [-69.66, -22.88, -57.52, -9.68],
+    "centroid": [-64.67, -16.7],
+    "realms": ["terrestrial"],
+    "realm": "terrestrial",
+    "regions": ["Bolivia"],
+    "tdwgRegions": ["BOL"],
+    "iucnStatus": null,
+    "quality": "expert"
+  },
+  "provenance": {
+    "sources": [
+      {
+        "sourceId": "kew-wcvp-tdwg",
+        "role": "range",
+        "sourceName": "Kew World Checklist of Vascular Plants + TDWG WGSRPD Level 3",
+        "shortLabel": "Kew WCVP + TDWG",
+        "sourceUrl": "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:2646431",
+        "license": "CC-BY-3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/3.0/",
+        "datasetVersion": "WCVP / WGSRPD Level 3",
+        "fetchedAt": "2026-12-14",
+        "matchMethod": "exact_binomial",
+        "externalTaxonKey": "2646431",
+        "matchedName": "Arachis ipaensis",
+        "granularity": "TDWG Level 3 botanical countries",
+        "citation": "Govaerts, R., Nic Lughadha, E., Black, N., Turner, R., & Paton, A. (2021). The World Checklist of Vascular Plants. Scientific Data, 8, 215; Brummitt, R. K. (2001). World Geographical Scheme for Recording Plant Distributions (TDWG Level 3). [Arachis ipaensis; key: 2646431]",
+        "notes": "1 native, 0 introduced TDWG L3 regions"
+      }
+    ],
+    "method": "TDWG Level 3 botanical countries",
+    "updated": "2026-12-14"
+  },
+  "range": {
+    "type": "FeatureCollection",
+    "features": [
+      {
+        "type": "Feature",
+        "properties": {
+          "presence": "native",
+          "origin": "native",
+          "sourceId": "kew-wcvp-tdwg",
+          "geometryKind": "region_polygon"
+        },
+        "geometry": {
+          "type": "Polygon",
+          "coordinates": [
+            [
+              [-65.31, -9.83],
+              [-65.44, -9.68],
+              [-66.62, -9.9],
+              [-68.62, -11.12],
+              [-69.57, -10.95],
+              [-68.67, -12.5],
+              [-68.97, -12.87],
+              [-69.06, -13.71],
+              [-68.85, -14.2],
+              [-69.37, -14.8],
+              [-69.14, -15.25],
+              [-69.42, -15.62],
+              [-69.21, -16.16],
+              [-68.82, -16.34],
+              [-69.66, -17.29],
+              [-69.07, -18.04],
+              [-68.91, -19.06],
+              [-68.44, -19.42],
+              [-68.7, -19.73],
+              [-68.52, -19.92],
+              [-68.78, -20.1],
+              [-68.76, -20.41],
+              [-68.19, -21.3],
+              [-67.79, -22.88],
+              [-67.18, -22.82],
+              [-66.22, -21.78],
+              [-65.75, -22.11],
+              [-64.59, -22.21],
+              [-64.32, -22.87],
+              [-63.94, -22],
+              [-62.81, -22],
+              [-62.64, -22.24],
+              [-62.27, -20.56],
+              [-61.74, -19.64],
+              [-60.02, -19.3],
+              [-59.1, -19.35],
+              [-58.15, -19.83],
+              [-58.16, -20.17],
+              [-57.85, -19.98],
+              [-58.12, -19.74],
+              [-57.52, -18.2],
+              [-57.74, -17.59],
+              [-58.4, -17.25],
+              [-58.33, -16.28],
+              [-60.16, -16.26],
+              [-60.23, -15.48],
+              [-60.57, -15.1],
+              [-60.26, -15.09],
+              [-60.47, -13.81],
+              [-61.04, -13.49],
+              [-61.83, -13.54],
+              [-62.11, -13.15],
+              [-62.77, -13.01],
+              [-63.08, -12.65],
+              [-64.39, -12.46],
+              [-64.99, -12.01],
+              [-65.39, -11.27],
+              [-65.31, -9.83]
+            ]
+          ]
+        }
+      }
+    ]
+  }
+}

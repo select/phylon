@@ -1,0 +1,86 @@
+{
+  "schemaVersion": 1,
+  "taxid": 174885,
+  "scientificName": "Ochotona gloveri",
+  "primarySource": "phylacine-1.2",
+  "geometryKind": "expert_polygon",
+  "bbox": [92, 27.42, 104, 35.34],
+  "centroid": [98.25, 31.55],
+  "summary": {
+    "areaKm2": 612351,
+    "bbox": [92, 27.42, 104, 35.34],
+    "centroid": [98.25, 31.55],
+    "realms": ["terrestrial"],
+    "realm": "terrestrial",
+    "iucnStatus": null,
+    "quality": "expert"
+  },
+  "provenance": {
+    "sources": [
+      {
+        "sourceId": "phylacine-1.2",
+        "role": "range",
+        "sourceName": "PHYLACINE 1.2.1 (Current Mammal Ranges)",
+        "shortLabel": "PHYLACINE 1.2",
+        "sourceUrl": "https://github.com/MegaPast2Future/PHYLACINE_1.2/blob/master/Data/Ranges/Current/Ochotona_gloveri.tif",
+        "license": "CC-BY-4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+        "datasetVersion": "1.2.1",
+        "fetchedAt": "2026-12-14",
+        "matchMethod": "exact_binomial",
+        "externalTaxonKey": "Ochotona_gloveri",
+        "matchedName": "Ochotona gloveri",
+        "granularity": "96.5 km Behrmann equal-area grid vectorized to WGS84",
+        "citation": "Faurby, S., Davis, M., Pedersen, R. Ø., Schowanek, S. D., Antonelli, A., & Svenning, J.-C. (2018). PHYLACINE 1.2: The Phylogenetic Atlas of Mammal Macroecology. Ecology, 99(11), 2626. [Ochotona gloveri; key: Ochotona_gloveri]"
+      }
+    ],
+    "method": "96.5 km Behrmann equal-area grid vectorized to WGS84",
+    "updated": "2026-12-14"
+  },
+  "range": {
+    "type": "FeatureCollection",
+    "features": [
+      {
+        "type": "Feature",
+        "properties": {
+          "presence": "native",
+          "origin": "native",
+          "sourceId": "phylacine-1.2",
+          "geometryKind": "expert_polygon"
+        },
+        "geometry": {
+          "type": "Polygon",
+          "coordinates": [
+            [
+              [92, 33.52],
+              [93, 33.52],
+              [93, 30.86],
+              [95, 30.86],
+              [95, 29.99],
+              [96, 29.99],
+              [96, 29.12],
+              [97, 29.12],
+              [97, 28.27],
+              [98, 28.27],
+              [98, 27.42],
+              [102, 27.42],
+              [102, 29.99],
+              [103, 29.99],
+              [103, 30.86],
+              [104, 30.86],
+              [104, 33.52],
+              [99, 33.52],
+              [99, 34.42],
+              [96, 34.42],
+              [96, 35.34],
+              [93, 35.34],
+              [93, 34.42],
+              [92, 34.42],
+              [92, 33.52]
+            ]
+          ]
+        }
+      }
+    ]
+  }
+}

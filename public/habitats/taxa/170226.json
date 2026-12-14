@@ -1,0 +1,76 @@
+{
+  "schemaVersion": 1,
+  "taxid": 170226,
+  "scientificName": "Pteropus ocularis",
+  "primarySource": "phylacine-1.2",
+  "geometryKind": "expert_polygon",
+  "bbox": [125, -4.41, 131, -2.15],
+  "centroid": [128.23, -3.35],
+  "summary": {
+    "areaKm2": 102197,
+    "bbox": [125, -4.41, 131, -2.15],
+    "centroid": [128.23, -3.35],
+    "realms": ["terrestrial"],
+    "realm": "terrestrial",
+    "iucnStatus": null,
+    "quality": "expert"
+  },
+  "provenance": {
+    "sources": [
+      {
+        "sourceId": "phylacine-1.2",
+        "role": "range",
+        "sourceName": "PHYLACINE 1.2.1 (Current Mammal Ranges)",
+        "shortLabel": "PHYLACINE 1.2",
+        "sourceUrl": "https://github.com/MegaPast2Future/PHYLACINE_1.2/blob/master/Data/Ranges/Current/Pteropus_ocularis.tif",
+        "license": "CC-BY-4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+        "datasetVersion": "1.2.1",
+        "fetchedAt": "2026-12-14",
+        "matchMethod": "exact_binomial",
+        "externalTaxonKey": "Pteropus_ocularis",
+        "matchedName": "Pteropus ocularis",
+        "granularity": "96.5 km Behrmann equal-area grid vectorized to WGS84",
+        "citation": "Faurby, S., Davis, M., Pedersen, R. Ø., Schowanek, S. D., Antonelli, A., & Svenning, J.-C. (2018). PHYLACINE 1.2: The Phylogenetic Atlas of Mammal Macroecology. Ecology, 99(11), 2626. [Pteropus ocularis; key: Pteropus_ocularis]"
+      }
+    ],
+    "method": "96.5 km Behrmann equal-area grid vectorized to WGS84",
+    "updated": "2026-12-14"
+  },
+  "range": {
+    "type": "FeatureCollection",
+    "features": [
+      {
+        "type": "Feature",
+        "properties": {
+          "presence": "native",
+          "origin": "native",
+          "sourceId": "phylacine-1.2",
+          "geometryKind": "expert_polygon"
+        },
+        "geometry": {
+          "type": "Polygon",
+          "coordinates": [
+            [
+              [125, -3.65],
+              [126, -3.65],
+              [126, -4.41],
+              [128, -4.41],
+              [128, -3.65],
+              [130, -3.65],
+              [130, -4.41],
+              [131, -4.41],
+              [131, -2.9],
+              [130, -2.9],
+              [130, -2.15],
+              [128, -2.15],
+              [128, -2.9],
+              [125, -2.9],
+              [125, -3.65]
+            ]
+          ]
+        }
+      }
+    ]
+  }
+}

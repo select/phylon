@@ -1,0 +1,92 @@
+{
+  "schemaVersion": 1,
+  "taxid": 43323,
+  "scientificName": "Trinomys setosus",
+  "primarySource": "phylacine-1.2",
+  "geometryKind": "expert_polygon",
+  "bbox": [-45, -23.04, -36, -9.7],
+  "centroid": [-40.96, -17.05],
+  "summary": {
+    "areaKm2": 659113,
+    "bbox": [-45, -23.04, -36, -9.7],
+    "centroid": [-40.96, -17.05],
+    "realms": ["terrestrial"],
+    "realm": "terrestrial",
+    "iucnStatus": null,
+    "quality": "expert"
+  },
+  "provenance": {
+    "sources": [
+      {
+        "sourceId": "phylacine-1.2",
+        "role": "range",
+        "sourceName": "PHYLACINE 1.2.1 (Current Mammal Ranges)",
+        "shortLabel": "PHYLACINE 1.2",
+        "sourceUrl": "https://github.com/MegaPast2Future/PHYLACINE_1.2/blob/master/Data/Ranges/Current/Trinomys_setosus.tif",
+        "license": "CC-BY-4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+        "datasetVersion": "1.2.1",
+        "fetchedAt": "2026-12-14",
+        "matchMethod": "exact_binomial",
+        "externalTaxonKey": "Trinomys_setosus",
+        "matchedName": "Trinomys setosus",
+        "granularity": "96.5 km Behrmann equal-area grid vectorized to WGS84",
+        "citation": "Faurby, S., Davis, M., Pedersen, R. Ø., Schowanek, S. D., Antonelli, A., & Svenning, J.-C. (2018). PHYLACINE 1.2: The Phylogenetic Atlas of Mammal Macroecology. Ecology, 99(11), 2626. [Trinomys setosus; key: Trinomys_setosus]"
+      }
+    ],
+    "method": "96.5 km Behrmann equal-area grid vectorized to WGS84",
+    "updated": "2026-12-14"
+  },
+  "range": {
+    "type": "FeatureCollection",
+    "features": [
+      {
+        "type": "Feature",
+        "properties": {
+          "presence": "native",
+          "origin": "native",
+          "sourceId": "phylacine-1.2",
+          "geometryKind": "expert_polygon"
+        },
+        "geometry": {
+          "type": "Polygon",
+          "coordinates": [
+            [
+              [-45, -22.22],
+              [-44, -22.22],
+              [-44, -23.04],
+              [-41, -23.04],
+              [-41, -22.22],
+              [-40, -22.22],
+              [-40, -19.81],
+              [-39, -19.81],
+              [-39, -16.65],
+              [-38, -16.65],
+              [-38, -15.09],
+              [-39, -15.09],
+              [-39, -14.31],
+              [-38, -14.31],
+              [-38, -12.77],
+              [-37, -12.77],
+              [-37, -11.23],
+              [-36, -11.23],
+              [-36, -9.7],
+              [-39, -9.7],
+              [-39, -10.47],
+              [-40, -10.47],
+              [-40, -13.54],
+              [-41, -13.54],
+              [-41, -15.09],
+              [-42, -15.09],
+              [-42, -15.87],
+              [-44, -15.87],
+              [-44, -17.43],
+              [-45, -17.43],
+              [-45, -22.22]
+            ]
+          ]
+        }
+      }
+    ]
+  }
+}

@@ -1,0 +1,121 @@
+{
+  "schemaVersion": 1,
+  "taxid": 687455,
+  "scientificName": "Typhlomys cinereus",
+  "primarySource": "phylacine-1.2",
+  "geometryKind": "expert_polygon",
+  "bbox": [99, 20.83, 120, 34.42],
+  "centroid": [109.44, 26.64],
+  "summary": {
+    "areaKm2": 1485446,
+    "bbox": [99, 20.83, 120, 34.42],
+    "centroid": [109.44, 26.64],
+    "realms": ["terrestrial"],
+    "realm": "terrestrial",
+    "iucnStatus": null,
+    "quality": "expert"
+  },
+  "provenance": {
+    "sources": [
+      {
+        "sourceId": "phylacine-1.2",
+        "role": "range",
+        "sourceName": "PHYLACINE 1.2.1 (Current Mammal Ranges)",
+        "shortLabel": "PHYLACINE 1.2",
+        "sourceUrl": "https://github.com/MegaPast2Future/PHYLACINE_1.2/blob/master/Data/Ranges/Current/Typhlomys_cinereus.tif",
+        "license": "CC-BY-4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+        "datasetVersion": "1.2.1",
+        "fetchedAt": "2026-12-14",
+        "matchMethod": "exact_binomial",
+        "externalTaxonKey": "Typhlomys_cinereus",
+        "matchedName": "Typhlomys cinereus",
+        "granularity": "96.5 km Behrmann equal-area grid vectorized to WGS84",
+        "citation": "Faurby, S., Davis, M., Pedersen, R. Ø., Schowanek, S. D., Antonelli, A., & Svenning, J.-C. (2018). PHYLACINE 1.2: The Phylogenetic Atlas of Mammal Macroecology. Ecology, 99(11), 2626. [Typhlomys cinereus; key: Typhlomys_cinereus]"
+      }
+    ],
+    "method": "96.5 km Behrmann equal-area grid vectorized to WGS84",
+    "updated": "2026-12-14"
+  },
+  "range": {
+    "type": "FeatureCollection",
+    "features": [
+      {
+        "type": "Feature",
+        "properties": {
+          "presence": "native",
+          "origin": "native",
+          "sourceId": "phylacine-1.2",
+          "geometryKind": "expert_polygon"
+        },
+        "geometry": {
+          "type": "Polygon",
+          "coordinates": [
+            [
+              [99, 24.91],
+              [100, 24.91],
+              [100, 23.26],
+              [101, 23.26],
+              [101, 22.45],
+              [102, 22.45],
+              [102, 21.64],
+              [103, 21.64],
+              [103, 20.83],
+              [106, 20.83],
+              [106, 21.64],
+              [107, 21.64],
+              [107, 20.83],
+              [108, 20.83],
+              [108, 21.64],
+              [110, 21.64],
+              [110, 22.45],
+              [111, 22.45],
+              [111, 23.26],
+              [115, 23.26],
+              [115, 24.08],
+              [116, 24.08],
+              [116, 24.91],
+              [118, 24.91],
+              [118, 25.74],
+              [119, 25.74],
+              [119, 27.42],
+              [120, 27.42],
+              [120, 30.86],
+              [117, 30.86],
+              [117, 28.27],
+              [116, 28.27],
+              [116, 27.42],
+              [113, 27.42],
+              [113, 29.12],
+              [112, 29.12],
+              [112, 33.52],
+              [110, 33.52],
+              [110, 34.42],
+              [107, 34.42],
+              [107, 31.74],
+              [109, 31.74],
+              [109, 30.86],
+              [108, 30.86],
+              [108, 29.99],
+              [106, 29.99],
+              [106, 29.12],
+              [104, 29.12],
+              [104, 25.74],
+              [101, 25.74],
+              [101, 26.57],
+              [99, 26.57],
+              [99, 24.91]
+            ],
+            [
+              [106, 21.64],
+              [105, 21.64],
+              [105, 22.45],
+              [106, 22.45],
+              [106, 21.64]
+            ]
+          ]
+        }
+      }
+    ]
+  }
+}

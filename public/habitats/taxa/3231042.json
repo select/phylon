@@ -1,0 +1,84 @@
+{
+  "schemaVersion": 1,
+  "taxid": 3231042,
+  "scientificName": "Selevinia betpakdalaensis",
+  "primarySource": "phylacine-1.2",
+  "geometryKind": "expert_polygon",
+  "bbox": [66, 44.14, 85, 48.48],
+  "centroid": [74.66, 46.3],
+  "summary": {
+    "areaKm2": 481720,
+    "bbox": [66, 44.14, 85, 48.48],
+    "centroid": [74.66, 46.3],
+    "realms": ["terrestrial"],
+    "realm": "terrestrial",
+    "iucnStatus": null,
+    "quality": "expert"
+  },
+  "provenance": {
+    "sources": [
+      {
+        "sourceId": "phylacine-1.2",
+        "role": "range",
+        "sourceName": "PHYLACINE 1.2.1 (Current Mammal Ranges)",
+        "shortLabel": "PHYLACINE 1.2",
+        "sourceUrl": "https://github.com/MegaPast2Future/PHYLACINE_1.2/blob/master/Data/Ranges/Current/Selevinia_betpakdalaensis.tif",
+        "license": "CC-BY-4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+        "datasetVersion": "1.2.1",
+        "fetchedAt": "2026-12-14",
+        "matchMethod": "exact_binomial",
+        "externalTaxonKey": "Selevinia_betpakdalaensis",
+        "matchedName": "Selevinia betpakdalaensis",
+        "granularity": "96.5 km Behrmann equal-area grid vectorized to WGS84",
+        "citation": "Faurby, S., Davis, M., Pedersen, R. Ø., Schowanek, S. D., Antonelli, A., & Svenning, J.-C. (2018). PHYLACINE 1.2: The Phylogenetic Atlas of Mammal Macroecology. Ecology, 99(11), 2626. [Selevinia betpakdalaensis; key: Selevinia_betpakdalaensis]"
+      }
+    ],
+    "method": "96.5 km Behrmann equal-area grid vectorized to WGS84",
+    "updated": "2026-12-14"
+  },
+  "range": {
+    "type": "FeatureCollection",
+    "features": [
+      {
+        "type": "Feature",
+        "properties": {
+          "presence": "native",
+          "origin": "native",
+          "sourceId": "phylacine-1.2",
+          "geometryKind": "expert_polygon"
+        },
+        "geometry": {
+          "type": "Polygon",
+          "coordinates": [
+            [
+              [66, 45.19],
+              [68, 45.19],
+              [68, 44.14],
+              [75, 44.14],
+              [75, 46.27],
+              [76, 46.27],
+              [76, 45.19],
+              [80, 45.19],
+              [80, 44.14],
+              [81, 44.14],
+              [81, 45.19],
+              [82, 45.19],
+              [82, 44.14],
+              [83, 44.14],
+              [83, 46.27],
+              [85, 46.27],
+              [85, 48.48],
+              [82, 48.48],
+              [82, 47.36],
+              [71, 47.36],
+              [71, 48.48],
+              [66, 48.48],
+              [66, 45.19]
+            ]
+          ]
+        }
+      }
+    ]
+  }
+}

@@ -1,0 +1,80 @@
+{
+  "schemaVersion": 1,
+  "taxid": 1027983,
+  "scientificName": "Dorcatragus megalotis",
+  "primarySource": "phylacine-1.2",
+  "geometryKind": "expert_polygon",
+  "bbox": [42, 8.39, 52, 12.21],
+  "centroid": [47.27, 10.22],
+  "summary": {
+    "areaKm2": 278738,
+    "bbox": [42, 8.39, 52, 12.21],
+    "centroid": [47.27, 10.22],
+    "realms": ["terrestrial"],
+    "realm": "terrestrial",
+    "iucnStatus": null,
+    "quality": "expert"
+  },
+  "provenance": {
+    "sources": [
+      {
+        "sourceId": "phylacine-1.2",
+        "role": "range",
+        "sourceName": "PHYLACINE 1.2.1 (Current Mammal Ranges)",
+        "shortLabel": "PHYLACINE 1.2",
+        "sourceUrl": "https://github.com/MegaPast2Future/PHYLACINE_1.2/blob/master/Data/Ranges/Current/Dorcatragus_megalotis.tif",
+        "license": "CC-BY-4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+        "datasetVersion": "1.2.1",
+        "fetchedAt": "2026-12-14",
+        "matchMethod": "exact_binomial",
+        "externalTaxonKey": "Dorcatragus_megalotis",
+        "matchedName": "Dorcatragus megalotis",
+        "granularity": "96.5 km Behrmann equal-area grid vectorized to WGS84",
+        "citation": "Faurby, S., Davis, M., Pedersen, R. Ø., Schowanek, S. D., Antonelli, A., & Svenning, J.-C. (2018). PHYLACINE 1.2: The Phylogenetic Atlas of Mammal Macroecology. Ecology, 99(11), 2626. [Dorcatragus megalotis; key: Dorcatragus_megalotis]"
+      }
+    ],
+    "method": "96.5 km Behrmann equal-area grid vectorized to WGS84",
+    "updated": "2026-12-14"
+  },
+  "range": {
+    "type": "FeatureCollection",
+    "features": [
+      {
+        "type": "Feature",
+        "properties": {
+          "presence": "native",
+          "origin": "native",
+          "sourceId": "phylacine-1.2",
+          "geometryKind": "expert_polygon"
+        },
+        "geometry": {
+          "type": "Polygon",
+          "coordinates": [
+            [
+              [42, 9.91],
+              [43, 9.91],
+              [43, 9.15],
+              [46, 9.15],
+              [46, 8.39],
+              [50, 8.39],
+              [50, 9.91],
+              [51, 9.91],
+              [51, 10.68],
+              [52, 10.68],
+              [52, 12.21],
+              [50, 12.21],
+              [50, 11.44],
+              [46, 11.44],
+              [46, 10.68],
+              [44, 10.68],
+              [44, 11.44],
+              [42, 11.44],
+              [42, 9.91]
+            ]
+          ]
+        }
+      }
+    ]
+  }
+}

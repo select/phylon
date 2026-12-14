@@ -1,0 +1,94 @@
+{
+  "schemaVersion": 1,
+  "taxid": 3370426,
+  "scientificName": "Nyctimene draconilla",
+  "primarySource": "phylacine-1.2",
+  "geometryKind": "expert_polygon",
+  "bbox": [138, -7.43, 146, -3.65],
+  "centroid": [140.51, -5.77],
+  "summary": {
+    "areaKm2": 120593,
+    "bbox": [138, -7.43, 146, -3.65],
+    "centroid": [140.51, -5.77],
+    "realms": ["terrestrial"],
+    "realm": "terrestrial",
+    "iucnStatus": null,
+    "quality": "expert"
+  },
+  "provenance": {
+    "sources": [
+      {
+        "sourceId": "phylacine-1.2",
+        "role": "range",
+        "sourceName": "PHYLACINE 1.2.1 (Current Mammal Ranges)",
+        "shortLabel": "PHYLACINE 1.2",
+        "sourceUrl": "https://github.com/MegaPast2Future/PHYLACINE_1.2/blob/master/Data/Ranges/Current/Nyctimene_draconilla.tif",
+        "license": "CC-BY-4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+        "datasetVersion": "1.2.1",
+        "fetchedAt": "2026-12-14",
+        "matchMethod": "exact_binomial",
+        "externalTaxonKey": "Nyctimene_draconilla",
+        "matchedName": "Nyctimene draconilla",
+        "granularity": "96.5 km Behrmann equal-area grid vectorized to WGS84",
+        "citation": "Faurby, S., Davis, M., Pedersen, R. Ø., Schowanek, S. D., Antonelli, A., & Svenning, J.-C. (2018). PHYLACINE 1.2: The Phylogenetic Atlas of Mammal Macroecology. Ecology, 99(11), 2626. [Nyctimene draconilla; key: Nyctimene_draconilla]"
+      }
+    ],
+    "method": "96.5 km Behrmann equal-area grid vectorized to WGS84",
+    "updated": "2026-12-14"
+  },
+  "range": {
+    "type": "FeatureCollection",
+    "features": [
+      {
+        "type": "Feature",
+        "properties": {
+          "presence": "native",
+          "origin": "native",
+          "sourceId": "phylacine-1.2",
+          "geometryKind": "expert_polygon"
+        },
+        "geometry": {
+          "type": "MultiPolygon",
+          "coordinates": [
+            [
+              [
+                [138, -5.91],
+                [140, -5.91],
+                [140, -6.67],
+                [142, -6.67],
+                [142, -7.43],
+                [143, -7.43],
+                [143, -5.91],
+                [142, -5.91],
+                [142, -5.16],
+                [140, -5.16],
+                [140, -4.41],
+                [138, -4.41],
+                [138, -5.91]
+              ]
+            ],
+            [
+              [
+                [141, -4.41],
+                [142, -4.41],
+                [142, -3.65],
+                [141, -3.65],
+                [141, -4.41]
+              ]
+            ],
+            [
+              [
+                [145, -5.91],
+                [146, -5.91],
+                [146, -4.41],
+                [145, -4.41],
+                [145, -5.91]
+              ]
+            ]
+          ]
+        }
+      }
+    ]
+  }
+}

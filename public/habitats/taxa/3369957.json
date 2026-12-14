@@ -1,0 +1,156 @@
+{
+  "schemaVersion": 1,
+  "taxid": 3369957,
+  "scientificName": "Eliomys munbyanus",
+  "primarySource": "phylacine-1.2",
+  "geometryKind": "expert_polygon",
+  "bbox": [-17, 22.45, 16, 37.2],
+  "centroid": [0.97, 32.87],
+  "summary": {
+    "areaKm2": 1539879,
+    "bbox": [-17, 22.45, 16, 37.2],
+    "centroid": [0.97, 32.87],
+    "realms": ["terrestrial"],
+    "realm": "terrestrial",
+    "iucnStatus": null,
+    "quality": "expert"
+  },
+  "provenance": {
+    "sources": [
+      {
+        "sourceId": "phylacine-1.2",
+        "role": "range",
+        "sourceName": "PHYLACINE 1.2.1 (Current Mammal Ranges)",
+        "shortLabel": "PHYLACINE 1.2",
+        "sourceUrl": "https://github.com/MegaPast2Future/PHYLACINE_1.2/blob/master/Data/Ranges/Current/Eliomys_munbyanus.tif",
+        "license": "CC-BY-4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+        "datasetVersion": "1.2.1",
+        "fetchedAt": "2026-12-14",
+        "matchMethod": "exact_binomial",
+        "externalTaxonKey": "Eliomys_munbyanus",
+        "matchedName": "Eliomys munbyanus",
+        "granularity": "96.5 km Behrmann equal-area grid vectorized to WGS84",
+        "citation": "Faurby, S., Davis, M., Pedersen, R. Ø., Schowanek, S. D., Antonelli, A., & Svenning, J.-C. (2018). PHYLACINE 1.2: The Phylogenetic Atlas of Mammal Macroecology. Ecology, 99(11), 2626. [Eliomys munbyanus; key: Eliomys_munbyanus]"
+      }
+    ],
+    "method": "96.5 km Behrmann equal-area grid vectorized to WGS84",
+    "updated": "2026-12-14"
+  },
+  "range": {
+    "type": "FeatureCollection",
+    "features": [
+      {
+        "type": "Feature",
+        "properties": {
+          "presence": "native",
+          "origin": "native",
+          "sourceId": "phylacine-1.2",
+          "geometryKind": "expert_polygon"
+        },
+        "geometry": {
+          "type": "MultiPolygon",
+          "coordinates": [
+            [
+              [
+                [-17, 22.45],
+                [-15, 22.45],
+                [-15, 24.08],
+                [-17, 24.08],
+                [-17, 22.45]
+              ]
+            ],
+            [
+              [
+                [-15, 24.91],
+                [-13, 24.91],
+                [-13, 25.74],
+                [-12, 25.74],
+                [-12, 26.57],
+                [-11, 26.57],
+                [-11, 27.42],
+                [-10, 27.42],
+                [-10, 28.27],
+                [-8, 28.27],
+                [-8, 29.12],
+                [-7, 29.12],
+                [-7, 29.99],
+                [-5, 29.99],
+                [-5, 30.86],
+                [-4, 30.86],
+                [-4, 31.74],
+                [-3, 31.74],
+                [-3, 32.62],
+                [-2, 32.62],
+                [-2, 31.74],
+                [0, 31.74],
+                [0, 32.62],
+                [1, 32.62],
+                [1, 31.74],
+                [2, 31.74],
+                [2, 30.86],
+                [5, 30.86],
+                [5, 31.74],
+                [6, 31.74],
+                [6, 33.52],
+                [8, 33.52],
+                [8, 32.62],
+                [9, 32.62],
+                [9, 31.74],
+                [10, 31.74],
+                [10, 29.99],
+                [13, 29.99],
+                [13, 30.86],
+                [16, 30.86],
+                [16, 32.62],
+                [14, 32.62],
+                [14, 33.52],
+                [11, 33.52],
+                [11, 34.42],
+                [12, 34.42],
+                [12, 37.2],
+                [1, 37.2],
+                [1, 36.26],
+                [-2, 36.26],
+                [-2, 35.34],
+                [-5, 35.34],
+                [-5, 36.26],
+                [-6, 36.26],
+                [-6, 35.34],
+                [-7, 35.34],
+                [-7, 34.42],
+                [-8, 34.42],
+                [-8, 33.52],
+                [-9, 33.52],
+                [-9, 32.62],
+                [-10, 32.62],
+                [-10, 29.99],
+                [-11, 29.99],
+                [-11, 29.12],
+                [-12, 29.12],
+                [-12, 28.27],
+                [-14, 28.27],
+                [-14, 26.57],
+                [-15, 26.57],
+                [-15, 24.91]
+              ]
+            ],
+            [
+              [
+                [12, 24.91],
+                [14, 24.91],
+                [14, 24.08],
+                [16, 24.08],
+                [16, 27.42],
+                [13, 27.42],
+                [13, 26.57],
+                [12, 26.57],
+                [12, 24.91]
+              ]
+            ]
+          ]
+        }
+      }
+    ]
+  }
+}

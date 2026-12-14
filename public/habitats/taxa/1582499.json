@@ -1,0 +1,86 @@
+{
+  "schemaVersion": 1,
+  "taxid": 1582499,
+  "scientificName": "Mus mahomet",
+  "primarySource": "phylacine-1.2",
+  "geometryKind": "expert_polygon",
+  "bbox": [34, 5.37, 42, 16.08],
+  "centroid": [38.15, 10.09],
+  "summary": {
+    "areaKm2": 631163,
+    "bbox": [34, 5.37, 42, 16.08],
+    "centroid": [38.15, 10.09],
+    "realms": ["terrestrial"],
+    "realm": "terrestrial",
+    "iucnStatus": null,
+    "quality": "expert"
+  },
+  "provenance": {
+    "sources": [
+      {
+        "sourceId": "phylacine-1.2",
+        "role": "range",
+        "sourceName": "PHYLACINE 1.2.1 (Current Mammal Ranges)",
+        "shortLabel": "PHYLACINE 1.2",
+        "sourceUrl": "https://github.com/MegaPast2Future/PHYLACINE_1.2/blob/master/Data/Ranges/Current/Mus_mahomet.tif",
+        "license": "CC-BY-4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+        "datasetVersion": "1.2.1",
+        "fetchedAt": "2026-12-14",
+        "matchMethod": "exact_binomial",
+        "externalTaxonKey": "Mus_mahomet",
+        "matchedName": "Mus mahomet",
+        "granularity": "96.5 km Behrmann equal-area grid vectorized to WGS84",
+        "citation": "Faurby, S., Davis, M., Pedersen, R. Ø., Schowanek, S. D., Antonelli, A., & Svenning, J.-C. (2018). PHYLACINE 1.2: The Phylogenetic Atlas of Mammal Macroecology. Ecology, 99(11), 2626. [Mus mahomet; key: Mus_mahomet]"
+      }
+    ],
+    "method": "96.5 km Behrmann equal-area grid vectorized to WGS84",
+    "updated": "2026-12-14"
+  },
+  "range": {
+    "type": "FeatureCollection",
+    "features": [
+      {
+        "type": "Feature",
+        "properties": {
+          "presence": "native",
+          "origin": "native",
+          "sourceId": "phylacine-1.2",
+          "geometryKind": "expert_polygon"
+        },
+        "geometry": {
+          "type": "Polygon",
+          "coordinates": [
+            [
+              [34, 6.88],
+              [35, 6.88],
+              [35, 6.12],
+              [38, 6.12],
+              [38, 5.37],
+              [40, 5.37],
+              [40, 6.12],
+              [41, 6.12],
+              [41, 6.88],
+              [42, 6.88],
+              [42, 9.15],
+              [40, 9.15],
+              [40, 9.91],
+              [41, 9.91],
+              [41, 11.44],
+              [40, 11.44],
+              [40, 16.08],
+              [37, 16.08],
+              [37, 13.75],
+              [36, 13.75],
+              [36, 10.68],
+              [35, 10.68],
+              [35, 8.39],
+              [34, 8.39],
+              [34, 6.88]
+            ]
+          ]
+        }
+      }
+    ]
+  }
+}

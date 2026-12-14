@@ -1,0 +1,78 @@
+{
+  "schemaVersion": 1,
+  "taxid": 2819860,
+  "scientificName": "Funisciurus bayonii",
+  "primarySource": "phylacine-1.2",
+  "geometryKind": "expert_polygon",
+  "bbox": [14, -11.23, 22, -5.16],
+  "centroid": [18.28, -8.17],
+  "summary": {
+    "areaKm2": 510641,
+    "bbox": [14, -11.23, 22, -5.16],
+    "centroid": [18.28, -8.17],
+    "realms": ["terrestrial"],
+    "realm": "terrestrial",
+    "iucnStatus": null,
+    "quality": "expert"
+  },
+  "provenance": {
+    "sources": [
+      {
+        "sourceId": "phylacine-1.2",
+        "role": "range",
+        "sourceName": "PHYLACINE 1.2.1 (Current Mammal Ranges)",
+        "shortLabel": "PHYLACINE 1.2",
+        "sourceUrl": "https://github.com/MegaPast2Future/PHYLACINE_1.2/blob/master/Data/Ranges/Current/Funisciurus_bayonii.tif",
+        "license": "CC-BY-4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+        "datasetVersion": "1.2.1",
+        "fetchedAt": "2026-12-14",
+        "matchMethod": "exact_binomial",
+        "externalTaxonKey": "Funisciurus_bayonii",
+        "matchedName": "Funisciurus bayonii",
+        "granularity": "96.5 km Behrmann equal-area grid vectorized to WGS84",
+        "citation": "Faurby, S., Davis, M., Pedersen, R. Ø., Schowanek, S. D., Antonelli, A., & Svenning, J.-C. (2018). PHYLACINE 1.2: The Phylogenetic Atlas of Mammal Macroecology. Ecology, 99(11), 2626. [Funisciurus bayonii; key: Funisciurus_bayonii]"
+      }
+    ],
+    "method": "96.5 km Behrmann equal-area grid vectorized to WGS84",
+    "updated": "2026-12-14"
+  },
+  "range": {
+    "type": "FeatureCollection",
+    "features": [
+      {
+        "type": "Feature",
+        "properties": {
+          "presence": "native",
+          "origin": "native",
+          "sourceId": "phylacine-1.2",
+          "geometryKind": "expert_polygon"
+        },
+        "geometry": {
+          "type": "Polygon",
+          "coordinates": [
+            [
+              [14, -8.94],
+              [15, -8.94],
+              [15, -10.47],
+              [16, -10.47],
+              [16, -11.23],
+              [21, -11.23],
+              [21, -10.47],
+              [22, -10.47],
+              [22, -5.91],
+              [21, -5.91],
+              [21, -5.16],
+              [16, -5.16],
+              [16, -5.91],
+              [15, -5.91],
+              [15, -6.67],
+              [14, -6.67],
+              [14, -8.94]
+            ]
+          ]
+        }
+      }
+    ]
+  }
+}

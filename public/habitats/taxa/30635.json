@@ -1,0 +1,171 @@
+{
+  "schemaVersion": 1,
+  "taxid": 30635,
+  "scientificName": "Necromys lasiurus",
+  "primarySource": "phylacine-1.2",
+  "geometryKind": "expert_polygon",
+  "bbox": [-70, -30.62, -34, -1.4],
+  "centroid": [-50.13, -15.22],
+  "summary": {
+    "areaKm2": 6388024,
+    "bbox": [-70, -30.62, -34, -1.4],
+    "centroid": [-50.13, -15.22],
+    "realms": ["terrestrial"],
+    "realm": "terrestrial",
+    "iucnStatus": null,
+    "quality": "expert"
+  },
+  "provenance": {
+    "sources": [
+      {
+        "sourceId": "phylacine-1.2",
+        "role": "range",
+        "sourceName": "PHYLACINE 1.2.1 (Current Mammal Ranges)",
+        "shortLabel": "PHYLACINE 1.2",
+        "sourceUrl": "https://github.com/MegaPast2Future/PHYLACINE_1.2/blob/master/Data/Ranges/Current/Necromys_lasiurus.tif",
+        "license": "CC-BY-4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+        "datasetVersion": "1.2.1",
+        "fetchedAt": "2026-12-14",
+        "matchMethod": "exact_binomial",
+        "externalTaxonKey": "Necromys_lasiurus",
+        "matchedName": "Necromys lasiurus",
+        "granularity": "96.5 km Behrmann equal-area grid vectorized to WGS84",
+        "citation": "Faurby, S., Davis, M., Pedersen, R. Ø., Schowanek, S. D., Antonelli, A., & Svenning, J.-C. (2018). PHYLACINE 1.2: The Phylogenetic Atlas of Mammal Macroecology. Ecology, 99(11), 2626. [Necromys lasiurus; key: Necromys_lasiurus]"
+      }
+    ],
+    "method": "96.5 km Behrmann equal-area grid vectorized to WGS84",
+    "updated": "2026-12-14"
+  },
+  "range": {
+    "type": "FeatureCollection",
+    "features": [
+      {
+        "type": "Feature",
+        "properties": {
+          "presence": "native",
+          "origin": "native",
+          "sourceId": "phylacine-1.2",
+          "geometryKind": "expert_polygon"
+        },
+        "geometry": {
+          "type": "MultiPolygon",
+          "coordinates": [
+            [
+              [
+                [-70, -13.54],
+                [-68, -13.54],
+                [-68, -12],
+                [-70, -12],
+                [-70, -13.54]
+              ]
+            ],
+            [
+              [
+                [-66, -19.02],
+                [-65, -19.02],
+                [-65, -22.22],
+                [-62, -22.22],
+                [-62, -23.04],
+                [-61, -23.04],
+                [-61, -23.86],
+                [-60, -23.86],
+                [-60, -24.68],
+                [-59, -24.68],
+                [-59, -25.51],
+                [-58, -25.51],
+                [-58, -27.19],
+                [-55, -27.19],
+                [-55, -29.75],
+                [-54, -29.75],
+                [-54, -30.62],
+                [-52, -30.62],
+                [-52, -29.75],
+                [-51, -29.75],
+                [-51, -26.34],
+                [-48, -26.34],
+                [-48, -25.51],
+                [-47, -25.51],
+                [-47, -24.68],
+                [-46, -24.68],
+                [-46, -23.86],
+                [-44, -23.86],
+                [-44, -23.04],
+                [-41, -23.04],
+                [-41, -22.22],
+                [-40, -22.22],
+                [-40, -19.81],
+                [-39, -19.81],
+                [-39, -16.65],
+                [-38, -16.65],
+                [-38, -15.09],
+                [-39, -15.09],
+                [-39, -14.31],
+                [-38, -14.31],
+                [-38, -12.77],
+                [-37, -12.77],
+                [-37, -11.23],
+                [-36, -11.23],
+                [-36, -10.47],
+                [-35, -10.47],
+                [-35, -8.94],
+                [-34, -8.94],
+                [-34, -5.91],
+                [-35, -5.91],
+                [-35, -4.41],
+                [-37, -4.41],
+                [-37, -3.65],
+                [-38, -3.65],
+                [-38, -2.9],
+                [-39, -2.9],
+                [-39, -2.15],
+                [-45, -2.15],
+                [-45, -2.9],
+                [-46, -2.9],
+                [-46, -3.65],
+                [-48, -3.65],
+                [-48, -4.41],
+                [-49, -4.41],
+                [-49, -5.16],
+                [-50, -5.16],
+                [-50, -5.91],
+                [-51, -5.91],
+                [-51, -7.43],
+                [-52, -7.43],
+                [-52, -8.18],
+                [-53, -8.18],
+                [-53, -8.94],
+                [-55, -8.94],
+                [-55, -9.7],
+                [-66, -9.7],
+                [-66, -12.77],
+                [-65, -12.77],
+                [-65, -15.87],
+                [-66, -15.87],
+                [-66, -19.02]
+              ]
+            ],
+            [
+              [
+                [-56, -3.65],
+                [-54, -3.65],
+                [-54, -2.15],
+                [-56, -2.15],
+                [-56, -3.65]
+              ]
+            ],
+            [
+              [
+                [-50, -2.9],
+                [-48, -2.9],
+                [-48, -1.4],
+                [-50, -1.4],
+                [-50, -2.9]
+              ]
+            ]
+          ]
+        }
+      }
+    ]
+  }
+}

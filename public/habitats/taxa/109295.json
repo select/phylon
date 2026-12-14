@@ -1,0 +1,98 @@
+{
+  "schemaVersion": 1,
+  "taxid": 109295,
+  "scientificName": "Muntiacus rooseveltorum",
+  "primarySource": "phylacine-1.2",
+  "geometryKind": "expert_polygon",
+  "bbox": [100, 12.98, 110, 24.91],
+  "centroid": [104.75, 20.29],
+  "summary": {
+    "areaKm2": 742805,
+    "bbox": [100, 12.98, 110, 24.91],
+    "centroid": [104.75, 20.29],
+    "realms": ["terrestrial"],
+    "realm": "terrestrial",
+    "iucnStatus": null,
+    "quality": "expert"
+  },
+  "provenance": {
+    "sources": [
+      {
+        "sourceId": "phylacine-1.2",
+        "role": "range",
+        "sourceName": "PHYLACINE 1.2.1 (Current Mammal Ranges)",
+        "shortLabel": "PHYLACINE 1.2",
+        "sourceUrl": "https://github.com/MegaPast2Future/PHYLACINE_1.2/blob/master/Data/Ranges/Current/Muntiacus_rooseveltorum.tif",
+        "license": "CC-BY-4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+        "datasetVersion": "1.2.1",
+        "fetchedAt": "2026-12-14",
+        "matchMethod": "exact_binomial",
+        "externalTaxonKey": "Muntiacus_rooseveltorum",
+        "matchedName": "Muntiacus rooseveltorum",
+        "granularity": "96.5 km Behrmann equal-area grid vectorized to WGS84",
+        "citation": "Faurby, S., Davis, M., Pedersen, R. Ø., Schowanek, S. D., Antonelli, A., & Svenning, J.-C. (2018). PHYLACINE 1.2: The Phylogenetic Atlas of Mammal Macroecology. Ecology, 99(11), 2626. [Muntiacus rooseveltorum; key: Muntiacus_rooseveltorum]"
+      }
+    ],
+    "method": "96.5 km Behrmann equal-area grid vectorized to WGS84",
+    "updated": "2026-12-14"
+  },
+  "range": {
+    "type": "FeatureCollection",
+    "features": [
+      {
+        "type": "Feature",
+        "properties": {
+          "presence": "native",
+          "origin": "native",
+          "sourceId": "phylacine-1.2",
+          "geometryKind": "expert_polygon"
+        },
+        "geometry": {
+          "type": "Polygon",
+          "coordinates": [
+            [
+              [100, 19.23],
+              [101, 19.23],
+              [101, 18.44],
+              [102, 18.44],
+              [102, 17.65],
+              [105, 17.65],
+              [105, 16.86],
+              [106, 16.86],
+              [106, 14.52],
+              [107, 14.52],
+              [107, 13.75],
+              [108, 13.75],
+              [108, 12.98],
+              [109, 12.98],
+              [109, 13.75],
+              [110, 13.75],
+              [110, 15.3],
+              [109, 15.3],
+              [109, 16.86],
+              [107, 16.86],
+              [107, 18.44],
+              [106, 18.44],
+              [106, 20.03],
+              [108, 20.03],
+              [108, 20.83],
+              [109, 20.83],
+              [109, 23.26],
+              [108, 23.26],
+              [108, 24.08],
+              [106, 24.08],
+              [106, 24.91],
+              [103, 24.91],
+              [103, 24.08],
+              [102, 24.08],
+              [102, 24.91],
+              [100, 24.91],
+              [100, 19.23]
+            ]
+          ]
+        }
+      }
+    ]
+  }
+}

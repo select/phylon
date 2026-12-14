@@ -1,0 +1,80 @@
+{
+  "schemaVersion": 1,
+  "taxid": 91798,
+  "scientificName": "Lepus comus",
+  "primarySource": "phylacine-1.2",
+  "geometryKind": "expert_polygon",
+  "bbox": [97, 21.64, 108, 29.99],
+  "centroid": [102.19, 25.38],
+  "summary": {
+    "areaKm2": 649752,
+    "bbox": [97, 21.64, 108, 29.99],
+    "centroid": [102.19, 25.38],
+    "realms": ["terrestrial"],
+    "realm": "terrestrial",
+    "iucnStatus": null,
+    "quality": "expert"
+  },
+  "provenance": {
+    "sources": [
+      {
+        "sourceId": "phylacine-1.2",
+        "role": "range",
+        "sourceName": "PHYLACINE 1.2.1 (Current Mammal Ranges)",
+        "shortLabel": "PHYLACINE 1.2",
+        "sourceUrl": "https://github.com/MegaPast2Future/PHYLACINE_1.2/blob/master/Data/Ranges/Current/Lepus_comus.tif",
+        "license": "CC-BY-4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+        "datasetVersion": "1.2.1",
+        "fetchedAt": "2026-12-14",
+        "matchMethod": "exact_binomial",
+        "externalTaxonKey": "Lepus_comus",
+        "matchedName": "Lepus comus",
+        "granularity": "96.5 km Behrmann equal-area grid vectorized to WGS84",
+        "citation": "Faurby, S., Davis, M., Pedersen, R. Ø., Schowanek, S. D., Antonelli, A., & Svenning, J.-C. (2018). PHYLACINE 1.2: The Phylogenetic Atlas of Mammal Macroecology. Ecology, 99(11), 2626. [Lepus comus; key: Lepus_comus]"
+      }
+    ],
+    "method": "96.5 km Behrmann equal-area grid vectorized to WGS84",
+    "updated": "2026-12-14"
+  },
+  "range": {
+    "type": "FeatureCollection",
+    "features": [
+      {
+        "type": "Feature",
+        "properties": {
+          "presence": "native",
+          "origin": "native",
+          "sourceId": "phylacine-1.2",
+          "geometryKind": "expert_polygon"
+        },
+        "geometry": {
+          "type": "Polygon",
+          "coordinates": [
+            [
+              [97, 23.26],
+              [99, 23.26],
+              [99, 21.64],
+              [105, 21.64],
+              [105, 24.08],
+              [106, 24.08],
+              [106, 24.91],
+              [108, 24.91],
+              [108, 27.42],
+              [104, 27.42],
+              [104, 29.99],
+              [103, 29.99],
+              [103, 29.12],
+              [99, 29.12],
+              [99, 26.57],
+              [98, 26.57],
+              [98, 25.74],
+              [97, 25.74],
+              [97, 23.26]
+            ]
+          ]
+        }
+      }
+    ]
+  }
+}

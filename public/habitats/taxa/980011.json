@@ -1,0 +1,140 @@
+{
+  "schemaVersion": 1,
+  "taxid": 980011,
+  "scientificName": "Bidens hawaiensis",
+  "primarySource": "kew-wcvp-tdwg",
+  "geometryKind": "region_polygon",
+  "bbox": [-160.25, 18.92, -154.79, 22.22],
+  "centroid": [-155.51, 19.59],
+  "summary": {
+    "areaKm2": 15874,
+    "bbox": [-160.25, 18.92, -154.79, 22.22],
+    "centroid": [-155.51, 19.59],
+    "realms": ["terrestrial"],
+    "realm": "terrestrial",
+    "regions": ["Hawaii"],
+    "tdwgRegions": ["HAW"],
+    "iucnStatus": null,
+    "quality": "expert"
+  },
+  "provenance": {
+    "sources": [
+      {
+        "sourceId": "kew-wcvp-tdwg",
+        "role": "range",
+        "sourceName": "Kew World Checklist of Vascular Plants + TDWG WGSRPD Level 3",
+        "shortLabel": "Kew WCVP + TDWG",
+        "sourceUrl": "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:3116677",
+        "license": "CC-BY-3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/3.0/",
+        "datasetVersion": "WCVP / WGSRPD Level 3",
+        "fetchedAt": "2026-12-14",
+        "matchMethod": "exact_binomial",
+        "externalTaxonKey": "3116677",
+        "matchedName": "Bidens hawaiensis",
+        "granularity": "TDWG Level 3 botanical countries",
+        "citation": "Govaerts, R., Nic Lughadha, E., Black, N., Turner, R., & Paton, A. (2021). The World Checklist of Vascular Plants. Scientific Data, 8, 215; Brummitt, R. K. (2001). World Geographical Scheme for Recording Plant Distributions (TDWG Level 3). [Bidens hawaiensis; key: 3116677]",
+        "notes": "1 native, 0 introduced TDWG L3 regions"
+      }
+    ],
+    "method": "TDWG Level 3 botanical countries",
+    "updated": "2026-12-14"
+  },
+  "range": {
+    "type": "FeatureCollection",
+    "features": [
+      {
+        "type": "Feature",
+        "properties": {
+          "presence": "native",
+          "origin": "native",
+          "sourceId": "kew-wcvp-tdwg",
+          "geometryKind": "region_polygon"
+        },
+        "geometry": {
+          "type": "MultiPolygon",
+          "coordinates": [
+            [
+              [
+                [-160.25, 21.81],
+                [-160.2, 21.78],
+                [-160.06, 22.01],
+                [-160.25, 21.81]
+              ]
+            ],
+            [
+              [
+                [-159.79, 22.06],
+                [-159.75, 21.98],
+                [-159.43, 21.88],
+                [-159.35, 22.22],
+                [-159.79, 22.06]
+              ]
+            ],
+            [
+              [
+                [-158.27, 21.58],
+                [-158.1, 21.3],
+                [-157.71, 21.27],
+                [-157.73, 21.41],
+                [-157.97, 21.7],
+                [-158.27, 21.58]
+              ]
+            ],
+            [
+              [
+                [-157.3, 21.1],
+                [-156.7, 21.16],
+                [-157.19, 21.21],
+                [-157.3, 21.1]
+              ]
+            ],
+            [
+              [
+                [-157.05, 20.92],
+                [-156.97, 20.75],
+                [-156.89, 20.74],
+                [-156.81, 20.84],
+                [-157.05, 20.92]
+              ]
+            ],
+            [
+              [
+                [-156.7, 20.92],
+                [-156.42, 20.59],
+                [-155.99, 20.75],
+                [-156.24, 20.94],
+                [-156.47, 20.9],
+                [-156.6, 21.05],
+                [-156.7, 20.92]
+              ]
+            ],
+            [
+              [
+                [-156.7, 20.53],
+                [-156.66, 20.51],
+                [-156.55, 20.53],
+                [-156.59, 20.61],
+                [-156.7, 20.53]
+              ]
+            ],
+            [
+              [
+                [-156.05, 19.74],
+                [-155.86, 19.03],
+                [-155.66, 18.92],
+                [-155.29, 19.27],
+                [-155.01, 19.33],
+                [-154.79, 19.54],
+                [-155.16, 19.96],
+                [-155.86, 20.27],
+                [-155.81, 20],
+                [-156.05, 19.74]
+              ]
+            ]
+          ]
+        }
+      }
+    ]
+  }
+}

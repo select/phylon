@@ -1,0 +1,215 @@
+{
+  "schemaVersion": 1,
+  "taxid": 489448,
+  "scientificName": "Sicista betulina",
+  "primarySource": "phylacine-1.2",
+  "geometryKind": "expert_polygon",
+  "bbox": [7, 44.14, 112, 68.79],
+  "centroid": [60.69, 57.91],
+  "summary": {
+    "areaKm2": 8290643,
+    "bbox": [7, 44.14, 112, 68.79],
+    "centroid": [60.69, 57.91],
+    "realms": ["terrestrial"],
+    "realm": "terrestrial",
+    "iucnStatus": null,
+    "quality": "expert"
+  },
+  "provenance": {
+    "sources": [
+      {
+        "sourceId": "phylacine-1.2",
+        "role": "range",
+        "sourceName": "PHYLACINE 1.2.1 (Current Mammal Ranges)",
+        "shortLabel": "PHYLACINE 1.2",
+        "sourceUrl": "https://github.com/MegaPast2Future/PHYLACINE_1.2/blob/master/Data/Ranges/Current/Sicista_betulina.tif",
+        "license": "CC-BY-4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+        "datasetVersion": "1.2.1",
+        "fetchedAt": "2026-12-14",
+        "matchMethod": "exact_binomial",
+        "externalTaxonKey": "Sicista_betulina",
+        "matchedName": "Sicista betulina",
+        "granularity": "96.5 km Behrmann equal-area grid vectorized to WGS84",
+        "citation": "Faurby, S., Davis, M., Pedersen, R. Ø., Schowanek, S. D., Antonelli, A., & Svenning, J.-C. (2018). PHYLACINE 1.2: The Phylogenetic Atlas of Mammal Macroecology. Ecology, 99(11), 2626. [Sicista betulina; key: Sicista_betulina]"
+      }
+    ],
+    "method": "96.5 km Behrmann equal-area grid vectorized to WGS84",
+    "updated": "2026-12-14"
+  },
+  "range": {
+    "type": "FeatureCollection",
+    "features": [
+      {
+        "type": "Feature",
+        "properties": {
+          "presence": "native",
+          "origin": "native",
+          "sourceId": "phylacine-1.2",
+          "geometryKind": "expert_polygon"
+        },
+        "geometry": {
+          "type": "MultiPolygon",
+          "coordinates": [
+            [
+              [
+                [7, 46.27],
+                [8, 46.27],
+                [8, 47.36],
+                [7, 47.36],
+                [7, 46.27]
+              ]
+            ],
+            [
+              [
+                [8, 54.52],
+                [9, 54.52],
+                [9, 53.24],
+                [10, 53.24],
+                [10, 55.83],
+                [9, 55.83],
+                [9, 57.19],
+                [8, 57.19],
+                [8, 54.52]
+              ]
+            ],
+            [
+              [
+                [8, 61.62],
+                [9, 61.62],
+                [9, 60.08],
+                [10, 60.08],
+                [10, 58.61],
+                [12, 58.61],
+                [12, 61.62],
+                [13, 61.62],
+                [13, 57.19],
+                [16, 57.19],
+                [16, 61.62],
+                [14, 61.62],
+                [14, 63.24],
+                [15, 63.24],
+                [15, 66.8],
+                [12, 66.8],
+                [12, 64.96],
+                [9, 64.96],
+                [9, 63.24],
+                [8, 63.24],
+                [8, 61.62]
+              ]
+            ],
+            [
+              [
+                [9, 46.27],
+                [11, 46.27],
+                [11, 47.36],
+                [9, 47.36],
+                [9, 46.27]
+              ]
+            ],
+            [
+              [
+                [12, 48.48],
+                [13, 48.48],
+                [13, 46.27],
+                [17, 46.27],
+                [17, 47.36],
+                [16, 47.36],
+                [16, 48.48],
+                [15, 48.48],
+                [15, 49.63],
+                [12, 49.63],
+                [12, 48.48]
+              ]
+            ],
+            [
+              [
+                [16, 48.48],
+                [22, 48.48],
+                [22, 47.36],
+                [24, 47.36],
+                [24, 45.19],
+                [26, 45.19],
+                [26, 44.14],
+                [27, 44.14],
+                [27, 48.48],
+                [29, 48.48],
+                [29, 49.63],
+                [32, 49.63],
+                [32, 50.8],
+                [35, 50.8],
+                [35, 52.01],
+                [45, 52.01],
+                [45, 53.24],
+                [50, 53.24],
+                [50, 54.52],
+                [52, 54.52],
+                [52, 53.24],
+                [55, 53.24],
+                [55, 52.01],
+                [60, 52.01],
+                [60, 53.24],
+                [81, 53.24],
+                [81, 52.01],
+                [83, 52.01],
+                [83, 50.8],
+                [86, 50.8],
+                [86, 49.63],
+                [98, 49.63],
+                [98, 50.8],
+                [102, 50.8],
+                [102, 49.63],
+                [107, 49.63],
+                [107, 50.8],
+                [109, 50.8],
+                [109, 52.01],
+                [110, 52.01],
+                [110, 53.24],
+                [112, 53.24],
+                [112, 55.83],
+                [110, 55.83],
+                [110, 57.19],
+                [106, 57.19],
+                [106, 58.61],
+                [102, 58.61],
+                [102, 60.08],
+                [98, 60.08],
+                [98, 61.62],
+                [93, 61.62],
+                [93, 63.24],
+                [85, 63.24],
+                [85, 64.96],
+                [66, 64.96],
+                [66, 66.8],
+                [58, 66.8],
+                [58, 68.79],
+                [49, 68.79],
+                [49, 66.8],
+                [41, 66.8],
+                [41, 64.96],
+                [32, 64.96],
+                [32, 63.24],
+                [31, 63.24],
+                [31, 64.96],
+                [27, 64.96],
+                [27, 66.8],
+                [23, 66.8],
+                [23, 63.24],
+                [22, 63.24],
+                [22, 58.61],
+                [21, 58.61],
+                [21, 57.19],
+                [20, 57.19],
+                [20, 54.52],
+                [18, 54.52],
+                [18, 50.8],
+                [16, 50.8],
+                [16, 48.48]
+              ]
+            ]
+          ]
+        }
+      }
+    ]
+  }
+}

@@ -1,0 +1,94 @@
+{
+  "schemaVersion": 1,
+  "taxid": 9488,
+  "scientificName": "Saguinus mystax",
+  "primarySource": "phylacine-1.2",
+  "geometryKind": "expert_polygon",
+  "bbox": [-76, -10.47, -62, -2.15],
+  "centroid": [-69.6, -5.72],
+  "summary": {
+    "areaKm2": 853894,
+    "bbox": [-76, -10.47, -62, -2.15],
+    "centroid": [-69.6, -5.72],
+    "realms": ["terrestrial"],
+    "realm": "terrestrial",
+    "iucnStatus": null,
+    "quality": "expert"
+  },
+  "provenance": {
+    "sources": [
+      {
+        "sourceId": "phylacine-1.2",
+        "role": "range",
+        "sourceName": "PHYLACINE 1.2.1 (Current Mammal Ranges)",
+        "shortLabel": "PHYLACINE 1.2",
+        "sourceUrl": "https://github.com/MegaPast2Future/PHYLACINE_1.2/blob/master/Data/Ranges/Current/Saguinus_mystax.tif",
+        "license": "CC-BY-4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+        "datasetVersion": "1.2.1",
+        "fetchedAt": "2026-12-14",
+        "matchMethod": "exact_binomial",
+        "externalTaxonKey": "Saguinus_mystax",
+        "matchedName": "Saguinus mystax",
+        "granularity": "96.5 km Behrmann equal-area grid vectorized to WGS84",
+        "citation": "Faurby, S., Davis, M., Pedersen, R. Ø., Schowanek, S. D., Antonelli, A., & Svenning, J.-C. (2018). PHYLACINE 1.2: The Phylogenetic Atlas of Mammal Macroecology. Ecology, 99(11), 2626. [Saguinus mystax; key: Saguinus_mystax]"
+      }
+    ],
+    "method": "96.5 km Behrmann equal-area grid vectorized to WGS84",
+    "updated": "2026-12-14"
+  },
+  "range": {
+    "type": "FeatureCollection",
+    "features": [
+      {
+        "type": "Feature",
+        "properties": {
+          "presence": "native",
+          "origin": "native",
+          "sourceId": "phylacine-1.2",
+          "geometryKind": "expert_polygon"
+        },
+        "geometry": {
+          "type": "Polygon",
+          "coordinates": [
+            [
+              [-76, -8.18],
+              [-75, -8.18],
+              [-75, -9.7],
+              [-74, -9.7],
+              [-74, -10.47],
+              [-73, -10.47],
+              [-73, -9.7],
+              [-72, -9.7],
+              [-72, -7.43],
+              [-71, -7.43],
+              [-71, -8.18],
+              [-65, -8.18],
+              [-65, -7.43],
+              [-64, -7.43],
+              [-64, -5.91],
+              [-63, -5.91],
+              [-63, -5.16],
+              [-62, -5.16],
+              [-62, -3.65],
+              [-64, -3.65],
+              [-64, -2.9],
+              [-65, -2.9],
+              [-65, -2.15],
+              [-68, -2.15],
+              [-68, -2.9],
+              [-70, -2.9],
+              [-70, -3.65],
+              [-71, -3.65],
+              [-71, -2.9],
+              [-74, -2.9],
+              [-74, -4.41],
+              [-76, -4.41],
+              [-76, -8.18]
+            ]
+          ]
+        }
+      }
+    ]
+  }
+}

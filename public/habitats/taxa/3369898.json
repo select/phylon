@@ -1,0 +1,154 @@
+{
+  "schemaVersion": 1,
+  "taxid": 3369898,
+  "scientificName": "Cynopterus luzoniensis",
+  "primarySource": "phylacine-1.2",
+  "geometryKind": "expert_polygon",
+  "bbox": [116, -5.91, 127, 20.83],
+  "centroid": [122.5, 11.52],
+  "summary": {
+    "areaKm2": 1336689,
+    "bbox": [116, -5.91, 127, 20.83],
+    "centroid": [122.5, 11.52],
+    "realms": ["terrestrial"],
+    "realm": "terrestrial",
+    "iucnStatus": null,
+    "quality": "expert"
+  },
+  "provenance": {
+    "sources": [
+      {
+        "sourceId": "phylacine-1.2",
+        "role": "range",
+        "sourceName": "PHYLACINE 1.2.1 (Current Mammal Ranges)",
+        "shortLabel": "PHYLACINE 1.2",
+        "sourceUrl": "https://github.com/MegaPast2Future/PHYLACINE_1.2/blob/master/Data/Ranges/Current/Cynopterus_luzoniensis.tif",
+        "license": "CC-BY-4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+        "datasetVersion": "1.2.1",
+        "fetchedAt": "2026-12-14",
+        "matchMethod": "exact_binomial",
+        "externalTaxonKey": "Cynopterus_luzoniensis",
+        "matchedName": "Cynopterus luzoniensis",
+        "granularity": "96.5 km Behrmann equal-area grid vectorized to WGS84",
+        "citation": "Faurby, S., Davis, M., Pedersen, R. Ø., Schowanek, S. D., Antonelli, A., & Svenning, J.-C. (2018). PHYLACINE 1.2: The Phylogenetic Atlas of Mammal Macroecology. Ecology, 99(11), 2626. [Cynopterus luzoniensis; key: Cynopterus_luzoniensis]"
+      }
+    ],
+    "method": "96.5 km Behrmann equal-area grid vectorized to WGS84",
+    "updated": "2026-12-14"
+  },
+  "range": {
+    "type": "FeatureCollection",
+    "features": [
+      {
+        "type": "Feature",
+        "properties": {
+          "presence": "native",
+          "origin": "native",
+          "sourceId": "phylacine-1.2",
+          "geometryKind": "expert_polygon"
+        },
+        "geometry": {
+          "type": "MultiPolygon",
+          "coordinates": [
+            [
+              [
+                [116, 7.63],
+                [118, 7.63],
+                [118, 8.39],
+                [119, 8.39],
+                [119, 9.91],
+                [120, 9.91],
+                [120, 11.44],
+                [121, 11.44],
+                [121, 9.91],
+                [122, 9.91],
+                [122, 7.63],
+                [121, 7.63],
+                [121, 6.12],
+                [124, 6.12],
+                [124, 5.37],
+                [126, 5.37],
+                [126, 6.12],
+                [127, 6.12],
+                [127, 10.68],
+                [126, 10.68],
+                [126, 12.98],
+                [125, 12.98],
+                [125, 14.52],
+                [123, 14.52],
+                [123, 18.44],
+                [122, 18.44],
+                [122, 19.23],
+                [120, 19.23],
+                [120, 16.86],
+                [119, 16.86],
+                [119, 14.52],
+                [120, 14.52],
+                [120, 12.98],
+                [119, 12.98],
+                [119, 10.68],
+                [118, 10.68],
+                [118, 9.91],
+                [117, 9.91],
+                [117, 8.39],
+                [116, 8.39],
+                [116, 7.63]
+              ]
+            ],
+            [
+              [
+                [118, -3.65],
+                [119, -3.65],
+                [119, -5.91],
+                [121, -5.91],
+                [121, -5.16],
+                [123, -5.16],
+                [123, -1.4],
+                [124, -1.4],
+                [124, 0.1],
+                [125, 0.1],
+                [125, 0.85],
+                [126, 0.85],
+                [126, 2.36],
+                [124, 2.36],
+                [124, 1.6],
+                [120, 1.6],
+                [120, 0.85],
+                [119, 0.85],
+                [119, -2.15],
+                [118, -2.15],
+                [118, -3.65]
+              ],
+              [
+                [121, -0.65],
+                [121, 0.1],
+                [122, 0.1],
+                [122, -0.65],
+                [121, -0.65]
+              ]
+            ],
+            [
+              [
+                [119, 3.86],
+                [120, 3.86],
+                [120, 5.37],
+                [119, 5.37],
+                [119, 3.86]
+              ]
+            ],
+            [
+              [
+                [121, 20.03],
+                [123, 20.03],
+                [123, 20.83],
+                [121, 20.83],
+                [121, 20.03]
+              ]
+            ]
+          ]
+        }
+      }
+    ]
+  }
+}

@@ -1,0 +1,92 @@
+{
+  "schemaVersion": 1,
+  "taxid": 442609,
+  "scientificName": "Pseudomys fumeus",
+  "primarySource": "phylacine-1.2",
+  "geometryKind": "expert_polygon",
+  "bbox": [142, -38.85, 150, -34.17],
+  "centroid": [147.86, -36.66],
+  "summary": {
+    "areaKm2": 130128,
+    "bbox": [142, -38.85, 150, -34.17],
+    "centroid": [147.86, -36.66],
+    "realms": ["terrestrial"],
+    "realm": "terrestrial",
+    "iucnStatus": null,
+    "quality": "expert"
+  },
+  "provenance": {
+    "sources": [
+      {
+        "sourceId": "phylacine-1.2",
+        "role": "range",
+        "sourceName": "PHYLACINE 1.2.1 (Current Mammal Ranges)",
+        "shortLabel": "PHYLACINE 1.2",
+        "sourceUrl": "https://github.com/MegaPast2Future/PHYLACINE_1.2/blob/master/Data/Ranges/Current/Pseudomys_fumeus.tif",
+        "license": "CC-BY-4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+        "datasetVersion": "1.2.1",
+        "fetchedAt": "2026-12-14",
+        "matchMethod": "exact_binomial",
+        "externalTaxonKey": "Pseudomys_fumeus",
+        "matchedName": "Pseudomys fumeus",
+        "granularity": "96.5 km Behrmann equal-area grid vectorized to WGS84",
+        "citation": "Faurby, S., Davis, M., Pedersen, R. Ø., Schowanek, S. D., Antonelli, A., & Svenning, J.-C. (2018). PHYLACINE 1.2: The Phylogenetic Atlas of Mammal Macroecology. Ecology, 99(11), 2626. [Pseudomys fumeus; key: Pseudomys_fumeus]"
+      }
+    ],
+    "method": "96.5 km Behrmann equal-area grid vectorized to WGS84",
+    "updated": "2026-12-14"
+  },
+  "range": {
+    "type": "FeatureCollection",
+    "features": [
+      {
+        "type": "Feature",
+        "properties": {
+          "presence": "native",
+          "origin": "native",
+          "sourceId": "phylacine-1.2",
+          "geometryKind": "expert_polygon"
+        },
+        "geometry": {
+          "type": "MultiPolygon",
+          "coordinates": [
+            [
+              [
+                [142, -37.89],
+                [143, -37.89],
+                [143, -36.01],
+                [142, -36.01],
+                [142, -37.89]
+              ]
+            ],
+            [
+              [
+                [143, -38.85],
+                [144, -38.85],
+                [144, -37.89],
+                [143, -37.89],
+                [143, -38.85]
+              ]
+            ],
+            [
+              [
+                [145, -37.89],
+                [150, -37.89],
+                [150, -36.01],
+                [149, -36.01],
+                [149, -34.17],
+                [148, -34.17],
+                [148, -36.01],
+                [146, -36.01],
+                [146, -36.94],
+                [145, -36.94],
+                [145, -37.89]
+              ]
+            ]
+          ]
+        }
+      }
+    ]
+  }
+}

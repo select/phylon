@@ -1,0 +1,70 @@
+{
+  "schemaVersion": 1,
+  "taxid": 1247383,
+  "scientificName": "Sicista caucasica",
+  "primarySource": "phylacine-1.2",
+  "geometryKind": "expert_polygon",
+  "bbox": [39, 42.08, 42, 44.14],
+  "centroid": [40.5, 43.37],
+  "summary": {
+    "areaKm2": 37211,
+    "bbox": [39, 42.08, 42, 44.14],
+    "centroid": [40.5, 43.37],
+    "realms": ["terrestrial"],
+    "realm": "terrestrial",
+    "iucnStatus": null,
+    "quality": "expert"
+  },
+  "provenance": {
+    "sources": [
+      {
+        "sourceId": "phylacine-1.2",
+        "role": "range",
+        "sourceName": "PHYLACINE 1.2.1 (Current Mammal Ranges)",
+        "shortLabel": "PHYLACINE 1.2",
+        "sourceUrl": "https://github.com/MegaPast2Future/PHYLACINE_1.2/blob/master/Data/Ranges/Current/Sicista_caucasica.tif",
+        "license": "CC-BY-4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+        "datasetVersion": "1.2.1",
+        "fetchedAt": "2026-12-14",
+        "matchMethod": "exact_binomial",
+        "externalTaxonKey": "Sicista_caucasica",
+        "matchedName": "Sicista caucasica",
+        "granularity": "96.5 km Behrmann equal-area grid vectorized to WGS84",
+        "citation": "Faurby, S., Davis, M., Pedersen, R. Ø., Schowanek, S. D., Antonelli, A., & Svenning, J.-C. (2018). PHYLACINE 1.2: The Phylogenetic Atlas of Mammal Macroecology. Ecology, 99(11), 2626. [Sicista caucasica; key: Sicista_caucasica]"
+      }
+    ],
+    "method": "96.5 km Behrmann equal-area grid vectorized to WGS84",
+    "updated": "2026-12-14"
+  },
+  "range": {
+    "type": "FeatureCollection",
+    "features": [
+      {
+        "type": "Feature",
+        "properties": {
+          "presence": "native",
+          "origin": "native",
+          "sourceId": "phylacine-1.2",
+          "geometryKind": "expert_polygon"
+        },
+        "geometry": {
+          "type": "Polygon",
+          "coordinates": [
+            [
+              [39, 43.1],
+              [40, 43.1],
+              [40, 42.08],
+              [41, 42.08],
+              [41, 43.1],
+              [42, 43.1],
+              [42, 44.14],
+              [39, 44.14],
+              [39, 43.1]
+            ]
+          ]
+        }
+      }
+    ]
+  }
+}

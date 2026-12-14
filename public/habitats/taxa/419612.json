@@ -1,0 +1,112 @@
+{
+  "schemaVersion": 1,
+  "taxid": 419612,
+  "scientificName": "Camelus ferus",
+  "primarySource": "phylacine-1.2",
+  "geometryKind": "expert_polygon",
+  "bbox": [82, 38.15, 102, 46.27],
+  "centroid": [91.5, 40.57],
+  "summary": {
+    "areaKm2": 464477,
+    "bbox": [82, 38.15, 102, 46.27],
+    "centroid": [91.5, 40.57],
+    "realms": ["terrestrial"],
+    "realm": "terrestrial",
+    "iucnStatus": null,
+    "quality": "expert"
+  },
+  "provenance": {
+    "sources": [
+      {
+        "sourceId": "phylacine-1.2",
+        "role": "range",
+        "sourceName": "PHYLACINE 1.2.1 (Current Mammal Ranges)",
+        "shortLabel": "PHYLACINE 1.2",
+        "sourceUrl": "https://github.com/MegaPast2Future/PHYLACINE_1.2/blob/master/Data/Ranges/Current/Camelus_ferus.tif",
+        "license": "CC-BY-4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+        "datasetVersion": "1.2.1",
+        "fetchedAt": "2026-12-14",
+        "matchMethod": "exact_binomial",
+        "externalTaxonKey": "Camelus_ferus",
+        "matchedName": "Camelus ferus",
+        "granularity": "96.5 km Behrmann equal-area grid vectorized to WGS84",
+        "citation": "Faurby, S., Davis, M., Pedersen, R. Ø., Schowanek, S. D., Antonelli, A., & Svenning, J.-C. (2018). PHYLACINE 1.2: The Phylogenetic Atlas of Mammal Macroecology. Ecology, 99(11), 2626. [Camelus ferus; key: Camelus_ferus]"
+      }
+    ],
+    "method": "96.5 km Behrmann equal-area grid vectorized to WGS84",
+    "updated": "2026-12-14"
+  },
+  "range": {
+    "type": "FeatureCollection",
+    "features": [
+      {
+        "type": "Feature",
+        "properties": {
+          "presence": "native",
+          "origin": "native",
+          "sourceId": "phylacine-1.2",
+          "geometryKind": "expert_polygon"
+        },
+        "geometry": {
+          "type": "MultiPolygon",
+          "coordinates": [
+            [
+              [
+                [82, 39.11],
+                [85, 39.11],
+                [85, 41.07],
+                [82, 41.07],
+                [82, 39.11]
+              ]
+            ],
+            [
+              [
+                [88, 40.09],
+                [89, 40.09],
+                [89, 39.11],
+                [90, 39.11],
+                [90, 38.15],
+                [93, 38.15],
+                [93, 39.11],
+                [95, 39.11],
+                [95, 42.08],
+                [91, 42.08],
+                [91, 43.1],
+                [89, 43.1],
+                [89, 42.08],
+                [88, 42.08],
+                [88, 40.09]
+              ]
+            ],
+            [
+              [
+                [95, 42.08],
+                [96, 42.08],
+                [96, 41.07],
+                [98, 41.07],
+                [98, 42.08],
+                [100, 42.08],
+                [100, 41.07],
+                [102, 41.07],
+                [102, 42.08],
+                [101, 42.08],
+                [101, 43.1],
+                [100, 43.1],
+                [100, 44.14],
+                [99, 44.14],
+                [99, 46.27],
+                [98, 46.27],
+                [98, 44.14],
+                [97, 44.14],
+                [97, 45.19],
+                [95, 45.19],
+                [95, 42.08]
+              ]
+            ]
+          ]
+        }
+      }
+    ]
+  }
+}

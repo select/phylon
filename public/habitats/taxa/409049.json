@@ -1,0 +1,90 @@
+{
+  "schemaVersion": 1,
+  "taxid": 409049,
+  "scientificName": "Platyrrhinus aurarius",
+  "primarySource": "phylacine-1.2",
+  "geometryKind": "expert_polygon",
+  "bbox": [-68, 0.1, -55, 7.63],
+  "centroid": [-63.53, 4.21],
+  "summary": {
+    "areaKm2": 594559,
+    "bbox": [-68, 0.1, -55, 7.63],
+    "centroid": [-63.53, 4.21],
+    "realms": ["terrestrial"],
+    "realm": "terrestrial",
+    "iucnStatus": null,
+    "quality": "expert"
+  },
+  "provenance": {
+    "sources": [
+      {
+        "sourceId": "phylacine-1.2",
+        "role": "range",
+        "sourceName": "PHYLACINE 1.2.1 (Current Mammal Ranges)",
+        "shortLabel": "PHYLACINE 1.2",
+        "sourceUrl": "https://github.com/MegaPast2Future/PHYLACINE_1.2/blob/master/Data/Ranges/Current/Platyrrhinus_aurarius.tif",
+        "license": "CC-BY-4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+        "datasetVersion": "1.2.1",
+        "fetchedAt": "2026-12-14",
+        "matchMethod": "exact_binomial",
+        "externalTaxonKey": "Platyrrhinus_aurarius",
+        "matchedName": "Platyrrhinus aurarius",
+        "granularity": "96.5 km Behrmann equal-area grid vectorized to WGS84",
+        "citation": "Faurby, S., Davis, M., Pedersen, R. Ø., Schowanek, S. D., Antonelli, A., & Svenning, J.-C. (2018). PHYLACINE 1.2: The Phylogenetic Atlas of Mammal Macroecology. Ecology, 99(11), 2626. [Platyrrhinus aurarius; key: Platyrrhinus_aurarius]"
+      }
+    ],
+    "method": "96.5 km Behrmann equal-area grid vectorized to WGS84",
+    "updated": "2026-12-14"
+  },
+  "range": {
+    "type": "FeatureCollection",
+    "features": [
+      {
+        "type": "Feature",
+        "properties": {
+          "presence": "native",
+          "origin": "native",
+          "sourceId": "phylacine-1.2",
+          "geometryKind": "expert_polygon"
+        },
+        "geometry": {
+          "type": "Polygon",
+          "coordinates": [
+            [
+              [-68, 0.85],
+              [-67, 0.85],
+              [-67, 0.1],
+              [-64, 0.1],
+              [-64, 0.85],
+              [-63, 0.85],
+              [-63, 3.11],
+              [-62, 3.11],
+              [-62, 3.86],
+              [-60, 3.86],
+              [-60, 4.61],
+              [-55, 4.61],
+              [-55, 6.12],
+              [-61, 6.12],
+              [-61, 6.88],
+              [-63, 6.88],
+              [-63, 6.12],
+              [-64, 6.12],
+              [-64, 6.88],
+              [-65, 6.88],
+              [-65, 7.63],
+              [-66, 7.63],
+              [-66, 6.88],
+              [-68, 6.88],
+              [-68, 3.11],
+              [-67, 3.11],
+              [-67, 2.36],
+              [-68, 2.36],
+              [-68, 0.85]
+            ]
+          ]
+        }
+      }
+    ]
+  }
+}

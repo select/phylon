@@ -1,0 +1,92 @@
+{
+  "schemaVersion": 1,
+  "taxid": 89097,
+  "scientificName": "Eligmodontia morgani",
+  "primarySource": "phylacine-1.2",
+  "geometryKind": "expert_polygon",
+  "bbox": [-73, -52.9, -65, -34.17],
+  "centroid": [-70.04, -44.58],
+  "summary": {
+    "areaKm2": 668271,
+    "bbox": [-73, -52.9, -65, -34.17],
+    "centroid": [-70.04, -44.58],
+    "realms": ["terrestrial"],
+    "realm": "terrestrial",
+    "iucnStatus": null,
+    "quality": "expert"
+  },
+  "provenance": {
+    "sources": [
+      {
+        "sourceId": "phylacine-1.2",
+        "role": "range",
+        "sourceName": "PHYLACINE 1.2.1 (Current Mammal Ranges)",
+        "shortLabel": "PHYLACINE 1.2",
+        "sourceUrl": "https://github.com/MegaPast2Future/PHYLACINE_1.2/blob/master/Data/Ranges/Current/Eligmodontia_morgani.tif",
+        "license": "CC-BY-4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+        "datasetVersion": "1.2.1",
+        "fetchedAt": "2026-12-14",
+        "matchMethod": "exact_binomial",
+        "externalTaxonKey": "Eligmodontia_morgani",
+        "matchedName": "Eligmodontia morgani",
+        "granularity": "96.5 km Behrmann equal-area grid vectorized to WGS84",
+        "citation": "Faurby, S., Davis, M., Pedersen, R. Ø., Schowanek, S. D., Antonelli, A., & Svenning, J.-C. (2018). PHYLACINE 1.2: The Phylogenetic Atlas of Mammal Macroecology. Ecology, 99(11), 2626. [Eligmodontia morgani; key: Eligmodontia_morgani]"
+      }
+    ],
+    "method": "96.5 km Behrmann equal-area grid vectorized to WGS84",
+    "updated": "2026-12-14"
+  },
+  "range": {
+    "type": "FeatureCollection",
+    "features": [
+      {
+        "type": "Feature",
+        "properties": {
+          "presence": "native",
+          "origin": "native",
+          "sourceId": "phylacine-1.2",
+          "geometryKind": "expert_polygon"
+        },
+        "geometry": {
+          "type": "Polygon",
+          "coordinates": [
+            [
+              [-73, -51.67],
+              [-72, -51.67],
+              [-72, -52.9],
+              [-68, -52.9],
+              [-68, -50.48],
+              [-69, -50.48],
+              [-69, -49.31],
+              [-68, -49.31],
+              [-68, -43.85],
+              [-69, -43.85],
+              [-69, -42.82],
+              [-67, -42.82],
+              [-67, -41.8],
+              [-65, -41.8],
+              [-65, -39.82],
+              [-69, -39.82],
+              [-69, -38.85],
+              [-70, -38.85],
+              [-70, -36.94],
+              [-69, -36.94],
+              [-69, -34.17],
+              [-71, -34.17],
+              [-71, -37.89],
+              [-72, -37.89],
+              [-72, -41.8],
+              [-73, -41.8],
+              [-73, -43.85],
+              [-72, -43.85],
+              [-72, -45.97],
+              [-73, -45.97],
+              [-73, -51.67]
+            ]
+          ]
+        }
+      }
+    ]
+  }
+}

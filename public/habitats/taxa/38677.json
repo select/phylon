@@ -1,0 +1,106 @@
+{
+  "schemaVersion": 1,
+  "taxid": 38677,
+  "scientificName": "Perognathus fasciatus",
+  "primarySource": "phylacine-1.2",
+  "geometryKind": "expert_polygon",
+  "bbox": [-113, 36.26, -97, 53.24],
+  "centroid": [-104.8, 45.57],
+  "summary": {
+    "areaKm2": 1355265,
+    "bbox": [-113, 36.26, -97, 53.24],
+    "centroid": [-104.8, 45.57],
+    "realms": ["terrestrial"],
+    "realm": "terrestrial",
+    "iucnStatus": null,
+    "quality": "expert"
+  },
+  "provenance": {
+    "sources": [
+      {
+        "sourceId": "phylacine-1.2",
+        "role": "range",
+        "sourceName": "PHYLACINE 1.2.1 (Current Mammal Ranges)",
+        "shortLabel": "PHYLACINE 1.2",
+        "sourceUrl": "https://github.com/MegaPast2Future/PHYLACINE_1.2/blob/master/Data/Ranges/Current/Perognathus_fasciatus.tif",
+        "license": "CC-BY-4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+        "datasetVersion": "1.2.1",
+        "fetchedAt": "2026-12-14",
+        "matchMethod": "exact_binomial",
+        "externalTaxonKey": "Perognathus_fasciatus",
+        "matchedName": "Perognathus fasciatus",
+        "granularity": "96.5 km Behrmann equal-area grid vectorized to WGS84",
+        "citation": "Faurby, S., Davis, M., Pedersen, R. Ø., Schowanek, S. D., Antonelli, A., & Svenning, J.-C. (2018). PHYLACINE 1.2: The Phylogenetic Atlas of Mammal Macroecology. Ecology, 99(11), 2626. [Perognathus fasciatus; key: Perognathus_fasciatus]"
+      }
+    ],
+    "method": "96.5 km Behrmann equal-area grid vectorized to WGS84",
+    "updated": "2026-12-14"
+  },
+  "range": {
+    "type": "FeatureCollection",
+    "features": [
+      {
+        "type": "Feature",
+        "properties": {
+          "presence": "native",
+          "origin": "native",
+          "sourceId": "phylacine-1.2",
+          "geometryKind": "expert_polygon"
+        },
+        "geometry": {
+          "type": "Polygon",
+          "coordinates": [
+            [
+              [-113, 48.48],
+              [-112, 48.48],
+              [-112, 47.36],
+              [-111, 47.36],
+              [-111, 46.27],
+              [-110, 46.27],
+              [-110, 45.19],
+              [-109, 45.19],
+              [-109, 44.14],
+              [-110, 44.14],
+              [-110, 42.08],
+              [-111, 42.08],
+              [-111, 40.09],
+              [-110, 40.09],
+              [-110, 39.11],
+              [-108, 39.11],
+              [-108, 40.09],
+              [-106, 40.09],
+              [-106, 36.26],
+              [-104, 36.26],
+              [-104, 37.2],
+              [-103, 37.2],
+              [-103, 40.09],
+              [-101, 40.09],
+              [-101, 42.08],
+              [-99, 42.08],
+              [-99, 43.1],
+              [-98, 43.1],
+              [-98, 44.14],
+              [-97, 44.14],
+              [-97, 49.63],
+              [-99, 49.63],
+              [-99, 50.8],
+              [-105, 50.8],
+              [-105, 52.01],
+              [-107, 52.01],
+              [-107, 53.24],
+              [-108, 53.24],
+              [-108, 52.01],
+              [-111, 52.01],
+              [-111, 50.8],
+              [-112, 50.8],
+              [-112, 49.63],
+              [-113, 49.63],
+              [-113, 48.48]
+            ]
+          ]
+        }
+      }
+    ]
+  }
+}

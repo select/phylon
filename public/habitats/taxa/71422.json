@@ -1,0 +1,78 @@
+{
+  "schemaVersion": 1,
+  "taxid": 71422,
+  "scientificName": "Rattus colletti",
+  "primarySource": "phylacine-1.2",
+  "geometryKind": "expert_polygon",
+  "bbox": [129, -15.87, 137, -10.47],
+  "centroid": [132.72, -12.83],
+  "summary": {
+    "areaKm2": 297218,
+    "bbox": [129, -15.87, 137, -10.47],
+    "centroid": [132.72, -12.83],
+    "realms": ["terrestrial"],
+    "realm": "terrestrial",
+    "iucnStatus": null,
+    "quality": "expert"
+  },
+  "provenance": {
+    "sources": [
+      {
+        "sourceId": "phylacine-1.2",
+        "role": "range",
+        "sourceName": "PHYLACINE 1.2.1 (Current Mammal Ranges)",
+        "shortLabel": "PHYLACINE 1.2",
+        "sourceUrl": "https://github.com/MegaPast2Future/PHYLACINE_1.2/blob/master/Data/Ranges/Current/Rattus_colletti.tif",
+        "license": "CC-BY-4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+        "datasetVersion": "1.2.1",
+        "fetchedAt": "2026-12-14",
+        "matchMethod": "exact_binomial",
+        "externalTaxonKey": "Rattus_colletti",
+        "matchedName": "Rattus colletti",
+        "granularity": "96.5 km Behrmann equal-area grid vectorized to WGS84",
+        "citation": "Faurby, S., Davis, M., Pedersen, R. Ø., Schowanek, S. D., Antonelli, A., & Svenning, J.-C. (2018). PHYLACINE 1.2: The Phylogenetic Atlas of Mammal Macroecology. Ecology, 99(11), 2626. [Rattus colletti; key: Rattus_colletti]"
+      }
+    ],
+    "method": "96.5 km Behrmann equal-area grid vectorized to WGS84",
+    "updated": "2026-12-14"
+  },
+  "range": {
+    "type": "FeatureCollection",
+    "features": [
+      {
+        "type": "Feature",
+        "properties": {
+          "presence": "native",
+          "origin": "native",
+          "sourceId": "phylacine-1.2",
+          "geometryKind": "expert_polygon"
+        },
+        "geometry": {
+          "type": "Polygon",
+          "coordinates": [
+            [
+              [129, -15.87],
+              [131, -15.87],
+              [131, -13.54],
+              [133, -13.54],
+              [133, -12.77],
+              [135, -12.77],
+              [135, -15.09],
+              [136, -15.09],
+              [136, -14.31],
+              [137, -14.31],
+              [137, -11.23],
+              [133, -11.23],
+              [133, -10.47],
+              [130, -10.47],
+              [130, -12.77],
+              [129, -12.77],
+              [129, -15.87]
+            ]
+          ]
+        }
+      }
+    ]
+  }
+}

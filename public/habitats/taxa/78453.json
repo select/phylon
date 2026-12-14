@@ -1,0 +1,91 @@
+{
+  "schemaVersion": 1,
+  "taxid": 78453,
+  "scientificName": "Presbytis femoralis",
+  "primarySource": "phylacine-1.2",
+  "geometryKind": "expert_polygon",
+  "bbox": [98, 0.1, 105, 13.75],
+  "centroid": [99.75, 9.22],
+  "summary": {
+    "areaKm2": 409068,
+    "bbox": [98, 0.1, 105, 13.75],
+    "centroid": [99.75, 9.22],
+    "realms": ["terrestrial"],
+    "realm": "terrestrial",
+    "iucnStatus": null,
+    "quality": "expert"
+  },
+  "provenance": {
+    "sources": [
+      {
+        "sourceId": "phylacine-1.2",
+        "role": "range",
+        "sourceName": "PHYLACINE 1.2.1 (Current Mammal Ranges)",
+        "shortLabel": "PHYLACINE 1.2",
+        "sourceUrl": "https://github.com/MegaPast2Future/PHYLACINE_1.2/blob/master/Data/Ranges/Current/Presbytis_femoralis.tif",
+        "license": "CC-BY-4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+        "datasetVersion": "1.2.1",
+        "fetchedAt": "2026-12-14",
+        "matchMethod": "exact_binomial",
+        "externalTaxonKey": "Presbytis_femoralis",
+        "matchedName": "Presbytis femoralis",
+        "granularity": "96.5 km Behrmann equal-area grid vectorized to WGS84",
+        "citation": "Faurby, S., Davis, M., Pedersen, R. Ø., Schowanek, S. D., Antonelli, A., & Svenning, J.-C. (2018). PHYLACINE 1.2: The Phylogenetic Atlas of Mammal Macroecology. Ecology, 99(11), 2626. [Presbytis femoralis; key: Presbytis_femoralis]"
+      }
+    ],
+    "method": "96.5 km Behrmann equal-area grid vectorized to WGS84",
+    "updated": "2026-12-14"
+  },
+  "range": {
+    "type": "FeatureCollection",
+    "features": [
+      {
+        "type": "Feature",
+        "properties": {
+          "presence": "native",
+          "origin": "native",
+          "sourceId": "phylacine-1.2",
+          "geometryKind": "expert_polygon"
+        },
+        "geometry": {
+          "type": "MultiPolygon",
+          "coordinates": [
+            [
+              [
+                [98, 7.63],
+                [99, 7.63],
+                [99, 6.12],
+                [100, 6.12],
+                [100, 3.86],
+                [101, 3.86],
+                [101, 4.61],
+                [102, 4.61],
+                [102, 6.88],
+                [101, 6.88],
+                [101, 9.15],
+                [100, 9.15],
+                [100, 11.44],
+                [101, 11.44],
+                [101, 13.75],
+                [98, 13.75],
+                [98, 7.63]
+              ]
+            ],
+            [
+              [
+                [100, 0.1],
+                [103, 0.1],
+                [103, 0.85],
+                [105, 0.85],
+                [105, 2.36],
+                [100, 2.36],
+                [100, 0.1]
+              ]
+            ]
+          ]
+        }
+      }
+    ]
+  }
+}

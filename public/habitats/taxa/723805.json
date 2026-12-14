@@ -1,0 +1,114 @@
+{
+  "schemaVersion": 1,
+  "taxid": 723805,
+  "scientificName": "Meriones tristrami",
+  "primarySource": "phylacine-1.2",
+  "geometryKind": "expert_polygon",
+  "bbox": [26, 29.12, 52, 42.08],
+  "centroid": [39.22, 36.83],
+  "summary": {
+    "areaKm2": 1382978,
+    "bbox": [26, 29.12, 52, 42.08],
+    "centroid": [39.22, 36.83],
+    "realms": ["terrestrial"],
+    "realm": "terrestrial",
+    "iucnStatus": null,
+    "quality": "expert"
+  },
+  "provenance": {
+    "sources": [
+      {
+        "sourceId": "phylacine-1.2",
+        "role": "range",
+        "sourceName": "PHYLACINE 1.2.1 (Current Mammal Ranges)",
+        "shortLabel": "PHYLACINE 1.2",
+        "sourceUrl": "https://github.com/MegaPast2Future/PHYLACINE_1.2/blob/master/Data/Ranges/Current/Meriones_tristrami.tif",
+        "license": "CC-BY-4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+        "datasetVersion": "1.2.1",
+        "fetchedAt": "2026-12-14",
+        "matchMethod": "exact_binomial",
+        "externalTaxonKey": "Meriones_tristrami",
+        "matchedName": "Meriones tristrami",
+        "granularity": "96.5 km Behrmann equal-area grid vectorized to WGS84",
+        "citation": "Faurby, S., Davis, M., Pedersen, R. Ø., Schowanek, S. D., Antonelli, A., & Svenning, J.-C. (2018). PHYLACINE 1.2: The Phylogenetic Atlas of Mammal Macroecology. Ecology, 99(11), 2626. [Meriones tristrami; key: Meriones_tristrami]"
+      }
+    ],
+    "method": "96.5 km Behrmann equal-area grid vectorized to WGS84",
+    "updated": "2026-12-14"
+  },
+  "range": {
+    "type": "FeatureCollection",
+    "features": [
+      {
+        "type": "Feature",
+        "properties": {
+          "presence": "native",
+          "origin": "native",
+          "sourceId": "phylacine-1.2",
+          "geometryKind": "expert_polygon"
+        },
+        "geometry": {
+          "type": "Polygon",
+          "coordinates": [
+            [
+              [26, 36.26],
+              [28, 36.26],
+              [28, 37.2],
+              [29, 37.2],
+              [29, 36.26],
+              [35, 36.26],
+              [35, 32.62],
+              [34, 32.62],
+              [34, 29.99],
+              [35, 29.99],
+              [35, 29.12],
+              [36, 29.12],
+              [36, 29.99],
+              [37, 29.99],
+              [37, 30.86],
+              [39, 30.86],
+              [39, 34.42],
+              [40, 34.42],
+              [40, 35.34],
+              [44, 35.34],
+              [44, 34.42],
+              [48, 34.42],
+              [48, 33.52],
+              [52, 33.52],
+              [52, 36.26],
+              [50, 36.26],
+              [50, 38.15],
+              [49, 38.15],
+              [49, 40.09],
+              [48, 40.09],
+              [48, 41.07],
+              [46, 41.07],
+              [46, 42.08],
+              [44, 42.08],
+              [44, 41.07],
+              [43, 41.07],
+              [43, 40.09],
+              [44, 40.09],
+              [44, 38.15],
+              [45, 38.15],
+              [45, 37.2],
+              [43, 37.2],
+              [43, 38.15],
+              [42, 38.15],
+              [42, 39.11],
+              [37, 39.11],
+              [37, 41.07],
+              [30, 41.07],
+              [30, 40.09],
+              [29, 40.09],
+              [29, 39.11],
+              [26, 39.11],
+              [26, 36.26]
+            ]
+          ]
+        }
+      }
+    ]
+  }
+}

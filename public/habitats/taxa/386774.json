@@ -1,0 +1,127 @@
+{
+  "schemaVersion": 1,
+  "taxid": 386774,
+  "scientificName": "Myotis punicus",
+  "primarySource": "phylacine-1.2",
+  "geometryKind": "expert_polygon",
+  "bbox": [-10, 29.12, 15, 43.1],
+  "centroid": [0.45, 34.08],
+  "summary": {
+    "areaKm2": 1085598,
+    "bbox": [-10, 29.12, 15, 43.1],
+    "centroid": [0.45, 34.08],
+    "realms": ["terrestrial"],
+    "realm": "terrestrial",
+    "iucnStatus": null,
+    "quality": "expert"
+  },
+  "provenance": {
+    "sources": [
+      {
+        "sourceId": "phylacine-1.2",
+        "role": "range",
+        "sourceName": "PHYLACINE 1.2.1 (Current Mammal Ranges)",
+        "shortLabel": "PHYLACINE 1.2",
+        "sourceUrl": "https://github.com/MegaPast2Future/PHYLACINE_1.2/blob/master/Data/Ranges/Current/Myotis_punicus.tif",
+        "license": "CC-BY-4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+        "datasetVersion": "1.2.1",
+        "fetchedAt": "2026-12-14",
+        "matchMethod": "exact_binomial",
+        "externalTaxonKey": "Myotis_punicus",
+        "matchedName": "Myotis punicus",
+        "granularity": "96.5 km Behrmann equal-area grid vectorized to WGS84",
+        "citation": "Faurby, S., Davis, M., Pedersen, R. Ø., Schowanek, S. D., Antonelli, A., & Svenning, J.-C. (2018). PHYLACINE 1.2: The Phylogenetic Atlas of Mammal Macroecology. Ecology, 99(11), 2626. [Myotis punicus; key: Myotis_punicus]"
+      }
+    ],
+    "method": "96.5 km Behrmann equal-area grid vectorized to WGS84",
+    "updated": "2026-12-14"
+  },
+  "range": {
+    "type": "FeatureCollection",
+    "features": [
+      {
+        "type": "Feature",
+        "properties": {
+          "presence": "native",
+          "origin": "native",
+          "sourceId": "phylacine-1.2",
+          "geometryKind": "expert_polygon"
+        },
+        "geometry": {
+          "type": "MultiPolygon",
+          "coordinates": [
+            [
+              [
+                [-10, 29.12],
+                [-8, 29.12],
+                [-8, 29.99],
+                [-6, 29.99],
+                [-6, 30.86],
+                [-4, 30.86],
+                [-4, 31.74],
+                [-1, 31.74],
+                [-1, 32.62],
+                [5, 32.62],
+                [5, 33.52],
+                [7, 33.52],
+                [7, 34.42],
+                [8, 34.42],
+                [8, 33.52],
+                [11, 33.52],
+                [11, 34.42],
+                [12, 34.42],
+                [12, 37.2],
+                [1, 37.2],
+                [1, 36.26],
+                [-2, 36.26],
+                [-2, 35.34],
+                [-5, 35.34],
+                [-5, 36.26],
+                [-6, 36.26],
+                [-6, 35.34],
+                [-7, 35.34],
+                [-7, 34.42],
+                [-8, 34.42],
+                [-8, 33.52],
+                [-9, 33.52],
+                [-9, 32.62],
+                [-10, 32.62],
+                [-10, 29.12]
+              ]
+            ],
+            [
+              [
+                [8, 38.15],
+                [10, 38.15],
+                [10, 43.1],
+                [8, 43.1],
+                [8, 38.15]
+              ]
+            ],
+            [
+              [
+                [12, 31.74],
+                [13, 31.74],
+                [13, 30.86],
+                [15, 30.86],
+                [15, 33.52],
+                [12, 33.52],
+                [12, 31.74]
+              ]
+            ],
+            [
+              [
+                [14, 35.34],
+                [15, 35.34],
+                [15, 36.26],
+                [14, 36.26],
+                [14, 35.34]
+              ]
+            ]
+          ]
+        }
+      }
+    ]
+  }
+}

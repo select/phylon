@@ -1,0 +1,82 @@
+{
+  "schemaVersion": 1,
+  "taxid": 45487,
+  "scientificName": "Ammospermophilus harrisii",
+  "primarySource": "phylacine-1.2",
+  "geometryKind": "expert_polygon",
+  "bbox": [-115, 27.42, -108, 36.26],
+  "centroid": [-111.81, 32.25],
+  "summary": {
+    "areaKm2": 408205,
+    "bbox": [-115, 27.42, -108, 36.26],
+    "centroid": [-111.81, 32.25],
+    "realms": ["terrestrial"],
+    "realm": "terrestrial",
+    "iucnStatus": null,
+    "quality": "expert"
+  },
+  "provenance": {
+    "sources": [
+      {
+        "sourceId": "phylacine-1.2",
+        "role": "range",
+        "sourceName": "PHYLACINE 1.2.1 (Current Mammal Ranges)",
+        "shortLabel": "PHYLACINE 1.2",
+        "sourceUrl": "https://github.com/MegaPast2Future/PHYLACINE_1.2/blob/master/Data/Ranges/Current/Ammospermophilus_harrisii.tif",
+        "license": "CC-BY-4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+        "datasetVersion": "1.2.1",
+        "fetchedAt": "2026-12-14",
+        "matchMethod": "exact_binomial",
+        "externalTaxonKey": "Ammospermophilus_harrisii",
+        "matchedName": "Ammospermophilus harrisii",
+        "granularity": "96.5 km Behrmann equal-area grid vectorized to WGS84",
+        "citation": "Faurby, S., Davis, M., Pedersen, R. Ø., Schowanek, S. D., Antonelli, A., & Svenning, J.-C. (2018). PHYLACINE 1.2: The Phylogenetic Atlas of Mammal Macroecology. Ecology, 99(11), 2626. [Ammospermophilus harrisii; key: Ammospermophilus_harrisii]"
+      }
+    ],
+    "method": "96.5 km Behrmann equal-area grid vectorized to WGS84",
+    "updated": "2026-12-14"
+  },
+  "range": {
+    "type": "FeatureCollection",
+    "features": [
+      {
+        "type": "Feature",
+        "properties": {
+          "presence": "native",
+          "origin": "native",
+          "sourceId": "phylacine-1.2",
+          "geometryKind": "expert_polygon"
+        },
+        "geometry": {
+          "type": "Polygon",
+          "coordinates": [
+            [
+              [-115, 31.74],
+              [-114, 31.74],
+              [-114, 29.99],
+              [-113, 29.99],
+              [-113, 28.27],
+              [-112, 28.27],
+              [-112, 27.42],
+              [-111, 27.42],
+              [-111, 29.12],
+              [-109, 29.12],
+              [-109, 30.86],
+              [-108, 30.86],
+              [-108, 33.52],
+              [-110, 33.52],
+              [-110, 34.42],
+              [-111, 34.42],
+              [-111, 35.34],
+              [-112, 35.34],
+              [-112, 36.26],
+              [-115, 36.26],
+              [-115, 31.74]
+            ]
+          ]
+        }
+      }
+    ]
+  }
+}

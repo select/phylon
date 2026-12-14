@@ -1,0 +1,78 @@
+{
+  "schemaVersion": 1,
+  "taxid": 108855,
+  "scientificName": "Abrocoma bennettii",
+  "primarySource": "phylacine-1.2",
+  "geometryKind": "expert_polygon",
+  "bbox": [-72, -35.09, -69, -23.86],
+  "centroid": [-70.54, -29.93],
+  "summary": {
+    "areaKm2": 259871,
+    "bbox": [-72, -35.09, -69, -23.86],
+    "centroid": [-70.54, -29.93],
+    "realms": ["terrestrial"],
+    "realm": "terrestrial",
+    "iucnStatus": null,
+    "quality": "expert"
+  },
+  "provenance": {
+    "sources": [
+      {
+        "sourceId": "phylacine-1.2",
+        "role": "range",
+        "sourceName": "PHYLACINE 1.2.1 (Current Mammal Ranges)",
+        "shortLabel": "PHYLACINE 1.2",
+        "sourceUrl": "https://github.com/MegaPast2Future/PHYLACINE_1.2/blob/master/Data/Ranges/Current/Abrocoma_bennettii.tif",
+        "license": "CC-BY-4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+        "datasetVersion": "1.2.1",
+        "fetchedAt": "2026-12-14",
+        "matchMethod": "exact_binomial",
+        "externalTaxonKey": "Abrocoma_bennettii",
+        "matchedName": "Abrocoma bennettii",
+        "granularity": "96.5 km Behrmann equal-area grid vectorized to WGS84",
+        "citation": "Faurby, S., Davis, M., Pedersen, R. Ø., Schowanek, S. D., Antonelli, A., & Svenning, J.-C. (2018). PHYLACINE 1.2: The Phylogenetic Atlas of Mammal Macroecology. Ecology, 99(11), 2626. [Abrocoma bennettii; key: Abrocoma_bennettii]"
+      }
+    ],
+    "method": "96.5 km Behrmann equal-area grid vectorized to WGS84",
+    "updated": "2026-12-14"
+  },
+  "range": {
+    "type": "FeatureCollection",
+    "features": [
+      {
+        "type": "Feature",
+        "properties": {
+          "presence": "native",
+          "origin": "native",
+          "sourceId": "phylacine-1.2",
+          "geometryKind": "expert_polygon"
+        },
+        "geometry": {
+          "type": "Polygon",
+          "coordinates": [
+            [
+              [-72, -34.17],
+              [-71, -34.17],
+              [-71, -35.09],
+              [-70, -35.09],
+              [-70, -34.17],
+              [-69, -34.17],
+              [-69, -32.38],
+              [-70, -32.38],
+              [-70, -30.62],
+              [-69, -30.62],
+              [-69, -26.34],
+              [-70, -26.34],
+              [-70, -23.86],
+              [-71, -23.86],
+              [-71, -27.19],
+              [-72, -27.19],
+              [-72, -34.17]
+            ]
+          ]
+        }
+      }
+    ]
+  }
+}

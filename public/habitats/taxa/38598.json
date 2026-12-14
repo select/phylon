@@ -1,0 +1,100 @@
+{
+  "schemaVersion": 1,
+  "taxid": 38598,
+  "scientificName": "Aepyprymnus rufescens",
+  "primarySource": "phylacine-1.2",
+  "geometryKind": "expert_polygon",
+  "bbox": [143, -33.27, 154, -15.09],
+  "centroid": [149.05, -24.11],
+  "summary": {
+    "areaKm2": 881906,
+    "bbox": [143, -33.27, 154, -15.09],
+    "centroid": [149.05, -24.11],
+    "realms": ["terrestrial"],
+    "realm": "terrestrial",
+    "iucnStatus": null,
+    "quality": "expert"
+  },
+  "provenance": {
+    "sources": [
+      {
+        "sourceId": "phylacine-1.2",
+        "role": "range",
+        "sourceName": "PHYLACINE 1.2.1 (Current Mammal Ranges)",
+        "shortLabel": "PHYLACINE 1.2",
+        "sourceUrl": "https://github.com/MegaPast2Future/PHYLACINE_1.2/blob/master/Data/Ranges/Current/Aepyprymnus_rufescens.tif",
+        "license": "CC-BY-4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+        "datasetVersion": "1.2.1",
+        "fetchedAt": "2026-12-14",
+        "matchMethod": "exact_binomial",
+        "externalTaxonKey": "Aepyprymnus_rufescens",
+        "matchedName": "Aepyprymnus rufescens",
+        "granularity": "96.5 km Behrmann equal-area grid vectorized to WGS84",
+        "citation": "Faurby, S., Davis, M., Pedersen, R. Ø., Schowanek, S. D., Antonelli, A., & Svenning, J.-C. (2018). PHYLACINE 1.2: The Phylogenetic Atlas of Mammal Macroecology. Ecology, 99(11), 2626. [Aepyprymnus rufescens; key: Aepyprymnus_rufescens]"
+      }
+    ],
+    "method": "96.5 km Behrmann equal-area grid vectorized to WGS84",
+    "updated": "2026-12-14"
+  },
+  "range": {
+    "type": "FeatureCollection",
+    "features": [
+      {
+        "type": "Feature",
+        "properties": {
+          "presence": "native",
+          "origin": "native",
+          "sourceId": "phylacine-1.2",
+          "geometryKind": "expert_polygon"
+        },
+        "geometry": {
+          "type": "Polygon",
+          "coordinates": [
+            [
+              [143, -19.02],
+              [144, -19.02],
+              [144, -21.42],
+              [145, -21.42],
+              [145, -23.04],
+              [146, -23.04],
+              [146, -24.68],
+              [147, -24.68],
+              [147, -25.51],
+              [148, -25.51],
+              [148, -27.19],
+              [149, -27.19],
+              [149, -28.89],
+              [151, -28.89],
+              [151, -33.27],
+              [153, -33.27],
+              [153, -31.49],
+              [154, -31.49],
+              [154, -25.51],
+              [153, -25.51],
+              [153, -23.86],
+              [152, -23.86],
+              [152, -23.04],
+              [151, -23.04],
+              [151, -21.42],
+              [150, -21.42],
+              [150, -20.61],
+              [149, -20.61],
+              [149, -19.02],
+              [147, -19.02],
+              [147, -18.22],
+              [146, -18.22],
+              [146, -15.87],
+              [145, -15.87],
+              [145, -15.09],
+              [144, -15.09],
+              [144, -16.65],
+              [143, -16.65],
+              [143, -19.02]
+            ]
+          ]
+        }
+      }
+    ]
+  }
+}

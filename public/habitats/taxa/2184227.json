@@ -1,0 +1,116 @@
+{
+  "schemaVersion": 1,
+  "taxid": 2184227,
+  "scientificName": "Alticola stoliczkanus",
+  "primarySource": "phylacine-1.2",
+  "geometryKind": "expert_polygon",
+  "bbox": [73, 26.57, 102, 41.07],
+  "centroid": [88.37, 34.52],
+  "summary": {
+    "areaKm2": 2710851,
+    "bbox": [73, 26.57, 102, 41.07],
+    "centroid": [88.37, 34.52],
+    "realms": ["terrestrial"],
+    "realm": "terrestrial",
+    "iucnStatus": null,
+    "quality": "expert"
+  },
+  "provenance": {
+    "sources": [
+      {
+        "sourceId": "phylacine-1.2",
+        "role": "range",
+        "sourceName": "PHYLACINE 1.2.1 (Current Mammal Ranges)",
+        "shortLabel": "PHYLACINE 1.2",
+        "sourceUrl": "https://github.com/MegaPast2Future/PHYLACINE_1.2/blob/master/Data/Ranges/Current/Alticola_stoliczkanus.tif",
+        "license": "CC-BY-4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+        "datasetVersion": "1.2.1",
+        "fetchedAt": "2026-12-14",
+        "matchMethod": "exact_binomial",
+        "externalTaxonKey": "Alticola_stoliczkanus",
+        "matchedName": "Alticola stoliczkanus",
+        "granularity": "96.5 km Behrmann equal-area grid vectorized to WGS84",
+        "citation": "Faurby, S., Davis, M., Pedersen, R. Ø., Schowanek, S. D., Antonelli, A., & Svenning, J.-C. (2018). PHYLACINE 1.2: The Phylogenetic Atlas of Mammal Macroecology. Ecology, 99(11), 2626. [Alticola stoliczkanus; key: Alticola_stoliczkanus]"
+      }
+    ],
+    "method": "96.5 km Behrmann equal-area grid vectorized to WGS84",
+    "updated": "2026-12-14"
+  },
+  "range": {
+    "type": "FeatureCollection",
+    "features": [
+      {
+        "type": "Feature",
+        "properties": {
+          "presence": "native",
+          "origin": "native",
+          "sourceId": "phylacine-1.2",
+          "geometryKind": "expert_polygon"
+        },
+        "geometry": {
+          "type": "Polygon",
+          "coordinates": [
+            [
+              [73, 38.15],
+              [74, 38.15],
+              [74, 37.2],
+              [75, 37.2],
+              [75, 36.26],
+              [76, 36.26],
+              [76, 35.34],
+              [77, 35.34],
+              [77, 32.62],
+              [78, 32.62],
+              [78, 31.74],
+              [79, 31.74],
+              [79, 29.99],
+              [80, 29.99],
+              [80, 29.12],
+              [82, 29.12],
+              [82, 28.27],
+              [84, 28.27],
+              [84, 27.42],
+              [86, 27.42],
+              [86, 26.57],
+              [92, 26.57],
+              [92, 27.42],
+              [93, 27.42],
+              [93, 28.27],
+              [94, 28.27],
+              [94, 29.99],
+              [95, 29.99],
+              [95, 30.86],
+              [96, 30.86],
+              [96, 31.74],
+              [98, 31.74],
+              [98, 33.52],
+              [101, 33.52],
+              [101, 34.42],
+              [102, 34.42],
+              [102, 38.15],
+              [101, 38.15],
+              [101, 39.11],
+              [100, 39.11],
+              [100, 40.09],
+              [99, 40.09],
+              [99, 41.07],
+              [93, 41.07],
+              [93, 40.09],
+              [89, 40.09],
+              [89, 39.11],
+              [85, 39.11],
+              [85, 38.15],
+              [81, 38.15],
+              [81, 39.11],
+              [79, 39.11],
+              [79, 40.09],
+              [73, 40.09],
+              [73, 38.15]
+            ]
+          ]
+        }
+      }
+    ]
+  }
+}

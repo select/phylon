@@ -1,0 +1,125 @@
+{
+  "schemaVersion": 1,
+  "taxid": 148971,
+  "scientificName": "Crocidura grandiceps",
+  "primarySource": "phylacine-1.2",
+  "geometryKind": "expert_polygon",
+  "bbox": [-10, 4.61, 9, 9.15],
+  "centroid": [4.96, 6.97],
+  "summary": {
+    "areaKm2": 231834,
+    "bbox": [-10, 4.61, 9, 9.15],
+    "centroid": [4.96, 6.97],
+    "realms": ["terrestrial"],
+    "realm": "terrestrial",
+    "iucnStatus": null,
+    "quality": "expert"
+  },
+  "provenance": {
+    "sources": [
+      {
+        "sourceId": "phylacine-1.2",
+        "role": "range",
+        "sourceName": "PHYLACINE 1.2.1 (Current Mammal Ranges)",
+        "shortLabel": "PHYLACINE 1.2",
+        "sourceUrl": "https://github.com/MegaPast2Future/PHYLACINE_1.2/blob/master/Data/Ranges/Current/Crocidura_grandiceps.tif",
+        "license": "CC-BY-4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+        "datasetVersion": "1.2.1",
+        "fetchedAt": "2026-12-14",
+        "matchMethod": "exact_binomial",
+        "externalTaxonKey": "Crocidura_grandiceps",
+        "matchedName": "Crocidura grandiceps",
+        "granularity": "96.5 km Behrmann equal-area grid vectorized to WGS84",
+        "citation": "Faurby, S., Davis, M., Pedersen, R. Ø., Schowanek, S. D., Antonelli, A., & Svenning, J.-C. (2018). PHYLACINE 1.2: The Phylogenetic Atlas of Mammal Macroecology. Ecology, 99(11), 2626. [Crocidura grandiceps; key: Crocidura_grandiceps]"
+      }
+    ],
+    "method": "96.5 km Behrmann equal-area grid vectorized to WGS84",
+    "updated": "2026-12-14"
+  },
+  "range": {
+    "type": "FeatureCollection",
+    "features": [
+      {
+        "type": "Feature",
+        "properties": {
+          "presence": "native",
+          "origin": "native",
+          "sourceId": "phylacine-1.2",
+          "geometryKind": "expert_polygon"
+        },
+        "geometry": {
+          "type": "MultiPolygon",
+          "coordinates": [
+            [
+              [
+                [-10, 7.63],
+                [-9, 7.63],
+                [-9, 6.88],
+                [-8, 6.88],
+                [-8, 9.15],
+                [-10, 9.15],
+                [-10, 7.63]
+              ]
+            ],
+            [
+              [
+                [-9, 5.37],
+                [-7, 5.37],
+                [-7, 6.12],
+                [-9, 6.12],
+                [-9, 5.37]
+              ]
+            ],
+            [
+              [
+                [-3, 5.37],
+                [-2, 5.37],
+                [-2, 6.88],
+                [-3, 6.88],
+                [-3, 5.37]
+              ]
+            ],
+            [
+              [
+                [-1, 5.37],
+                [0, 5.37],
+                [0, 6.88],
+                [-1, 6.88],
+                [-1, 5.37]
+              ]
+            ],
+            [
+              [
+                [2, 6.12],
+                [5, 6.12],
+                [5, 5.37],
+                [7, 5.37],
+                [7, 6.12],
+                [6, 6.12],
+                [6, 6.88],
+                [7, 6.88],
+                [7, 8.39],
+                [4, 8.39],
+                [4, 7.63],
+                [3, 7.63],
+                [3, 6.88],
+                [2, 6.88],
+                [2, 6.12]
+              ]
+            ],
+            [
+              [
+                [8, 4.61],
+                [9, 4.61],
+                [9, 5.37],
+                [8, 5.37],
+                [8, 4.61]
+              ]
+            ]
+          ]
+        }
+      }
+    ]
+  }
+}

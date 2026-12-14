@@ -1,0 +1,788 @@
+{
+  "schemaVersion": 1,
+  "taxid": 3673,
+  "scientificName": "Momordica charantia",
+  "primarySource": "kew-wcvp-tdwg",
+  "geometryKind": "region_polygon",
+  "bbox": [-117.12, -40.71, 166.95, 42.33],
+  "centroid": [20.03, 2.48],
+  "summary": {
+    "areaKm2": 33584926,
+    "introducedAreaKm2": 18793544,
+    "bbox": [-117.12, -40.71, 166.95, 42.33],
+    "centroid": [20.03, 2.48],
+    "realms": ["terrestrial"],
+    "realm": "terrestrial",
+    "regions": [
+      "Angola",
+      "Assam",
+      "Bangladesh",
+      "Benin",
+      "Borneo",
+      "Burkina",
+      "Burundi",
+      "Cameroon",
+      "Cape Verde",
+      "Central African Republic",
+      "Chad",
+      "Christmas I.",
+      "Congo",
+      "East Himalaya",
+      "Ethiopia",
+      "Fiji",
+      "Gabon",
+      "Gambia, The",
+      "Ghana",
+      "Guinea",
+      "Guinea-Bissau",
+      "Gulf of Guinea Is.",
+      "India",
+      "Ivory Coast",
+      "Jawa",
+      "Kenya",
+      "KwaZulu-Natal",
+      "Laos",
+      "Lesser Sunda Is.",
+      "Liberia",
+      "Malawi",
+      "Malaya",
+      "Mali",
+      "Maluku",
+      "Mozambique",
+      "Myanmar",
+      "Namibia",
+      "Nepal",
+      "New Guinea",
+      "Niger",
+      "Nigeria",
+      "Northern Provinces",
+      "Northern Territory",
+      "Pakistan",
+      "Philippines",
+      "Queensland",
+      "Rwanda",
+      "Senegal",
+      "Sierra Leone",
+      "Society Is.",
+      "Solomon Is.",
+      "Sri Lanka",
+      "Sudan",
+      "Sulawesi",
+      "Sumatera",
+      "Tanzania",
+      "Thailand",
+      "Togo",
+      "Tonga",
+      "Uganda",
+      "Vanuatu",
+      "Vietnam",
+      "West Himalaya",
+      "Western Australia",
+      "Zambia",
+      "Zaïre",
+      "Zimbabwe"
+    ],
+    "introducedRegions": [
+      "Alabama",
+      "Andaman Is.",
+      "Argentina Northeast",
+      "Argentina Northwest",
+      "Aruba",
+      "Ascension",
+      "Bahamas",
+      "Belize",
+      "Bermuda",
+      "Bolivia",
+      "Brazil North",
+      "Brazil Northeast",
+      "Brazil South",
+      "Brazil Southeast",
+      "Brazil West-Central",
+      "C. American Pacific Is.",
+      "Cambodia",
+      "Canary Is.",
+      "Caroline Is.",
+      "Cayman Is.",
+      "China South-Central",
+      "China Southeast",
+      "Colombia",
+      "Comoros",
+      "Connecticut",
+      "Cook Is.",
+      "Costa Rica",
+      "Cuba",
+      "Dominican Republic",
+      "Ecuador",
+      "El Salvador",
+      "Florida",
+      "Galápagos",
+      "Georgia",
+      "Guatemala",
+      "Haiti",
+      "Hawaii",
+      "Honduras",
+      "Jamaica",
+      "Korea",
+      "Leeward Is. AB Ant",
+      "Louisiana",
+      "Marianas",
+      "Marquesas",
+      "Mauritius",
+      "Mexico Northwest",
+      "Mexico Southwest",
+      "Netherlands Antilles",
+      "New Caledonia",
+      "Nicobar Is.",
+      "Niue",
+      "Panama",
+      "Paraguay",
+      "Pennsylvania",
+      "Puerto Rico",
+      "Rodrigues",
+      "Réunion",
+      "Samoa",
+      "Southwest Caribbean",
+      "Trinidad-Tobago",
+      "Turks-Caicos Is.",
+      "Venezuela",
+      "Venezuelan Antilles",
+      "Windward Is."
+    ],
+    "tdwgRegions": [
+      "AGE",
+      "AGW",
+      "ALA",
+      "AND",
+      "ANG",
+      "ARU",
+      "ASC",
+      "ASS",
+      "BAH",
+      "BAN",
+      "BEN",
+      "BER",
+      "BKN",
+      "BLZ",
+      "BOL",
+      "BOR",
+      "BUR",
+      "BZC",
+      "BZE",
+      "BZL",
+      "BZN",
+      "BZS",
+      "CAF",
+      "CAY",
+      "CBD",
+      "CHA",
+      "CHC",
+      "CHS",
+      "CLM",
+      "CMN",
+      "CNT",
+      "CNY",
+      "COM",
+      "CON",
+      "COO",
+      "COS",
+      "CPI",
+      "CRL",
+      "CUB",
+      "CVI",
+      "DOM",
+      "ECU",
+      "EHM",
+      "ELS",
+      "ETH",
+      "FIJ",
+      "FLA",
+      "GAB",
+      "GAL",
+      "GAM",
+      "GEO",
+      "GGI",
+      "GHA",
+      "GNB",
+      "GUA",
+      "GUI",
+      "HAI",
+      "HAW",
+      "HON",
+      "IND",
+      "IVO",
+      "JAM",
+      "JAW",
+      "KEN",
+      "KOR",
+      "LAO",
+      "LBR",
+      "LEE",
+      "LOU",
+      "LSI",
+      "MAU",
+      "MLI",
+      "MLW",
+      "MLY",
+      "MOL",
+      "MOZ",
+      "MRN",
+      "MRQ",
+      "MXN",
+      "MXS",
+      "MYA",
+      "NAM",
+      "NAT",
+      "NCB",
+      "NEP",
+      "NGA",
+      "NGR",
+      "NLA",
+      "NTA",
+      "NUE",
+      "NWC",
+      "NWG",
+      "PAK",
+      "PAN",
+      "PAR",
+      "PEN",
+      "PHI",
+      "PUE",
+      "QLD",
+      "REU",
+      "ROD",
+      "RWA",
+      "SAM",
+      "SCI",
+      "SEN",
+      "SIE",
+      "SOL",
+      "SRL",
+      "SUD",
+      "SUL",
+      "SUM",
+      "SWC",
+      "TAN",
+      "TCI",
+      "THA",
+      "TOG",
+      "TON",
+      "TRT",
+      "TVL",
+      "UGA",
+      "VAN",
+      "VEN",
+      "VIE",
+      "VNA",
+      "WAU",
+      "WHM",
+      "WIN",
+      "XMS",
+      "ZAI",
+      "ZAM",
+      "ZIM"
+    ],
+    "iucnStatus": null,
+    "quality": "expert"
+  },
+  "provenance": {
+    "sources": [
+      {
+        "sourceId": "kew-wcvp-tdwg",
+        "role": "range",
+        "sourceName": "Kew World Checklist of Vascular Plants + TDWG WGSRPD Level 3",
+        "shortLabel": "Kew WCVP + TDWG",
+        "sourceUrl": "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:2372864",
+        "license": "CC-BY-3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/3.0/",
+        "datasetVersion": "WCVP / WGSRPD Level 3",
+        "fetchedAt": "2026-12-14",
+        "matchMethod": "exact_binomial",
+        "externalTaxonKey": "2372864",
+        "matchedName": "Momordica charantia",
+        "granularity": "TDWG Level 3 botanical countries",
+        "citation": "Govaerts, R., Nic Lughadha, E., Black, N., Turner, R., & Paton, A. (2021). The World Checklist of Vascular Plants. Scientific Data, 8, 215; Brummitt, R. K. (2001). World Geographical Scheme for Recording Plant Distributions (TDWG Level 3). [Momordica charantia; key: 2372864]",
+        "notes": "67 native, 64 introduced TDWG L3 regions"
+      }
+    ],
+    "method": "TDWG Level 3 botanical countries",
+    "updated": "2026-12-14"
+  },
+  "range": {
+    "type": "FeatureCollection",
+    "features": [
+      {
+        "type": "Feature",
+        "properties": {
+          "presence": "native",
+          "origin": "native",
+          "sourceId": "kew-wcvp-tdwg",
+          "geometryKind": "region_polygon"
+        },
+        "geometry": {
+          "type": "MultiPolygon",
+          "coordinates": [
+            [
+              [
+                [-17.54, 14.76],
+                [-7.53, 4.35],
+                [8.82, 5.19],
+                [11.35, 1],
+                [9.62, -2.38],
+                [12.44, -6.02],
+                [16.58, -5.9],
+                [12.24, -6.1],
+                [13.85, -11.01],
+                [11.75, -17.25],
+                [15.29, -27.32],
+                [19.18, -28.94],
+                [20.99, -18],
+                [25.26, -17.8],
+                [29.06, -21.8],
+                [23.03, -27.22],
+                [29.63, -27.51],
+                [30.21, -31.06],
+                [36.11, -18.81],
+                [40.68, -15.25],
+                [38.78, -6.05],
+                [40.99, 2.83],
+                [47.99, 8],
+                [44.01, 9.01],
+                [39.53, 14.57],
+                [36.14, 12.71],
+                [38.26, 17.53],
+                [35.74, 22.87],
+                [25, 22],
+                [25, 20],
+                [11.99, 23.52],
+                [4.25, 19.15],
+                [-6.58, 25],
+                [-5.6, 16.51],
+                [-17.54, 14.76]
+              ],
+              [
+                [30.8, -26.47],
+                [31.97, -25.96],
+                [31.99, -27.32],
+                [30.8, -26.47]
+              ]
+            ],
+            [
+              [
+                [60.87, 29.86],
+                [61.86, 26.23],
+                [72.11, 21.2],
+                [77.54, 8.07],
+                [80.05, 15.05],
+                [88.56, 23.65],
+                [92.04, 21.66],
+                [96.73, 27.37],
+                [94.65, 29.33],
+                [84.85, 28.54],
+                [74.82, 37.02],
+                [66.26, 29.85],
+                [60.87, 29.86]
+              ]
+            ],
+            [
+              [
+                [79.7, 8.08],
+                [81.66, 6.44],
+                [80.27, 9.78],
+                [79.7, 8.08]
+              ]
+            ],
+            [
+              [
+                [92.21, 21.14],
+                [94.25, 15.96],
+                [97.74, 16.56],
+                [98.23, 8.42],
+                [100.75, 6.5],
+                [99.15, 9.76],
+                [100.98, 13.46],
+                [106.54, 14.6],
+                [104.8, 8.8],
+                [109.02, 11.35],
+                [105.61, 18.98],
+                [108.07, 21.49],
+                [104.91, 23.18],
+                [99.97, 21.73],
+                [97.54, 24.48],
+                [98.7, 27.54],
+                [95.14, 26.61],
+                [92.21, 21.14]
+              ]
+            ],
+            [
+              [
+                [105.24, -6.81],
+                [114.62, -8.75],
+                [110.73, -6.46],
+                [105.24, -6.81]
+              ]
+            ],
+            [
+              [
+                [100.13, 6.42],
+                [103.37, 1.54],
+                [103.13, 5.37],
+                [100.13, 6.42]
+              ]
+            ],
+            [
+              [
+                [108.85, 0.81],
+                [110.28, -3.01],
+                [115.98, -3.6],
+                [118.8, 0.8],
+                [117.91, 5.8],
+                [116.76, 7.02],
+                [108.85, 0.81]
+              ]
+            ],
+            [
+              [
+                [117.19, 8.33],
+                [119.71, 10.5],
+                [119.51, 11.34],
+                [117.19, 8.33]
+              ]
+            ],
+            [
+              [
+                [118.93, -9.56],
+                [120.72, -10.2],
+                [120.03, -9.38],
+                [118.93, -9.56]
+              ]
+            ],
+            [
+              [
+                [119.8, -8.72],
+                [122.83, -8.6],
+                [122.8, -8.11],
+                [119.8, -8.72]
+              ]
+            ],
+            [
+              [
+                [121.92, 6.99],
+                [124.19, 6.21],
+                [126.33, 8.92],
+                [121.92, 6.99]
+              ]
+            ],
+            [
+              [
+                [123.49, -10.32],
+                [127.25, -8.48],
+                [125.15, -8.63],
+                [123.49, -10.32]
+              ]
+            ],
+            [
+              [
+                [127.39, 1.05],
+                [128.91, 0.2],
+                [128.05, 2.2],
+                [127.39, 1.05]
+              ]
+            ],
+            [
+              [
+                [119.75, 15.96],
+                [124.03, 12.96],
+                [121.26, 18.57],
+                [119.75, 15.96]
+              ]
+            ],
+            [
+              [
+                [120.3, 13.44],
+                [121.22, 12.23],
+                [121.5, 13.15],
+                [120.3, 13.44]
+              ]
+            ],
+            [
+              [
+                [121.85, 11.76],
+                [121.94, 10.42],
+                [123.13, 11.17],
+                [121.85, 11.76]
+              ]
+            ],
+            [
+              [
+                [122.41, 9.66],
+                [123.3, 9.23],
+                [123.56, 10.79],
+                [122.41, 9.66]
+              ]
+            ],
+            [
+              [
+                [127.86, -3.19],
+                [130.83, -3.87],
+                [129.81, -2.92],
+                [127.86, -3.19]
+              ]
+            ],
+            [
+              [
+                [124.26, 12.56],
+                [125.27, 11.13],
+                [125.52, 12.17],
+                [124.26, 12.56]
+              ]
+            ],
+            [
+              [
+                [95.23, 5.57],
+                [105.73, -5.9],
+                [103.35, 0.54],
+                [95.23, 5.57]
+              ]
+            ],
+            [
+              [
+                [118.76, -2.77],
+                [120.46, -5.62],
+                [122.82, -0.91],
+                [120.02, -0.08],
+                [124.9, 0.98],
+                [119.78, 0.23],
+                [118.76, -2.77]
+              ]
+            ],
+            [
+              [
+                [129, -14.87],
+                [129, -26],
+                [138, -26],
+                [135.92, -13.28],
+                [133.18, -11.72],
+                [129, -14.87]
+              ]
+            ],
+            [
+              [
+                [130.96, -1.4],
+                [141.12, -9.23],
+                [144.31, -7.62],
+                [149.75, -10.34],
+                [144.51, -3.82],
+                [130.96, -1.4]
+              ]
+            ],
+            [
+              [
+                [113.22, -26.24],
+                [115.12, -34.36],
+                [129, -31.69],
+                [129, -14.87],
+                [115.45, -21.52],
+                [113.22, -26.24]
+              ]
+            ],
+            [
+              [
+                [138, -16.55],
+                [138, -26],
+                [141, -26],
+                [141, -29],
+                [153.1, -28.36],
+                [142.79, -11.09],
+                [140.84, -17.45],
+                [138, -16.55]
+              ]
+            ]
+          ]
+        }
+      },
+      {
+        "type": "Feature",
+        "properties": {
+          "presence": "introduced",
+          "origin": "introduced",
+          "sourceId": "kew-wcvp-tdwg",
+          "geometryKind": "region_polygon"
+        },
+        "geometry": {
+          "type": "MultiPolygon",
+          "coordinates": [
+            [
+              [
+                [97.39, 32.77],
+                [99.1, 29.22],
+                [97.55, 24.74],
+                [99.97, 21.73],
+                [105.87, 22.91],
+                [110.28, 20.25],
+                [117.76, 24.06],
+                [121.89, 30.93],
+                [120.25, 34.31],
+                [114.17, 36.24],
+                [107.99, 32.14],
+                [97.39, 32.77]
+              ]
+            ],
+            [
+              [
+                [124.32, 39.91],
+                [128.33, 34.95],
+                [130.42, 42.31],
+                [124.32, 39.91]
+              ]
+            ],
+            [
+              [
+                [102.35, 13.28],
+                [104.25, 10.57],
+                [107.56, 12.37],
+                [107.34, 14.11],
+                [102.35, 13.28]
+              ]
+            ],
+            [
+              [
+                [163.99, -20.09],
+                [165.26, -21.56],
+                [166.95, -22.09],
+                [163.99, -20.09]
+              ]
+            ],
+            [
+              [
+                [-117.12, 32.54],
+                [-112.09, 24.76],
+                [-110.32, 23.57],
+                [-114.71, 30.93],
+                [-103.97, 18.88],
+                [-94.86, 16.22],
+                [-105.68, 23.29],
+                [-108.56, 29.99],
+                [-117.12, 32.54]
+              ]
+            ],
+            [
+              [
+                [-88.49, 31.9],
+                [-82.63, 28.88],
+                [-80.92, 25.25],
+                [-81.47, 30.69],
+                [-84.87, 30.72],
+                [-85.62, 35],
+                [-88.19, 35],
+                [-88.49, 31.9]
+              ]
+            ],
+            [
+              [
+                [-80.53, 42.33],
+                [-80.52, 39.72],
+                [-74.7, 41.38],
+                [-80.53, 42.33]
+              ]
+            ],
+            [
+              [
+                [-73.72, 41.1],
+                [-71.85, 41.32],
+                [-73.48, 42.05],
+                [-73.72, 41.1]
+              ]
+            ],
+            [
+              [
+                [-94.04, 31.99],
+                [-93.85, 29.71],
+                [-89.01, 29.18],
+                [-94.04, 31.99]
+              ]
+            ],
+            [
+              [
+                [-92.25, 14.55],
+                [-87.94, 13.16],
+                [-83.13, 14.99],
+                [-90.98, 17.82],
+                [-92.25, 14.55]
+              ]
+            ],
+            [
+              [
+                [-85.91, 10.89],
+                [-81.5, 7.7],
+                [-78.11, 8.46],
+                [-85.91, 10.89]
+              ]
+            ],
+            [
+              [
+                [-85.62, 35],
+                [-84.91, 30.75],
+                [-80.83, 32.01],
+                [-85.62, 35]
+              ]
+            ],
+            [
+              [
+                [-84.95, 21.86],
+                [-74.13, 20.19],
+                [-80.03, 22.95],
+                [-84.95, 21.86]
+              ]
+            ],
+            [
+              [
+                [-74.45, 18.34],
+                [-68.9, 18.4],
+                [-73.15, 19.92],
+                [-74.45, 18.34]
+              ]
+            ],
+            [
+              [
+                [-80.98, -2.18],
+                [-78.67, -4.55],
+                [-75.25, -0.55],
+                [-69.96, -4.24],
+                [-69.38, -1.35],
+                [-74.01, -7.55],
+                [-68.67, -12.5],
+                [-67.79, -22.88],
+                [-70.37, -35.16],
+                [-63.39, -40.71],
+                [-56.66, -36.9],
+                [-57.58, -30.19],
+                [-53.53, -33.66],
+                [-48.8, -26.07],
+                [-41, -22.02],
+                [-34.79, -7.17],
+                [-40, -2.85],
+                [-52.71, -1.6],
+                [-50.03, 1.05],
+                [-51.02, 3.13],
+                [-58.81, 1.19],
+                [-60.95, 9.18],
+                [-69.63, 11.47],
+                [-71.06, 9.34],
+                [-74.16, 11.33],
+                [-80.98, -2.18]
+              ]
+            ],
+            [
+              [
+                [-50.82, -1.34],
+                [-48.63, -1.06],
+                [-50.35, -0.1],
+                [-50.82, -1.34]
+              ]
+            ]
+          ]
+        }
+      }
+    ]
+  }
+}

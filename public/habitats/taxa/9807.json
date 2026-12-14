@@ -1,0 +1,131 @@
+{
+  "schemaVersion": 1,
+  "taxid": 9807,
+  "scientificName": "Ceratotherium simum",
+  "primarySource": "phylacine-1.2",
+  "geometryKind": "expert_polygon",
+  "bbox": [13, -30.62, 41, 3.86],
+  "centroid": [26.27, -21.9],
+  "summary": {
+    "areaKm2": 3017631,
+    "bbox": [13, -30.62, 41, 3.86],
+    "centroid": [26.27, -21.9],
+    "realms": ["terrestrial"],
+    "realm": "terrestrial",
+    "iucnStatus": null,
+    "quality": "expert"
+  },
+  "provenance": {
+    "sources": [
+      {
+        "sourceId": "phylacine-1.2",
+        "role": "range",
+        "sourceName": "PHYLACINE 1.2.1 (Current Mammal Ranges)",
+        "shortLabel": "PHYLACINE 1.2",
+        "sourceUrl": "https://github.com/MegaPast2Future/PHYLACINE_1.2/blob/master/Data/Ranges/Current/Ceratotherium_simum.tif",
+        "license": "CC-BY-4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+        "datasetVersion": "1.2.1",
+        "fetchedAt": "2026-12-14",
+        "matchMethod": "exact_binomial",
+        "externalTaxonKey": "Ceratotherium_simum",
+        "matchedName": "Ceratotherium simum",
+        "granularity": "96.5 km Behrmann equal-area grid vectorized to WGS84",
+        "citation": "Faurby, S., Davis, M., Pedersen, R. Ø., Schowanek, S. D., Antonelli, A., & Svenning, J.-C. (2018). PHYLACINE 1.2: The Phylogenetic Atlas of Mammal Macroecology. Ecology, 99(11), 2626. [Ceratotherium simum; key: Ceratotherium_simum]"
+      }
+    ],
+    "method": "96.5 km Behrmann equal-area grid vectorized to WGS84",
+    "updated": "2026-12-14"
+  },
+  "range": {
+    "type": "FeatureCollection",
+    "features": [
+      {
+        "type": "Feature",
+        "properties": {
+          "presence": "native",
+          "origin": "native",
+          "sourceId": "phylacine-1.2",
+          "geometryKind": "expert_polygon"
+        },
+        "geometry": {
+          "type": "MultiPolygon",
+          "coordinates": [
+            [
+              [
+                [13, -19.81],
+                [14, -19.81],
+                [14, -22.22],
+                [15, -22.22],
+                [15, -23.04],
+                [16, -23.04],
+                [16, -23.86],
+                [18, -23.86],
+                [18, -25.51],
+                [19, -25.51],
+                [19, -28.89],
+                [20, -28.89],
+                [20, -29.75],
+                [26, -29.75],
+                [26, -28.89],
+                [27, -28.89],
+                [27, -27.19],
+                [28, -27.19],
+                [28, -26.34],
+                [29, -26.34],
+                [29, -30.62],
+                [31, -30.62],
+                [31, -29.75],
+                [32, -29.75],
+                [32, -28.89],
+                [33, -28.89],
+                [33, -25.51],
+                [35, -25.51],
+                [35, -24.68],
+                [36, -24.68],
+                [36, -19.02],
+                [37, -19.02],
+                [37, -18.22],
+                [38, -18.22],
+                [38, -17.43],
+                [40, -17.43],
+                [40, -16.65],
+                [41, -16.65],
+                [41, -15.09],
+                [40, -15.09],
+                [40, -15.87],
+                [36, -15.87],
+                [36, -15.09],
+                [33, -15.09],
+                [33, -14.31],
+                [31, -14.31],
+                [31, -15.09],
+                [29, -15.09],
+                [29, -15.87],
+                [28, -15.87],
+                [28, -16.65],
+                [27, -16.65],
+                [27, -17.43],
+                [19, -17.43],
+                [19, -16.65],
+                [13, -16.65],
+                [13, -19.81]
+              ]
+            ],
+            [
+              [
+                [30, 1.6],
+                [32, 1.6],
+                [32, 3.11],
+                [33, 3.11],
+                [33, 3.86],
+                [30, 3.86],
+                [30, 1.6]
+              ]
+            ]
+          ]
+        }
+      }
+    ]
+  }
+}

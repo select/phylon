@@ -1,0 +1,91 @@
+{
+  "schemaVersion": 1,
+  "taxid": 745249,
+  "scientificName": "Chlorotalpa sclateri",
+  "primarySource": "phylacine-1.2",
+  "geometryKind": "expert_polygon",
+  "bbox": [19, -32.38, 31, -26.34],
+  "centroid": [27.21, -29.96],
+  "summary": {
+    "areaKm2": 269546,
+    "bbox": [19, -32.38, 31, -26.34],
+    "centroid": [27.21, -29.96],
+    "realms": ["terrestrial"],
+    "realm": "terrestrial",
+    "iucnStatus": null,
+    "quality": "expert"
+  },
+  "provenance": {
+    "sources": [
+      {
+        "sourceId": "phylacine-1.2",
+        "role": "range",
+        "sourceName": "PHYLACINE 1.2.1 (Current Mammal Ranges)",
+        "shortLabel": "PHYLACINE 1.2",
+        "sourceUrl": "https://github.com/MegaPast2Future/PHYLACINE_1.2/blob/master/Data/Ranges/Current/Chlorotalpa_sclateri.tif",
+        "license": "CC-BY-4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+        "datasetVersion": "1.2.1",
+        "fetchedAt": "2026-12-14",
+        "matchMethod": "exact_binomial",
+        "externalTaxonKey": "Chlorotalpa_sclateri",
+        "matchedName": "Chlorotalpa sclateri",
+        "granularity": "96.5 km Behrmann equal-area grid vectorized to WGS84",
+        "citation": "Faurby, S., Davis, M., Pedersen, R. Ø., Schowanek, S. D., Antonelli, A., & Svenning, J.-C. (2018). PHYLACINE 1.2: The Phylogenetic Atlas of Mammal Macroecology. Ecology, 99(11), 2626. [Chlorotalpa sclateri; key: Chlorotalpa_sclateri]"
+      }
+    ],
+    "method": "96.5 km Behrmann equal-area grid vectorized to WGS84",
+    "updated": "2026-12-14"
+  },
+  "range": {
+    "type": "FeatureCollection",
+    "features": [
+      {
+        "type": "Feature",
+        "properties": {
+          "presence": "native",
+          "origin": "native",
+          "sourceId": "phylacine-1.2",
+          "geometryKind": "expert_polygon"
+        },
+        "geometry": {
+          "type": "MultiPolygon",
+          "coordinates": [
+            [
+              [
+                [19, -32.38],
+                [21, -32.38],
+                [21, -31.49],
+                [19, -31.49],
+                [19, -32.38]
+              ]
+            ],
+            [
+              [
+                [22, -32.38],
+                [28, -32.38],
+                [28, -31.49],
+                [29, -31.49],
+                [29, -30.62],
+                [30, -30.62],
+                [30, -28.03],
+                [31, -28.03],
+                [31, -26.34],
+                [29, -26.34],
+                [29, -28.03],
+                [26, -28.03],
+                [26, -29.75],
+                [27, -29.75],
+                [27, -30.62],
+                [23, -30.62],
+                [23, -31.49],
+                [22, -31.49],
+                [22, -32.38]
+              ]
+            ]
+          ]
+        }
+      }
+    ]
+  }
+}

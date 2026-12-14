@@ -1,0 +1,74 @@
+{
+  "schemaVersion": 1,
+  "taxid": 29115,
+  "scientificName": "Lenoxus apicalis",
+  "primarySource": "phylacine-1.2",
+  "geometryKind": "expert_polygon",
+  "bbox": [-71, -16.65, -67, -12.77],
+  "centroid": [-68.95, -14.64],
+  "summary": {
+    "areaKm2": 102025,
+    "bbox": [-71, -16.65, -67, -12.77],
+    "centroid": [-68.95, -14.64],
+    "realms": ["terrestrial"],
+    "realm": "terrestrial",
+    "iucnStatus": null,
+    "quality": "expert"
+  },
+  "provenance": {
+    "sources": [
+      {
+        "sourceId": "phylacine-1.2",
+        "role": "range",
+        "sourceName": "PHYLACINE 1.2.1 (Current Mammal Ranges)",
+        "shortLabel": "PHYLACINE 1.2",
+        "sourceUrl": "https://github.com/MegaPast2Future/PHYLACINE_1.2/blob/master/Data/Ranges/Current/Lenoxus_apicalis.tif",
+        "license": "CC-BY-4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+        "datasetVersion": "1.2.1",
+        "fetchedAt": "2026-12-14",
+        "matchMethod": "exact_binomial",
+        "externalTaxonKey": "Lenoxus_apicalis",
+        "matchedName": "Lenoxus apicalis",
+        "granularity": "96.5 km Behrmann equal-area grid vectorized to WGS84",
+        "citation": "Faurby, S., Davis, M., Pedersen, R. Ø., Schowanek, S. D., Antonelli, A., & Svenning, J.-C. (2018). PHYLACINE 1.2: The Phylogenetic Atlas of Mammal Macroecology. Ecology, 99(11), 2626. [Lenoxus apicalis; key: Lenoxus_apicalis]"
+      }
+    ],
+    "method": "96.5 km Behrmann equal-area grid vectorized to WGS84",
+    "updated": "2026-12-14"
+  },
+  "range": {
+    "type": "FeatureCollection",
+    "features": [
+      {
+        "type": "Feature",
+        "properties": {
+          "presence": "native",
+          "origin": "native",
+          "sourceId": "phylacine-1.2",
+          "geometryKind": "expert_polygon"
+        },
+        "geometry": {
+          "type": "Polygon",
+          "coordinates": [
+            [
+              [-71, -14.31],
+              [-70, -14.31],
+              [-70, -15.09],
+              [-69, -15.09],
+              [-69, -16.65],
+              [-67, -16.65],
+              [-67, -15.09],
+              [-68, -15.09],
+              [-68, -13.54],
+              [-69, -13.54],
+              [-69, -12.77],
+              [-71, -12.77],
+              [-71, -14.31]
+            ]
+          ]
+        }
+      }
+    ]
+  }
+}

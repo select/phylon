@@ -1,0 +1,76 @@
+{
+  "schemaVersion": 1,
+  "taxid": 241144,
+  "scientificName": "Euneomys chinchilloides",
+  "primarySource": "phylacine-1.2",
+  "geometryKind": "expert_polygon",
+  "bbox": [-74, -55.47, -65, -50.48],
+  "centroid": [-69.94, -53.42],
+  "summary": {
+    "areaKm2": 213719,
+    "bbox": [-74, -55.47, -65, -50.48],
+    "centroid": [-69.94, -53.42],
+    "realms": ["terrestrial"],
+    "realm": "terrestrial",
+    "iucnStatus": null,
+    "quality": "expert"
+  },
+  "provenance": {
+    "sources": [
+      {
+        "sourceId": "phylacine-1.2",
+        "role": "range",
+        "sourceName": "PHYLACINE 1.2.1 (Current Mammal Ranges)",
+        "shortLabel": "PHYLACINE 1.2",
+        "sourceUrl": "https://github.com/MegaPast2Future/PHYLACINE_1.2/blob/master/Data/Ranges/Current/Euneomys_chinchilloides.tif",
+        "license": "CC-BY-4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+        "datasetVersion": "1.2.1",
+        "fetchedAt": "2026-12-14",
+        "matchMethod": "exact_binomial",
+        "externalTaxonKey": "Euneomys_chinchilloides",
+        "matchedName": "Euneomys chinchilloides",
+        "granularity": "96.5 km Behrmann equal-area grid vectorized to WGS84",
+        "citation": "Faurby, S., Davis, M., Pedersen, R. Ø., Schowanek, S. D., Antonelli, A., & Svenning, J.-C. (2018). PHYLACINE 1.2: The Phylogenetic Atlas of Mammal Macroecology. Ecology, 99(11), 2626. [Euneomys chinchilloides; key: Euneomys_chinchilloides]"
+      }
+    ],
+    "method": "96.5 km Behrmann equal-area grid vectorized to WGS84",
+    "updated": "2026-12-14"
+  },
+  "range": {
+    "type": "FeatureCollection",
+    "features": [
+      {
+        "type": "Feature",
+        "properties": {
+          "presence": "native",
+          "origin": "native",
+          "sourceId": "phylacine-1.2",
+          "geometryKind": "expert_polygon"
+        },
+        "geometry": {
+          "type": "Polygon",
+          "coordinates": [
+            [
+              [-74, -54.16],
+              [-72, -54.16],
+              [-72, -55.47],
+              [-65, -55.47],
+              [-65, -54.16],
+              [-66, -54.16],
+              [-66, -52.9],
+              [-68, -52.9],
+              [-68, -51.67],
+              [-71, -51.67],
+              [-71, -50.48],
+              [-73, -50.48],
+              [-73, -51.67],
+              [-74, -51.67],
+              [-74, -54.16]
+            ]
+          ]
+        }
+      }
+    ]
+  }
+}

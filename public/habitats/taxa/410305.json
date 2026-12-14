@@ -1,0 +1,88 @@
+{
+  "schemaVersion": 1,
+  "taxid": 410305,
+  "scientificName": "Gerbilliscus nigricaudus",
+  "primarySource": "phylacine-1.2",
+  "geometryKind": "expert_polygon",
+  "bbox": [34, -4.41, 43, 6.12],
+  "centroid": [38.56, 0.86],
+  "summary": {
+    "areaKm2": 779843,
+    "bbox": [34, -4.41, 43, 6.12],
+    "centroid": [38.56, 0.86],
+    "realms": ["terrestrial"],
+    "realm": "terrestrial",
+    "iucnStatus": null,
+    "quality": "expert"
+  },
+  "provenance": {
+    "sources": [
+      {
+        "sourceId": "phylacine-1.2",
+        "role": "range",
+        "sourceName": "PHYLACINE 1.2.1 (Current Mammal Ranges)",
+        "shortLabel": "PHYLACINE 1.2",
+        "sourceUrl": "https://github.com/MegaPast2Future/PHYLACINE_1.2/blob/master/Data/Ranges/Current/Gerbilliscus_nigricaudus.tif",
+        "license": "CC-BY-4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+        "datasetVersion": "1.2.1",
+        "fetchedAt": "2026-12-14",
+        "matchMethod": "exact_binomial",
+        "externalTaxonKey": "Gerbilliscus_nigricaudus",
+        "matchedName": "Gerbilliscus nigricaudus",
+        "granularity": "96.5 km Behrmann equal-area grid vectorized to WGS84",
+        "citation": "Faurby, S., Davis, M., Pedersen, R. Ø., Schowanek, S. D., Antonelli, A., & Svenning, J.-C. (2018). PHYLACINE 1.2: The Phylogenetic Atlas of Mammal Macroecology. Ecology, 99(11), 2626. [Gerbilliscus nigricaudus; key: Gerbilliscus_nigricaudus]"
+      }
+    ],
+    "method": "96.5 km Behrmann equal-area grid vectorized to WGS84",
+    "updated": "2026-12-14"
+  },
+  "range": {
+    "type": "FeatureCollection",
+    "features": [
+      {
+        "type": "Feature",
+        "properties": {
+          "presence": "native",
+          "origin": "native",
+          "sourceId": "phylacine-1.2",
+          "geometryKind": "expert_polygon"
+        },
+        "geometry": {
+          "type": "Polygon",
+          "coordinates": [
+            [
+              [34, 2.36],
+              [35, 2.36],
+              [35, -0.65],
+              [36, -0.65],
+              [36, -2.9],
+              [37, -2.9],
+              [37, -4.41],
+              [40, -4.41],
+              [40, -3.65],
+              [41, -3.65],
+              [41, -2.15],
+              [42, -2.15],
+              [42, -1.4],
+              [43, -1.4],
+              [43, 3.11],
+              [42, 3.11],
+              [42, 3.86],
+              [39, 3.86],
+              [39, 4.61],
+              [38, 4.61],
+              [38, 6.12],
+              [36, 6.12],
+              [36, 5.37],
+              [35, 5.37],
+              [35, 4.61],
+              [34, 4.61],
+              [34, 2.36]
+            ]
+          ]
+        }
+      }
+    ]
+  }
+}

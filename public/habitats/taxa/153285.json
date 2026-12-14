@@ -1,0 +1,110 @@
+{
+  "schemaVersion": 1,
+  "taxid": 153285,
+  "scientificName": "Myotis levis",
+  "primarySource": "phylacine-1.2",
+  "geometryKind": "expert_polygon",
+  "bbox": [-64, -40.8, -44, -21.42],
+  "centroid": [-54.94, -30],
+  "summary": {
+    "areaKm2": 1782630,
+    "bbox": [-64, -40.8, -44, -21.42],
+    "centroid": [-54.94, -30],
+    "realms": ["terrestrial"],
+    "realm": "terrestrial",
+    "iucnStatus": null,
+    "quality": "expert"
+  },
+  "provenance": {
+    "sources": [
+      {
+        "sourceId": "phylacine-1.2",
+        "role": "range",
+        "sourceName": "PHYLACINE 1.2.1 (Current Mammal Ranges)",
+        "shortLabel": "PHYLACINE 1.2",
+        "sourceUrl": "https://github.com/MegaPast2Future/PHYLACINE_1.2/blob/master/Data/Ranges/Current/Myotis_levis.tif",
+        "license": "CC-BY-4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+        "datasetVersion": "1.2.1",
+        "fetchedAt": "2026-12-14",
+        "matchMethod": "exact_binomial",
+        "externalTaxonKey": "Myotis_levis",
+        "matchedName": "Myotis levis",
+        "granularity": "96.5 km Behrmann equal-area grid vectorized to WGS84",
+        "citation": "Faurby, S., Davis, M., Pedersen, R. Ø., Schowanek, S. D., Antonelli, A., & Svenning, J.-C. (2018). PHYLACINE 1.2: The Phylogenetic Atlas of Mammal Macroecology. Ecology, 99(11), 2626. [Myotis levis; key: Myotis_levis]"
+      }
+    ],
+    "method": "96.5 km Behrmann equal-area grid vectorized to WGS84",
+    "updated": "2026-12-14"
+  },
+  "range": {
+    "type": "FeatureCollection",
+    "features": [
+      {
+        "type": "Feature",
+        "properties": {
+          "presence": "native",
+          "origin": "native",
+          "sourceId": "phylacine-1.2",
+          "geometryKind": "expert_polygon"
+        },
+        "geometry": {
+          "type": "Polygon",
+          "coordinates": [
+            [
+              [-64, -40.8],
+              [-62, -40.8],
+              [-62, -38.85],
+              [-57, -38.85],
+              [-57, -37.89],
+              [-56, -37.89],
+              [-56, -36.01],
+              [-57, -36.01],
+              [-57, -35.09],
+              [-53, -35.09],
+              [-53, -33.27],
+              [-52, -33.27],
+              [-52, -32.38],
+              [-51, -32.38],
+              [-51, -31.49],
+              [-50, -31.49],
+              [-50, -29.75],
+              [-49, -29.75],
+              [-49, -28.89],
+              [-48, -28.89],
+              [-48, -25.51],
+              [-47, -25.51],
+              [-47, -24.68],
+              [-46, -24.68],
+              [-46, -23.86],
+              [-44, -23.86],
+              [-44, -22.22],
+              [-45, -22.22],
+              [-45, -21.42],
+              [-53, -21.42],
+              [-53, -22.22],
+              [-54, -22.22],
+              [-54, -23.04],
+              [-55, -23.04],
+              [-55, -26.34],
+              [-58, -26.34],
+              [-58, -27.19],
+              [-59, -27.19],
+              [-59, -28.03],
+              [-60, -28.03],
+              [-60, -28.89],
+              [-61, -28.89],
+              [-61, -29.75],
+              [-62, -29.75],
+              [-62, -35.09],
+              [-63, -35.09],
+              [-63, -37.89],
+              [-64, -37.89],
+              [-64, -40.8]
+            ]
+          ]
+        }
+      }
+    ]
+  }
+}

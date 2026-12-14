@@ -1,0 +1,120 @@
+{
+  "schemaVersion": 1,
+  "taxid": 143287,
+  "scientificName": "Cavia tschudii",
+  "primarySource": "phylacine-1.2",
+  "geometryKind": "expert_polygon",
+  "bbox": [-80, -28.89, -63, -5.16],
+  "centroid": [-70.96, -16.32],
+  "summary": {
+    "areaKm2": 1243970,
+    "bbox": [-80, -28.89, -63, -5.16],
+    "centroid": [-70.96, -16.32],
+    "realms": ["terrestrial"],
+    "realm": "terrestrial",
+    "iucnStatus": null,
+    "quality": "expert"
+  },
+  "provenance": {
+    "sources": [
+      {
+        "sourceId": "phylacine-1.2",
+        "role": "range",
+        "sourceName": "PHYLACINE 1.2.1 (Current Mammal Ranges)",
+        "shortLabel": "PHYLACINE 1.2",
+        "sourceUrl": "https://github.com/MegaPast2Future/PHYLACINE_1.2/blob/master/Data/Ranges/Current/Cavia_tschudii.tif",
+        "license": "CC-BY-4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+        "datasetVersion": "1.2.1",
+        "fetchedAt": "2026-12-14",
+        "matchMethod": "exact_binomial",
+        "externalTaxonKey": "Cavia_tschudii",
+        "matchedName": "Cavia tschudii",
+        "granularity": "96.5 km Behrmann equal-area grid vectorized to WGS84",
+        "citation": "Faurby, S., Davis, M., Pedersen, R. Ø., Schowanek, S. D., Antonelli, A., & Svenning, J.-C. (2018). PHYLACINE 1.2: The Phylogenetic Atlas of Mammal Macroecology. Ecology, 99(11), 2626. [Cavia tschudii; key: Cavia_tschudii]"
+      }
+    ],
+    "method": "96.5 km Behrmann equal-area grid vectorized to WGS84",
+    "updated": "2026-12-14"
+  },
+  "range": {
+    "type": "FeatureCollection",
+    "features": [
+      {
+        "type": "Feature",
+        "properties": {
+          "presence": "native",
+          "origin": "native",
+          "sourceId": "phylacine-1.2",
+          "geometryKind": "expert_polygon"
+        },
+        "geometry": {
+          "type": "Polygon",
+          "coordinates": [
+            [
+              [-80, -8.18],
+              [-79, -8.18],
+              [-79, -10.47],
+              [-78, -10.47],
+              [-78, -12.77],
+              [-77, -12.77],
+              [-77, -15.09],
+              [-76, -15.09],
+              [-76, -15.87],
+              [-75, -15.87],
+              [-75, -16.65],
+              [-73, -16.65],
+              [-73, -17.43],
+              [-72, -17.43],
+              [-72, -18.22],
+              [-71, -18.22],
+              [-71, -19.81],
+              [-69, -19.81],
+              [-69, -18.22],
+              [-68, -18.22],
+              [-68, -19.02],
+              [-67, -19.02],
+              [-67, -20.61],
+              [-66, -20.61],
+              [-66, -24.68],
+              [-67, -24.68],
+              [-67, -28.89],
+              [-65, -28.89],
+              [-65, -28.03],
+              [-64, -28.03],
+              [-64, -23.86],
+              [-63, -23.86],
+              [-63, -20.61],
+              [-64, -20.61],
+              [-64, -17.43],
+              [-65, -17.43],
+              [-65, -16.65],
+              [-67, -16.65],
+              [-67, -15.87],
+              [-68, -15.87],
+              [-68, -14.31],
+              [-69, -14.31],
+              [-69, -13.54],
+              [-70, -13.54],
+              [-70, -12.77],
+              [-73, -12.77],
+              [-73, -12],
+              [-74, -12],
+              [-74, -10.47],
+              [-75, -10.47],
+              [-75, -8.94],
+              [-76, -8.94],
+              [-76, -7.43],
+              [-77, -7.43],
+              [-77, -5.91],
+              [-78, -5.91],
+              [-78, -5.16],
+              [-80, -5.16],
+              [-80, -8.18]
+            ]
+          ]
+        }
+      }
+    ]
+  }
+}

@@ -1,0 +1,109 @@
+{
+  "schemaVersion": 1,
+  "taxid": 130843,
+  "scientificName": "Ochotona thibetana",
+  "primarySource": "phylacine-1.2",
+  "geometryKind": "expert_polygon",
+  "bbox": [88, 24.91, 106, 36.26],
+  "centroid": [99.47, 31.36],
+  "summary": {
+    "areaKm2": 992948,
+    "bbox": [88, 24.91, 106, 36.26],
+    "centroid": [99.47, 31.36],
+    "realms": ["terrestrial"],
+    "realm": "terrestrial",
+    "iucnStatus": null,
+    "quality": "expert"
+  },
+  "provenance": {
+    "sources": [
+      {
+        "sourceId": "phylacine-1.2",
+        "role": "range",
+        "sourceName": "PHYLACINE 1.2.1 (Current Mammal Ranges)",
+        "shortLabel": "PHYLACINE 1.2",
+        "sourceUrl": "https://github.com/MegaPast2Future/PHYLACINE_1.2/blob/master/Data/Ranges/Current/Ochotona_thibetana.tif",
+        "license": "CC-BY-4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+        "datasetVersion": "1.2.1",
+        "fetchedAt": "2026-12-14",
+        "matchMethod": "exact_binomial",
+        "externalTaxonKey": "Ochotona_thibetana",
+        "matchedName": "Ochotona thibetana",
+        "granularity": "96.5 km Behrmann equal-area grid vectorized to WGS84",
+        "citation": "Faurby, S., Davis, M., Pedersen, R. Ø., Schowanek, S. D., Antonelli, A., & Svenning, J.-C. (2018). PHYLACINE 1.2: The Phylogenetic Atlas of Mammal Macroecology. Ecology, 99(11), 2626. [Ochotona thibetana; key: Ochotona_thibetana]"
+      }
+    ],
+    "method": "96.5 km Behrmann equal-area grid vectorized to WGS84",
+    "updated": "2026-12-14"
+  },
+  "range": {
+    "type": "FeatureCollection",
+    "features": [
+      {
+        "type": "Feature",
+        "properties": {
+          "presence": "native",
+          "origin": "native",
+          "sourceId": "phylacine-1.2",
+          "geometryKind": "expert_polygon"
+        },
+        "geometry": {
+          "type": "MultiPolygon",
+          "coordinates": [
+            [
+              [
+                [88, 25.74],
+                [89, 25.74],
+                [89, 27.42],
+                [88, 27.42],
+                [88, 25.74]
+              ]
+            ],
+            [
+              [
+                [92, 32.62],
+                [93, 32.62],
+                [93, 30.86],
+                [95, 30.86],
+                [95, 29.99],
+                [97, 29.99],
+                [97, 27.42],
+                [98, 27.42],
+                [98, 24.91],
+                [100, 24.91],
+                [100, 25.74],
+                [103, 25.74],
+                [103, 26.57],
+                [104, 26.57],
+                [104, 28.27],
+                [103, 28.27],
+                [103, 29.99],
+                [104, 29.99],
+                [104, 30.86],
+                [105, 30.86],
+                [105, 32.62],
+                [106, 32.62],
+                [106, 33.52],
+                [105, 33.52],
+                [105, 35.34],
+                [104, 35.34],
+                [104, 36.26],
+                [101, 36.26],
+                [101, 35.34],
+                [100, 35.34],
+                [100, 34.42],
+                [98, 34.42],
+                [98, 35.34],
+                [93, 35.34],
+                [93, 34.42],
+                [92, 34.42],
+                [92, 32.62]
+              ]
+            ]
+          ]
+        }
+      }
+    ]
+  }
+}

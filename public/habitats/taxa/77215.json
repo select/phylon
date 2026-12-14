@@ -1,0 +1,84 @@
+{
+  "schemaVersion": 1,
+  "taxid": 77215,
+  "scientificName": "Melonycteris melanops",
+  "primarySource": "phylacine-1.2",
+  "geometryKind": "expert_polygon",
+  "bbox": [146, -6.67, 154, -2.15],
+  "centroid": [150.7, -4.7],
+  "summary": {
+    "areaKm2": 231863,
+    "bbox": [146, -6.67, 154, -2.15],
+    "centroid": [150.7, -4.7],
+    "realms": ["terrestrial"],
+    "realm": "terrestrial",
+    "iucnStatus": null,
+    "quality": "expert"
+  },
+  "provenance": {
+    "sources": [
+      {
+        "sourceId": "phylacine-1.2",
+        "role": "range",
+        "sourceName": "PHYLACINE 1.2.1 (Current Mammal Ranges)",
+        "shortLabel": "PHYLACINE 1.2",
+        "sourceUrl": "https://github.com/MegaPast2Future/PHYLACINE_1.2/blob/master/Data/Ranges/Current/Melonycteris_melanops.tif",
+        "license": "CC-BY-4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+        "datasetVersion": "1.2.1",
+        "fetchedAt": "2026-12-14",
+        "matchMethod": "exact_binomial",
+        "externalTaxonKey": "Melonycteris_melanops",
+        "matchedName": "Melonycteris melanops",
+        "granularity": "96.5 km Behrmann equal-area grid vectorized to WGS84",
+        "citation": "Faurby, S., Davis, M., Pedersen, R. Ø., Schowanek, S. D., Antonelli, A., & Svenning, J.-C. (2018). PHYLACINE 1.2: The Phylogenetic Atlas of Mammal Macroecology. Ecology, 99(11), 2626. [Melonycteris melanops; key: Melonycteris_melanops]"
+      }
+    ],
+    "method": "96.5 km Behrmann equal-area grid vectorized to WGS84",
+    "updated": "2026-12-14"
+  },
+  "range": {
+    "type": "FeatureCollection",
+    "features": [
+      {
+        "type": "Feature",
+        "properties": {
+          "presence": "native",
+          "origin": "native",
+          "sourceId": "phylacine-1.2",
+          "geometryKind": "expert_polygon"
+        },
+        "geometry": {
+          "type": "Polygon",
+          "coordinates": [
+            [
+              [146, -5.91],
+              [148, -5.91],
+              [148, -6.67],
+              [152, -6.67],
+              [152, -5.91],
+              [153, -5.91],
+              [153, -5.16],
+              [154, -5.16],
+              [154, -3.65],
+              [153, -3.65],
+              [153, -2.9],
+              [152, -2.9],
+              [152, -2.15],
+              [149, -2.15],
+              [149, -2.9],
+              [150, -2.9],
+              [150, -3.65],
+              [151, -3.65],
+              [151, -4.41],
+              [149, -4.41],
+              [149, -5.16],
+              [146, -5.16],
+              [146, -5.91]
+            ]
+          ]
+        }
+      }
+    ]
+  }
+}

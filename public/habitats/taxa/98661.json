@@ -1,0 +1,80 @@
+{
+  "schemaVersion": 1,
+  "taxid": 98661,
+  "scientificName": "Zapus trinotatus",
+  "primarySource": "phylacine-1.2",
+  "geometryKind": "expert_polygon",
+  "bbox": [-125, 37.2, -120, 49.63],
+  "centroid": [-122.79, 44.48],
+  "summary": {
+    "areaKm2": 389825,
+    "bbox": [-125, 37.2, -120, 49.63],
+    "centroid": [-122.79, 44.48],
+    "realms": ["terrestrial"],
+    "realm": "terrestrial",
+    "iucnStatus": null,
+    "quality": "expert"
+  },
+  "provenance": {
+    "sources": [
+      {
+        "sourceId": "phylacine-1.2",
+        "role": "range",
+        "sourceName": "PHYLACINE 1.2.1 (Current Mammal Ranges)",
+        "shortLabel": "PHYLACINE 1.2",
+        "sourceUrl": "https://github.com/MegaPast2Future/PHYLACINE_1.2/blob/master/Data/Ranges/Current/Zapus_trinotatus.tif",
+        "license": "CC-BY-4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+        "datasetVersion": "1.2.1",
+        "fetchedAt": "2026-12-14",
+        "matchMethod": "exact_binomial",
+        "externalTaxonKey": "Zapus_trinotatus",
+        "matchedName": "Zapus trinotatus",
+        "granularity": "96.5 km Behrmann equal-area grid vectorized to WGS84",
+        "citation": "Faurby, S., Davis, M., Pedersen, R. Ø., Schowanek, S. D., Antonelli, A., & Svenning, J.-C. (2018). PHYLACINE 1.2: The Phylogenetic Atlas of Mammal Macroecology. Ecology, 99(11), 2626. [Zapus trinotatus; key: Zapus_trinotatus]"
+      }
+    ],
+    "method": "96.5 km Behrmann equal-area grid vectorized to WGS84",
+    "updated": "2026-12-14"
+  },
+  "range": {
+    "type": "FeatureCollection",
+    "features": [
+      {
+        "type": "Feature",
+        "properties": {
+          "presence": "native",
+          "origin": "native",
+          "sourceId": "phylacine-1.2",
+          "geometryKind": "expert_polygon"
+        },
+        "geometry": {
+          "type": "Polygon",
+          "coordinates": [
+            [
+              [-125, 39.11],
+              [-124, 39.11],
+              [-124, 37.2],
+              [-122, 37.2],
+              [-122, 39.11],
+              [-123, 39.11],
+              [-123, 42.08],
+              [-121, 42.08],
+              [-121, 43.1],
+              [-120, 43.1],
+              [-120, 45.19],
+              [-121, 45.19],
+              [-121, 46.27],
+              [-120, 46.27],
+              [-120, 49.63],
+              [-124, 49.63],
+              [-124, 48.48],
+              [-125, 48.48],
+              [-125, 39.11]
+            ]
+          ]
+        }
+      }
+    ]
+  }
+}

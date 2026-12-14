@@ -1,0 +1,95 @@
+{
+  "schemaVersion": 1,
+  "taxid": 1433718,
+  "scientificName": "Crossarchus ansorgei",
+  "primarySource": "phylacine-1.2",
+  "geometryKind": "expert_polygon",
+  "bbox": [14, -9.7, 27, 2.36],
+  "centroid": [21.59, -1.47],
+  "summary": {
+    "areaKm2": 798594,
+    "bbox": [14, -9.7, 27, 2.36],
+    "centroid": [21.59, -1.47],
+    "realms": ["terrestrial"],
+    "realm": "terrestrial",
+    "iucnStatus": null,
+    "quality": "expert"
+  },
+  "provenance": {
+    "sources": [
+      {
+        "sourceId": "phylacine-1.2",
+        "role": "range",
+        "sourceName": "PHYLACINE 1.2.1 (Current Mammal Ranges)",
+        "shortLabel": "PHYLACINE 1.2",
+        "sourceUrl": "https://github.com/MegaPast2Future/PHYLACINE_1.2/blob/master/Data/Ranges/Current/Crossarchus_ansorgei.tif",
+        "license": "CC-BY-4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+        "datasetVersion": "1.2.1",
+        "fetchedAt": "2026-12-14",
+        "matchMethod": "exact_binomial",
+        "externalTaxonKey": "Crossarchus_ansorgei",
+        "matchedName": "Crossarchus ansorgei",
+        "granularity": "96.5 km Behrmann equal-area grid vectorized to WGS84",
+        "citation": "Faurby, S., Davis, M., Pedersen, R. Ø., Schowanek, S. D., Antonelli, A., & Svenning, J.-C. (2018). PHYLACINE 1.2: The Phylogenetic Atlas of Mammal Macroecology. Ecology, 99(11), 2626. [Crossarchus ansorgei; key: Crossarchus_ansorgei]"
+      }
+    ],
+    "method": "96.5 km Behrmann equal-area grid vectorized to WGS84",
+    "updated": "2026-12-14"
+  },
+  "range": {
+    "type": "FeatureCollection",
+    "features": [
+      {
+        "type": "Feature",
+        "properties": {
+          "presence": "native",
+          "origin": "native",
+          "sourceId": "phylacine-1.2",
+          "geometryKind": "expert_polygon"
+        },
+        "geometry": {
+          "type": "MultiPolygon",
+          "coordinates": [
+            [
+              [
+                [14, -9.7],
+                [16, -9.7],
+                [16, -8.18],
+                [14, -8.18],
+                [14, -9.7]
+              ]
+            ],
+            [
+              [
+                [16, -3.65],
+                [18, -3.65],
+                [18, -4.41],
+                [23, -4.41],
+                [23, -5.16],
+                [26, -5.16],
+                [26, -4.41],
+                [27, -4.41],
+                [27, -2.9],
+                [26, -2.9],
+                [26, 0.85],
+                [25, 0.85],
+                [25, 1.6],
+                [24, 1.6],
+                [24, 2.36],
+                [19, 2.36],
+                [19, 1.6],
+                [18, 1.6],
+                [18, 0.1],
+                [17, 0.1],
+                [17, -0.65],
+                [16, -0.65],
+                [16, -3.65]
+              ]
+            ]
+          ]
+        }
+      }
+    ]
+  }
+}

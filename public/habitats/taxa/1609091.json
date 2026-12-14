@@ -1,0 +1,70 @@
+{
+  "schemaVersion": 1,
+  "taxid": 1609091,
+  "scientificName": "Wilfredomys oenax",
+  "primarySource": "phylacine-1.2",
+  "geometryKind": "expert_polygon",
+  "bbox": [-57, -33.27, -51, -29.75],
+  "centroid": [-54.31, -31.36],
+  "summary": {
+    "areaKm2": 194762,
+    "bbox": [-57, -33.27, -51, -29.75],
+    "centroid": [-54.31, -31.36],
+    "realms": ["terrestrial"],
+    "realm": "terrestrial",
+    "iucnStatus": null,
+    "quality": "expert"
+  },
+  "provenance": {
+    "sources": [
+      {
+        "sourceId": "phylacine-1.2",
+        "role": "range",
+        "sourceName": "PHYLACINE 1.2.1 (Current Mammal Ranges)",
+        "shortLabel": "PHYLACINE 1.2",
+        "sourceUrl": "https://github.com/MegaPast2Future/PHYLACINE_1.2/blob/master/Data/Ranges/Current/Wilfredomys_oenax.tif",
+        "license": "CC-BY-4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+        "datasetVersion": "1.2.1",
+        "fetchedAt": "2026-12-14",
+        "matchMethod": "exact_binomial",
+        "externalTaxonKey": "Wilfredomys_oenax",
+        "matchedName": "Wilfredomys oenax",
+        "granularity": "96.5 km Behrmann equal-area grid vectorized to WGS84",
+        "citation": "Faurby, S., Davis, M., Pedersen, R. Ø., Schowanek, S. D., Antonelli, A., & Svenning, J.-C. (2018). PHYLACINE 1.2: The Phylogenetic Atlas of Mammal Macroecology. Ecology, 99(11), 2626. [Wilfredomys oenax; key: Wilfredomys_oenax]"
+      }
+    ],
+    "method": "96.5 km Behrmann equal-area grid vectorized to WGS84",
+    "updated": "2026-12-14"
+  },
+  "range": {
+    "type": "FeatureCollection",
+    "features": [
+      {
+        "type": "Feature",
+        "properties": {
+          "presence": "native",
+          "origin": "native",
+          "sourceId": "phylacine-1.2",
+          "geometryKind": "expert_polygon"
+        },
+        "geometry": {
+          "type": "Polygon",
+          "coordinates": [
+            [
+              [-57, -33.27],
+              [-53, -33.27],
+              [-53, -32.38],
+              [-52, -32.38],
+              [-52, -31.49],
+              [-51, -31.49],
+              [-51, -29.75],
+              [-57, -29.75],
+              [-57, -33.27]
+            ]
+          ]
+        }
+      }
+    ]
+  }
+}

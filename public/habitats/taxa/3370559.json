@@ -1,0 +1,90 @@
+{
+  "schemaVersion": 1,
+  "taxid": 3370559,
+  "scientificName": "Phyllomys medius",
+  "primarySource": "phylacine-1.2",
+  "geometryKind": "expert_polygon",
+  "bbox": [-55, -30.62, -42, -20.61],
+  "centroid": [-49.62, -24.91],
+  "summary": {
+    "areaKm2": 733656,
+    "bbox": [-55, -30.62, -42, -20.61],
+    "centroid": [-49.62, -24.91],
+    "realms": ["terrestrial"],
+    "realm": "terrestrial",
+    "iucnStatus": null,
+    "quality": "expert"
+  },
+  "provenance": {
+    "sources": [
+      {
+        "sourceId": "phylacine-1.2",
+        "role": "range",
+        "sourceName": "PHYLACINE 1.2.1 (Current Mammal Ranges)",
+        "shortLabel": "PHYLACINE 1.2",
+        "sourceUrl": "https://github.com/MegaPast2Future/PHYLACINE_1.2/blob/master/Data/Ranges/Current/Phyllomys_medius.tif",
+        "license": "CC-BY-4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+        "datasetVersion": "1.2.1",
+        "fetchedAt": "2026-12-14",
+        "matchMethod": "exact_binomial",
+        "externalTaxonKey": "Phyllomys_medius",
+        "matchedName": "Phyllomys medius",
+        "granularity": "96.5 km Behrmann equal-area grid vectorized to WGS84",
+        "citation": "Faurby, S., Davis, M., Pedersen, R. Ø., Schowanek, S. D., Antonelli, A., & Svenning, J.-C. (2018). PHYLACINE 1.2: The Phylogenetic Atlas of Mammal Macroecology. Ecology, 99(11), 2626. [Phyllomys medius; key: Phyllomys_medius]"
+      }
+    ],
+    "method": "96.5 km Behrmann equal-area grid vectorized to WGS84",
+    "updated": "2026-12-14"
+  },
+  "range": {
+    "type": "FeatureCollection",
+    "features": [
+      {
+        "type": "Feature",
+        "properties": {
+          "presence": "native",
+          "origin": "native",
+          "sourceId": "phylacine-1.2",
+          "geometryKind": "expert_polygon"
+        },
+        "geometry": {
+          "type": "Polygon",
+          "coordinates": [
+            [
+              [-55, -24.68],
+              [-54, -24.68],
+              [-54, -27.19],
+              [-53, -27.19],
+              [-53, -30.62],
+              [-50, -30.62],
+              [-50, -29.75],
+              [-49, -29.75],
+              [-49, -28.89],
+              [-48, -28.89],
+              [-48, -25.51],
+              [-47, -25.51],
+              [-47, -24.68],
+              [-46, -24.68],
+              [-46, -23.86],
+              [-45, -23.86],
+              [-45, -23.04],
+              [-42, -23.04],
+              [-42, -21.42],
+              [-45, -21.42],
+              [-45, -20.61],
+              [-48, -20.61],
+              [-48, -21.42],
+              [-51, -21.42],
+              [-51, -22.22],
+              [-54, -22.22],
+              [-54, -23.04],
+              [-55, -23.04],
+              [-55, -24.68]
+            ]
+          ]
+        }
+      }
+    ]
+  }
+}

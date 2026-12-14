@@ -1,0 +1,115 @@
+{
+  "schemaVersion": 1,
+  "taxid": 561074,
+  "scientificName": "Vulpes ferrilata",
+  "primarySource": "phylacine-1.2",
+  "geometryKind": "expert_polygon",
+  "bbox": [78, 26.57, 105, 40.09],
+  "centroid": [91.65, 33.3],
+  "summary": {
+    "areaKm2": 2719961,
+    "bbox": [78, 26.57, 105, 40.09],
+    "centroid": [91.65, 33.3],
+    "realms": ["terrestrial"],
+    "realm": "terrestrial",
+    "iucnStatus": null,
+    "quality": "expert"
+  },
+  "provenance": {
+    "sources": [
+      {
+        "sourceId": "phylacine-1.2",
+        "role": "range",
+        "sourceName": "PHYLACINE 1.2.1 (Current Mammal Ranges)",
+        "shortLabel": "PHYLACINE 1.2",
+        "sourceUrl": "https://github.com/MegaPast2Future/PHYLACINE_1.2/blob/master/Data/Ranges/Current/Vulpes_ferrilata.tif",
+        "license": "CC-BY-4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+        "datasetVersion": "1.2.1",
+        "fetchedAt": "2026-12-14",
+        "matchMethod": "exact_binomial",
+        "externalTaxonKey": "Vulpes_ferrilata",
+        "matchedName": "Vulpes ferrilata",
+        "granularity": "96.5 km Behrmann equal-area grid vectorized to WGS84",
+        "citation": "Faurby, S., Davis, M., Pedersen, R. Ø., Schowanek, S. D., Antonelli, A., & Svenning, J.-C. (2018). PHYLACINE 1.2: The Phylogenetic Atlas of Mammal Macroecology. Ecology, 99(11), 2626. [Vulpes ferrilata; key: Vulpes_ferrilata]"
+      }
+    ],
+    "method": "96.5 km Behrmann equal-area grid vectorized to WGS84",
+    "updated": "2026-12-14"
+  },
+  "range": {
+    "type": "FeatureCollection",
+    "features": [
+      {
+        "type": "Feature",
+        "properties": {
+          "presence": "native",
+          "origin": "native",
+          "sourceId": "phylacine-1.2",
+          "geometryKind": "expert_polygon"
+        },
+        "geometry": {
+          "type": "Polygon",
+          "coordinates": [
+            [
+              [78, 30.86],
+              [79, 30.86],
+              [79, 29.12],
+              [81, 29.12],
+              [81, 28.27],
+              [82, 28.27],
+              [82, 27.42],
+              [86, 27.42],
+              [86, 26.57],
+              [93, 26.57],
+              [93, 27.42],
+              [94, 27.42],
+              [94, 28.27],
+              [96, 28.27],
+              [96, 29.12],
+              [99, 29.12],
+              [99, 29.99],
+              [104, 29.99],
+              [104, 30.86],
+              [105, 30.86],
+              [105, 35.34],
+              [103, 35.34],
+              [103, 36.26],
+              [104, 36.26],
+              [104, 37.2],
+              [103, 37.2],
+              [103, 38.15],
+              [101, 38.15],
+              [101, 39.11],
+              [99, 39.11],
+              [99, 40.09],
+              [93, 40.09],
+              [93, 39.11],
+              [87, 39.11],
+              [87, 38.15],
+              [85, 38.15],
+              [85, 37.2],
+              [82, 37.2],
+              [82, 36.26],
+              [80, 36.26],
+              [80, 34.42],
+              [78, 34.42],
+              [78, 33.52],
+              [79, 33.52],
+              [79, 32.62],
+              [78, 32.62],
+              [78, 30.86]
+            ],
+            [
+              [93, 37.2],
+              [93, 38.15],
+              [94, 38.15],
+              [94, 37.2],
+              [93, 37.2]
+            ]
+          ]
+        }
+      }
+    ]
+  }
+}

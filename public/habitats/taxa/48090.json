@@ -1,0 +1,94 @@
+{
+  "schemaVersion": 1,
+  "taxid": 48090,
+  "scientificName": "Sylvilagus aquaticus",
+  "primarySource": "phylacine-1.2",
+  "geometryKind": "expert_polygon",
+  "bbox": [-99, 27.42, -82, 38.15],
+  "centroid": [-91.14, 32.84],
+  "summary": {
+    "areaKm2": 1215514,
+    "bbox": [-99, 27.42, -82, 38.15],
+    "centroid": [-91.14, 32.84],
+    "realms": ["terrestrial"],
+    "realm": "terrestrial",
+    "iucnStatus": null,
+    "quality": "expert"
+  },
+  "provenance": {
+    "sources": [
+      {
+        "sourceId": "phylacine-1.2",
+        "role": "range",
+        "sourceName": "PHYLACINE 1.2.1 (Current Mammal Ranges)",
+        "shortLabel": "PHYLACINE 1.2",
+        "sourceUrl": "https://github.com/MegaPast2Future/PHYLACINE_1.2/blob/master/Data/Ranges/Current/Sylvilagus_aquaticus.tif",
+        "license": "CC-BY-4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+        "datasetVersion": "1.2.1",
+        "fetchedAt": "2026-12-14",
+        "matchMethod": "exact_binomial",
+        "externalTaxonKey": "Sylvilagus_aquaticus",
+        "matchedName": "Sylvilagus aquaticus",
+        "granularity": "96.5 km Behrmann equal-area grid vectorized to WGS84",
+        "citation": "Faurby, S., Davis, M., Pedersen, R. Ø., Schowanek, S. D., Antonelli, A., & Svenning, J.-C. (2018). PHYLACINE 1.2: The Phylogenetic Atlas of Mammal Macroecology. Ecology, 99(11), 2626. [Sylvilagus aquaticus; key: Sylvilagus_aquaticus]"
+      }
+    ],
+    "method": "96.5 km Behrmann equal-area grid vectorized to WGS84",
+    "updated": "2026-12-14"
+  },
+  "range": {
+    "type": "FeatureCollection",
+    "features": [
+      {
+        "type": "Feature",
+        "properties": {
+          "presence": "native",
+          "origin": "native",
+          "sourceId": "phylacine-1.2",
+          "geometryKind": "expert_polygon"
+        },
+        "geometry": {
+          "type": "Polygon",
+          "coordinates": [
+            [
+              [-99, 28.27],
+              [-98, 28.27],
+              [-98, 27.42],
+              [-96, 27.42],
+              [-96, 28.27],
+              [-94, 28.27],
+              [-94, 29.12],
+              [-92, 29.12],
+              [-92, 28.27],
+              [-88, 28.27],
+              [-88, 29.12],
+              [-89, 29.12],
+              [-89, 29.99],
+              [-86, 29.99],
+              [-86, 30.86],
+              [-83, 30.86],
+              [-83, 33.52],
+              [-82, 33.52],
+              [-82, 35.34],
+              [-86, 35.34],
+              [-86, 36.26],
+              [-88, 36.26],
+              [-88, 37.2],
+              [-87, 37.2],
+              [-87, 38.15],
+              [-90, 38.15],
+              [-90, 37.2],
+              [-97, 37.2],
+              [-97, 33.52],
+              [-98, 33.52],
+              [-98, 29.99],
+              [-99, 29.99],
+              [-99, 28.27]
+            ]
+          ]
+        }
+      }
+    ]
+  }
+}

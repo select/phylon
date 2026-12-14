@@ -1,0 +1,120 @@
+{
+  "schemaVersion": 1,
+  "taxid": 146632,
+  "scientificName": "Petauroides volans",
+  "primarySource": "phylacine-1.2",
+  "geometryKind": "expert_polygon",
+  "bbox": [143, -38.85, 154, -15.87],
+  "centroid": [148.99, -27.92],
+  "summary": {
+    "areaKm2": 1151132,
+    "bbox": [143, -38.85, 154, -15.87],
+    "centroid": [148.99, -27.92],
+    "realms": ["terrestrial"],
+    "realm": "terrestrial",
+    "iucnStatus": null,
+    "quality": "expert"
+  },
+  "provenance": {
+    "sources": [
+      {
+        "sourceId": "phylacine-1.2",
+        "role": "range",
+        "sourceName": "PHYLACINE 1.2.1 (Current Mammal Ranges)",
+        "shortLabel": "PHYLACINE 1.2",
+        "sourceUrl": "https://github.com/MegaPast2Future/PHYLACINE_1.2/blob/master/Data/Ranges/Current/Petauroides_volans.tif",
+        "license": "CC-BY-4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+        "datasetVersion": "1.2.1",
+        "fetchedAt": "2026-12-14",
+        "matchMethod": "exact_binomial",
+        "externalTaxonKey": "Petauroides_volans",
+        "matchedName": "Petauroides volans",
+        "granularity": "96.5 km Behrmann equal-area grid vectorized to WGS84",
+        "citation": "Faurby, S., Davis, M., Pedersen, R. Ø., Schowanek, S. D., Antonelli, A., & Svenning, J.-C. (2018). PHYLACINE 1.2: The Phylogenetic Atlas of Mammal Macroecology. Ecology, 99(11), 2626. [Petauroides volans; key: Petauroides_volans]"
+      }
+    ],
+    "method": "96.5 km Behrmann equal-area grid vectorized to WGS84",
+    "updated": "2026-12-14"
+  },
+  "range": {
+    "type": "FeatureCollection",
+    "features": [
+      {
+        "type": "Feature",
+        "properties": {
+          "presence": "native",
+          "origin": "native",
+          "sourceId": "phylacine-1.2",
+          "geometryKind": "expert_polygon"
+        },
+        "geometry": {
+          "type": "Polygon",
+          "coordinates": [
+            [
+              [143, -37.89],
+              [146, -37.89],
+              [146, -38.85],
+              [147, -38.85],
+              [147, -37.89],
+              [151, -37.89],
+              [151, -34.17],
+              [152, -34.17],
+              [152, -33.27],
+              [153, -33.27],
+              [153, -31.49],
+              [154, -31.49],
+              [154, -25.51],
+              [153, -25.51],
+              [153, -23.86],
+              [152, -23.86],
+              [152, -23.04],
+              [151, -23.04],
+              [151, -21.42],
+              [150, -21.42],
+              [150, -20.61],
+              [149, -20.61],
+              [149, -19.81],
+              [148, -19.81],
+              [148, -19.02],
+              [147, -19.02],
+              [147, -18.22],
+              [146, -18.22],
+              [146, -15.87],
+              [144, -15.87],
+              [144, -16.65],
+              [145, -16.65],
+              [145, -17.43],
+              [144, -17.43],
+              [144, -18.22],
+              [143, -18.22],
+              [143, -20.61],
+              [145, -20.61],
+              [145, -21.42],
+              [146, -21.42],
+              [146, -23.04],
+              [147, -23.04],
+              [147, -26.34],
+              [148, -26.34],
+              [148, -27.19],
+              [149, -27.19],
+              [149, -28.03],
+              [151, -28.03],
+              [151, -29.75],
+              [150, -29.75],
+              [150, -30.62],
+              [149, -30.62],
+              [149, -31.49],
+              [148, -31.49],
+              [148, -34.17],
+              [147, -34.17],
+              [147, -36.01],
+              [143, -36.01],
+              [143, -37.89]
+            ]
+          ]
+        }
+      }
+    ]
+  }
+}

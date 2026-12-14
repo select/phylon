@@ -1,0 +1,92 @@
+{
+  "schemaVersion": 1,
+  "taxid": 315376,
+  "scientificName": "Sus philippensis",
+  "primarySource": "phylacine-1.2",
+  "geometryKind": "expert_polygon",
+  "bbox": [120, 5.37, 127, 19.23],
+  "centroid": [123.46, 11.9],
+  "summary": {
+    "areaKm2": 454726,
+    "bbox": [120, 5.37, 127, 19.23],
+    "centroid": [123.46, 11.9],
+    "realms": ["terrestrial"],
+    "realm": "terrestrial",
+    "iucnStatus": null,
+    "quality": "expert"
+  },
+  "provenance": {
+    "sources": [
+      {
+        "sourceId": "phylacine-1.2",
+        "role": "range",
+        "sourceName": "PHYLACINE 1.2.1 (Current Mammal Ranges)",
+        "shortLabel": "PHYLACINE 1.2",
+        "sourceUrl": "https://github.com/MegaPast2Future/PHYLACINE_1.2/blob/master/Data/Ranges/Current/Sus_philippensis.tif",
+        "license": "CC-BY-4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+        "datasetVersion": "1.2.1",
+        "fetchedAt": "2026-12-14",
+        "matchMethod": "exact_binomial",
+        "externalTaxonKey": "Sus_philippensis",
+        "matchedName": "Sus philippensis",
+        "granularity": "96.5 km Behrmann equal-area grid vectorized to WGS84",
+        "citation": "Faurby, S., Davis, M., Pedersen, R. Ø., Schowanek, S. D., Antonelli, A., & Svenning, J.-C. (2018). PHYLACINE 1.2: The Phylogenetic Atlas of Mammal Macroecology. Ecology, 99(11), 2626. [Sus philippensis; key: Sus_philippensis]"
+      }
+    ],
+    "method": "96.5 km Behrmann equal-area grid vectorized to WGS84",
+    "updated": "2026-12-14"
+  },
+  "range": {
+    "type": "FeatureCollection",
+    "features": [
+      {
+        "type": "Feature",
+        "properties": {
+          "presence": "native",
+          "origin": "native",
+          "sourceId": "phylacine-1.2",
+          "geometryKind": "expert_polygon"
+        },
+        "geometry": {
+          "type": "Polygon",
+          "coordinates": [
+            [
+              [120, 14.52],
+              [121, 14.52],
+              [121, 13.75],
+              [123, 13.75],
+              [123, 12.98],
+              [124, 12.98],
+              [124, 8.39],
+              [122, 8.39],
+              [122, 6.88],
+              [121, 6.88],
+              [121, 6.12],
+              [123, 6.12],
+              [123, 7.63],
+              [124, 7.63],
+              [124, 5.37],
+              [126, 5.37],
+              [126, 6.88],
+              [127, 6.88],
+              [127, 9.15],
+              [126, 9.15],
+              [126, 12.21],
+              [125, 12.21],
+              [125, 14.52],
+              [123, 14.52],
+              [123, 18.44],
+              [122, 18.44],
+              [122, 19.23],
+              [121, 19.23],
+              [121, 18.44],
+              [120, 18.44],
+              [120, 14.52]
+            ]
+          ]
+        }
+      }
+    ]
+  }
+}

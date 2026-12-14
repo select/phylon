@@ -1,0 +1,96 @@
+{
+  "schemaVersion": 1,
+  "taxid": 170230,
+  "scientificName": "Pteropus samoensis",
+  "primarySource": "phylacine-1.2",
+  "geometryKind": "expert_polygon",
+  "bbox": [-180, -19.81, 180, -12.77],
+  "centroid": [178.32, -17.48],
+  "summary": {
+    "areaKm2": 185227,
+    "bbox": [-180, -19.81, 180, -12.77],
+    "centroid": [178.32, -17.48],
+    "realms": ["terrestrial"],
+    "realm": "terrestrial",
+    "iucnStatus": null,
+    "quality": "expert"
+  },
+  "provenance": {
+    "sources": [
+      {
+        "sourceId": "phylacine-1.2",
+        "role": "range",
+        "sourceName": "PHYLACINE 1.2.1 (Current Mammal Ranges)",
+        "shortLabel": "PHYLACINE 1.2",
+        "sourceUrl": "https://github.com/MegaPast2Future/PHYLACINE_1.2/blob/master/Data/Ranges/Current/Pteropus_samoensis.tif",
+        "license": "CC-BY-4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+        "datasetVersion": "1.2.1",
+        "fetchedAt": "2026-12-14",
+        "matchMethod": "exact_binomial",
+        "externalTaxonKey": "Pteropus_samoensis",
+        "matchedName": "Pteropus samoensis",
+        "granularity": "96.5 km Behrmann equal-area grid vectorized to WGS84",
+        "citation": "Faurby, S., Davis, M., Pedersen, R. Ø., Schowanek, S. D., Antonelli, A., & Svenning, J.-C. (2018). PHYLACINE 1.2: The Phylogenetic Atlas of Mammal Macroecology. Ecology, 99(11), 2626. [Pteropus samoensis; key: Pteropus_samoensis]"
+      }
+    ],
+    "method": "96.5 km Behrmann equal-area grid vectorized to WGS84",
+    "updated": "2026-12-14"
+  },
+  "range": {
+    "type": "FeatureCollection",
+    "features": [
+      {
+        "type": "Feature",
+        "properties": {
+          "presence": "native",
+          "origin": "native",
+          "sourceId": "phylacine-1.2",
+          "geometryKind": "expert_polygon"
+        },
+        "geometry": {
+          "type": "MultiPolygon",
+          "coordinates": [
+            [
+              [
+                [-180, -18.22],
+                [-179, -18.22],
+                [-179, -17.43],
+                [-178, -17.43],
+                [-178, -16.65],
+                [-179, -16.65],
+                [-179, -15.87],
+                [-180, -15.87],
+                [-180, -18.22]
+              ]
+            ],
+            [
+              [
+                [-173, -14.31],
+                [-169, -14.31],
+                [-169, -13.54],
+                [-172, -13.54],
+                [-172, -12.77],
+                [-173, -12.77],
+                [-173, -14.31]
+              ]
+            ],
+            [
+              [
+                [177, -19.02],
+                [178, -19.02],
+                [178, -19.81],
+                [179, -19.81],
+                [179, -17.43],
+                [180, -17.43],
+                [180, -15.87],
+                [177, -15.87],
+                [177, -19.02]
+              ]
+            ]
+          ]
+        }
+      }
+    ]
+  }
+}

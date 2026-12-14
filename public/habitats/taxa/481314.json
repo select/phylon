@@ -1,0 +1,161 @@
+{
+  "schemaVersion": 1,
+  "taxid": 481314,
+  "scientificName": "Kerivoula whiteheadi",
+  "primarySource": "phylacine-1.2",
+  "geometryKind": "expert_polygon",
+  "bbox": [101, 2.36, 127, 19.23],
+  "centroid": [121.8, 14.63],
+  "summary": {
+    "areaKm2": 714547,
+    "bbox": [101, 2.36, 127, 19.23],
+    "centroid": [121.8, 14.63],
+    "realms": ["terrestrial"],
+    "realm": "terrestrial",
+    "iucnStatus": null,
+    "quality": "expert"
+  },
+  "provenance": {
+    "sources": [
+      {
+        "sourceId": "phylacine-1.2",
+        "role": "range",
+        "sourceName": "PHYLACINE 1.2.1 (Current Mammal Ranges)",
+        "shortLabel": "PHYLACINE 1.2",
+        "sourceUrl": "https://github.com/MegaPast2Future/PHYLACINE_1.2/blob/master/Data/Ranges/Current/Kerivoula_whiteheadi.tif",
+        "license": "CC-BY-4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+        "datasetVersion": "1.2.1",
+        "fetchedAt": "2026-12-14",
+        "matchMethod": "exact_binomial",
+        "externalTaxonKey": "Kerivoula_whiteheadi",
+        "matchedName": "Kerivoula whiteheadi",
+        "granularity": "96.5 km Behrmann equal-area grid vectorized to WGS84",
+        "citation": "Faurby, S., Davis, M., Pedersen, R. Ø., Schowanek, S. D., Antonelli, A., & Svenning, J.-C. (2018). PHYLACINE 1.2: The Phylogenetic Atlas of Mammal Macroecology. Ecology, 99(11), 2626. [Kerivoula whiteheadi; key: Kerivoula_whiteheadi]"
+      }
+    ],
+    "method": "96.5 km Behrmann equal-area grid vectorized to WGS84",
+    "updated": "2026-12-14"
+  },
+  "range": {
+    "type": "FeatureCollection",
+    "features": [
+      {
+        "type": "Feature",
+        "properties": {
+          "presence": "native",
+          "origin": "native",
+          "sourceId": "phylacine-1.2",
+          "geometryKind": "expert_polygon"
+        },
+        "geometry": {
+          "type": "MultiPolygon",
+          "coordinates": [
+            [
+              [
+                [101, 5.37],
+                [102, 5.37],
+                [102, 6.88],
+                [101, 6.88],
+                [101, 5.37]
+              ]
+            ],
+            [
+              [
+                [114, 2.36],
+                [116, 2.36],
+                [116, 3.86],
+                [119, 3.86],
+                [119, 5.37],
+                [117, 5.37],
+                [117, 6.12],
+                [116, 6.12],
+                [116, 5.37],
+                [115, 5.37],
+                [115, 4.61],
+                [114, 4.61],
+                [114, 2.36]
+              ]
+            ],
+            [
+              [
+                [117, 7.63],
+                [118, 7.63],
+                [118, 8.39],
+                [119, 8.39],
+                [119, 9.91],
+                [120, 9.91],
+                [120, 11.44],
+                [119, 11.44],
+                [119, 10.68],
+                [118, 10.68],
+                [118, 9.91],
+                [117, 9.91],
+                [117, 7.63]
+              ]
+            ],
+            [
+              [
+                [119, 14.52],
+                [120, 14.52],
+                [120, 12.98],
+                [123, 12.98],
+                [123, 12.21],
+                [121, 12.21],
+                [121, 9.91],
+                [123, 9.91],
+                [123, 10.68],
+                [124, 10.68],
+                [124, 12.21],
+                [125, 12.21],
+                [125, 13.75],
+                [124, 13.75],
+                [124, 14.52],
+                [123, 14.52],
+                [123, 18.44],
+                [122, 18.44],
+                [122, 19.23],
+                [120, 19.23],
+                [120, 16.86],
+                [119, 16.86],
+                [119, 14.52]
+              ]
+            ],
+            [
+              [
+                [121, 6.88],
+                [122, 6.88],
+                [122, 6.12],
+                [123, 6.12],
+                [123, 7.63],
+                [124, 7.63],
+                [124, 9.15],
+                [123, 9.15],
+                [123, 8.39],
+                [122, 8.39],
+                [122, 7.63],
+                [121, 7.63],
+                [121, 6.88]
+              ]
+            ],
+            [
+              [
+                [124, 6.88],
+                [125, 6.88],
+                [125, 5.37],
+                [126, 5.37],
+                [126, 6.12],
+                [127, 6.12],
+                [127, 8.39],
+                [125, 8.39],
+                [125, 7.63],
+                [124, 7.63],
+                [124, 6.88]
+              ]
+            ]
+          ]
+        }
+      }
+    ]
+  }
+}

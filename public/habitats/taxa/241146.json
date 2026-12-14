@@ -1,0 +1,86 @@
+{
+  "schemaVersion": 1,
+  "taxid": 241146,
+  "scientificName": "Scapteromys aquaticus",
+  "primarySource": "phylacine-1.2",
+  "geometryKind": "expert_polygon",
+  "bbox": [-62, -36.94, -56, -23.86],
+  "centroid": [-58.57, -29.69],
+  "summary": {
+    "areaKm2": 473276,
+    "bbox": [-62, -36.94, -56, -23.86],
+    "centroid": [-58.57, -29.69],
+    "realms": ["terrestrial"],
+    "realm": "terrestrial",
+    "iucnStatus": null,
+    "quality": "expert"
+  },
+  "provenance": {
+    "sources": [
+      {
+        "sourceId": "phylacine-1.2",
+        "role": "range",
+        "sourceName": "PHYLACINE 1.2.1 (Current Mammal Ranges)",
+        "shortLabel": "PHYLACINE 1.2",
+        "sourceUrl": "https://github.com/MegaPast2Future/PHYLACINE_1.2/blob/master/Data/Ranges/Current/Scapteromys_aquaticus.tif",
+        "license": "CC-BY-4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+        "datasetVersion": "1.2.1",
+        "fetchedAt": "2026-12-14",
+        "matchMethod": "exact_binomial",
+        "externalTaxonKey": "Scapteromys_aquaticus",
+        "matchedName": "Scapteromys aquaticus",
+        "granularity": "96.5 km Behrmann equal-area grid vectorized to WGS84",
+        "citation": "Faurby, S., Davis, M., Pedersen, R. Ø., Schowanek, S. D., Antonelli, A., & Svenning, J.-C. (2018). PHYLACINE 1.2: The Phylogenetic Atlas of Mammal Macroecology. Ecology, 99(11), 2626. [Scapteromys aquaticus; key: Scapteromys_aquaticus]"
+      }
+    ],
+    "method": "96.5 km Behrmann equal-area grid vectorized to WGS84",
+    "updated": "2026-12-14"
+  },
+  "range": {
+    "type": "FeatureCollection",
+    "features": [
+      {
+        "type": "Feature",
+        "properties": {
+          "presence": "native",
+          "origin": "native",
+          "sourceId": "phylacine-1.2",
+          "geometryKind": "expert_polygon"
+        },
+        "geometry": {
+          "type": "Polygon",
+          "coordinates": [
+            [
+              [-62, -33.27],
+              [-61, -33.27],
+              [-61, -34.17],
+              [-59, -34.17],
+              [-59, -35.09],
+              [-58, -35.09],
+              [-58, -36.94],
+              [-56, -36.94],
+              [-56, -36.01],
+              [-57, -36.01],
+              [-57, -34.17],
+              [-58, -34.17],
+              [-58, -31.49],
+              [-57, -31.49],
+              [-57, -28.89],
+              [-56, -28.89],
+              [-56, -23.86],
+              [-59, -23.86],
+              [-59, -24.68],
+              [-60, -24.68],
+              [-60, -28.89],
+              [-61, -28.89],
+              [-61, -31.49],
+              [-62, -31.49],
+              [-62, -33.27]
+            ]
+          ]
+        }
+      }
+    ]
+  }
+}

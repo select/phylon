@@ -1,0 +1,171 @@
+{
+  "schemaVersion": 1,
+  "taxid": 10094,
+  "scientificName": "Mus saxicola",
+  "primarySource": "phylacine-1.2",
+  "geometryKind": "expert_polygon",
+  "bbox": [63, 7.63, 89, 32.62],
+  "centroid": [75, 18.43],
+  "summary": {
+    "areaKm2": 1856871,
+    "bbox": [63, 7.63, 89, 32.62],
+    "centroid": [75, 18.43],
+    "realms": ["terrestrial"],
+    "realm": "terrestrial",
+    "iucnStatus": null,
+    "quality": "expert"
+  },
+  "provenance": {
+    "sources": [
+      {
+        "sourceId": "phylacine-1.2",
+        "role": "range",
+        "sourceName": "PHYLACINE 1.2.1 (Current Mammal Ranges)",
+        "shortLabel": "PHYLACINE 1.2",
+        "sourceUrl": "https://github.com/MegaPast2Future/PHYLACINE_1.2/blob/master/Data/Ranges/Current/Mus_saxicola.tif",
+        "license": "CC-BY-4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+        "datasetVersion": "1.2.1",
+        "fetchedAt": "2026-12-14",
+        "matchMethod": "exact_binomial",
+        "externalTaxonKey": "Mus_saxicola",
+        "matchedName": "Mus saxicola",
+        "granularity": "96.5 km Behrmann equal-area grid vectorized to WGS84",
+        "citation": "Faurby, S., Davis, M., Pedersen, R. Ø., Schowanek, S. D., Antonelli, A., & Svenning, J.-C. (2018). PHYLACINE 1.2: The Phylogenetic Atlas of Mammal Macroecology. Ecology, 99(11), 2626. [Mus saxicola; key: Mus_saxicola]"
+      }
+    ],
+    "method": "96.5 km Behrmann equal-area grid vectorized to WGS84",
+    "updated": "2026-12-14"
+  },
+  "range": {
+    "type": "FeatureCollection",
+    "features": [
+      {
+        "type": "Feature",
+        "properties": {
+          "presence": "native",
+          "origin": "native",
+          "sourceId": "phylacine-1.2",
+          "geometryKind": "expert_polygon"
+        },
+        "geometry": {
+          "type": "MultiPolygon",
+          "coordinates": [
+            [
+              [
+                [63, 26.57],
+                [64, 26.57],
+                [64, 27.42],
+                [63, 27.42],
+                [63, 26.57]
+              ]
+            ],
+            [
+              [
+                [67, 23.26],
+                [68, 23.26],
+                [68, 21.64],
+                [69, 21.64],
+                [69, 20.83],
+                [70, 20.83],
+                [70, 20.03],
+                [72, 20.03],
+                [72, 17.65],
+                [73, 17.65],
+                [73, 14.52],
+                [74, 14.52],
+                [74, 12.98],
+                [75, 12.98],
+                [75, 12.21],
+                [76, 12.21],
+                [76, 9.15],
+                [77, 9.15],
+                [77, 7.63],
+                [79, 7.63],
+                [79, 8.39],
+                [80, 8.39],
+                [80, 11.44],
+                [81, 11.44],
+                [81, 15.3],
+                [80, 15.3],
+                [80, 16.08],
+                [78, 16.08],
+                [78, 16.86],
+                [77, 16.86],
+                [77, 17.65],
+                [76, 17.65],
+                [76, 20.03],
+                [75, 20.03],
+                [75, 21.64],
+                [77, 21.64],
+                [77, 22.45],
+                [78, 22.45],
+                [78, 23.26],
+                [79, 23.26],
+                [79, 26.57],
+                [77, 26.57],
+                [77, 25.74],
+                [76, 25.74],
+                [76, 24.91],
+                [74, 24.91],
+                [74, 25.74],
+                [68, 25.74],
+                [68, 24.91],
+                [67, 24.91],
+                [67, 23.26]
+              ]
+            ],
+            [
+              [
+                [75, 29.99],
+                [77, 29.99],
+                [77, 29.12],
+                [78, 29.12],
+                [78, 28.27],
+                [80, 28.27],
+                [80, 27.42],
+                [82, 27.42],
+                [82, 26.57],
+                [84, 26.57],
+                [84, 25.74],
+                [89, 25.74],
+                [89, 26.57],
+                [88, 26.57],
+                [88, 27.42],
+                [85, 27.42],
+                [85, 28.27],
+                [83, 28.27],
+                [83, 29.12],
+                [81, 29.12],
+                [81, 30.86],
+                [80, 30.86],
+                [80, 31.74],
+                [79, 31.74],
+                [79, 32.62],
+                [76, 32.62],
+                [76, 31.74],
+                [75, 31.74],
+                [75, 29.99]
+              ]
+            ],
+            [
+              [
+                [84, 22.45],
+                [85, 22.45],
+                [85, 21.64],
+                [89, 21.64],
+                [89, 24.08],
+                [88, 24.08],
+                [88, 24.91],
+                [85, 24.91],
+                [85, 24.08],
+                [84, 24.08],
+                [84, 22.45]
+              ]
+            ]
+          ]
+        }
+      }
+    ]
+  }
+}

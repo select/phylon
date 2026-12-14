@@ -1,0 +1,90 @@
+{
+  "schemaVersion": 1,
+  "taxid": 89103,
+  "scientificName": "Rhipidomys macconnelli",
+  "primarySource": "phylacine-1.2",
+  "geometryKind": "expert_polygon",
+  "bbox": [-67, 0.1, -59, 8.39],
+  "centroid": [-63.2, 4.33],
+  "summary": {
+    "areaKm2": 399361,
+    "bbox": [-67, 0.1, -59, 8.39],
+    "centroid": [-63.2, 4.33],
+    "realms": ["terrestrial"],
+    "realm": "terrestrial",
+    "iucnStatus": null,
+    "quality": "expert"
+  },
+  "provenance": {
+    "sources": [
+      {
+        "sourceId": "phylacine-1.2",
+        "role": "range",
+        "sourceName": "PHYLACINE 1.2.1 (Current Mammal Ranges)",
+        "shortLabel": "PHYLACINE 1.2",
+        "sourceUrl": "https://github.com/MegaPast2Future/PHYLACINE_1.2/blob/master/Data/Ranges/Current/Rhipidomys_macconnelli.tif",
+        "license": "CC-BY-4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+        "datasetVersion": "1.2.1",
+        "fetchedAt": "2026-12-14",
+        "matchMethod": "exact_binomial",
+        "externalTaxonKey": "Rhipidomys_macconnelli",
+        "matchedName": "Rhipidomys macconnelli",
+        "granularity": "96.5 km Behrmann equal-area grid vectorized to WGS84",
+        "citation": "Faurby, S., Davis, M., Pedersen, R. Ø., Schowanek, S. D., Antonelli, A., & Svenning, J.-C. (2018). PHYLACINE 1.2: The Phylogenetic Atlas of Mammal Macroecology. Ecology, 99(11), 2626. [Rhipidomys macconnelli; key: Rhipidomys_macconnelli]"
+      }
+    ],
+    "method": "96.5 km Behrmann equal-area grid vectorized to WGS84",
+    "updated": "2026-12-14"
+  },
+  "range": {
+    "type": "FeatureCollection",
+    "features": [
+      {
+        "type": "Feature",
+        "properties": {
+          "presence": "native",
+          "origin": "native",
+          "sourceId": "phylacine-1.2",
+          "geometryKind": "expert_polygon"
+        },
+        "geometry": {
+          "type": "Polygon",
+          "coordinates": [
+            [
+              [-67, 0.1],
+              [-65, 0.1],
+              [-65, 0.85],
+              [-64, 0.85],
+              [-64, 1.6],
+              [-63, 1.6],
+              [-63, 3.11],
+              [-62, 3.11],
+              [-62, 3.86],
+              [-59, 3.86],
+              [-59, 6.12],
+              [-60, 6.12],
+              [-60, 8.39],
+              [-62, 8.39],
+              [-62, 6.88],
+              [-63, 6.88],
+              [-63, 5.37],
+              [-64, 5.37],
+              [-64, 6.12],
+              [-65, 6.12],
+              [-65, 5.37],
+              [-67, 5.37],
+              [-67, 3.11],
+              [-65, 3.11],
+              [-65, 2.36],
+              [-66, 2.36],
+              [-66, 1.6],
+              [-67, 1.6],
+              [-67, 0.1]
+            ]
+          ]
+        }
+      }
+    ]
+  }
+}

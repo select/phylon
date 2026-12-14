@@ -1,0 +1,78 @@
+{
+  "schemaVersion": 1,
+  "taxid": 3369816,
+  "scientificName": "Crocidura greenwoodi",
+  "primarySource": "phylacine-1.2",
+  "geometryKind": "expert_polygon",
+  "bbox": [42, 0.1, 47, 4.61],
+  "centroid": [44.5, 2.36],
+  "summary": {
+    "areaKm2": 148584,
+    "bbox": [42, 0.1, 47, 4.61],
+    "centroid": [44.5, 2.36],
+    "realms": ["terrestrial"],
+    "realm": "terrestrial",
+    "iucnStatus": null,
+    "quality": "expert"
+  },
+  "provenance": {
+    "sources": [
+      {
+        "sourceId": "phylacine-1.2",
+        "role": "range",
+        "sourceName": "PHYLACINE 1.2.1 (Current Mammal Ranges)",
+        "shortLabel": "PHYLACINE 1.2",
+        "sourceUrl": "https://github.com/MegaPast2Future/PHYLACINE_1.2/blob/master/Data/Ranges/Current/Crocidura_greenwoodi.tif",
+        "license": "CC-BY-4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+        "datasetVersion": "1.2.1",
+        "fetchedAt": "2026-12-14",
+        "matchMethod": "exact_binomial",
+        "externalTaxonKey": "Crocidura_greenwoodi",
+        "matchedName": "Crocidura greenwoodi",
+        "granularity": "96.5 km Behrmann equal-area grid vectorized to WGS84",
+        "citation": "Faurby, S., Davis, M., Pedersen, R. Ø., Schowanek, S. D., Antonelli, A., & Svenning, J.-C. (2018). PHYLACINE 1.2: The Phylogenetic Atlas of Mammal Macroecology. Ecology, 99(11), 2626. [Crocidura greenwoodi; key: Crocidura_greenwoodi]"
+      }
+    ],
+    "method": "96.5 km Behrmann equal-area grid vectorized to WGS84",
+    "updated": "2026-12-14"
+  },
+  "range": {
+    "type": "FeatureCollection",
+    "features": [
+      {
+        "type": "Feature",
+        "properties": {
+          "presence": "native",
+          "origin": "native",
+          "sourceId": "phylacine-1.2",
+          "geometryKind": "expert_polygon"
+        },
+        "geometry": {
+          "type": "Polygon",
+          "coordinates": [
+            [
+              [42, 0.1],
+              [44, 0.1],
+              [44, 0.85],
+              [45, 0.85],
+              [45, 1.6],
+              [46, 1.6],
+              [46, 3.11],
+              [47, 3.11],
+              [47, 4.61],
+              [45, 4.61],
+              [45, 3.86],
+              [44, 3.86],
+              [44, 3.11],
+              [43, 3.11],
+              [43, 1.6],
+              [42, 1.6],
+              [42, 0.1]
+            ]
+          ]
+        }
+      }
+    ]
+  }
+}

@@ -1,0 +1,72 @@
+{
+  "schemaVersion": 1,
+  "taxid": 37018,
+  "scientificName": "Oligoryzomys vegetus",
+  "primarySource": "phylacine-1.2",
+  "geometryKind": "expert_polygon",
+  "bbox": [-85, 8.39, -81, 10.68],
+  "centroid": [-83.25, 9.44],
+  "summary": {
+    "areaKm2": 74397,
+    "bbox": [-85, 8.39, -81, 10.68],
+    "centroid": [-83.25, 9.44],
+    "realms": ["terrestrial"],
+    "realm": "terrestrial",
+    "iucnStatus": null,
+    "quality": "expert"
+  },
+  "provenance": {
+    "sources": [
+      {
+        "sourceId": "phylacine-1.2",
+        "role": "range",
+        "sourceName": "PHYLACINE 1.2.1 (Current Mammal Ranges)",
+        "shortLabel": "PHYLACINE 1.2",
+        "sourceUrl": "https://github.com/MegaPast2Future/PHYLACINE_1.2/blob/master/Data/Ranges/Current/Oligoryzomys_vegetus.tif",
+        "license": "CC-BY-4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+        "datasetVersion": "1.2.1",
+        "fetchedAt": "2026-12-14",
+        "matchMethod": "exact_binomial",
+        "externalTaxonKey": "Oligoryzomys_vegetus",
+        "matchedName": "Oligoryzomys vegetus",
+        "granularity": "96.5 km Behrmann equal-area grid vectorized to WGS84",
+        "citation": "Faurby, S., Davis, M., Pedersen, R. Ø., Schowanek, S. D., Antonelli, A., & Svenning, J.-C. (2018). PHYLACINE 1.2: The Phylogenetic Atlas of Mammal Macroecology. Ecology, 99(11), 2626. [Oligoryzomys vegetus; key: Oligoryzomys_vegetus]"
+      }
+    ],
+    "method": "96.5 km Behrmann equal-area grid vectorized to WGS84",
+    "updated": "2026-12-14"
+  },
+  "range": {
+    "type": "FeatureCollection",
+    "features": [
+      {
+        "type": "Feature",
+        "properties": {
+          "presence": "native",
+          "origin": "native",
+          "sourceId": "phylacine-1.2",
+          "geometryKind": "expert_polygon"
+        },
+        "geometry": {
+          "type": "Polygon",
+          "coordinates": [
+            [
+              [-85, 9.15],
+              [-84, 9.15],
+              [-84, 8.39],
+              [-81, 8.39],
+              [-81, 9.15],
+              [-82, 9.15],
+              [-82, 9.91],
+              [-83, 9.91],
+              [-83, 10.68],
+              [-85, 10.68],
+              [-85, 9.15]
+            ]
+          ]
+        }
+      }
+    ]
+  }
+}

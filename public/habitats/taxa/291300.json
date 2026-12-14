@@ -1,0 +1,212 @@
+{
+  "schemaVersion": 1,
+  "taxid": 291300,
+  "scientificName": "Miniopterus macrocneme",
+  "primarySource": "phylacine-1.2",
+  "geometryKind": "expert_polygon",
+  "bbox": [135, -23.04, 170, -1.4],
+  "centroid": [145.6, -5.87],
+  "summary": {
+    "areaKm2": 1244191,
+    "bbox": [135, -23.04, 170, -1.4],
+    "centroid": [145.6, -5.87],
+    "realms": ["terrestrial"],
+    "realm": "terrestrial",
+    "iucnStatus": null,
+    "quality": "expert"
+  },
+  "provenance": {
+    "sources": [
+      {
+        "sourceId": "phylacine-1.2",
+        "role": "range",
+        "sourceName": "PHYLACINE 1.2.1 (Current Mammal Ranges)",
+        "shortLabel": "PHYLACINE 1.2",
+        "sourceUrl": "https://github.com/MegaPast2Future/PHYLACINE_1.2/blob/master/Data/Ranges/Current/Miniopterus_macrocneme.tif",
+        "license": "CC-BY-4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+        "datasetVersion": "1.2.1",
+        "fetchedAt": "2026-12-14",
+        "matchMethod": "exact_binomial",
+        "externalTaxonKey": "Miniopterus_macrocneme",
+        "matchedName": "Miniopterus macrocneme",
+        "granularity": "96.5 km Behrmann equal-area grid vectorized to WGS84",
+        "citation": "Faurby, S., Davis, M., Pedersen, R. Ø., Schowanek, S. D., Antonelli, A., & Svenning, J.-C. (2018). PHYLACINE 1.2: The Phylogenetic Atlas of Mammal Macroecology. Ecology, 99(11), 2626. [Miniopterus macrocneme; key: Miniopterus_macrocneme]"
+      }
+    ],
+    "method": "96.5 km Behrmann equal-area grid vectorized to WGS84",
+    "updated": "2026-12-14"
+  },
+  "range": {
+    "type": "FeatureCollection",
+    "features": [
+      {
+        "type": "Feature",
+        "properties": {
+          "presence": "native",
+          "origin": "native",
+          "sourceId": "phylacine-1.2",
+          "geometryKind": "expert_polygon"
+        },
+        "geometry": {
+          "type": "MultiPolygon",
+          "coordinates": [
+            [
+              [
+                [135, -4.41],
+                [136, -4.41],
+                [136, -5.16],
+                [139, -5.16],
+                [139, -5.91],
+                [141, -5.91],
+                [141, -6.67],
+                [143, -6.67],
+                [143, -7.43],
+                [145, -7.43],
+                [145, -8.18],
+                [146, -8.18],
+                [146, -9.7],
+                [147, -9.7],
+                [147, -10.47],
+                [149, -10.47],
+                [149, -11.23],
+                [151, -11.23],
+                [151, -8.94],
+                [152, -8.94],
+                [152, -9.7],
+                [154, -9.7],
+                [154, -8.94],
+                [153, -8.94],
+                [153, -8.18],
+                [149, -8.18],
+                [149, -7.43],
+                [148, -7.43],
+                [148, -6.67],
+                [152, -6.67],
+                [152, -5.91],
+                [153, -5.91],
+                [153, -5.16],
+                [154, -5.16],
+                [154, -3.65],
+                [153, -3.65],
+                [153, -2.9],
+                [152, -2.9],
+                [152, -2.15],
+                [150, -2.15],
+                [150, -2.9],
+                [151, -2.9],
+                [151, -4.41],
+                [149, -4.41],
+                [149, -5.16],
+                [146, -5.16],
+                [146, -3.65],
+                [144, -3.65],
+                [144, -2.9],
+                [138, -2.9],
+                [138, -2.15],
+                [136, -2.15],
+                [136, -2.9],
+                [135, -2.9],
+                [135, -4.41]
+              ]
+            ],
+            [
+              [
+                [146, -2.9],
+                [148, -2.9],
+                [148, -1.4],
+                [146, -1.4],
+                [146, -2.9]
+              ]
+            ],
+            [
+              [
+                [152, -11.23],
+                [153, -11.23],
+                [153, -10.47],
+                [152, -10.47],
+                [152, -11.23]
+              ]
+            ],
+            [
+              [
+                [156, -7.43],
+                [157, -7.43],
+                [157, -8.94],
+                [158, -8.94],
+                [158, -6.67],
+                [157, -6.67],
+                [157, -5.91],
+                [156, -5.91],
+                [156, -7.43]
+              ]
+            ],
+            [
+              [
+                [161, -11.23],
+                [163, -11.23],
+                [163, -9.7],
+                [161, -9.7],
+                [161, -11.23]
+              ]
+            ],
+            [
+              [
+                [163, -20.61],
+                [164, -20.61],
+                [164, -21.42],
+                [165, -21.42],
+                [165, -22.22],
+                [166, -22.22],
+                [166, -23.04],
+                [167, -23.04],
+                [167, -22.22],
+                [169, -22.22],
+                [169, -20.61],
+                [168, -20.61],
+                [168, -19.81],
+                [167, -19.81],
+                [167, -20.61],
+                [166, -20.61],
+                [166, -19.81],
+                [163, -19.81],
+                [163, -20.61]
+              ]
+            ],
+            [
+              [
+                [167, -16.65],
+                [168, -16.65],
+                [168, -15.09],
+                [167, -15.09],
+                [167, -16.65]
+              ]
+            ],
+            [
+              [
+                [167, -14.31],
+                [168, -14.31],
+                [168, -13.54],
+                [167, -13.54],
+                [167, -14.31]
+              ]
+            ],
+            [
+              [
+                [168, -19.02],
+                [169, -19.02],
+                [169, -19.81],
+                [170, -19.81],
+                [170, -18.22],
+                [169, -18.22],
+                [169, -16.65],
+                [168, -16.65],
+                [168, -19.02]
+              ]
+            ]
+          ]
+        }
+      }
+    ]
+  }
+}

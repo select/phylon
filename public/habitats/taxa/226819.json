@@ -1,0 +1,164 @@
+{
+  "schemaVersion": 1,
+  "taxid": 226819,
+  "scientificName": "Trogopterus xanthipes",
+  "primarySource": "phylacine-1.2",
+  "geometryKind": "expert_polygon",
+  "bbox": [88, 24.91, 121, 41.07],
+  "centroid": [106.24, 32.1],
+  "summary": {
+    "areaKm2": 1661863,
+    "bbox": [88, 24.91, 121, 41.07],
+    "centroid": [106.24, 32.1],
+    "realms": ["terrestrial"],
+    "realm": "terrestrial",
+    "iucnStatus": null,
+    "quality": "expert"
+  },
+  "provenance": {
+    "sources": [
+      {
+        "sourceId": "phylacine-1.2",
+        "role": "range",
+        "sourceName": "PHYLACINE 1.2.1 (Current Mammal Ranges)",
+        "shortLabel": "PHYLACINE 1.2",
+        "sourceUrl": "https://github.com/MegaPast2Future/PHYLACINE_1.2/blob/master/Data/Ranges/Current/Trogopterus_xanthipes.tif",
+        "license": "CC-BY-4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+        "datasetVersion": "1.2.1",
+        "fetchedAt": "2026-12-14",
+        "matchMethod": "exact_binomial",
+        "externalTaxonKey": "Trogopterus_xanthipes",
+        "matchedName": "Trogopterus xanthipes",
+        "granularity": "96.5 km Behrmann equal-area grid vectorized to WGS84",
+        "citation": "Faurby, S., Davis, M., Pedersen, R. Ø., Schowanek, S. D., Antonelli, A., & Svenning, J.-C. (2018). PHYLACINE 1.2: The Phylogenetic Atlas of Mammal Macroecology. Ecology, 99(11), 2626. [Trogopterus xanthipes; key: Trogopterus_xanthipes]"
+      }
+    ],
+    "method": "96.5 km Behrmann equal-area grid vectorized to WGS84",
+    "updated": "2026-12-14"
+  },
+  "range": {
+    "type": "FeatureCollection",
+    "features": [
+      {
+        "type": "Feature",
+        "properties": {
+          "presence": "native",
+          "origin": "native",
+          "sourceId": "phylacine-1.2",
+          "geometryKind": "expert_polygon"
+        },
+        "geometry": {
+          "type": "MultiPolygon",
+          "coordinates": [
+            [
+              [
+                [88, 26.57],
+                [90, 26.57],
+                [90, 29.12],
+                [88, 29.12],
+                [88, 26.57]
+              ]
+            ],
+            [
+              [
+                [95, 31.74],
+                [97, 31.74],
+                [97, 33.52],
+                [96, 33.52],
+                [96, 32.62],
+                [95, 32.62],
+                [95, 31.74]
+              ]
+            ],
+            [
+              [
+                [98, 24.91],
+                [101, 24.91],
+                [101, 25.74],
+                [103, 25.74],
+                [103, 26.57],
+                [106, 26.57],
+                [106, 25.74],
+                [109, 25.74],
+                [109, 27.42],
+                [110, 27.42],
+                [110, 28.27],
+                [111, 28.27],
+                [111, 29.99],
+                [112, 29.99],
+                [112, 31.74],
+                [110, 31.74],
+                [110, 32.62],
+                [113, 32.62],
+                [113, 34.42],
+                [114, 34.42],
+                [114, 35.34],
+                [115, 35.34],
+                [115, 38.15],
+                [116, 38.15],
+                [116, 39.11],
+                [117, 39.11],
+                [117, 41.07],
+                [116, 41.07],
+                [116, 40.09],
+                [113, 40.09],
+                [113, 39.11],
+                [111, 39.11],
+                [111, 36.26],
+                [110, 36.26],
+                [110, 34.42],
+                [108, 34.42],
+                [108, 35.34],
+                [103, 35.34],
+                [103, 36.26],
+                [104, 36.26],
+                [104, 37.2],
+                [102, 37.2],
+                [102, 38.15],
+                [100, 38.15],
+                [100, 39.11],
+                [99, 39.11],
+                [99, 37.2],
+                [100, 37.2],
+                [100, 35.34],
+                [101, 35.34],
+                [101, 34.42],
+                [100, 34.42],
+                [100, 32.62],
+                [101, 32.62],
+                [101, 30.86],
+                [100, 30.86],
+                [100, 29.99],
+                [99, 29.99],
+                [99, 29.12],
+                [98, 29.12],
+                [98, 24.91]
+              ]
+            ],
+            [
+              [
+                [113, 30.86],
+                [114, 30.86],
+                [114, 29.12],
+                [115, 29.12],
+                [115, 31.74],
+                [113, 31.74],
+                [113, 30.86]
+              ]
+            ],
+            [
+              [
+                [119, 39.11],
+                [121, 39.11],
+                [121, 41.07],
+                [119, 41.07],
+                [119, 39.11]
+              ]
+            ]
+          ]
+        }
+      }
+    ]
+  }
+}

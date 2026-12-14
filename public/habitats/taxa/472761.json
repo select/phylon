@@ -1,0 +1,119 @@
+{
+  "schemaVersion": 1,
+  "taxid": 472761,
+  "scientificName": "Rattus mordax",
+  "primarySource": "phylacine-1.2",
+  "geometryKind": "expert_polygon",
+  "bbox": [145, -12, 154, -5.16],
+  "centroid": [148.15, -8.51],
+  "summary": {
+    "areaKm2": 278756,
+    "bbox": [145, -12, 154, -5.16],
+    "centroid": [148.15, -8.51],
+    "realms": ["terrestrial"],
+    "realm": "terrestrial",
+    "iucnStatus": null,
+    "quality": "expert"
+  },
+  "provenance": {
+    "sources": [
+      {
+        "sourceId": "phylacine-1.2",
+        "role": "range",
+        "sourceName": "PHYLACINE 1.2.1 (Current Mammal Ranges)",
+        "shortLabel": "PHYLACINE 1.2",
+        "sourceUrl": "https://github.com/MegaPast2Future/PHYLACINE_1.2/blob/master/Data/Ranges/Current/Rattus_mordax.tif",
+        "license": "CC-BY-4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+        "datasetVersion": "1.2.1",
+        "fetchedAt": "2026-12-14",
+        "matchMethod": "exact_binomial",
+        "externalTaxonKey": "Rattus_mordax",
+        "matchedName": "Rattus mordax",
+        "granularity": "96.5 km Behrmann equal-area grid vectorized to WGS84",
+        "citation": "Faurby, S., Davis, M., Pedersen, R. Ø., Schowanek, S. D., Antonelli, A., & Svenning, J.-C. (2018). PHYLACINE 1.2: The Phylogenetic Atlas of Mammal Macroecology. Ecology, 99(11), 2626. [Rattus mordax; key: Rattus_mordax]"
+      }
+    ],
+    "method": "96.5 km Behrmann equal-area grid vectorized to WGS84",
+    "updated": "2026-12-14"
+  },
+  "range": {
+    "type": "FeatureCollection",
+    "features": [
+      {
+        "type": "Feature",
+        "properties": {
+          "presence": "native",
+          "origin": "native",
+          "sourceId": "phylacine-1.2",
+          "geometryKind": "expert_polygon"
+        },
+        "geometry": {
+          "type": "MultiPolygon",
+          "coordinates": [
+            [
+              [
+                [145, -6.67],
+                [146, -6.67],
+                [146, -7.43],
+                [147, -7.43],
+                [147, -8.18],
+                [146, -8.18],
+                [146, -9.7],
+                [147, -9.7],
+                [147, -10.47],
+                [149, -10.47],
+                [149, -11.23],
+                [151, -11.23],
+                [151, -10.47],
+                [152, -10.47],
+                [152, -9.7],
+                [151, -9.7],
+                [151, -8.94],
+                [150, -8.94],
+                [150, -8.18],
+                [149, -8.18],
+                [149, -7.43],
+                [148, -7.43],
+                [148, -5.91],
+                [147, -5.91],
+                [147, -5.16],
+                [145, -5.16],
+                [145, -6.67]
+              ]
+            ],
+            [
+              [
+                [152, -11.23],
+                [153, -11.23],
+                [153, -10.47],
+                [152, -10.47],
+                [152, -11.23]
+              ]
+            ],
+            [
+              [
+                [152, -9.7],
+                [154, -9.7],
+                [154, -8.94],
+                [153, -8.94],
+                [153, -8.18],
+                [152, -8.18],
+                [152, -9.7]
+              ]
+            ],
+            [
+              [
+                [153, -12],
+                [154, -12],
+                [154, -11.23],
+                [153, -11.23],
+                [153, -12]
+              ]
+            ]
+          ]
+        }
+      }
+    ]
+  }
+}

@@ -1,0 +1,152 @@
+{
+  "schemaVersion": 1,
+  "taxid": 187014,
+  "scientificName": "Myotis macrodactylus",
+  "primarySource": "phylacine-1.2",
+  "geometryKind": "expert_polygon",
+  "bbox": [126, 27.42, 146, 47.36],
+  "centroid": [134.43, 38.77],
+  "summary": {
+    "areaKm2": 1355353,
+    "bbox": [126, 27.42, 146, 47.36],
+    "centroid": [134.43, 38.77],
+    "realms": ["terrestrial"],
+    "realm": "terrestrial",
+    "iucnStatus": null,
+    "quality": "expert"
+  },
+  "provenance": {
+    "sources": [
+      {
+        "sourceId": "phylacine-1.2",
+        "role": "range",
+        "sourceName": "PHYLACINE 1.2.1 (Current Mammal Ranges)",
+        "shortLabel": "PHYLACINE 1.2",
+        "sourceUrl": "https://github.com/MegaPast2Future/PHYLACINE_1.2/blob/master/Data/Ranges/Current/Myotis_macrodactylus.tif",
+        "license": "CC-BY-4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+        "datasetVersion": "1.2.1",
+        "fetchedAt": "2026-12-14",
+        "matchMethod": "exact_binomial",
+        "externalTaxonKey": "Myotis_macrodactylus",
+        "matchedName": "Myotis macrodactylus",
+        "granularity": "96.5 km Behrmann equal-area grid vectorized to WGS84",
+        "citation": "Faurby, S., Davis, M., Pedersen, R. Ø., Schowanek, S. D., Antonelli, A., & Svenning, J.-C. (2018). PHYLACINE 1.2: The Phylogenetic Atlas of Mammal Macroecology. Ecology, 99(11), 2626. [Myotis macrodactylus; key: Myotis_macrodactylus]"
+      }
+    ],
+    "method": "96.5 km Behrmann equal-area grid vectorized to WGS84",
+    "updated": "2026-12-14"
+  },
+  "range": {
+    "type": "FeatureCollection",
+    "features": [
+      {
+        "type": "Feature",
+        "properties": {
+          "presence": "native",
+          "origin": "native",
+          "sourceId": "phylacine-1.2",
+          "geometryKind": "expert_polygon"
+        },
+        "geometry": {
+          "type": "MultiPolygon",
+          "coordinates": [
+            [
+              [
+                [126, 33.52],
+                [128, 33.52],
+                [128, 34.42],
+                [129, 34.42],
+                [129, 31.74],
+                [130, 31.74],
+                [130, 29.99],
+                [131, 29.99],
+                [131, 30.86],
+                [132, 30.86],
+                [132, 31.74],
+                [134, 31.74],
+                [134, 32.62],
+                [137, 32.62],
+                [137, 33.52],
+                [139, 33.52],
+                [139, 34.42],
+                [141, 34.42],
+                [141, 36.26],
+                [142, 36.26],
+                [142, 38.15],
+                [143, 38.15],
+                [143, 40.09],
+                [142, 40.09],
+                [142, 41.07],
+                [144, 41.07],
+                [144, 42.08],
+                [146, 42.08],
+                [146, 44.14],
+                [144, 44.14],
+                [144, 45.19],
+                [142, 45.19],
+                [142, 44.14],
+                [141, 44.14],
+                [141, 43.1],
+                [139, 43.1],
+                [139, 38.15],
+                [137, 38.15],
+                [137, 37.2],
+                [136, 37.2],
+                [136, 36.26],
+                [133, 36.26],
+                [133, 35.34],
+                [131, 35.34],
+                [131, 34.42],
+                [130, 34.42],
+                [130, 38.15],
+                [129, 38.15],
+                [129, 40.09],
+                [130, 40.09],
+                [130, 41.07],
+                [131, 41.07],
+                [131, 42.08],
+                [135, 42.08],
+                [135, 43.1],
+                [136, 43.1],
+                [136, 44.14],
+                [135, 44.14],
+                [135, 45.19],
+                [134, 45.19],
+                [134, 46.27],
+                [133, 46.27],
+                [133, 45.19],
+                [132, 45.19],
+                [132, 46.27],
+                [130, 46.27],
+                [130, 45.19],
+                [127, 45.19],
+                [127, 39.11],
+                [126, 39.11],
+                [126, 33.52]
+              ]
+            ],
+            [
+              [
+                [128, 27.42],
+                [130, 27.42],
+                [130, 28.27],
+                [128, 28.27],
+                [128, 27.42]
+              ]
+            ],
+            [
+              [
+                [142, 46.27],
+                [143, 46.27],
+                [143, 47.36],
+                [142, 47.36],
+                [142, 46.27]
+              ]
+            ]
+          ]
+        }
+      }
+    ]
+  }
+}

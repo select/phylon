@@ -1,0 +1,88 @@
+{
+  "schemaVersion": 1,
+  "taxid": 59933,
+  "scientificName": "Auliscomys sublimis",
+  "primarySource": "phylacine-1.2",
+  "geometryKind": "expert_polygon",
+  "bbox": [-74, -24.68, -64, -13.54],
+  "centroid": [-68.09, -18.78],
+  "summary": {
+    "areaKm2": 631249,
+    "bbox": [-74, -24.68, -64, -13.54],
+    "centroid": [-68.09, -18.78],
+    "realms": ["terrestrial"],
+    "realm": "terrestrial",
+    "iucnStatus": null,
+    "quality": "expert"
+  },
+  "provenance": {
+    "sources": [
+      {
+        "sourceId": "phylacine-1.2",
+        "role": "range",
+        "sourceName": "PHYLACINE 1.2.1 (Current Mammal Ranges)",
+        "shortLabel": "PHYLACINE 1.2",
+        "sourceUrl": "https://github.com/MegaPast2Future/PHYLACINE_1.2/blob/master/Data/Ranges/Current/Auliscomys_sublimis.tif",
+        "license": "CC-BY-4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+        "datasetVersion": "1.2.1",
+        "fetchedAt": "2026-12-14",
+        "matchMethod": "exact_binomial",
+        "externalTaxonKey": "Auliscomys_sublimis",
+        "matchedName": "Auliscomys sublimis",
+        "granularity": "96.5 km Behrmann equal-area grid vectorized to WGS84",
+        "citation": "Faurby, S., Davis, M., Pedersen, R. Ø., Schowanek, S. D., Antonelli, A., & Svenning, J.-C. (2018). PHYLACINE 1.2: The Phylogenetic Atlas of Mammal Macroecology. Ecology, 99(11), 2626. [Auliscomys sublimis; key: Auliscomys_sublimis]"
+      }
+    ],
+    "method": "96.5 km Behrmann equal-area grid vectorized to WGS84",
+    "updated": "2026-12-14"
+  },
+  "range": {
+    "type": "FeatureCollection",
+    "features": [
+      {
+        "type": "Feature",
+        "properties": {
+          "presence": "native",
+          "origin": "native",
+          "sourceId": "phylacine-1.2",
+          "geometryKind": "expert_polygon"
+        },
+        "geometry": {
+          "type": "Polygon",
+          "coordinates": [
+            [
+              [-74, -15.87],
+              [-72, -15.87],
+              [-72, -16.65],
+              [-71, -16.65],
+              [-71, -17.43],
+              [-70, -17.43],
+              [-70, -20.61],
+              [-69, -20.61],
+              [-69, -23.04],
+              [-68, -23.04],
+              [-68, -24.68],
+              [-65, -24.68],
+              [-65, -23.04],
+              [-64, -23.04],
+              [-64, -20.61],
+              [-65, -20.61],
+              [-65, -16.65],
+              [-66, -16.65],
+              [-66, -15.87],
+              [-68, -15.87],
+              [-68, -14.31],
+              [-69, -14.31],
+              [-69, -13.54],
+              [-72, -13.54],
+              [-72, -14.31],
+              [-74, -14.31],
+              [-74, -15.87]
+            ]
+          ]
+        }
+      }
+    ]
+  }
+}

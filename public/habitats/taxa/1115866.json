@@ -1,0 +1,109 @@
+{
+  "schemaVersion": 1,
+  "taxid": 1115866,
+  "scientificName": "Eumops patagonicus",
+  "primarySource": "phylacine-1.2",
+  "geometryKind": "expert_polygon",
+  "bbox": [-67, -43.85, -53, -17.43],
+  "centroid": [-60.68, -26.47],
+  "summary": {
+    "areaKm2": 1921965,
+    "bbox": [-67, -43.85, -53, -17.43],
+    "centroid": [-60.68, -26.47],
+    "realms": ["terrestrial"],
+    "realm": "terrestrial",
+    "iucnStatus": null,
+    "quality": "expert"
+  },
+  "provenance": {
+    "sources": [
+      {
+        "sourceId": "phylacine-1.2",
+        "role": "range",
+        "sourceName": "PHYLACINE 1.2.1 (Current Mammal Ranges)",
+        "shortLabel": "PHYLACINE 1.2",
+        "sourceUrl": "https://github.com/MegaPast2Future/PHYLACINE_1.2/blob/master/Data/Ranges/Current/Eumops_patagonicus.tif",
+        "license": "CC-BY-4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+        "datasetVersion": "1.2.1",
+        "fetchedAt": "2026-12-14",
+        "matchMethod": "exact_binomial",
+        "externalTaxonKey": "Eumops_patagonicus",
+        "matchedName": "Eumops patagonicus",
+        "granularity": "96.5 km Behrmann equal-area grid vectorized to WGS84",
+        "citation": "Faurby, S., Davis, M., Pedersen, R. Ø., Schowanek, S. D., Antonelli, A., & Svenning, J.-C. (2018). PHYLACINE 1.2: The Phylogenetic Atlas of Mammal Macroecology. Ecology, 99(11), 2626. [Eumops patagonicus; key: Eumops_patagonicus]"
+      }
+    ],
+    "method": "96.5 km Behrmann equal-area grid vectorized to WGS84",
+    "updated": "2026-12-14"
+  },
+  "range": {
+    "type": "FeatureCollection",
+    "features": [
+      {
+        "type": "Feature",
+        "properties": {
+          "presence": "native",
+          "origin": "native",
+          "sourceId": "phylacine-1.2",
+          "geometryKind": "expert_polygon"
+        },
+        "geometry": {
+          "type": "MultiPolygon",
+          "coordinates": [
+            [
+              [
+                [-67, -43.85],
+                [-65, -43.85],
+                [-65, -42.82],
+                [-66, -42.82],
+                [-66, -41.8],
+                [-67, -41.8],
+                [-67, -43.85]
+              ]
+            ],
+            [
+              [
+                [-66, -30.62],
+                [-65, -30.62],
+                [-65, -34.17],
+                [-64, -34.17],
+                [-64, -35.09],
+                [-63, -35.09],
+                [-63, -36.01],
+                [-57, -36.01],
+                [-57, -34.17],
+                [-58, -34.17],
+                [-58, -31.49],
+                [-57, -31.49],
+                [-57, -29.75],
+                [-56, -29.75],
+                [-56, -28.89],
+                [-55, -28.89],
+                [-55, -28.03],
+                [-54, -28.03],
+                [-54, -27.19],
+                [-53, -27.19],
+                [-53, -25.51],
+                [-54, -25.51],
+                [-54, -23.04],
+                [-55, -23.04],
+                [-55, -21.42],
+                [-57, -21.42],
+                [-57, -19.81],
+                [-58, -19.81],
+                [-58, -19.02],
+                [-60, -19.02],
+                [-60, -17.43],
+                [-64, -17.43],
+                [-64, -18.22],
+                [-66, -18.22],
+                [-66, -30.62]
+              ]
+            ]
+          ]
+        }
+      }
+    ]
+  }
+}

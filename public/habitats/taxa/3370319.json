@@ -1,0 +1,84 @@
+{
+  "schemaVersion": 1,
+  "taxid": 3370319,
+  "scientificName": "Myomimus setzeri",
+  "primarySource": "phylacine-1.2",
+  "geometryKind": "expert_polygon",
+  "bbox": [42, 31.74, 49, 41.07],
+  "centroid": [45.94, 36.59],
+  "summary": {
+    "areaKm2": 306265,
+    "bbox": [42, 31.74, 49, 41.07],
+    "centroid": [45.94, 36.59],
+    "realms": ["terrestrial"],
+    "realm": "terrestrial",
+    "iucnStatus": null,
+    "quality": "expert"
+  },
+  "provenance": {
+    "sources": [
+      {
+        "sourceId": "phylacine-1.2",
+        "role": "range",
+        "sourceName": "PHYLACINE 1.2.1 (Current Mammal Ranges)",
+        "shortLabel": "PHYLACINE 1.2",
+        "sourceUrl": "https://github.com/MegaPast2Future/PHYLACINE_1.2/blob/master/Data/Ranges/Current/Myomimus_setzeri.tif",
+        "license": "CC-BY-4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+        "datasetVersion": "1.2.1",
+        "fetchedAt": "2026-12-14",
+        "matchMethod": "exact_binomial",
+        "externalTaxonKey": "Myomimus_setzeri",
+        "matchedName": "Myomimus setzeri",
+        "granularity": "96.5 km Behrmann equal-area grid vectorized to WGS84",
+        "citation": "Faurby, S., Davis, M., Pedersen, R. Ø., Schowanek, S. D., Antonelli, A., & Svenning, J.-C. (2018). PHYLACINE 1.2: The Phylogenetic Atlas of Mammal Macroecology. Ecology, 99(11), 2626. [Myomimus setzeri; key: Myomimus_setzeri]"
+      }
+    ],
+    "method": "96.5 km Behrmann equal-area grid vectorized to WGS84",
+    "updated": "2026-12-14"
+  },
+  "range": {
+    "type": "FeatureCollection",
+    "features": [
+      {
+        "type": "Feature",
+        "properties": {
+          "presence": "native",
+          "origin": "native",
+          "sourceId": "phylacine-1.2",
+          "geometryKind": "expert_polygon"
+        },
+        "geometry": {
+          "type": "Polygon",
+          "coordinates": [
+            [
+              [42, 39.11],
+              [43, 39.11],
+              [43, 37.2],
+              [44, 37.2],
+              [44, 36.26],
+              [45, 36.26],
+              [45, 35.34],
+              [46, 35.34],
+              [46, 32.62],
+              [47, 32.62],
+              [47, 31.74],
+              [49, 31.74],
+              [49, 36.26],
+              [48, 36.26],
+              [48, 37.2],
+              [47, 37.2],
+              [47, 39.11],
+              [46, 39.11],
+              [46, 40.09],
+              [44, 40.09],
+              [44, 41.07],
+              [42, 41.07],
+              [42, 39.11]
+            ]
+          ]
+        }
+      }
+    ]
+  }
+}

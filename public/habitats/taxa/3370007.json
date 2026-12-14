@@ -1,0 +1,98 @@
+{
+  "schemaVersion": 1,
+  "taxid": 3370007,
+  "scientificName": "Gerbillus dunni",
+  "primarySource": "phylacine-1.2",
+  "geometryKind": "expert_polygon",
+  "bbox": [38, 1.6, 48, 16.08],
+  "centroid": [43.64, 8.67],
+  "summary": {
+    "areaKm2": 649980,
+    "bbox": [38, 1.6, 48, 16.08],
+    "centroid": [43.64, 8.67],
+    "realms": ["terrestrial"],
+    "realm": "terrestrial",
+    "iucnStatus": null,
+    "quality": "expert"
+  },
+  "provenance": {
+    "sources": [
+      {
+        "sourceId": "phylacine-1.2",
+        "role": "range",
+        "sourceName": "PHYLACINE 1.2.1 (Current Mammal Ranges)",
+        "shortLabel": "PHYLACINE 1.2",
+        "sourceUrl": "https://github.com/MegaPast2Future/PHYLACINE_1.2/blob/master/Data/Ranges/Current/Gerbillus_dunni.tif",
+        "license": "CC-BY-4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+        "datasetVersion": "1.2.1",
+        "fetchedAt": "2026-12-14",
+        "matchMethod": "exact_binomial",
+        "externalTaxonKey": "Gerbillus_dunni",
+        "matchedName": "Gerbillus dunni",
+        "granularity": "96.5 km Behrmann equal-area grid vectorized to WGS84",
+        "citation": "Faurby, S., Davis, M., Pedersen, R. Ø., Schowanek, S. D., Antonelli, A., & Svenning, J.-C. (2018). PHYLACINE 1.2: The Phylogenetic Atlas of Mammal Macroecology. Ecology, 99(11), 2626. [Gerbillus dunni; key: Gerbillus_dunni]"
+      }
+    ],
+    "method": "96.5 km Behrmann equal-area grid vectorized to WGS84",
+    "updated": "2026-12-14"
+  },
+  "range": {
+    "type": "FeatureCollection",
+    "features": [
+      {
+        "type": "Feature",
+        "properties": {
+          "presence": "native",
+          "origin": "native",
+          "sourceId": "phylacine-1.2",
+          "geometryKind": "expert_polygon"
+        },
+        "geometry": {
+          "type": "Polygon",
+          "coordinates": [
+            [
+              [38, 15.3],
+              [39, 15.3],
+              [39, 13.75],
+              [40, 13.75],
+              [40, 12.98],
+              [41, 12.98],
+              [41, 10.68],
+              [40, 10.68],
+              [40, 9.91],
+              [39, 9.91],
+              [39, 8.39],
+              [41, 8.39],
+              [41, 9.15],
+              [43, 9.15],
+              [43, 6.88],
+              [44, 6.88],
+              [44, 1.6],
+              [46, 1.6],
+              [46, 2.36],
+              [47, 2.36],
+              [47, 3.11],
+              [48, 3.11],
+              [48, 6.12],
+              [47, 6.12],
+              [47, 8.39],
+              [46, 8.39],
+              [46, 10.68],
+              [44, 10.68],
+              [44, 12.98],
+              [43, 12.98],
+              [43, 13.75],
+              [42, 13.75],
+              [42, 15.3],
+              [40, 15.3],
+              [40, 16.08],
+              [38, 16.08],
+              [38, 15.3]
+            ]
+          ]
+        }
+      }
+    ]
+  }
+}

@@ -1,0 +1,90 @@
+{
+  "schemaVersion": 1,
+  "taxid": 34837,
+  "scientificName": "Proechimys longicaudatus",
+  "primarySource": "phylacine-1.2",
+  "geometryKind": "expert_polygon",
+  "bbox": [-64, -22.22, -48, -11.23],
+  "centroid": [-55.94, -16.67],
+  "summary": {
+    "areaKm2": 1652244,
+    "bbox": [-64, -22.22, -48, -11.23],
+    "centroid": [-55.94, -16.67],
+    "realms": ["terrestrial"],
+    "realm": "terrestrial",
+    "iucnStatus": null,
+    "quality": "expert"
+  },
+  "provenance": {
+    "sources": [
+      {
+        "sourceId": "phylacine-1.2",
+        "role": "range",
+        "sourceName": "PHYLACINE 1.2.1 (Current Mammal Ranges)",
+        "shortLabel": "PHYLACINE 1.2",
+        "sourceUrl": "https://github.com/MegaPast2Future/PHYLACINE_1.2/blob/master/Data/Ranges/Current/Proechimys_longicaudatus.tif",
+        "license": "CC-BY-4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+        "datasetVersion": "1.2.1",
+        "fetchedAt": "2026-12-14",
+        "matchMethod": "exact_binomial",
+        "externalTaxonKey": "Proechimys_longicaudatus",
+        "matchedName": "Proechimys longicaudatus",
+        "granularity": "96.5 km Behrmann equal-area grid vectorized to WGS84",
+        "citation": "Faurby, S., Davis, M., Pedersen, R. Ø., Schowanek, S. D., Antonelli, A., & Svenning, J.-C. (2018). PHYLACINE 1.2: The Phylogenetic Atlas of Mammal Macroecology. Ecology, 99(11), 2626. [Proechimys longicaudatus; key: Proechimys_longicaudatus]"
+      }
+    ],
+    "method": "96.5 km Behrmann equal-area grid vectorized to WGS84",
+    "updated": "2026-12-14"
+  },
+  "range": {
+    "type": "FeatureCollection",
+    "features": [
+      {
+        "type": "Feature",
+        "properties": {
+          "presence": "native",
+          "origin": "native",
+          "sourceId": "phylacine-1.2",
+          "geometryKind": "expert_polygon"
+        },
+        "geometry": {
+          "type": "Polygon",
+          "coordinates": [
+            [
+              [-64, -19.81],
+              [-63, -19.81],
+              [-63, -22.22],
+              [-58, -22.22],
+              [-58, -21.42],
+              [-53, -21.42],
+              [-53, -20.61],
+              [-50, -20.61],
+              [-50, -19.81],
+              [-49, -19.81],
+              [-49, -18.22],
+              [-48, -18.22],
+              [-48, -12],
+              [-49, -12],
+              [-49, -11.23],
+              [-52, -11.23],
+              [-52, -12.77],
+              [-55, -12.77],
+              [-55, -12],
+              [-58, -12],
+              [-58, -11.23],
+              [-61, -11.23],
+              [-61, -12],
+              [-62, -12],
+              [-62, -15.09],
+              [-63, -15.09],
+              [-63, -17.43],
+              [-64, -17.43],
+              [-64, -19.81]
+            ]
+          ]
+        }
+      }
+    ]
+  }
+}

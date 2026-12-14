@@ -1,0 +1,84 @@
+{
+  "schemaVersion": 1,
+  "taxid": 240219,
+  "scientificName": "Hodomys alleni",
+  "primarySource": "phylacine-1.2",
+  "geometryKind": "expert_polygon",
+  "bbox": [-107, 16.08, -96, 23.26],
+  "centroid": [-101.64, 19.04],
+  "summary": {
+    "areaKm2": 399195,
+    "bbox": [-107, 16.08, -96, 23.26],
+    "centroid": [-101.64, 19.04],
+    "realms": ["terrestrial"],
+    "realm": "terrestrial",
+    "iucnStatus": null,
+    "quality": "expert"
+  },
+  "provenance": {
+    "sources": [
+      {
+        "sourceId": "phylacine-1.2",
+        "role": "range",
+        "sourceName": "PHYLACINE 1.2.1 (Current Mammal Ranges)",
+        "shortLabel": "PHYLACINE 1.2",
+        "sourceUrl": "https://github.com/MegaPast2Future/PHYLACINE_1.2/blob/master/Data/Ranges/Current/Hodomys_alleni.tif",
+        "license": "CC-BY-4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+        "datasetVersion": "1.2.1",
+        "fetchedAt": "2026-12-14",
+        "matchMethod": "exact_binomial",
+        "externalTaxonKey": "Hodomys_alleni",
+        "matchedName": "Hodomys alleni",
+        "granularity": "96.5 km Behrmann equal-area grid vectorized to WGS84",
+        "citation": "Faurby, S., Davis, M., Pedersen, R. Ø., Schowanek, S. D., Antonelli, A., & Svenning, J.-C. (2018). PHYLACINE 1.2: The Phylogenetic Atlas of Mammal Macroecology. Ecology, 99(11), 2626. [Hodomys alleni; key: Hodomys_alleni]"
+      }
+    ],
+    "method": "96.5 km Behrmann equal-area grid vectorized to WGS84",
+    "updated": "2026-12-14"
+  },
+  "range": {
+    "type": "FeatureCollection",
+    "features": [
+      {
+        "type": "Feature",
+        "properties": {
+          "presence": "native",
+          "origin": "native",
+          "sourceId": "phylacine-1.2",
+          "geometryKind": "expert_polygon"
+        },
+        "geometry": {
+          "type": "Polygon",
+          "coordinates": [
+            [
+              [-107, 22.45],
+              [-106, 22.45],
+              [-106, 18.44],
+              [-104, 18.44],
+              [-104, 17.65],
+              [-102, 17.65],
+              [-102, 16.86],
+              [-101, 16.86],
+              [-101, 16.08],
+              [-98, 16.08],
+              [-98, 16.86],
+              [-96, 16.86],
+              [-96, 19.23],
+              [-100, 19.23],
+              [-100, 20.03],
+              [-103, 20.03],
+              [-103, 21.64],
+              [-104, 21.64],
+              [-104, 22.45],
+              [-105, 22.45],
+              [-105, 23.26],
+              [-107, 23.26],
+              [-107, 22.45]
+            ]
+          ]
+        }
+      }
+    ]
+  }
+}

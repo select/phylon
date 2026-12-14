@@ -1,0 +1,121 @@
+{
+  "schemaVersion": 1,
+  "taxid": 362825,
+  "scientificName": "Vampyressa melissa",
+  "primarySource": "phylacine-1.2",
+  "geometryKind": "expert_polygon",
+  "bbox": [-79, -13.54, -70, 9.91],
+  "centroid": [-75.41, -4.3],
+  "summary": {
+    "areaKm2": 872918,
+    "bbox": [-79, -13.54, -70, 9.91],
+    "centroid": [-75.41, -4.3],
+    "realms": ["terrestrial"],
+    "realm": "terrestrial",
+    "iucnStatus": null,
+    "quality": "expert"
+  },
+  "provenance": {
+    "sources": [
+      {
+        "sourceId": "phylacine-1.2",
+        "role": "range",
+        "sourceName": "PHYLACINE 1.2.1 (Current Mammal Ranges)",
+        "shortLabel": "PHYLACINE 1.2",
+        "sourceUrl": "https://github.com/MegaPast2Future/PHYLACINE_1.2/blob/master/Data/Ranges/Current/Vampyressa_melissa.tif",
+        "license": "CC-BY-4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+        "datasetVersion": "1.2.1",
+        "fetchedAt": "2026-12-14",
+        "matchMethod": "exact_binomial",
+        "externalTaxonKey": "Vampyressa_melissa",
+        "matchedName": "Vampyressa melissa",
+        "granularity": "96.5 km Behrmann equal-area grid vectorized to WGS84",
+        "citation": "Faurby, S., Davis, M., Pedersen, R. Ø., Schowanek, S. D., Antonelli, A., & Svenning, J.-C. (2018). PHYLACINE 1.2: The Phylogenetic Atlas of Mammal Macroecology. Ecology, 99(11), 2626. [Vampyressa melissa; key: Vampyressa_melissa]"
+      }
+    ],
+    "method": "96.5 km Behrmann equal-area grid vectorized to WGS84",
+    "updated": "2026-12-14"
+  },
+  "range": {
+    "type": "FeatureCollection",
+    "features": [
+      {
+        "type": "Feature",
+        "properties": {
+          "presence": "native",
+          "origin": "native",
+          "sourceId": "phylacine-1.2",
+          "geometryKind": "expert_polygon"
+        },
+        "geometry": {
+          "type": "MultiPolygon",
+          "coordinates": [
+            [
+              [
+                [-79, -5.91],
+                [-78, -5.91],
+                [-78, -8.94],
+                [-77, -8.94],
+                [-77, -10.47],
+                [-76, -10.47],
+                [-76, -12],
+                [-75, -12],
+                [-75, -12.77],
+                [-73, -12.77],
+                [-73, -13.54],
+                [-70, -13.54],
+                [-70, -12],
+                [-71, -12],
+                [-71, -11.23],
+                [-72, -11.23],
+                [-72, -10.47],
+                [-73, -10.47],
+                [-73, -9.7],
+                [-74, -9.7],
+                [-74, -8.94],
+                [-75, -8.94],
+                [-75, -5.91],
+                [-76, -5.91],
+                [-76, -1.4],
+                [-75, -1.4],
+                [-75, 0.85],
+                [-74, 0.85],
+                [-74, 1.6],
+                [-73, 1.6],
+                [-73, 3.86],
+                [-72, 3.86],
+                [-72, 5.37],
+                [-73, 5.37],
+                [-73, 6.12],
+                [-74, 6.12],
+                [-74, 5.37],
+                [-75, 5.37],
+                [-75, 4.61],
+                [-76, 4.61],
+                [-76, 2.36],
+                [-77, 2.36],
+                [-77, 0.85],
+                [-78, 0.85],
+                [-78, -0.65],
+                [-79, -0.65],
+                [-79, -5.91]
+              ]
+            ],
+            [
+              [
+                [-74, 6.88],
+                [-73, 6.88],
+                [-73, 6.12],
+                [-72, 6.12],
+                [-72, 9.91],
+                [-74, 9.91],
+                [-74, 6.88]
+              ]
+            ]
+          ]
+        }
+      }
+    ]
+  }
+}

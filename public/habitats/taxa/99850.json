@@ -1,0 +1,136 @@
+{
+  "schemaVersion": 1,
+  "taxid": 99850,
+  "scientificName": "Spermophilus pallidicauda",
+  "primarySource": "phylacine-1.2",
+  "geometryKind": "expert_polygon",
+  "bbox": [89, 37.2, 121, 50.8],
+  "centroid": [104.44, 45],
+  "summary": {
+    "areaKm2": 1346534,
+    "bbox": [89, 37.2, 121, 50.8],
+    "centroid": [104.44, 45],
+    "realms": ["terrestrial"],
+    "realm": "terrestrial",
+    "iucnStatus": null,
+    "quality": "expert"
+  },
+  "provenance": {
+    "sources": [
+      {
+        "sourceId": "phylacine-1.2",
+        "role": "range",
+        "sourceName": "PHYLACINE 1.2.1 (Current Mammal Ranges)",
+        "shortLabel": "PHYLACINE 1.2",
+        "sourceUrl": "https://github.com/MegaPast2Future/PHYLACINE_1.2/blob/master/Data/Ranges/Current/Spermophilus_pallidicauda.tif",
+        "license": "CC-BY-4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+        "datasetVersion": "1.2.1",
+        "fetchedAt": "2026-12-14",
+        "matchMethod": "exact_binomial",
+        "externalTaxonKey": "Spermophilus_pallidicauda",
+        "matchedName": "Spermophilus pallidicauda",
+        "granularity": "96.5 km Behrmann equal-area grid vectorized to WGS84",
+        "citation": "Faurby, S., Davis, M., Pedersen, R. Ø., Schowanek, S. D., Antonelli, A., & Svenning, J.-C. (2018). PHYLACINE 1.2: The Phylogenetic Atlas of Mammal Macroecology. Ecology, 99(11), 2626. [Spermophilus pallidicauda; key: Spermophilus_pallidicauda]"
+      }
+    ],
+    "method": "96.5 km Behrmann equal-area grid vectorized to WGS84",
+    "updated": "2026-12-14"
+  },
+  "range": {
+    "type": "FeatureCollection",
+    "features": [
+      {
+        "type": "Feature",
+        "properties": {
+          "presence": "native",
+          "origin": "native",
+          "sourceId": "phylacine-1.2",
+          "geometryKind": "expert_polygon"
+        },
+        "geometry": {
+          "type": "MultiPolygon",
+          "coordinates": [
+            [
+              [
+                [89, 47.36],
+                [92, 47.36],
+                [92, 46.27],
+                [95, 46.27],
+                [95, 45.19],
+                [96, 45.19],
+                [96, 44.14],
+                [100, 44.14],
+                [100, 43.1],
+                [104, 43.1],
+                [104, 42.08],
+                [105, 42.08],
+                [105, 39.11],
+                [107, 39.11],
+                [107, 40.09],
+                [108, 40.09],
+                [108, 41.07],
+                [114, 41.07],
+                [114, 42.08],
+                [117, 42.08],
+                [117, 43.1],
+                [118, 43.1],
+                [118, 46.27],
+                [103, 46.27],
+                [103, 45.19],
+                [101, 45.19],
+                [101, 46.27],
+                [99, 46.27],
+                [99, 47.36],
+                [97, 47.36],
+                [97, 48.48],
+                [96, 48.48],
+                [96, 49.63],
+                [95, 49.63],
+                [95, 50.8],
+                [90, 50.8],
+                [90, 49.63],
+                [89, 49.63],
+                [89, 47.36]
+              ]
+            ],
+            [
+              [
+                [94, 39.11],
+                [97, 39.11],
+                [97, 38.15],
+                [101, 38.15],
+                [101, 37.2],
+                [103, 37.2],
+                [103, 38.15],
+                [102, 38.15],
+                [102, 39.11],
+                [101, 39.11],
+                [101, 40.09],
+                [99, 40.09],
+                [99, 41.07],
+                [98, 41.07],
+                [98, 42.08],
+                [96, 42.08],
+                [96, 41.07],
+                [94, 41.07],
+                [94, 39.11]
+              ]
+            ],
+            [
+              [
+                [116, 47.36],
+                [120, 47.36],
+                [120, 48.48],
+                [121, 48.48],
+                [121, 49.63],
+                [116, 49.63],
+                [116, 47.36]
+              ]
+            ]
+          ]
+        }
+      }
+    ]
+  }
+}

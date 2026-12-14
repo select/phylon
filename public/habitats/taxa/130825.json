@@ -1,0 +1,122 @@
+{
+  "schemaVersion": 1,
+  "taxid": 130825,
+  "scientificName": "Ochotona curzoniae",
+  "primarySource": "phylacine-1.2",
+  "geometryKind": "expert_polygon",
+  "bbox": [75, 26.57, 106, 40.09],
+  "centroid": [90.51, 33.55],
+  "summary": {
+    "areaKm2": 2756790,
+    "bbox": [75, 26.57, 106, 40.09],
+    "centroid": [90.51, 33.55],
+    "realms": ["terrestrial"],
+    "realm": "terrestrial",
+    "iucnStatus": null,
+    "quality": "expert"
+  },
+  "provenance": {
+    "sources": [
+      {
+        "sourceId": "phylacine-1.2",
+        "role": "range",
+        "sourceName": "PHYLACINE 1.2.1 (Current Mammal Ranges)",
+        "shortLabel": "PHYLACINE 1.2",
+        "sourceUrl": "https://github.com/MegaPast2Future/PHYLACINE_1.2/blob/master/Data/Ranges/Current/Ochotona_curzoniae.tif",
+        "license": "CC-BY-4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+        "datasetVersion": "1.2.1",
+        "fetchedAt": "2026-12-14",
+        "matchMethod": "exact_binomial",
+        "externalTaxonKey": "Ochotona_curzoniae",
+        "matchedName": "Ochotona curzoniae",
+        "granularity": "96.5 km Behrmann equal-area grid vectorized to WGS84",
+        "citation": "Faurby, S., Davis, M., Pedersen, R. Ø., Schowanek, S. D., Antonelli, A., & Svenning, J.-C. (2018). PHYLACINE 1.2: The Phylogenetic Atlas of Mammal Macroecology. Ecology, 99(11), 2626. [Ochotona curzoniae; key: Ochotona_curzoniae]"
+      }
+    ],
+    "method": "96.5 km Behrmann equal-area grid vectorized to WGS84",
+    "updated": "2026-12-14"
+  },
+  "range": {
+    "type": "FeatureCollection",
+    "features": [
+      {
+        "type": "Feature",
+        "properties": {
+          "presence": "native",
+          "origin": "native",
+          "sourceId": "phylacine-1.2",
+          "geometryKind": "expert_polygon"
+        },
+        "geometry": {
+          "type": "Polygon",
+          "coordinates": [
+            [
+              [75, 35.34],
+              [77, 35.34],
+              [77, 34.42],
+              [78, 34.42],
+              [78, 30.86],
+              [79, 30.86],
+              [79, 29.99],
+              [80, 29.99],
+              [80, 29.12],
+              [82, 29.12],
+              [82, 28.27],
+              [84, 28.27],
+              [84, 27.42],
+              [87, 27.42],
+              [87, 26.57],
+              [89, 26.57],
+              [89, 27.42],
+              [94, 27.42],
+              [94, 28.27],
+              [96, 28.27],
+              [96, 27.42],
+              [99, 27.42],
+              [99, 28.27],
+              [100, 28.27],
+              [100, 29.99],
+              [99, 29.99],
+              [99, 30.86],
+              [101, 30.86],
+              [101, 31.74],
+              [102, 31.74],
+              [102, 32.62],
+              [106, 32.62],
+              [106, 34.42],
+              [105, 34.42],
+              [105, 35.34],
+              [104, 35.34],
+              [104, 37.2],
+              [103, 37.2],
+              [103, 38.15],
+              [101, 38.15],
+              [101, 39.11],
+              [100, 39.11],
+              [100, 40.09],
+              [97, 40.09],
+              [97, 38.15],
+              [98, 38.15],
+              [98, 36.26],
+              [94, 36.26],
+              [94, 37.2],
+              [93, 37.2],
+              [93, 38.15],
+              [94, 38.15],
+              [94, 40.09],
+              [89, 40.09],
+              [89, 39.11],
+              [86, 39.11],
+              [86, 38.15],
+              [79, 38.15],
+              [79, 37.2],
+              [75, 37.2],
+              [75, 35.34]
+            ]
+          ]
+        }
+      }
+    ]
+  }
+}

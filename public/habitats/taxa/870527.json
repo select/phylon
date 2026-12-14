@@ -1,0 +1,96 @@
+{
+  "schemaVersion": 1,
+  "taxid": 870527,
+  "scientificName": "Caryomys eva",
+  "primarySource": "phylacine-1.2",
+  "geometryKind": "expert_polygon",
+  "bbox": [101, 29.12, 112, 36.26],
+  "centroid": [106.4, 32.6],
+  "summary": {
+    "areaKm2": 435853,
+    "bbox": [101, 29.12, 112, 36.26],
+    "centroid": [106.4, 32.6],
+    "realms": ["terrestrial"],
+    "realm": "terrestrial",
+    "iucnStatus": null,
+    "quality": "expert"
+  },
+  "provenance": {
+    "sources": [
+      {
+        "sourceId": "phylacine-1.2",
+        "role": "range",
+        "sourceName": "PHYLACINE 1.2.1 (Current Mammal Ranges)",
+        "shortLabel": "PHYLACINE 1.2",
+        "sourceUrl": "https://github.com/MegaPast2Future/PHYLACINE_1.2/blob/master/Data/Ranges/Current/Caryomys_eva.tif",
+        "license": "CC-BY-4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+        "datasetVersion": "1.2.1",
+        "fetchedAt": "2026-12-14",
+        "matchMethod": "exact_binomial",
+        "externalTaxonKey": "Caryomys_eva",
+        "matchedName": "Caryomys eva",
+        "granularity": "96.5 km Behrmann equal-area grid vectorized to WGS84",
+        "citation": "Faurby, S., Davis, M., Pedersen, R. Ø., Schowanek, S. D., Antonelli, A., & Svenning, J.-C. (2018). PHYLACINE 1.2: The Phylogenetic Atlas of Mammal Macroecology. Ecology, 99(11), 2626. [Caryomys eva; key: Caryomys_eva]"
+      }
+    ],
+    "method": "96.5 km Behrmann equal-area grid vectorized to WGS84",
+    "updated": "2026-12-14"
+  },
+  "range": {
+    "type": "FeatureCollection",
+    "features": [
+      {
+        "type": "Feature",
+        "properties": {
+          "presence": "native",
+          "origin": "native",
+          "sourceId": "phylacine-1.2",
+          "geometryKind": "expert_polygon"
+        },
+        "geometry": {
+          "type": "Polygon",
+          "coordinates": [
+            [
+              [101, 30.86],
+              [102, 30.86],
+              [102, 29.99],
+              [104, 29.99],
+              [104, 30.86],
+              [105, 30.86],
+              [105, 31.74],
+              [106, 31.74],
+              [106, 33.52],
+              [107, 33.52],
+              [107, 32.62],
+              [108, 32.62],
+              [108, 29.99],
+              [109, 29.99],
+              [109, 29.12],
+              [111, 29.12],
+              [111, 29.99],
+              [112, 29.99],
+              [112, 31.74],
+              [111, 31.74],
+              [111, 34.42],
+              [107, 34.42],
+              [107, 36.26],
+              [106, 36.26],
+              [106, 35.34],
+              [105, 35.34],
+              [105, 34.42],
+              [104, 34.42],
+              [104, 35.34],
+              [103, 35.34],
+              [103, 36.26],
+              [102, 36.26],
+              [102, 32.62],
+              [101, 32.62],
+              [101, 30.86]
+            ]
+          ]
+        }
+      }
+    ]
+  }
+}

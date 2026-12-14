@@ -1,0 +1,135 @@
+{
+  "schemaVersion": 1,
+  "taxid": 118865,
+  "scientificName": "Graomys griseoflavus",
+  "primarySource": "phylacine-1.2",
+  "geometryKind": "expert_polygon",
+  "bbox": [-71, -49.31, -54, -17.43],
+  "centroid": [-64.09, -31.31],
+  "summary": {
+    "areaKm2": 2590835,
+    "bbox": [-71, -49.31, -54, -17.43],
+    "centroid": [-64.09, -31.31],
+    "realms": ["terrestrial"],
+    "realm": "terrestrial",
+    "iucnStatus": null,
+    "quality": "expert"
+  },
+  "provenance": {
+    "sources": [
+      {
+        "sourceId": "phylacine-1.2",
+        "role": "range",
+        "sourceName": "PHYLACINE 1.2.1 (Current Mammal Ranges)",
+        "shortLabel": "PHYLACINE 1.2",
+        "sourceUrl": "https://github.com/MegaPast2Future/PHYLACINE_1.2/blob/master/Data/Ranges/Current/Graomys_griseoflavus.tif",
+        "license": "CC-BY-4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+        "datasetVersion": "1.2.1",
+        "fetchedAt": "2026-12-14",
+        "matchMethod": "exact_binomial",
+        "externalTaxonKey": "Graomys_griseoflavus",
+        "matchedName": "Graomys griseoflavus",
+        "granularity": "96.5 km Behrmann equal-area grid vectorized to WGS84",
+        "citation": "Faurby, S., Davis, M., Pedersen, R. Ø., Schowanek, S. D., Antonelli, A., & Svenning, J.-C. (2018). PHYLACINE 1.2: The Phylogenetic Atlas of Mammal Macroecology. Ecology, 99(11), 2626. [Graomys griseoflavus; key: Graomys_griseoflavus]"
+      }
+    ],
+    "method": "96.5 km Behrmann equal-area grid vectorized to WGS84",
+    "updated": "2026-12-14"
+  },
+  "range": {
+    "type": "FeatureCollection",
+    "features": [
+      {
+        "type": "Feature",
+        "properties": {
+          "presence": "native",
+          "origin": "native",
+          "sourceId": "phylacine-1.2",
+          "geometryKind": "expert_polygon"
+        },
+        "geometry": {
+          "type": "Polygon",
+          "coordinates": [
+            [
+              [-71, -44.9],
+              [-70, -44.9],
+              [-70, -47.06],
+              [-69, -47.06],
+              [-69, -48.17],
+              [-68, -48.17],
+              [-68, -49.31],
+              [-66, -49.31],
+              [-66, -48.17],
+              [-65, -48.17],
+              [-65, -45.97],
+              [-66, -45.97],
+              [-66, -44.9],
+              [-65, -44.9],
+              [-65, -43.85],
+              [-64, -43.85],
+              [-64, -42.82],
+              [-63, -42.82],
+              [-63, -41.8],
+              [-62, -41.8],
+              [-62, -39.82],
+              [-61, -39.82],
+              [-61, -37.89],
+              [-62, -37.89],
+              [-62, -36.94],
+              [-63, -36.94],
+              [-63, -36.01],
+              [-64, -36.01],
+              [-64, -34.17],
+              [-63, -34.17],
+              [-63, -31.49],
+              [-62, -31.49],
+              [-62, -30.62],
+              [-61, -30.62],
+              [-61, -29.75],
+              [-60, -29.75],
+              [-60, -28.89],
+              [-59, -28.89],
+              [-59, -28.03],
+              [-58, -28.03],
+              [-58, -26.34],
+              [-57, -26.34],
+              [-57, -22.22],
+              [-58, -22.22],
+              [-58, -21.42],
+              [-55, -21.42],
+              [-55, -20.61],
+              [-54, -20.61],
+              [-54, -18.22],
+              [-55, -18.22],
+              [-55, -17.43],
+              [-65, -17.43],
+              [-65, -19.02],
+              [-66, -19.02],
+              [-66, -19.81],
+              [-65, -19.81],
+              [-65, -23.04],
+              [-66, -23.04],
+              [-66, -24.68],
+              [-67, -24.68],
+              [-67, -26.34],
+              [-69, -26.34],
+              [-69, -33.27],
+              [-70, -33.27],
+              [-70, -40.8],
+              [-71, -40.8],
+              [-71, -44.9]
+            ],
+            [
+              [-65, -41.8],
+              [-65, -40.8],
+              [-64, -40.8],
+              [-64, -41.8],
+              [-65, -41.8]
+            ]
+          ]
+        }
+      }
+    ]
+  }
+}

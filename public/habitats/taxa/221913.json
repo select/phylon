@@ -1,0 +1,122 @@
+{
+  "schemaVersion": 1,
+  "taxid": 221913,
+  "scientificName": "Pseudomys hermannsburgensis",
+  "primarySource": "phylacine-1.2",
+  "geometryKind": "expert_polygon",
+  "bbox": [112, -32.38, 148, -18.22],
+  "centroid": [130.34, -25.17],
+  "summary": {
+    "areaKm2": 4373396,
+    "bbox": [112, -32.38, 148, -18.22],
+    "centroid": [130.34, -25.17],
+    "realms": ["terrestrial"],
+    "realm": "terrestrial",
+    "iucnStatus": null,
+    "quality": "expert"
+  },
+  "provenance": {
+    "sources": [
+      {
+        "sourceId": "phylacine-1.2",
+        "role": "range",
+        "sourceName": "PHYLACINE 1.2.1 (Current Mammal Ranges)",
+        "shortLabel": "PHYLACINE 1.2",
+        "sourceUrl": "https://github.com/MegaPast2Future/PHYLACINE_1.2/blob/master/Data/Ranges/Current/Pseudomys_hermannsburgensis.tif",
+        "license": "CC-BY-4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+        "datasetVersion": "1.2.1",
+        "fetchedAt": "2026-12-14",
+        "matchMethod": "exact_binomial",
+        "externalTaxonKey": "Pseudomys_hermannsburgensis",
+        "matchedName": "Pseudomys hermannsburgensis",
+        "granularity": "96.5 km Behrmann equal-area grid vectorized to WGS84",
+        "citation": "Faurby, S., Davis, M., Pedersen, R. Ø., Schowanek, S. D., Antonelli, A., & Svenning, J.-C. (2018). PHYLACINE 1.2: The Phylogenetic Atlas of Mammal Macroecology. Ecology, 99(11), 2626. [Pseudomys hermannsburgensis; key: Pseudomys_hermannsburgensis]"
+      }
+    ],
+    "method": "96.5 km Behrmann equal-area grid vectorized to WGS84",
+    "updated": "2026-12-14"
+  },
+  "range": {
+    "type": "FeatureCollection",
+    "features": [
+      {
+        "type": "Feature",
+        "properties": {
+          "presence": "native",
+          "origin": "native",
+          "sourceId": "phylacine-1.2",
+          "geometryKind": "expert_polygon"
+        },
+        "geometry": {
+          "type": "Polygon",
+          "coordinates": [
+            [
+              [112, -26.34],
+              [113, -26.34],
+              [113, -27.19],
+              [114, -27.19],
+              [114, -28.89],
+              [115, -28.89],
+              [115, -29.75],
+              [117, -29.75],
+              [117, -30.62],
+              [118, -30.62],
+              [118, -31.49],
+              [120, -31.49],
+              [120, -32.38],
+              [121, -32.38],
+              [121, -31.49],
+              [123, -31.49],
+              [123, -30.62],
+              [125, -30.62],
+              [125, -29.75],
+              [130, -29.75],
+              [130, -30.62],
+              [131, -30.62],
+              [131, -31.49],
+              [133, -31.49],
+              [133, -32.38],
+              [138, -32.38],
+              [138, -31.49],
+              [140, -31.49],
+              [140, -30.62],
+              [147, -30.62],
+              [147, -29.75],
+              [148, -29.75],
+              [148, -23.04],
+              [147, -23.04],
+              [147, -22.22],
+              [145, -22.22],
+              [145, -21.42],
+              [142, -21.42],
+              [142, -20.61],
+              [140, -20.61],
+              [140, -19.81],
+              [139, -19.81],
+              [139, -19.02],
+              [138, -19.02],
+              [138, -18.22],
+              [130, -18.22],
+              [130, -19.02],
+              [127, -19.02],
+              [127, -18.22],
+              [122, -18.22],
+              [122, -19.02],
+              [121, -19.02],
+              [121, -19.81],
+              [116, -19.81],
+              [116, -20.61],
+              [115, -20.61],
+              [115, -21.42],
+              [113, -21.42],
+              [113, -24.68],
+              [112, -24.68],
+              [112, -26.34]
+            ]
+          ]
+        }
+      }
+    ]
+  }
+}

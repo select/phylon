@@ -1,0 +1,87 @@
+{
+  "schemaVersion": 1,
+  "taxid": 3369721,
+  "scientificName": "Asellia patrizii",
+  "primarySource": "phylacine-1.2",
+  "geometryKind": "expert_polygon",
+  "bbox": [38, 7.63, 43, 16.86],
+  "centroid": [39.98, 11.98],
+  "summary": {
+    "areaKm2": 389885,
+    "bbox": [38, 7.63, 43, 16.86],
+    "centroid": [39.98, 11.98],
+    "realms": ["terrestrial"],
+    "realm": "terrestrial",
+    "iucnStatus": null,
+    "quality": "expert"
+  },
+  "provenance": {
+    "sources": [
+      {
+        "sourceId": "phylacine-1.2",
+        "role": "range",
+        "sourceName": "PHYLACINE 1.2.1 (Current Mammal Ranges)",
+        "shortLabel": "PHYLACINE 1.2",
+        "sourceUrl": "https://github.com/MegaPast2Future/PHYLACINE_1.2/blob/master/Data/Ranges/Current/Asellia_patrizii.tif",
+        "license": "CC-BY-4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+        "datasetVersion": "1.2.1",
+        "fetchedAt": "2026-12-14",
+        "matchMethod": "exact_binomial",
+        "externalTaxonKey": "Asellia_patrizii",
+        "matchedName": "Asellia patrizii",
+        "granularity": "96.5 km Behrmann equal-area grid vectorized to WGS84",
+        "citation": "Faurby, S., Davis, M., Pedersen, R. Ø., Schowanek, S. D., Antonelli, A., & Svenning, J.-C. (2018). PHYLACINE 1.2: The Phylogenetic Atlas of Mammal Macroecology. Ecology, 99(11), 2626. [Asellia patrizii; key: Asellia_patrizii]"
+      }
+    ],
+    "method": "96.5 km Behrmann equal-area grid vectorized to WGS84",
+    "updated": "2026-12-14"
+  },
+  "range": {
+    "type": "FeatureCollection",
+    "features": [
+      {
+        "type": "Feature",
+        "properties": {
+          "presence": "native",
+          "origin": "native",
+          "sourceId": "phylacine-1.2",
+          "geometryKind": "expert_polygon"
+        },
+        "geometry": {
+          "type": "MultiPolygon",
+          "coordinates": [
+            [
+              [
+                [38, 7.63],
+                [41, 7.63],
+                [41, 10.68],
+                [42, 10.68],
+                [42, 12.21],
+                [43, 12.21],
+                [43, 13.75],
+                [42, 13.75],
+                [42, 15.3],
+                [41, 15.3],
+                [41, 16.08],
+                [39, 16.08],
+                [39, 15.3],
+                [38, 15.3],
+                [38, 7.63]
+              ]
+            ],
+            [
+              [
+                [41, 16.08],
+                [43, 16.08],
+                [43, 16.86],
+                [41, 16.86],
+                [41, 16.08]
+              ]
+            ]
+          ]
+        }
+      }
+    ]
+  }
+}

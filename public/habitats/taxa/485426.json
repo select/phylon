@@ -1,0 +1,72 @@
+{
+  "schemaVersion": 1,
+  "taxid": 485426,
+  "scientificName": "Millardia kathleenae",
+  "primarySource": "phylacine-1.2",
+  "geometryKind": "expert_polygon",
+  "bbox": [94, 20.03, 97, 23.26],
+  "centroid": [95.61, 21.51],
+  "summary": {
+    "areaKm2": 83621,
+    "bbox": [94, 20.03, 97, 23.26],
+    "centroid": [95.61, 21.51],
+    "realms": ["terrestrial"],
+    "realm": "terrestrial",
+    "iucnStatus": null,
+    "quality": "expert"
+  },
+  "provenance": {
+    "sources": [
+      {
+        "sourceId": "phylacine-1.2",
+        "role": "range",
+        "sourceName": "PHYLACINE 1.2.1 (Current Mammal Ranges)",
+        "shortLabel": "PHYLACINE 1.2",
+        "sourceUrl": "https://github.com/MegaPast2Future/PHYLACINE_1.2/blob/master/Data/Ranges/Current/Millardia_kathleenae.tif",
+        "license": "CC-BY-4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+        "datasetVersion": "1.2.1",
+        "fetchedAt": "2026-12-14",
+        "matchMethod": "exact_binomial",
+        "externalTaxonKey": "Millardia_kathleenae",
+        "matchedName": "Millardia kathleenae",
+        "granularity": "96.5 km Behrmann equal-area grid vectorized to WGS84",
+        "citation": "Faurby, S., Davis, M., Pedersen, R. Ø., Schowanek, S. D., Antonelli, A., & Svenning, J.-C. (2018). PHYLACINE 1.2: The Phylogenetic Atlas of Mammal Macroecology. Ecology, 99(11), 2626. [Millardia kathleenae; key: Millardia_kathleenae]"
+      }
+    ],
+    "method": "96.5 km Behrmann equal-area grid vectorized to WGS84",
+    "updated": "2026-12-14"
+  },
+  "range": {
+    "type": "FeatureCollection",
+    "features": [
+      {
+        "type": "Feature",
+        "properties": {
+          "presence": "native",
+          "origin": "native",
+          "sourceId": "phylacine-1.2",
+          "geometryKind": "expert_polygon"
+        },
+        "geometry": {
+          "type": "Polygon",
+          "coordinates": [
+            [
+              [94, 20.83],
+              [95, 20.83],
+              [95, 20.03],
+              [97, 20.03],
+              [97, 22.45],
+              [96, 22.45],
+              [96, 23.26],
+              [95, 23.26],
+              [95, 22.45],
+              [94, 22.45],
+              [94, 20.83]
+            ]
+          ]
+        }
+      }
+    ]
+  }
+}

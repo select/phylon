@@ -1,0 +1,186 @@
+{
+  "schemaVersion": 1,
+  "taxid": 37698,
+  "scientificName": "Isoodon macrourus",
+  "primarySource": "phylacine-1.2",
+  "geometryKind": "expert_polygon",
+  "bbox": [123, -34.17, 154, -7.43],
+  "centroid": [147.97, -22.31],
+  "summary": {
+    "areaKm2": 2060225,
+    "bbox": [123, -34.17, 154, -7.43],
+    "centroid": [147.97, -22.31],
+    "realms": ["terrestrial"],
+    "realm": "terrestrial",
+    "iucnStatus": null,
+    "quality": "expert"
+  },
+  "provenance": {
+    "sources": [
+      {
+        "sourceId": "phylacine-1.2",
+        "role": "range",
+        "sourceName": "PHYLACINE 1.2.1 (Current Mammal Ranges)",
+        "shortLabel": "PHYLACINE 1.2",
+        "sourceUrl": "https://github.com/MegaPast2Future/PHYLACINE_1.2/blob/master/Data/Ranges/Current/Isoodon_macrourus.tif",
+        "license": "CC-BY-4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+        "datasetVersion": "1.2.1",
+        "fetchedAt": "2026-12-14",
+        "matchMethod": "exact_binomial",
+        "externalTaxonKey": "Isoodon_macrourus",
+        "matchedName": "Isoodon macrourus",
+        "granularity": "96.5 km Behrmann equal-area grid vectorized to WGS84",
+        "citation": "Faurby, S., Davis, M., Pedersen, R. Ø., Schowanek, S. D., Antonelli, A., & Svenning, J.-C. (2018). PHYLACINE 1.2: The Phylogenetic Atlas of Mammal Macroecology. Ecology, 99(11), 2626. [Isoodon macrourus; key: Isoodon_macrourus]"
+      }
+    ],
+    "method": "96.5 km Behrmann equal-area grid vectorized to WGS84",
+    "updated": "2026-12-14"
+  },
+  "range": {
+    "type": "FeatureCollection",
+    "features": [
+      {
+        "type": "Feature",
+        "properties": {
+          "presence": "native",
+          "origin": "native",
+          "sourceId": "phylacine-1.2",
+          "geometryKind": "expert_polygon"
+        },
+        "geometry": {
+          "type": "MultiPolygon",
+          "coordinates": [
+            [
+              [
+                [123, -18.22],
+                [125, -18.22],
+                [125, -17.43],
+                [126, -17.43],
+                [126, -16.65],
+                [128, -16.65],
+                [128, -13.54],
+                [125, -13.54],
+                [125, -14.31],
+                [124, -14.31],
+                [124, -15.87],
+                [123, -15.87],
+                [123, -18.22]
+              ]
+            ],
+            [
+              [
+                [129, -15.09],
+                [133, -15.09],
+                [133, -15.87],
+                [135, -15.87],
+                [135, -16.65],
+                [136, -16.65],
+                [136, -17.43],
+                [140, -17.43],
+                [140, -16.65],
+                [139, -16.65],
+                [139, -15.87],
+                [138, -15.87],
+                [138, -15.09],
+                [136, -15.09],
+                [136, -14.31],
+                [137, -14.31],
+                [137, -11.23],
+                [133, -11.23],
+                [133, -10.47],
+                [130, -10.47],
+                [130, -12.77],
+                [129, -12.77],
+                [129, -15.09]
+              ]
+            ],
+            [
+              [
+                [139, -8.18],
+                [140, -8.18],
+                [140, -9.7],
+                [144, -9.7],
+                [144, -8.18],
+                [143, -8.18],
+                [143, -7.43],
+                [139, -7.43],
+                [139, -8.18]
+              ]
+            ],
+            [
+              [
+                [141, -16.65],
+                [144, -16.65],
+                [144, -17.43],
+                [143, -17.43],
+                [143, -20.61],
+                [144, -20.61],
+                [144, -21.42],
+                [146, -21.42],
+                [146, -22.22],
+                [147, -22.22],
+                [147, -26.34],
+                [148, -26.34],
+                [148, -27.19],
+                [150, -27.19],
+                [150, -28.03],
+                [151, -28.03],
+                [151, -29.75],
+                [150, -29.75],
+                [150, -30.62],
+                [151, -30.62],
+                [151, -31.49],
+                [150, -31.49],
+                [150, -34.17],
+                [152, -34.17],
+                [152, -33.27],
+                [153, -33.27],
+                [153, -31.49],
+                [154, -31.49],
+                [154, -23.86],
+                [152, -23.86],
+                [152, -23.04],
+                [151, -23.04],
+                [151, -21.42],
+                [150, -21.42],
+                [150, -20.61],
+                [149, -20.61],
+                [149, -19.02],
+                [147, -19.02],
+                [147, -16.65],
+                [146, -16.65],
+                [146, -14.31],
+                [145, -14.31],
+                [145, -13.54],
+                [144, -13.54],
+                [144, -11.23],
+                [143, -11.23],
+                [143, -10.47],
+                [142, -10.47],
+                [142, -11.23],
+                [141, -11.23],
+                [141, -16.65]
+              ]
+            ],
+            [
+              [
+                [147, -10.47],
+                [149, -10.47],
+                [149, -11.23],
+                [151, -11.23],
+                [151, -8.94],
+                [150, -8.94],
+                [150, -8.18],
+                [148, -8.18],
+                [148, -8.94],
+                [147, -8.94],
+                [147, -10.47]
+              ]
+            ]
+          ]
+        }
+      }
+    ]
+  }
+}

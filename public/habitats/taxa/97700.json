@@ -1,0 +1,135 @@
+{
+  "schemaVersion": 1,
+  "taxid": 97700,
+  "scientificName": "Quercus lobata",
+  "primarySource": "kew-wcvp-tdwg",
+  "geometryKind": "region_polygon",
+  "bbox": [-124.38, 32.54, -114.11, 42],
+  "centroid": [-119.6, 37.24],
+  "summary": {
+    "areaKm2": 403393,
+    "bbox": [-124.38, 32.54, -114.11, 42],
+    "centroid": [-119.6, 37.24],
+    "realms": ["terrestrial"],
+    "realm": "terrestrial",
+    "regions": ["California"],
+    "tdwgRegions": ["CAL"],
+    "iucnStatus": null,
+    "quality": "expert"
+  },
+  "provenance": {
+    "sources": [
+      {
+        "sourceId": "kew-wcvp-tdwg",
+        "role": "range",
+        "sourceName": "Kew World Checklist of Vascular Plants + TDWG WGSRPD Level 3",
+        "shortLabel": "Kew WCVP + TDWG",
+        "sourceUrl": "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:173674",
+        "license": "CC-BY-3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/3.0/",
+        "datasetVersion": "WCVP / WGSRPD Level 3",
+        "fetchedAt": "2026-12-14",
+        "matchMethod": "exact_binomial",
+        "externalTaxonKey": "173674",
+        "matchedName": "Quercus lobata",
+        "granularity": "TDWG Level 3 botanical countries",
+        "citation": "Govaerts, R., Nic Lughadha, E., Black, N., Turner, R., & Paton, A. (2021). The World Checklist of Vascular Plants. Scientific Data, 8, 215; Brummitt, R. K. (2001). World Geographical Scheme for Recording Plant Distributions (TDWG Level 3). [Quercus lobata; key: 173674]",
+        "notes": "1 native, 0 introduced TDWG L3 regions"
+      }
+    ],
+    "method": "TDWG Level 3 botanical countries",
+    "updated": "2026-12-14"
+  },
+  "range": {
+    "type": "FeatureCollection",
+    "features": [
+      {
+        "type": "Feature",
+        "properties": {
+          "presence": "native",
+          "origin": "native",
+          "sourceId": "kew-wcvp-tdwg",
+          "geometryKind": "region_polygon"
+        },
+        "geometry": {
+          "type": "MultiPolygon",
+          "coordinates": [
+            [
+              [
+                [-124.38, 40.45],
+                [-123.77, 39.7],
+                [-123.7, 38.93],
+                [-123.1, 38.46],
+                [-122.8, 38.09],
+                [-122.96, 38.24],
+                [-123, 38.01],
+                [-122.49, 37.83],
+                [-122.37, 38.16],
+                [-121.58, 38.12],
+                [-121.42, 38.01],
+                [-122.24, 38.06],
+                [-122.39, 37.96],
+                [-122.01, 37.47],
+                [-122.36, 37.61],
+                [-122.39, 37.82],
+                [-122.49, 37.52],
+                [-122.38, 37.2],
+                [-121.8, 36.88],
+                [-121.95, 36.59],
+                [-121.87, 36.31],
+                [-120.61, 35.14],
+                [-120.62, 34.64],
+                [-120.45, 34.45],
+                [-119.54, 34.41],
+                [-119.13, 34.11],
+                [-118.53, 34.05],
+                [-118.4, 33.75],
+                [-118.12, 33.76],
+                [-117.48, 33.33],
+                [-117.12, 32.54],
+                [-114.54, 32.73],
+                [-114.46, 32.97],
+                [-114.7, 33.09],
+                [-114.73, 33.4],
+                [-114.53, 33.56],
+                [-114.52, 33.96],
+                [-114.11, 34.28],
+                [-114.99, 35.29],
+                [-120, 39.01],
+                [-120, 42],
+                [-124.19, 42],
+                [-124.04, 41.42],
+                [-124.14, 40.81],
+                [-124.38, 40.45]
+              ]
+            ],
+            [
+              [
+                [-120.23, 34.01],
+                [-120.11, 33.91],
+                [-120, 33.99],
+                [-120.23, 34.01]
+              ]
+            ],
+            [
+              [
+                [-119.87, 34.08],
+                [-119.79, 33.97],
+                [-119.51, 34.04],
+                [-119.87, 34.08]
+              ]
+            ],
+            [
+              [
+                [-118.52, 33.48],
+                [-118.45, 33.33],
+                [-118.3, 33.31],
+                [-118.52, 33.48]
+              ]
+            ]
+          ]
+        }
+      }
+    ]
+  }
+}

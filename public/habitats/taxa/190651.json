@@ -1,0 +1,113 @@
+{
+  "schemaVersion": 1,
+  "taxid": 190651,
+  "scientificName": "Cercartetus concinnus",
+  "primarySource": "phylacine-1.2",
+  "geometryKind": "expert_polygon",
+  "bbox": [114, -37.89, 144, -29.75],
+  "centroid": [120.39, -32.2],
+  "summary": {
+    "areaKm2": 1039605,
+    "bbox": [114, -37.89, 144, -29.75],
+    "centroid": [120.39, -32.2],
+    "realms": ["terrestrial"],
+    "realm": "terrestrial",
+    "iucnStatus": null,
+    "quality": "expert"
+  },
+  "provenance": {
+    "sources": [
+      {
+        "sourceId": "phylacine-1.2",
+        "role": "range",
+        "sourceName": "PHYLACINE 1.2.1 (Current Mammal Ranges)",
+        "shortLabel": "PHYLACINE 1.2",
+        "sourceUrl": "https://github.com/MegaPast2Future/PHYLACINE_1.2/blob/master/Data/Ranges/Current/Cercartetus_concinnus.tif",
+        "license": "CC-BY-4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+        "datasetVersion": "1.2.1",
+        "fetchedAt": "2026-12-14",
+        "matchMethod": "exact_binomial",
+        "externalTaxonKey": "Cercartetus_concinnus",
+        "matchedName": "Cercartetus concinnus",
+        "granularity": "96.5 km Behrmann equal-area grid vectorized to WGS84",
+        "citation": "Faurby, S., Davis, M., Pedersen, R. Ø., Schowanek, S. D., Antonelli, A., & Svenning, J.-C. (2018). PHYLACINE 1.2: The Phylogenetic Atlas of Mammal Macroecology. Ecology, 99(11), 2626. [Cercartetus concinnus; key: Cercartetus_concinnus]"
+      }
+    ],
+    "method": "96.5 km Behrmann equal-area grid vectorized to WGS84",
+    "updated": "2026-12-14"
+  },
+  "range": {
+    "type": "FeatureCollection",
+    "features": [
+      {
+        "type": "Feature",
+        "properties": {
+          "presence": "native",
+          "origin": "native",
+          "sourceId": "phylacine-1.2",
+          "geometryKind": "expert_polygon"
+        },
+        "geometry": {
+          "type": "MultiPolygon",
+          "coordinates": [
+            [
+              [
+                [114, -34.17],
+                [115, -34.17],
+                [115, -35.09],
+                [120, -35.09],
+                [120, -34.17],
+                [124, -34.17],
+                [124, -33.27],
+                [126, -33.27],
+                [126, -32.38],
+                [129, -32.38],
+                [129, -31.49],
+                [130, -31.49],
+                [130, -30.62],
+                [128, -30.62],
+                [128, -31.49],
+                [125, -31.49],
+                [125, -30.62],
+                [124, -30.62],
+                [124, -29.75],
+                [115, -29.75],
+                [115, -33.27],
+                [114, -33.27],
+                [114, -34.17]
+              ]
+            ],
+            [
+              [
+                [131, -32.38],
+                [134, -32.38],
+                [134, -34.17],
+                [135, -34.17],
+                [135, -35.09],
+                [136, -35.09],
+                [136, -36.01],
+                [139, -36.01],
+                [139, -37.89],
+                [141, -37.89],
+                [141, -36.94],
+                [143, -36.94],
+                [143, -35.09],
+                [144, -35.09],
+                [144, -32.38],
+                [142, -32.38],
+                [142, -33.27],
+                [139, -33.27],
+                [139, -31.49],
+                [135, -31.49],
+                [135, -30.62],
+                [131, -30.62],
+                [131, -32.38]
+              ]
+            ]
+          ]
+        }
+      }
+    ]
+  }
+}

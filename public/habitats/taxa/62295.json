@@ -1,0 +1,90 @@
+{
+  "schemaVersion": 1,
+  "taxid": 62295,
+  "scientificName": "Mogera wogura",
+  "primarySource": "phylacine-1.2",
+  "geometryKind": "expert_polygon",
+  "bbox": [128, 29.99, 140, 37.2],
+  "centroid": [133.46, 33.89],
+  "summary": {
+    "areaKm2": 417173,
+    "bbox": [128, 29.99, 140, 37.2],
+    "centroid": [133.46, 33.89],
+    "realms": ["terrestrial"],
+    "realm": "terrestrial",
+    "iucnStatus": null,
+    "quality": "expert"
+  },
+  "provenance": {
+    "sources": [
+      {
+        "sourceId": "phylacine-1.2",
+        "role": "range",
+        "sourceName": "PHYLACINE 1.2.1 (Current Mammal Ranges)",
+        "shortLabel": "PHYLACINE 1.2",
+        "sourceUrl": "https://github.com/MegaPast2Future/PHYLACINE_1.2/blob/master/Data/Ranges/Current/Mogera_wogura.tif",
+        "license": "CC-BY-4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+        "datasetVersion": "1.2.1",
+        "fetchedAt": "2026-12-14",
+        "matchMethod": "exact_binomial",
+        "externalTaxonKey": "Mogera_wogura",
+        "matchedName": "Mogera wogura",
+        "granularity": "96.5 km Behrmann equal-area grid vectorized to WGS84",
+        "citation": "Faurby, S., Davis, M., Pedersen, R. Ø., Schowanek, S. D., Antonelli, A., & Svenning, J.-C. (2018). PHYLACINE 1.2: The Phylogenetic Atlas of Mammal Macroecology. Ecology, 99(11), 2626. [Mogera wogura; key: Mogera_wogura]"
+      }
+    ],
+    "method": "96.5 km Behrmann equal-area grid vectorized to WGS84",
+    "updated": "2026-12-14"
+  },
+  "range": {
+    "type": "FeatureCollection",
+    "features": [
+      {
+        "type": "Feature",
+        "properties": {
+          "presence": "native",
+          "origin": "native",
+          "sourceId": "phylacine-1.2",
+          "geometryKind": "expert_polygon"
+        },
+        "geometry": {
+          "type": "Polygon",
+          "coordinates": [
+            [
+              [128, 31.74],
+              [130, 31.74],
+              [130, 29.99],
+              [132, 29.99],
+              [132, 31.74],
+              [134, 31.74],
+              [134, 32.62],
+              [135, 32.62],
+              [135, 33.52],
+              [139, 33.52],
+              [139, 34.42],
+              [140, 34.42],
+              [140, 35.34],
+              [139, 35.34],
+              [139, 36.26],
+              [137, 36.26],
+              [137, 37.2],
+              [136, 37.2],
+              [136, 36.26],
+              [132, 36.26],
+              [132, 35.34],
+              [131, 35.34],
+              [131, 34.42],
+              [130, 34.42],
+              [130, 35.34],
+              [129, 35.34],
+              [129, 33.52],
+              [128, 33.52],
+              [128, 31.74]
+            ]
+          ]
+        }
+      }
+    ]
+  }
+}

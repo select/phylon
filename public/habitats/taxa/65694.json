@@ -1,0 +1,124 @@
+{
+  "schemaVersion": 1,
+  "taxid": 65694,
+  "scientificName": "Crocidura sibirica",
+  "primarySource": "phylacine-1.2",
+  "geometryKind": "expert_polygon",
+  "bbox": [74, 35.34, 121, 60.08],
+  "centroid": [95.6, 47.92],
+  "summary": {
+    "areaKm2": 6666000,
+    "bbox": [74, 35.34, 121, 60.08],
+    "centroid": [95.6, 47.92],
+    "realms": ["terrestrial"],
+    "realm": "terrestrial",
+    "iucnStatus": null,
+    "quality": "expert"
+  },
+  "provenance": {
+    "sources": [
+      {
+        "sourceId": "phylacine-1.2",
+        "role": "range",
+        "sourceName": "PHYLACINE 1.2.1 (Current Mammal Ranges)",
+        "shortLabel": "PHYLACINE 1.2",
+        "sourceUrl": "https://github.com/MegaPast2Future/PHYLACINE_1.2/blob/master/Data/Ranges/Current/Crocidura_sibirica.tif",
+        "license": "CC-BY-4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+        "datasetVersion": "1.2.1",
+        "fetchedAt": "2026-12-14",
+        "matchMethod": "exact_binomial",
+        "externalTaxonKey": "Crocidura_sibirica",
+        "matchedName": "Crocidura sibirica",
+        "granularity": "96.5 km Behrmann equal-area grid vectorized to WGS84",
+        "citation": "Faurby, S., Davis, M., Pedersen, R. Ø., Schowanek, S. D., Antonelli, A., & Svenning, J.-C. (2018). PHYLACINE 1.2: The Phylogenetic Atlas of Mammal Macroecology. Ecology, 99(11), 2626. [Crocidura sibirica; key: Crocidura_sibirica]"
+      }
+    ],
+    "method": "96.5 km Behrmann equal-area grid vectorized to WGS84",
+    "updated": "2026-12-14"
+  },
+  "range": {
+    "type": "FeatureCollection",
+    "features": [
+      {
+        "type": "Feature",
+        "properties": {
+          "presence": "native",
+          "origin": "native",
+          "sourceId": "phylacine-1.2",
+          "geometryKind": "expert_polygon"
+        },
+        "geometry": {
+          "type": "Polygon",
+          "coordinates": [
+            [
+              [74, 39.11],
+              [75, 39.11],
+              [75, 37.2],
+              [76, 37.2],
+              [76, 36.26],
+              [77, 36.26],
+              [77, 35.34],
+              [83, 35.34],
+              [83, 36.26],
+              [86, 36.26],
+              [86, 37.2],
+              [88, 37.2],
+              [88, 38.15],
+              [92, 38.15],
+              [92, 39.11],
+              [105, 39.11],
+              [105, 40.09],
+              [111, 40.09],
+              [111, 41.07],
+              [114, 41.07],
+              [114, 42.08],
+              [117, 42.08],
+              [117, 43.1],
+              [119, 43.1],
+              [119, 44.14],
+              [120, 44.14],
+              [120, 45.19],
+              [121, 45.19],
+              [121, 47.36],
+              [120, 47.36],
+              [120, 49.63],
+              [119, 49.63],
+              [119, 50.8],
+              [118, 50.8],
+              [118, 52.01],
+              [117, 52.01],
+              [117, 53.24],
+              [116, 53.24],
+              [116, 54.52],
+              [114, 54.52],
+              [114, 55.83],
+              [111, 55.83],
+              [111, 57.19],
+              [105, 57.19],
+              [105, 58.61],
+              [90, 58.61],
+              [90, 60.08],
+              [84, 60.08],
+              [84, 58.61],
+              [81, 58.61],
+              [81, 57.19],
+              [79, 57.19],
+              [79, 52.01],
+              [78, 52.01],
+              [78, 49.63],
+              [77, 49.63],
+              [77, 47.36],
+              [76, 47.36],
+              [76, 46.27],
+              [75, 46.27],
+              [75, 45.19],
+              [74, 45.19],
+              [74, 39.11]
+            ]
+          ]
+        }
+      }
+    ]
+  }
+}

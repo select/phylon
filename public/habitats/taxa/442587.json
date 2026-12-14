@@ -1,0 +1,126 @@
+{
+  "schemaVersion": 1,
+  "taxid": 442587,
+  "scientificName": "Melomys rufescens",
+  "primarySource": "phylacine-1.2",
+  "geometryKind": "expert_polygon",
+  "bbox": [130, -11.23, 154, 0.1],
+  "centroid": [141.97, -5.24],
+  "summary": {
+    "areaKm2": 1475424,
+    "bbox": [130, -11.23, 154, 0.1],
+    "centroid": [141.97, -5.24],
+    "realms": ["terrestrial"],
+    "realm": "terrestrial",
+    "iucnStatus": null,
+    "quality": "expert"
+  },
+  "provenance": {
+    "sources": [
+      {
+        "sourceId": "phylacine-1.2",
+        "role": "range",
+        "sourceName": "PHYLACINE 1.2.1 (Current Mammal Ranges)",
+        "shortLabel": "PHYLACINE 1.2",
+        "sourceUrl": "https://github.com/MegaPast2Future/PHYLACINE_1.2/blob/master/Data/Ranges/Current/Melomys_rufescens.tif",
+        "license": "CC-BY-4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+        "datasetVersion": "1.2.1",
+        "fetchedAt": "2026-12-14",
+        "matchMethod": "exact_binomial",
+        "externalTaxonKey": "Melomys_rufescens",
+        "matchedName": "Melomys rufescens",
+        "granularity": "96.5 km Behrmann equal-area grid vectorized to WGS84",
+        "citation": "Faurby, S., Davis, M., Pedersen, R. Ø., Schowanek, S. D., Antonelli, A., & Svenning, J.-C. (2018). PHYLACINE 1.2: The Phylogenetic Atlas of Mammal Macroecology. Ecology, 99(11), 2626. [Melomys rufescens; key: Melomys_rufescens]"
+      }
+    ],
+    "method": "96.5 km Behrmann equal-area grid vectorized to WGS84",
+    "updated": "2026-12-14"
+  },
+  "range": {
+    "type": "FeatureCollection",
+    "features": [
+      {
+        "type": "Feature",
+        "properties": {
+          "presence": "native",
+          "origin": "native",
+          "sourceId": "phylacine-1.2",
+          "geometryKind": "expert_polygon"
+        },
+        "geometry": {
+          "type": "Polygon",
+          "coordinates": [
+            [
+              [130, -2.15],
+              [131, -2.15],
+              [131, -3.65],
+              [132, -3.65],
+              [132, -4.41],
+              [135, -4.41],
+              [135, -5.16],
+              [137, -5.16],
+              [137, -5.91],
+              [138, -5.91],
+              [138, -7.43],
+              [137, -7.43],
+              [137, -8.94],
+              [139, -8.94],
+              [139, -8.18],
+              [140, -8.18],
+              [140, -9.7],
+              [144, -9.7],
+              [144, -8.18],
+              [146, -8.18],
+              [146, -9.7],
+              [147, -9.7],
+              [147, -10.47],
+              [149, -10.47],
+              [149, -11.23],
+              [151, -11.23],
+              [151, -8.94],
+              [150, -8.94],
+              [150, -8.18],
+              [149, -8.18],
+              [149, -7.43],
+              [148, -7.43],
+              [148, -6.67],
+              [152, -6.67],
+              [152, -5.91],
+              [153, -5.91],
+              [153, -5.16],
+              [154, -5.16],
+              [154, -3.65],
+              [153, -3.65],
+              [153, -2.9],
+              [152, -2.9],
+              [152, -2.15],
+              [150, -2.15],
+              [150, -2.9],
+              [151, -2.9],
+              [151, -4.41],
+              [149, -4.41],
+              [149, -5.16],
+              [147, -5.16],
+              [147, -4.41],
+              [146, -4.41],
+              [146, -3.65],
+              [145, -3.65],
+              [145, -2.9],
+              [142, -2.9],
+              [142, -2.15],
+              [140, -2.15],
+              [140, -1.4],
+              [135, -1.4],
+              [135, -0.65],
+              [134, -0.65],
+              [134, 0.1],
+              [130, 0.1],
+              [130, -2.15]
+            ]
+          ]
+        }
+      }
+    ]
+  }
+}

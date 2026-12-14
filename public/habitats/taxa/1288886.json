@@ -1,0 +1,77 @@
+{
+  "schemaVersion": 1,
+  "taxid": 1288886,
+  "scientificName": "Pteropus faunulus",
+  "primarySource": "phylacine-1.2",
+  "geometryKind": "expert_polygon",
+  "bbox": [92, 7.63, 94, 9.91],
+  "centroid": [92.5, 9.15],
+  "summary": {
+    "areaKm2": 27859,
+    "bbox": [92, 7.63, 94, 9.91],
+    "centroid": [92.5, 9.15],
+    "realms": ["terrestrial"],
+    "realm": "terrestrial",
+    "iucnStatus": null,
+    "quality": "expert"
+  },
+  "provenance": {
+    "sources": [
+      {
+        "sourceId": "phylacine-1.2",
+        "role": "range",
+        "sourceName": "PHYLACINE 1.2.1 (Current Mammal Ranges)",
+        "shortLabel": "PHYLACINE 1.2",
+        "sourceUrl": "https://github.com/MegaPast2Future/PHYLACINE_1.2/blob/master/Data/Ranges/Current/Pteropus_faunulus.tif",
+        "license": "CC-BY-4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+        "datasetVersion": "1.2.1",
+        "fetchedAt": "2026-12-14",
+        "matchMethod": "exact_binomial",
+        "externalTaxonKey": "Pteropus_faunulus",
+        "matchedName": "Pteropus faunulus",
+        "granularity": "96.5 km Behrmann equal-area grid vectorized to WGS84",
+        "citation": "Faurby, S., Davis, M., Pedersen, R. Ø., Schowanek, S. D., Antonelli, A., & Svenning, J.-C. (2018). PHYLACINE 1.2: The Phylogenetic Atlas of Mammal Macroecology. Ecology, 99(11), 2626. [Pteropus faunulus; key: Pteropus_faunulus]"
+      }
+    ],
+    "method": "96.5 km Behrmann equal-area grid vectorized to WGS84",
+    "updated": "2026-12-14"
+  },
+  "range": {
+    "type": "FeatureCollection",
+    "features": [
+      {
+        "type": "Feature",
+        "properties": {
+          "presence": "native",
+          "origin": "native",
+          "sourceId": "phylacine-1.2",
+          "geometryKind": "expert_polygon"
+        },
+        "geometry": {
+          "type": "MultiPolygon",
+          "coordinates": [
+            [
+              [
+                [92, 8.39],
+                [93, 8.39],
+                [93, 9.91],
+                [92, 9.91],
+                [92, 8.39]
+              ]
+            ],
+            [
+              [
+                [93, 7.63],
+                [94, 7.63],
+                [94, 8.39],
+                [93, 8.39],
+                [93, 7.63]
+              ]
+            ]
+          ]
+        }
+      }
+    ]
+  }
+}

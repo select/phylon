@@ -1,0 +1,86 @@
+{
+  "schemaVersion": 1,
+  "taxid": 384635,
+  "scientificName": "Myotis grisescens",
+  "primarySource": "phylacine-1.2",
+  "geometryKind": "expert_polygon",
+  "bbox": [-94, 29.99, -79, 41.07],
+  "centroid": [-86.49, 36.14],
+  "summary": {
+    "areaKm2": 1095567,
+    "bbox": [-94, 29.99, -79, 41.07],
+    "centroid": [-86.49, 36.14],
+    "realms": ["terrestrial"],
+    "realm": "terrestrial",
+    "iucnStatus": null,
+    "quality": "expert"
+  },
+  "provenance": {
+    "sources": [
+      {
+        "sourceId": "phylacine-1.2",
+        "role": "range",
+        "sourceName": "PHYLACINE 1.2.1 (Current Mammal Ranges)",
+        "shortLabel": "PHYLACINE 1.2",
+        "sourceUrl": "https://github.com/MegaPast2Future/PHYLACINE_1.2/blob/master/Data/Ranges/Current/Myotis_grisescens.tif",
+        "license": "CC-BY-4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+        "datasetVersion": "1.2.1",
+        "fetchedAt": "2026-12-14",
+        "matchMethod": "exact_binomial",
+        "externalTaxonKey": "Myotis_grisescens",
+        "matchedName": "Myotis grisescens",
+        "granularity": "96.5 km Behrmann equal-area grid vectorized to WGS84",
+        "citation": "Faurby, S., Davis, M., Pedersen, R. Ø., Schowanek, S. D., Antonelli, A., & Svenning, J.-C. (2018). PHYLACINE 1.2: The Phylogenetic Atlas of Mammal Macroecology. Ecology, 99(11), 2626. [Myotis grisescens; key: Myotis_grisescens]"
+      }
+    ],
+    "method": "96.5 km Behrmann equal-area grid vectorized to WGS84",
+    "updated": "2026-12-14"
+  },
+  "range": {
+    "type": "FeatureCollection",
+    "features": [
+      {
+        "type": "Feature",
+        "properties": {
+          "presence": "native",
+          "origin": "native",
+          "sourceId": "phylacine-1.2",
+          "geometryKind": "expert_polygon"
+        },
+        "geometry": {
+          "type": "Polygon",
+          "coordinates": [
+            [
+              [-94, 36.26],
+              [-93, 36.26],
+              [-93, 34.42],
+              [-91, 34.42],
+              [-91, 33.52],
+              [-89, 33.52],
+              [-89, 30.86],
+              [-88, 30.86],
+              [-88, 29.99],
+              [-83, 29.99],
+              [-83, 34.42],
+              [-80, 34.42],
+              [-80, 35.34],
+              [-79, 35.34],
+              [-79, 38.15],
+              [-80, 38.15],
+              [-80, 40.09],
+              [-88, 40.09],
+              [-88, 41.07],
+              [-92, 41.07],
+              [-92, 40.09],
+              [-93, 40.09],
+              [-93, 38.15],
+              [-94, 38.15],
+              [-94, 36.26]
+            ]
+          ]
+        }
+      }
+    ]
+  }
+}

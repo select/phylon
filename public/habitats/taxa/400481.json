@@ -1,0 +1,84 @@
+{
+  "schemaVersion": 1,
+  "taxid": 400481,
+  "scientificName": "Antechinus agilis",
+  "primarySource": "phylacine-1.2",
+  "geometryKind": "expert_polygon",
+  "bbox": [140, -39.82, 151, -33.27],
+  "centroid": [146.25, -36.78],
+  "summary": {
+    "areaKm2": 362369,
+    "bbox": [140, -39.82, 151, -33.27],
+    "centroid": [146.25, -36.78],
+    "realms": ["terrestrial"],
+    "realm": "terrestrial",
+    "iucnStatus": null,
+    "quality": "expert"
+  },
+  "provenance": {
+    "sources": [
+      {
+        "sourceId": "phylacine-1.2",
+        "role": "range",
+        "sourceName": "PHYLACINE 1.2.1 (Current Mammal Ranges)",
+        "shortLabel": "PHYLACINE 1.2",
+        "sourceUrl": "https://github.com/MegaPast2Future/PHYLACINE_1.2/blob/master/Data/Ranges/Current/Antechinus_agilis.tif",
+        "license": "CC-BY-4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+        "datasetVersion": "1.2.1",
+        "fetchedAt": "2026-12-14",
+        "matchMethod": "exact_binomial",
+        "externalTaxonKey": "Antechinus_agilis",
+        "matchedName": "Antechinus agilis",
+        "granularity": "96.5 km Behrmann equal-area grid vectorized to WGS84",
+        "citation": "Faurby, S., Davis, M., Pedersen, R. Ø., Schowanek, S. D., Antonelli, A., & Svenning, J.-C. (2018). PHYLACINE 1.2: The Phylogenetic Atlas of Mammal Macroecology. Ecology, 99(11), 2626. [Antechinus agilis; key: Antechinus_agilis]"
+      }
+    ],
+    "method": "96.5 km Behrmann equal-area grid vectorized to WGS84",
+    "updated": "2026-12-14"
+  },
+  "range": {
+    "type": "FeatureCollection",
+    "features": [
+      {
+        "type": "Feature",
+        "properties": {
+          "presence": "native",
+          "origin": "native",
+          "sourceId": "phylacine-1.2",
+          "geometryKind": "expert_polygon"
+        },
+        "geometry": {
+          "type": "Polygon",
+          "coordinates": [
+            [
+              [140, -37.89],
+              [141, -37.89],
+              [141, -38.85],
+              [146, -38.85],
+              [146, -39.82],
+              [147, -39.82],
+              [147, -38.85],
+              [148, -38.85],
+              [148, -37.89],
+              [151, -37.89],
+              [151, -35.09],
+              [150, -35.09],
+              [150, -33.27],
+              [148, -33.27],
+              [148, -34.17],
+              [147, -34.17],
+              [147, -35.09],
+              [146, -35.09],
+              [146, -36.01],
+              [141, -36.01],
+              [141, -36.94],
+              [140, -36.94],
+              [140, -37.89]
+            ]
+          ]
+        }
+      }
+    ]
+  }
+}

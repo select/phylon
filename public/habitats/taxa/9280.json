@@ -1,0 +1,215 @@
+{
+  "schemaVersion": 1,
+  "taxid": 9280,
+  "scientificName": "Dasyurus hallucatus",
+  "primarySource": "phylacine-1.2",
+  "geometryKind": "expert_polygon",
+  "bbox": [114, -26.34, 153, -10.47],
+  "centroid": [117.86, -21.6],
+  "summary": {
+    "areaKm2": 909379,
+    "bbox": [114, -26.34, 153, -10.47],
+    "centroid": [117.86, -21.6],
+    "realms": ["terrestrial"],
+    "realm": "terrestrial",
+    "iucnStatus": null,
+    "quality": "expert"
+  },
+  "provenance": {
+    "sources": [
+      {
+        "sourceId": "phylacine-1.2",
+        "role": "range",
+        "sourceName": "PHYLACINE 1.2.1 (Current Mammal Ranges)",
+        "shortLabel": "PHYLACINE 1.2",
+        "sourceUrl": "https://github.com/MegaPast2Future/PHYLACINE_1.2/blob/master/Data/Ranges/Current/Dasyurus_hallucatus.tif",
+        "license": "CC-BY-4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+        "datasetVersion": "1.2.1",
+        "fetchedAt": "2026-12-14",
+        "matchMethod": "exact_binomial",
+        "externalTaxonKey": "Dasyurus_hallucatus",
+        "matchedName": "Dasyurus hallucatus",
+        "granularity": "96.5 km Behrmann equal-area grid vectorized to WGS84",
+        "citation": "Faurby, S., Davis, M., Pedersen, R. Ø., Schowanek, S. D., Antonelli, A., & Svenning, J.-C. (2018). PHYLACINE 1.2: The Phylogenetic Atlas of Mammal Macroecology. Ecology, 99(11), 2626. [Dasyurus hallucatus; key: Dasyurus_hallucatus]"
+      }
+    ],
+    "method": "96.5 km Behrmann equal-area grid vectorized to WGS84",
+    "updated": "2026-12-14"
+  },
+  "range": {
+    "type": "FeatureCollection",
+    "features": [
+      {
+        "type": "Feature",
+        "properties": {
+          "presence": "native",
+          "origin": "native",
+          "sourceId": "phylacine-1.2",
+          "geometryKind": "expert_polygon"
+        },
+        "geometry": {
+          "type": "MultiPolygon",
+          "coordinates": [
+            [
+              [
+                [114, -23.04],
+                [121, -23.04],
+                [121, -22.22],
+                [122, -22.22],
+                [122, -21.42],
+                [121, -21.42],
+                [121, -20.61],
+                [120, -20.61],
+                [120, -19.81],
+                [116, -19.81],
+                [116, -20.61],
+                [115, -20.61],
+                [115, -21.42],
+                [114, -21.42],
+                [114, -23.04]
+              ]
+            ],
+            [
+              [
+                [123, -17.43],
+                [125, -17.43],
+                [125, -16.65],
+                [126, -16.65],
+                [126, -15.87],
+                [127, -15.87],
+                [127, -13.54],
+                [125, -13.54],
+                [125, -14.31],
+                [124, -14.31],
+                [124, -15.87],
+                [123, -15.87],
+                [123, -17.43]
+              ]
+            ],
+            [
+              [
+                [129, -15.09],
+                [131, -15.09],
+                [131, -14.31],
+                [132, -14.31],
+                [132, -13.54],
+                [133, -13.54],
+                [133, -12.77],
+                [134, -12.77],
+                [134, -11.23],
+                [133, -11.23],
+                [133, -10.47],
+                [131, -10.47],
+                [131, -12],
+                [130, -12],
+                [130, -12.77],
+                [129, -12.77],
+                [129, -15.09]
+              ]
+            ],
+            [
+              [
+                [136, -15.87],
+                [138, -15.87],
+                [138, -15.09],
+                [136, -15.09],
+                [136, -15.87]
+              ]
+            ],
+            [
+              [
+                [136, -14.31],
+                [137, -14.31],
+                [137, -12.77],
+                [136, -12.77],
+                [136, -14.31]
+              ]
+            ],
+            [
+              [
+                [136, -12],
+                [137, -12],
+                [137, -10.47],
+                [136, -10.47],
+                [136, -12]
+              ]
+            ],
+            [
+              [
+                [137, -17.43],
+                [138, -17.43],
+                [138, -16.65],
+                [137, -16.65],
+                [137, -17.43]
+              ]
+            ],
+            [
+              [
+                [143, -14.31],
+                [144, -14.31],
+                [144, -12.77],
+                [143, -12.77],
+                [143, -14.31]
+              ]
+            ],
+            [
+              [
+                [144, -17.43],
+                [145, -17.43],
+                [145, -19.81],
+                [146, -19.81],
+                [146, -20.61],
+                [147, -20.61],
+                [147, -21.42],
+                [148, -21.42],
+                [148, -22.22],
+                [150, -22.22],
+                [150, -20.61],
+                [149, -20.61],
+                [149, -19.02],
+                [147, -19.02],
+                [147, -16.65],
+                [146, -16.65],
+                [146, -15.09],
+                [144, -15.09],
+                [144, -17.43]
+              ]
+            ],
+            [
+              [
+                [147, -24.68],
+                [149, -24.68],
+                [149, -23.04],
+                [148, -23.04],
+                [148, -22.22],
+                [147, -22.22],
+                [147, -24.68]
+              ]
+            ],
+            [
+              [
+                [150, -23.86],
+                [151, -23.86],
+                [151, -22.22],
+                [150, -22.22],
+                [150, -23.86]
+              ]
+            ],
+            [
+              [
+                [151, -25.51],
+                [152, -25.51],
+                [152, -26.34],
+                [153, -26.34],
+                [153, -24.68],
+                [151, -24.68],
+                [151, -25.51]
+              ]
+            ]
+          ]
+        }
+      }
+    ]
+  }
+}

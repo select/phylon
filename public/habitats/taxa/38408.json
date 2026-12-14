@@ -1,0 +1,78 @@
+{
+  "schemaVersion": 1,
+  "taxid": 38408,
+  "scientificName": "Perognathus amplus",
+  "primarySource": "phylacine-1.2",
+  "geometryKind": "expert_polygon",
+  "bbox": [-115, 28.27, -110, 37.2],
+  "centroid": [-112.5, 33.08],
+  "summary": {
+    "areaKm2": 287448,
+    "bbox": [-115, 28.27, -110, 37.2],
+    "centroid": [-112.5, 33.08],
+    "realms": ["terrestrial"],
+    "realm": "terrestrial",
+    "iucnStatus": null,
+    "quality": "expert"
+  },
+  "provenance": {
+    "sources": [
+      {
+        "sourceId": "phylacine-1.2",
+        "role": "range",
+        "sourceName": "PHYLACINE 1.2.1 (Current Mammal Ranges)",
+        "shortLabel": "PHYLACINE 1.2",
+        "sourceUrl": "https://github.com/MegaPast2Future/PHYLACINE_1.2/blob/master/Data/Ranges/Current/Perognathus_amplus.tif",
+        "license": "CC-BY-4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+        "datasetVersion": "1.2.1",
+        "fetchedAt": "2026-12-14",
+        "matchMethod": "exact_binomial",
+        "externalTaxonKey": "Perognathus_amplus",
+        "matchedName": "Perognathus amplus",
+        "granularity": "96.5 km Behrmann equal-area grid vectorized to WGS84",
+        "citation": "Faurby, S., Davis, M., Pedersen, R. Ø., Schowanek, S. D., Antonelli, A., & Svenning, J.-C. (2018). PHYLACINE 1.2: The Phylogenetic Atlas of Mammal Macroecology. Ecology, 99(11), 2626. [Perognathus amplus; key: Perognathus_amplus]"
+      }
+    ],
+    "method": "96.5 km Behrmann equal-area grid vectorized to WGS84",
+    "updated": "2026-12-14"
+  },
+  "range": {
+    "type": "FeatureCollection",
+    "features": [
+      {
+        "type": "Feature",
+        "properties": {
+          "presence": "native",
+          "origin": "native",
+          "sourceId": "phylacine-1.2",
+          "geometryKind": "expert_polygon"
+        },
+        "geometry": {
+          "type": "Polygon",
+          "coordinates": [
+            [
+              [-115, 31.74],
+              [-114, 31.74],
+              [-114, 29.99],
+              [-113, 29.99],
+              [-113, 28.27],
+              [-112, 28.27],
+              [-112, 30.86],
+              [-110, 30.86],
+              [-110, 35.34],
+              [-111, 35.34],
+              [-111, 37.2],
+              [-112, 37.2],
+              [-112, 34.42],
+              [-113, 34.42],
+              [-113, 36.26],
+              [-115, 36.26],
+              [-115, 31.74]
+            ]
+          ]
+        }
+      }
+    ]
+  }
+}

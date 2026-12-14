@@ -1,0 +1,106 @@
+{
+  "schemaVersion": 1,
+  "taxid": 93157,
+  "scientificName": "Marmota baibacina",
+  "primarySource": "phylacine-1.2",
+  "geometryKind": "expert_polygon",
+  "bbox": [71, 40.09, 92, 57.19],
+  "centroid": [82.83, 48.19],
+  "summary": {
+    "areaKm2": 1206331,
+    "bbox": [71, 40.09, 92, 57.19],
+    "centroid": [82.83, 48.19],
+    "realms": ["terrestrial"],
+    "realm": "terrestrial",
+    "iucnStatus": null,
+    "quality": "expert"
+  },
+  "provenance": {
+    "sources": [
+      {
+        "sourceId": "phylacine-1.2",
+        "role": "range",
+        "sourceName": "PHYLACINE 1.2.1 (Current Mammal Ranges)",
+        "shortLabel": "PHYLACINE 1.2",
+        "sourceUrl": "https://github.com/MegaPast2Future/PHYLACINE_1.2/blob/master/Data/Ranges/Current/Marmota_baibacina.tif",
+        "license": "CC-BY-4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+        "datasetVersion": "1.2.1",
+        "fetchedAt": "2026-12-14",
+        "matchMethod": "exact_binomial",
+        "externalTaxonKey": "Marmota_baibacina",
+        "matchedName": "Marmota baibacina",
+        "granularity": "96.5 km Behrmann equal-area grid vectorized to WGS84",
+        "citation": "Faurby, S., Davis, M., Pedersen, R. Ø., Schowanek, S. D., Antonelli, A., & Svenning, J.-C. (2018). PHYLACINE 1.2: The Phylogenetic Atlas of Mammal Macroecology. Ecology, 99(11), 2626. [Marmota baibacina; key: Marmota_baibacina]"
+      }
+    ],
+    "method": "96.5 km Behrmann equal-area grid vectorized to WGS84",
+    "updated": "2026-12-14"
+  },
+  "range": {
+    "type": "FeatureCollection",
+    "features": [
+      {
+        "type": "Feature",
+        "properties": {
+          "presence": "native",
+          "origin": "native",
+          "sourceId": "phylacine-1.2",
+          "geometryKind": "expert_polygon"
+        },
+        "geometry": {
+          "type": "Polygon",
+          "coordinates": [
+            [
+              [71, 42.08],
+              [73, 42.08],
+              [73, 41.07],
+              [74, 41.07],
+              [74, 40.09],
+              [79, 40.09],
+              [79, 41.07],
+              [81, 41.07],
+              [81, 44.14],
+              [83, 44.14],
+              [83, 45.19],
+              [87, 45.19],
+              [87, 46.27],
+              [92, 46.27],
+              [92, 49.63],
+              [91, 49.63],
+              [91, 50.8],
+              [90, 50.8],
+              [90, 52.01],
+              [89, 52.01],
+              [89, 54.52],
+              [87, 54.52],
+              [87, 57.19],
+              [84, 57.19],
+              [84, 55.83],
+              [82, 55.83],
+              [82, 54.52],
+              [81, 54.52],
+              [81, 53.24],
+              [83, 53.24],
+              [83, 52.01],
+              [82, 52.01],
+              [82, 50.8],
+              [81, 50.8],
+              [81, 49.63],
+              [78, 49.63],
+              [78, 48.48],
+              [74, 48.48],
+              [74, 46.27],
+              [80, 46.27],
+              [80, 45.19],
+              [77, 45.19],
+              [77, 43.1],
+              [71, 43.1],
+              [71, 42.08]
+            ]
+          ]
+        }
+      }
+    ]
+  }
+}

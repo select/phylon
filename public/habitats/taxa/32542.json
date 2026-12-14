@@ -1,0 +1,72 @@
+{
+  "schemaVersion": 1,
+  "taxid": 32542,
+  "scientificName": "Dasycercus cristicauda",
+  "primarySource": "phylacine-1.2",
+  "geometryKind": "expert_polygon",
+  "bbox": [133, -28.03, 138, -23.86],
+  "centroid": [135.59, -25.87],
+  "summary": {
+    "areaKm2": 204114,
+    "bbox": [133, -28.03, 138, -23.86],
+    "centroid": [135.59, -25.87],
+    "realms": ["terrestrial"],
+    "realm": "terrestrial",
+    "iucnStatus": null,
+    "quality": "expert"
+  },
+  "provenance": {
+    "sources": [
+      {
+        "sourceId": "phylacine-1.2",
+        "role": "range",
+        "sourceName": "PHYLACINE 1.2.1 (Current Mammal Ranges)",
+        "shortLabel": "PHYLACINE 1.2",
+        "sourceUrl": "https://github.com/MegaPast2Future/PHYLACINE_1.2/blob/master/Data/Ranges/Current/Dasycercus_cristicauda.tif",
+        "license": "CC-BY-4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+        "datasetVersion": "1.2.1",
+        "fetchedAt": "2026-12-14",
+        "matchMethod": "exact_binomial",
+        "externalTaxonKey": "Dasycercus_cristicauda",
+        "matchedName": "Dasycercus cristicauda",
+        "granularity": "96.5 km Behrmann equal-area grid vectorized to WGS84",
+        "citation": "Faurby, S., Davis, M., Pedersen, R. Ø., Schowanek, S. D., Antonelli, A., & Svenning, J.-C. (2018). PHYLACINE 1.2: The Phylogenetic Atlas of Mammal Macroecology. Ecology, 99(11), 2626. [Dasycercus cristicauda; key: Dasycercus_cristicauda]"
+      }
+    ],
+    "method": "96.5 km Behrmann equal-area grid vectorized to WGS84",
+    "updated": "2026-12-14"
+  },
+  "range": {
+    "type": "FeatureCollection",
+    "features": [
+      {
+        "type": "Feature",
+        "properties": {
+          "presence": "native",
+          "origin": "native",
+          "sourceId": "phylacine-1.2",
+          "geometryKind": "expert_polygon"
+        },
+        "geometry": {
+          "type": "Polygon",
+          "coordinates": [
+            [
+              [133, -27.19],
+              [134, -27.19],
+              [134, -28.03],
+              [137, -28.03],
+              [137, -27.19],
+              [138, -27.19],
+              [138, -23.86],
+              [134, -23.86],
+              [134, -24.68],
+              [133, -24.68],
+              [133, -27.19]
+            ]
+          ]
+        }
+      }
+    ]
+  }
+}

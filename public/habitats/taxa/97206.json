@@ -1,0 +1,84 @@
+{
+  "schemaVersion": 1,
+  "taxid": 97206,
+  "scientificName": "Peromyscus attwateri",
+  "primarySource": "phylacine-1.2",
+  "geometryKind": "expert_polygon",
+  "bbox": [-102, 28.27, -91, 38.15],
+  "centroid": [-97.39, 33.6],
+  "summary": {
+    "areaKm2": 631117,
+    "bbox": [-102, 28.27, -91, 38.15],
+    "centroid": [-97.39, 33.6],
+    "realms": ["terrestrial"],
+    "realm": "terrestrial",
+    "iucnStatus": null,
+    "quality": "expert"
+  },
+  "provenance": {
+    "sources": [
+      {
+        "sourceId": "phylacine-1.2",
+        "role": "range",
+        "sourceName": "PHYLACINE 1.2.1 (Current Mammal Ranges)",
+        "shortLabel": "PHYLACINE 1.2",
+        "sourceUrl": "https://github.com/MegaPast2Future/PHYLACINE_1.2/blob/master/Data/Ranges/Current/Peromyscus_attwateri.tif",
+        "license": "CC-BY-4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+        "datasetVersion": "1.2.1",
+        "fetchedAt": "2026-12-14",
+        "matchMethod": "exact_binomial",
+        "externalTaxonKey": "Peromyscus_attwateri",
+        "matchedName": "Peromyscus attwateri",
+        "granularity": "96.5 km Behrmann equal-area grid vectorized to WGS84",
+        "citation": "Faurby, S., Davis, M., Pedersen, R. Ø., Schowanek, S. D., Antonelli, A., & Svenning, J.-C. (2018). PHYLACINE 1.2: The Phylogenetic Atlas of Mammal Macroecology. Ecology, 99(11), 2626. [Peromyscus attwateri; key: Peromyscus_attwateri]"
+      }
+    ],
+    "method": "96.5 km Behrmann equal-area grid vectorized to WGS84",
+    "updated": "2026-12-14"
+  },
+  "range": {
+    "type": "FeatureCollection",
+    "features": [
+      {
+        "type": "Feature",
+        "properties": {
+          "presence": "native",
+          "origin": "native",
+          "sourceId": "phylacine-1.2",
+          "geometryKind": "expert_polygon"
+        },
+        "geometry": {
+          "type": "Polygon",
+          "coordinates": [
+            [
+              [-102, 29.12],
+              [-101, 29.12],
+              [-101, 28.27],
+              [-98, 28.27],
+              [-98, 29.12],
+              [-97, 29.12],
+              [-97, 31.74],
+              [-96, 31.74],
+              [-96, 33.52],
+              [-93, 33.52],
+              [-93, 34.42],
+              [-91, 34.42],
+              [-91, 37.2],
+              [-94, 37.2],
+              [-94, 38.15],
+              [-97, 38.15],
+              [-97, 37.2],
+              [-98, 37.2],
+              [-98, 36.26],
+              [-99, 36.26],
+              [-99, 35.34],
+              [-102, 35.34],
+              [-102, 29.12]
+            ]
+          ]
+        }
+      }
+    ]
+  }
+}

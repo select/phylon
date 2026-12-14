@@ -1,0 +1,93 @@
+{
+  "schemaVersion": 1,
+  "taxid": 54088,
+  "scientificName": "Petrogale penicillata",
+  "primarySource": "phylacine-1.2",
+  "geometryKind": "expert_polygon",
+  "bbox": [148, -36.94, 154, -26.34],
+  "centroid": [151.53, -30.24],
+  "summary": {
+    "areaKm2": 222563,
+    "bbox": [148, -36.94, 154, -26.34],
+    "centroid": [151.53, -30.24],
+    "realms": ["terrestrial"],
+    "realm": "terrestrial",
+    "iucnStatus": null,
+    "quality": "expert"
+  },
+  "provenance": {
+    "sources": [
+      {
+        "sourceId": "phylacine-1.2",
+        "role": "range",
+        "sourceName": "PHYLACINE 1.2.1 (Current Mammal Ranges)",
+        "shortLabel": "PHYLACINE 1.2",
+        "sourceUrl": "https://github.com/MegaPast2Future/PHYLACINE_1.2/blob/master/Data/Ranges/Current/Petrogale_penicillata.tif",
+        "license": "CC-BY-4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+        "datasetVersion": "1.2.1",
+        "fetchedAt": "2026-12-14",
+        "matchMethod": "exact_binomial",
+        "externalTaxonKey": "Petrogale_penicillata",
+        "matchedName": "Petrogale penicillata",
+        "granularity": "96.5 km Behrmann equal-area grid vectorized to WGS84",
+        "citation": "Faurby, S., Davis, M., Pedersen, R. Ø., Schowanek, S. D., Antonelli, A., & Svenning, J.-C. (2018). PHYLACINE 1.2: The Phylogenetic Atlas of Mammal Macroecology. Ecology, 99(11), 2626. [Petrogale penicillata; key: Petrogale_penicillata]"
+      }
+    ],
+    "method": "96.5 km Behrmann equal-area grid vectorized to WGS84",
+    "updated": "2026-12-14"
+  },
+  "range": {
+    "type": "FeatureCollection",
+    "features": [
+      {
+        "type": "Feature",
+        "properties": {
+          "presence": "native",
+          "origin": "native",
+          "sourceId": "phylacine-1.2",
+          "geometryKind": "expert_polygon"
+        },
+        "geometry": {
+          "type": "MultiPolygon",
+          "coordinates": [
+            [
+              [
+                [148, -36.94],
+                [149, -36.94],
+                [149, -36.01],
+                [148, -36.01],
+                [148, -36.94]
+              ]
+            ],
+            [
+              [
+                [148, -31.49],
+                [150, -31.49],
+                [150, -34.17],
+                [151, -34.17],
+                [151, -33.27],
+                [152, -33.27],
+                [152, -32.38],
+                [153, -32.38],
+                [153, -28.89],
+                [154, -28.89],
+                [154, -27.19],
+                [153, -27.19],
+                [153, -26.34],
+                [152, -26.34],
+                [152, -27.19],
+                [151, -27.19],
+                [151, -29.75],
+                [150, -29.75],
+                [150, -30.62],
+                [148, -30.62],
+                [148, -31.49]
+              ]
+            ]
+          ]
+        }
+      }
+    ]
+  }
+}

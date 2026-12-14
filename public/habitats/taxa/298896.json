@@ -1,0 +1,114 @@
+{
+  "schemaVersion": 1,
+  "taxid": 298896,
+  "scientificName": "Desmodillus auricularis",
+  "primarySource": "phylacine-1.2",
+  "geometryKind": "expert_polygon",
+  "bbox": [11, -35.09, 31, -12],
+  "centroid": [20.69, -24.86],
+  "summary": {
+    "areaKm2": 2422373,
+    "bbox": [11, -35.09, 31, -12],
+    "centroid": [20.69, -24.86],
+    "realms": ["terrestrial"],
+    "realm": "terrestrial",
+    "iucnStatus": null,
+    "quality": "expert"
+  },
+  "provenance": {
+    "sources": [
+      {
+        "sourceId": "phylacine-1.2",
+        "role": "range",
+        "sourceName": "PHYLACINE 1.2.1 (Current Mammal Ranges)",
+        "shortLabel": "PHYLACINE 1.2",
+        "sourceUrl": "https://github.com/MegaPast2Future/PHYLACINE_1.2/blob/master/Data/Ranges/Current/Desmodillus_auricularis.tif",
+        "license": "CC-BY-4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+        "datasetVersion": "1.2.1",
+        "fetchedAt": "2026-12-14",
+        "matchMethod": "exact_binomial",
+        "externalTaxonKey": "Desmodillus_auricularis",
+        "matchedName": "Desmodillus auricularis",
+        "granularity": "96.5 km Behrmann equal-area grid vectorized to WGS84",
+        "citation": "Faurby, S., Davis, M., Pedersen, R. Ø., Schowanek, S. D., Antonelli, A., & Svenning, J.-C. (2018). PHYLACINE 1.2: The Phylogenetic Atlas of Mammal Macroecology. Ecology, 99(11), 2626. [Desmodillus auricularis; key: Desmodillus_auricularis]"
+      }
+    ],
+    "method": "96.5 km Behrmann equal-area grid vectorized to WGS84",
+    "updated": "2026-12-14"
+  },
+  "range": {
+    "type": "FeatureCollection",
+    "features": [
+      {
+        "type": "Feature",
+        "properties": {
+          "presence": "native",
+          "origin": "native",
+          "sourceId": "phylacine-1.2",
+          "geometryKind": "expert_polygon"
+        },
+        "geometry": {
+          "type": "Polygon",
+          "coordinates": [
+            [
+              [11, -15.87],
+              [12, -15.87],
+              [12, -19.81],
+              [13, -19.81],
+              [13, -22.22],
+              [14, -22.22],
+              [14, -23.86],
+              [15, -23.86],
+              [15, -28.03],
+              [16, -28.03],
+              [16, -29.75],
+              [17, -29.75],
+              [17, -31.49],
+              [18, -31.49],
+              [18, -32.38],
+              [17, -32.38],
+              [17, -33.27],
+              [18, -33.27],
+              [18, -34.17],
+              [19, -34.17],
+              [19, -35.09],
+              [20, -35.09],
+              [20, -34.17],
+              [26, -34.17],
+              [26, -33.27],
+              [27, -33.27],
+              [27, -29.75],
+              [28, -29.75],
+              [28, -28.03],
+              [29, -28.03],
+              [29, -24.68],
+              [27, -24.68],
+              [27, -23.04],
+              [31, -23.04],
+              [31, -21.42],
+              [28, -21.42],
+              [28, -20.61],
+              [27, -20.61],
+              [27, -19.81],
+              [25, -19.81],
+              [25, -19.02],
+              [19, -19.02],
+              [19, -18.22],
+              [18, -18.22],
+              [18, -17.43],
+              [17, -17.43],
+              [17, -16.65],
+              [14, -16.65],
+              [14, -12],
+              [12, -12],
+              [12, -15.09],
+              [11, -15.09],
+              [11, -15.87]
+            ]
+          ]
+        }
+      }
+    ]
+  }
+}

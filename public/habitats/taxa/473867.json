@@ -1,0 +1,147 @@
+{
+  "schemaVersion": 1,
+  "taxid": 473867,
+  "scientificName": "Rhynchocyon cirnei",
+  "primarySource": "phylacine-1.2",
+  "geometryKind": "expert_polygon",
+  "bbox": [17, -19.02, 41, 5.37],
+  "centroid": [30.93, -6.05],
+  "summary": {
+    "areaKm2": 2311626,
+    "bbox": [17, -19.02, 41, 5.37],
+    "centroid": [30.93, -6.05],
+    "realms": ["terrestrial"],
+    "realm": "terrestrial",
+    "iucnStatus": null,
+    "quality": "expert"
+  },
+  "provenance": {
+    "sources": [
+      {
+        "sourceId": "phylacine-1.2",
+        "role": "range",
+        "sourceName": "PHYLACINE 1.2.1 (Current Mammal Ranges)",
+        "shortLabel": "PHYLACINE 1.2",
+        "sourceUrl": "https://github.com/MegaPast2Future/PHYLACINE_1.2/blob/master/Data/Ranges/Current/Rhynchocyon_cirnei.tif",
+        "license": "CC-BY-4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+        "datasetVersion": "1.2.1",
+        "fetchedAt": "2026-12-14",
+        "matchMethod": "exact_binomial",
+        "externalTaxonKey": "Rhynchocyon_cirnei",
+        "matchedName": "Rhynchocyon cirnei",
+        "granularity": "96.5 km Behrmann equal-area grid vectorized to WGS84",
+        "citation": "Faurby, S., Davis, M., Pedersen, R. Ø., Schowanek, S. D., Antonelli, A., & Svenning, J.-C. (2018). PHYLACINE 1.2: The Phylogenetic Atlas of Mammal Macroecology. Ecology, 99(11), 2626. [Rhynchocyon cirnei; key: Rhynchocyon_cirnei]"
+      }
+    ],
+    "method": "96.5 km Behrmann equal-area grid vectorized to WGS84",
+    "updated": "2026-12-14"
+  },
+  "range": {
+    "type": "FeatureCollection",
+    "features": [
+      {
+        "type": "Feature",
+        "properties": {
+          "presence": "native",
+          "origin": "native",
+          "sourceId": "phylacine-1.2",
+          "geometryKind": "expert_polygon"
+        },
+        "geometry": {
+          "type": "MultiPolygon",
+          "coordinates": [
+            [
+              [
+                [17, -0.65],
+                [19, -0.65],
+                [19, 0.85],
+                [20, 0.85],
+                [20, 1.6],
+                [22, 1.6],
+                [22, 0.85],
+                [23, 0.85],
+                [23, 0.1],
+                [25, 0.1],
+                [25, -3.65],
+                [26, -3.65],
+                [26, -4.41],
+                [28, -4.41],
+                [28, -5.91],
+                [27, -5.91],
+                [27, -8.94],
+                [28, -8.94],
+                [28, -9.7],
+                [31, -9.7],
+                [31, -10.47],
+                [32, -10.47],
+                [32, -13.54],
+                [33, -13.54],
+                [33, -15.09],
+                [34, -15.09],
+                [34, -17.43],
+                [35, -17.43],
+                [35, -18.22],
+                [36, -18.22],
+                [36, -19.02],
+                [37, -19.02],
+                [37, -18.22],
+                [38, -18.22],
+                [38, -17.43],
+                [40, -17.43],
+                [40, -16.65],
+                [41, -16.65],
+                [41, -9.7],
+                [40, -9.7],
+                [40, -7.43],
+                [38, -7.43],
+                [38, -6.67],
+                [37, -6.67],
+                [37, -5.91],
+                [36, -5.91],
+                [36, -6.67],
+                [35, -6.67],
+                [35, -7.43],
+                [32, -7.43],
+                [32, -6.67],
+                [31, -6.67],
+                [31, -5.16],
+                [30, -5.16],
+                [30, -3.65],
+                [29, -3.65],
+                [29, -0.65],
+                [30, -0.65],
+                [30, 0.1],
+                [31, 0.1],
+                [31, 0.85],
+                [32, 0.85],
+                [32, 2.36],
+                [31, 2.36],
+                [31, 3.11],
+                [30, 3.11],
+                [30, 3.86],
+                [29, 3.86],
+                [29, 4.61],
+                [21, 4.61],
+                [21, 5.37],
+                [18, 5.37],
+                [18, 1.6],
+                [17, 1.6],
+                [17, -0.65]
+              ]
+            ],
+            [
+              [
+                [32, -0.65],
+                [34, -0.65],
+                [34, 0.85],
+                [32, 0.85],
+                [32, -0.65]
+              ]
+            ]
+          ]
+        }
+      }
+    ]
+  }
+}

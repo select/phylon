@@ -1,0 +1,93 @@
+{
+  "schemaVersion": 1,
+  "taxid": 2028304,
+  "scientificName": "Rhipidomys venezuelae",
+  "primarySource": "phylacine-1.2",
+  "geometryKind": "expert_polygon",
+  "bbox": [-75, 6.88, -60, 12.21],
+  "centroid": [-70.58, 9.8],
+  "summary": {
+    "areaKm2": 362240,
+    "bbox": [-75, 6.88, -60, 12.21],
+    "centroid": [-70.58, 9.8],
+    "realms": ["terrestrial"],
+    "realm": "terrestrial",
+    "iucnStatus": null,
+    "quality": "expert"
+  },
+  "provenance": {
+    "sources": [
+      {
+        "sourceId": "phylacine-1.2",
+        "role": "range",
+        "sourceName": "PHYLACINE 1.2.1 (Current Mammal Ranges)",
+        "shortLabel": "PHYLACINE 1.2",
+        "sourceUrl": "https://github.com/MegaPast2Future/PHYLACINE_1.2/blob/master/Data/Ranges/Current/Rhipidomys_venezuelae.tif",
+        "license": "CC-BY-4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+        "datasetVersion": "1.2.1",
+        "fetchedAt": "2026-12-14",
+        "matchMethod": "exact_binomial",
+        "externalTaxonKey": "Rhipidomys_venezuelae",
+        "matchedName": "Rhipidomys venezuelae",
+        "granularity": "96.5 km Behrmann equal-area grid vectorized to WGS84",
+        "citation": "Faurby, S., Davis, M., Pedersen, R. Ø., Schowanek, S. D., Antonelli, A., & Svenning, J.-C. (2018). PHYLACINE 1.2: The Phylogenetic Atlas of Mammal Macroecology. Ecology, 99(11), 2626. [Rhipidomys venezuelae; key: Rhipidomys_venezuelae]"
+      }
+    ],
+    "method": "96.5 km Behrmann equal-area grid vectorized to WGS84",
+    "updated": "2026-12-14"
+  },
+  "range": {
+    "type": "FeatureCollection",
+    "features": [
+      {
+        "type": "Feature",
+        "properties": {
+          "presence": "native",
+          "origin": "native",
+          "sourceId": "phylacine-1.2",
+          "geometryKind": "expert_polygon"
+        },
+        "geometry": {
+          "type": "MultiPolygon",
+          "coordinates": [
+            [
+              [
+                [-75, 9.91],
+                [-74, 9.91],
+                [-74, 8.39],
+                [-73, 8.39],
+                [-73, 6.88],
+                [-71, 6.88],
+                [-71, 7.63],
+                [-70, 7.63],
+                [-70, 8.39],
+                [-69, 8.39],
+                [-69, 9.15],
+                [-65, 9.15],
+                [-65, 10.68],
+                [-68, 10.68],
+                [-68, 11.44],
+                [-69, 11.44],
+                [-69, 12.21],
+                [-71, 12.21],
+                [-71, 11.44],
+                [-75, 11.44],
+                [-75, 9.91]
+              ]
+            ],
+            [
+              [
+                [-61, 10.68],
+                [-60, 10.68],
+                [-60, 11.44],
+                [-61, 11.44],
+                [-61, 10.68]
+              ]
+            ]
+          ]
+        }
+      }
+    ]
+  }
+}

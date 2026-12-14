@@ -1,0 +1,86 @@
+{
+  "schemaVersion": 1,
+  "taxid": 49440,
+  "scientificName": "Gerbillurus vallinus",
+  "primarySource": "phylacine-1.2",
+  "geometryKind": "expert_polygon",
+  "bbox": [15, -31.49, 22, -23.04],
+  "centroid": [18.77, -27.36],
+  "summary": {
+    "areaKm2": 408477,
+    "bbox": [15, -31.49, 22, -23.04],
+    "centroid": [18.77, -27.36],
+    "realms": ["terrestrial"],
+    "realm": "terrestrial",
+    "iucnStatus": null,
+    "quality": "expert"
+  },
+  "provenance": {
+    "sources": [
+      {
+        "sourceId": "phylacine-1.2",
+        "role": "range",
+        "sourceName": "PHYLACINE 1.2.1 (Current Mammal Ranges)",
+        "shortLabel": "PHYLACINE 1.2",
+        "sourceUrl": "https://github.com/MegaPast2Future/PHYLACINE_1.2/blob/master/Data/Ranges/Current/Gerbillurus_vallinus.tif",
+        "license": "CC-BY-4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+        "datasetVersion": "1.2.1",
+        "fetchedAt": "2026-12-14",
+        "matchMethod": "exact_binomial",
+        "externalTaxonKey": "Gerbillurus_vallinus",
+        "matchedName": "Gerbillurus vallinus",
+        "granularity": "96.5 km Behrmann equal-area grid vectorized to WGS84",
+        "citation": "Faurby, S., Davis, M., Pedersen, R. Ø., Schowanek, S. D., Antonelli, A., & Svenning, J.-C. (2018). PHYLACINE 1.2: The Phylogenetic Atlas of Mammal Macroecology. Ecology, 99(11), 2626. [Gerbillurus vallinus; key: Gerbillurus_vallinus]"
+      }
+    ],
+    "method": "96.5 km Behrmann equal-area grid vectorized to WGS84",
+    "updated": "2026-12-14"
+  },
+  "range": {
+    "type": "FeatureCollection",
+    "features": [
+      {
+        "type": "Feature",
+        "properties": {
+          "presence": "native",
+          "origin": "native",
+          "sourceId": "phylacine-1.2",
+          "geometryKind": "expert_polygon"
+        },
+        "geometry": {
+          "type": "Polygon",
+          "coordinates": [
+            [
+              [15, -25.51],
+              [16, -25.51],
+              [16, -28.89],
+              [17, -28.89],
+              [17, -29.75],
+              [18, -29.75],
+              [18, -30.62],
+              [19, -30.62],
+              [19, -31.49],
+              [21, -31.49],
+              [21, -30.62],
+              [22, -30.62],
+              [22, -26.34],
+              [21, -26.34],
+              [21, -25.51],
+              [20, -25.51],
+              [20, -24.68],
+              [19, -24.68],
+              [19, -23.86],
+              [18, -23.86],
+              [18, -23.04],
+              [17, -23.04],
+              [17, -23.86],
+              [15, -23.86],
+              [15, -25.51]
+            ]
+          ]
+        }
+      }
+    ]
+  }
+}

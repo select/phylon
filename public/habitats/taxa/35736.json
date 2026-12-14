@@ -1,0 +1,105 @@
+{
+  "schemaVersion": 1,
+  "taxid": 35736,
+  "scientificName": "Allactodipus bobrinskii",
+  "primarySource": "phylacine-1.2",
+  "geometryKind": "expert_polygon",
+  "bbox": [55, 38.15, 67, 48.48],
+  "centroid": [62.74, 43.81],
+  "summary": {
+    "areaKm2": 575244,
+    "bbox": [55, 38.15, 67, 48.48],
+    "centroid": [62.74, 43.81],
+    "realms": ["terrestrial"],
+    "realm": "terrestrial",
+    "iucnStatus": null,
+    "quality": "expert"
+  },
+  "provenance": {
+    "sources": [
+      {
+        "sourceId": "phylacine-1.2",
+        "role": "range",
+        "sourceName": "PHYLACINE 1.2.1 (Current Mammal Ranges)",
+        "shortLabel": "PHYLACINE 1.2",
+        "sourceUrl": "https://github.com/MegaPast2Future/PHYLACINE_1.2/blob/master/Data/Ranges/Current/Allactodipus_bobrinskii.tif",
+        "license": "CC-BY-4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+        "datasetVersion": "1.2.1",
+        "fetchedAt": "2026-12-14",
+        "matchMethod": "exact_binomial",
+        "externalTaxonKey": "Allactodipus_bobrinskii",
+        "matchedName": "Allactodipus bobrinskii",
+        "granularity": "96.5 km Behrmann equal-area grid vectorized to WGS84",
+        "citation": "Faurby, S., Davis, M., Pedersen, R. Ø., Schowanek, S. D., Antonelli, A., & Svenning, J.-C. (2018). PHYLACINE 1.2: The Phylogenetic Atlas of Mammal Macroecology. Ecology, 99(11), 2626. [Allactodipus bobrinskii; key: Allactodipus_bobrinskii]"
+      }
+    ],
+    "method": "96.5 km Behrmann equal-area grid vectorized to WGS84",
+    "updated": "2026-12-14"
+  },
+  "range": {
+    "type": "FeatureCollection",
+    "features": [
+      {
+        "type": "Feature",
+        "properties": {
+          "presence": "native",
+          "origin": "native",
+          "sourceId": "phylacine-1.2",
+          "geometryKind": "expert_polygon"
+        },
+        "geometry": {
+          "type": "MultiPolygon",
+          "coordinates": [
+            [
+              [
+                [55, 39.11],
+                [57, 39.11],
+                [57, 40.09],
+                [56, 40.09],
+                [56, 41.07],
+                [55, 41.07],
+                [55, 39.11]
+              ]
+            ],
+            [
+              [
+                [57, 40.09],
+                [59, 40.09],
+                [59, 41.07],
+                [61, 41.07],
+                [61, 40.09],
+                [63, 40.09],
+                [63, 38.15],
+                [64, 38.15],
+                [64, 39.11],
+                [66, 39.11],
+                [66, 41.07],
+                [64, 41.07],
+                [64, 42.08],
+                [66, 42.08],
+                [66, 43.1],
+                [67, 43.1],
+                [67, 47.36],
+                [65, 47.36],
+                [65, 48.48],
+                [61, 48.48],
+                [61, 47.36],
+                [60, 47.36],
+                [60, 46.27],
+                [59, 46.27],
+                [59, 44.14],
+                [60, 44.14],
+                [60, 43.1],
+                [59, 43.1],
+                [59, 42.08],
+                [57, 42.08],
+                [57, 40.09]
+              ]
+            ]
+          ]
+        }
+      }
+    ]
+  }
+}

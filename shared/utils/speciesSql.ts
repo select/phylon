@@ -1,4 +1,5 @@
 import { DOMAINS, SPECIES_SORT_KEYS, isDomain } from '#shared/types/genomes'
+import { GEO_SPECIES_IDS } from './geoSpeciesIds'
 import type {
   Domain,
   HistogramBin,
@@ -165,6 +166,13 @@ const IS_EUKARYOTE_SQL =
 
 const BIOMASS_SQL = 'biomass_gtc'
 
+const MODEL_3D_SPECIES_IDS =
+  '3483,4081,4577,6850,7460,7957,7962,8030,8049,8090,8128,8237,8245,8496,8502,8801,8839,8932,8962,9031,9103,9233,9258,9354,9361,9365,9509,9598,9606,9612,9614,9626,9627,9644,9646,9689,9690,9694,9696,9733,9739,9771,9773,9785,9791,9793,9796,9807,9818,9823,9838,9874,9894,9901,9925,9940,10116,13146,13397,29073,30640,32536,32538,38626,40151,51338,52644,52904,55040,56313,61384,64459,69302,75329,76717,80972,109280,146911,161469,215402,310915,352831,419612,1574408,1983395'
+
+const MODEL_3D_SQL = `CASE WHEN species_taxid IN (${MODEL_3D_SPECIES_IDS}) THEN 1 ELSE 0 END`
+
+const GEO_SQL = `CASE WHEN species_taxid IN (${GEO_SPECIES_IDS || '0'}) THEN 1 ELSE 0 END`
+
 export const SORT_EXPRESSIONS: Record<SpeciesSortKey, string> = {
   name: 'scientific_name',
   domain: DOMAIN_SQL,
@@ -189,6 +197,8 @@ export const SORT_EXPRESSIONS: Record<SpeciesSortKey, string> = {
   biomass: BIOMASS_SQL,
   body_length: 'body_length_m',
   body_volume: 'body_volume_m3',
+  model3d: MODEL_3D_SQL,
+  geo: GEO_SQL,
   accession: 'best_accession',
 }
 
@@ -217,6 +227,8 @@ const NOT_NULL_COLUMN_SQL: Record<string, string> = {
   biomass: 'biomass_gtc IS NOT NULL',
   body_length: 'body_length_m IS NOT NULL',
   body_volume: 'body_volume_m3 IS NOT NULL',
+  model3d: `species_taxid IN (${MODEL_3D_SPECIES_IDS})`,
+  geo: `species_taxid IN (${GEO_SPECIES_IDS || '0'})`,
 }
 
 export function parseNotNullColumns(raw: unknown): string[] {

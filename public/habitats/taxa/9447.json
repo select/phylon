@@ -1,0 +1,81 @@
+{
+  "schemaVersion": 1,
+  "taxid": 9447,
+  "scientificName": "Lemur catta",
+  "primarySource": "phylacine-1.2",
+  "geometryKind": "expert_polygon",
+  "bbox": [43, -25.51, 48, -20.61],
+  "centroid": [45.21, -22.92],
+  "summary": {
+    "areaKm2": 213497,
+    "bbox": [43, -25.51, 48, -20.61],
+    "centroid": [45.21, -22.92],
+    "realms": ["terrestrial"],
+    "realm": "terrestrial",
+    "iucnStatus": null,
+    "quality": "expert"
+  },
+  "provenance": {
+    "sources": [
+      {
+        "sourceId": "phylacine-1.2",
+        "role": "range",
+        "sourceName": "PHYLACINE 1.2.1 (Current Mammal Ranges)",
+        "shortLabel": "PHYLACINE 1.2",
+        "sourceUrl": "https://github.com/MegaPast2Future/PHYLACINE_1.2/blob/master/Data/Ranges/Current/Lemur_catta.tif",
+        "license": "CC-BY-4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+        "datasetVersion": "1.2.1",
+        "fetchedAt": "2026-12-14",
+        "matchMethod": "exact_binomial",
+        "externalTaxonKey": "Lemur_catta",
+        "matchedName": "Lemur catta",
+        "granularity": "96.5 km Behrmann equal-area grid vectorized to WGS84",
+        "citation": "Faurby, S., Davis, M., Pedersen, R. Ø., Schowanek, S. D., Antonelli, A., & Svenning, J.-C. (2018). PHYLACINE 1.2: The Phylogenetic Atlas of Mammal Macroecology. Ecology, 99(11), 2626. [Lemur catta; key: Lemur_catta]"
+      }
+    ],
+    "method": "96.5 km Behrmann equal-area grid vectorized to WGS84",
+    "updated": "2026-12-14"
+  },
+  "range": {
+    "type": "FeatureCollection",
+    "features": [
+      {
+        "type": "Feature",
+        "properties": {
+          "presence": "native",
+          "origin": "native",
+          "sourceId": "phylacine-1.2",
+          "geometryKind": "expert_polygon"
+        },
+        "geometry": {
+          "type": "Polygon",
+          "coordinates": [
+            [
+              [43, -24.68],
+              [44, -24.68],
+              [44, -25.51],
+              [47, -25.51],
+              [47, -22.22],
+              [48, -22.22],
+              [48, -20.61],
+              [47, -20.61],
+              [47, -21.42],
+              [46, -21.42],
+              [46, -20.61],
+              [43, -20.61],
+              [43, -24.68]
+            ],
+            [
+              [45, -23.86],
+              [45, -23.04],
+              [46, -23.04],
+              [46, -23.86],
+              [45, -23.86]
+            ]
+          ]
+        }
+      }
+    ]
+  }
+}

@@ -1,0 +1,172 @@
+{
+  "schemaVersion": 1,
+  "taxid": 399234,
+  "scientificName": "Lasiopodomys mandarinus",
+  "primarySource": "phylacine-1.2",
+  "geometryKind": "expert_polygon",
+  "bbox": [101, 30.86, 129, 52.01],
+  "centroid": [118.05, 39.04],
+  "summary": {
+    "areaKm2": 1615371,
+    "bbox": [101, 30.86, 129, 52.01],
+    "centroid": [118.05, 39.04],
+    "realms": ["terrestrial"],
+    "realm": "terrestrial",
+    "iucnStatus": null,
+    "quality": "expert"
+  },
+  "provenance": {
+    "sources": [
+      {
+        "sourceId": "phylacine-1.2",
+        "role": "range",
+        "sourceName": "PHYLACINE 1.2.1 (Current Mammal Ranges)",
+        "shortLabel": "PHYLACINE 1.2",
+        "sourceUrl": "https://github.com/MegaPast2Future/PHYLACINE_1.2/blob/master/Data/Ranges/Current/Lasiopodomys_mandarinus.tif",
+        "license": "CC-BY-4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+        "datasetVersion": "1.2.1",
+        "fetchedAt": "2026-12-14",
+        "matchMethod": "exact_binomial",
+        "externalTaxonKey": "Lasiopodomys_mandarinus",
+        "matchedName": "Lasiopodomys mandarinus",
+        "granularity": "96.5 km Behrmann equal-area grid vectorized to WGS84",
+        "citation": "Faurby, S., Davis, M., Pedersen, R. Ø., Schowanek, S. D., Antonelli, A., & Svenning, J.-C. (2018). PHYLACINE 1.2: The Phylogenetic Atlas of Mammal Macroecology. Ecology, 99(11), 2626. [Lasiopodomys mandarinus; key: Lasiopodomys_mandarinus]"
+      }
+    ],
+    "method": "96.5 km Behrmann equal-area grid vectorized to WGS84",
+    "updated": "2026-12-14"
+  },
+  "range": {
+    "type": "FeatureCollection",
+    "features": [
+      {
+        "type": "Feature",
+        "properties": {
+          "presence": "native",
+          "origin": "native",
+          "sourceId": "phylacine-1.2",
+          "geometryKind": "expert_polygon"
+        },
+        "geometry": {
+          "type": "MultiPolygon",
+          "coordinates": [
+            [
+              [
+                [101, 46.27],
+                [103, 46.27],
+                [103, 48.48],
+                [102, 48.48],
+                [102, 47.36],
+                [101, 47.36],
+                [101, 46.27]
+              ]
+            ],
+            [
+              [
+                [103, 49.63],
+                [107, 49.63],
+                [107, 52.01],
+                [106, 52.01],
+                [106, 50.8],
+                [103, 50.8],
+                [103, 49.63]
+              ]
+            ],
+            [
+              [
+                [107, 33.52],
+                [112, 33.52],
+                [112, 32.62],
+                [119, 32.62],
+                [119, 31.74],
+                [120, 31.74],
+                [120, 30.86],
+                [121, 30.86],
+                [121, 34.42],
+                [120, 34.42],
+                [120, 35.34],
+                [121, 35.34],
+                [121, 36.26],
+                [123, 36.26],
+                [123, 38.15],
+                [120, 38.15],
+                [120, 37.2],
+                [118, 37.2],
+                [118, 36.26],
+                [117, 36.26],
+                [117, 35.34],
+                [115, 35.34],
+                [115, 38.15],
+                [116, 38.15],
+                [116, 39.11],
+                [121, 39.11],
+                [121, 40.09],
+                [122, 40.09],
+                [122, 39.11],
+                [124, 39.11],
+                [124, 37.2],
+                [126, 37.2],
+                [126, 34.42],
+                [128, 34.42],
+                [128, 38.15],
+                [127, 38.15],
+                [127, 40.09],
+                [125, 40.09],
+                [125, 41.07],
+                [124, 41.07],
+                [124, 42.08],
+                [125, 42.08],
+                [125, 44.14],
+                [122, 44.14],
+                [122, 45.19],
+                [123, 45.19],
+                [123, 48.48],
+                [121, 48.48],
+                [121, 47.36],
+                [119, 47.36],
+                [119, 46.27],
+                [118, 46.27],
+                [118, 45.19],
+                [117, 45.19],
+                [117, 44.14],
+                [115, 44.14],
+                [115, 42.08],
+                [113, 42.08],
+                [113, 41.07],
+                [110, 41.07],
+                [110, 35.34],
+                [108, 35.34],
+                [108, 34.42],
+                [107, 34.42],
+                [107, 33.52]
+              ],
+              [
+                [113, 39.11],
+                [113, 40.09],
+                [114, 40.09],
+                [114, 39.11],
+                [113, 39.11]
+              ]
+            ],
+            [
+              [
+                [126, 41.07],
+                [128, 41.07],
+                [128, 40.09],
+                [129, 40.09],
+                [129, 42.08],
+                [128, 42.08],
+                [128, 43.1],
+                [127, 43.1],
+                [127, 42.08],
+                [126, 42.08],
+                [126, 41.07]
+              ]
+            ]
+          ]
+        }
+      }
+    ]
+  }
+}

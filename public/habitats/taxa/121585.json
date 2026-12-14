@@ -1,0 +1,155 @@
+{
+  "schemaVersion": 1,
+  "taxid": 121585,
+  "scientificName": "Golunda ellioti",
+  "primarySource": "phylacine-1.2",
+  "geometryKind": "expert_polygon",
+  "bbox": [58, 5.37, 92, 34.42],
+  "centroid": [77.48, 21.95],
+  "summary": {
+    "areaKm2": 3630495,
+    "bbox": [58, 5.37, 92, 34.42],
+    "centroid": [77.48, 21.95],
+    "realms": ["terrestrial"],
+    "realm": "terrestrial",
+    "iucnStatus": null,
+    "quality": "expert"
+  },
+  "provenance": {
+    "sources": [
+      {
+        "sourceId": "phylacine-1.2",
+        "role": "range",
+        "sourceName": "PHYLACINE 1.2.1 (Current Mammal Ranges)",
+        "shortLabel": "PHYLACINE 1.2",
+        "sourceUrl": "https://github.com/MegaPast2Future/PHYLACINE_1.2/blob/master/Data/Ranges/Current/Golunda_ellioti.tif",
+        "license": "CC-BY-4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+        "datasetVersion": "1.2.1",
+        "fetchedAt": "2026-12-14",
+        "matchMethod": "exact_binomial",
+        "externalTaxonKey": "Golunda_ellioti",
+        "matchedName": "Golunda ellioti",
+        "granularity": "96.5 km Behrmann equal-area grid vectorized to WGS84",
+        "citation": "Faurby, S., Davis, M., Pedersen, R. Ø., Schowanek, S. D., Antonelli, A., & Svenning, J.-C. (2018). PHYLACINE 1.2: The Phylogenetic Atlas of Mammal Macroecology. Ecology, 99(11), 2626. [Golunda ellioti; key: Golunda_ellioti]"
+      }
+    ],
+    "method": "96.5 km Behrmann equal-area grid vectorized to WGS84",
+    "updated": "2026-12-14"
+  },
+  "range": {
+    "type": "FeatureCollection",
+    "features": [
+      {
+        "type": "Feature",
+        "properties": {
+          "presence": "native",
+          "origin": "native",
+          "sourceId": "phylacine-1.2",
+          "geometryKind": "expert_polygon"
+        },
+        "geometry": {
+          "type": "MultiPolygon",
+          "coordinates": [
+            [
+              [
+                [58, 26.57],
+                [59, 26.57],
+                [59, 25.74],
+                [60, 25.74],
+                [60, 26.57],
+                [61, 26.57],
+                [61, 29.12],
+                [60, 29.12],
+                [60, 28.27],
+                [58, 28.27],
+                [58, 26.57]
+              ]
+            ],
+            [
+              [
+                [66, 24.08],
+                [67, 24.08],
+                [67, 23.26],
+                [68, 23.26],
+                [68, 21.64],
+                [69, 21.64],
+                [69, 20.83],
+                [70, 20.83],
+                [70, 20.03],
+                [72, 20.03],
+                [72, 17.65],
+                [73, 17.65],
+                [73, 14.52],
+                [74, 14.52],
+                [74, 12.21],
+                [75, 12.21],
+                [75, 9.91],
+                [76, 9.91],
+                [76, 7.63],
+                [79, 7.63],
+                [79, 6.12],
+                [80, 6.12],
+                [80, 5.37],
+                [82, 5.37],
+                [82, 9.15],
+                [81, 9.15],
+                [81, 9.91],
+                [80, 9.91],
+                [80, 11.44],
+                [81, 11.44],
+                [81, 17.65],
+                [83, 17.65],
+                [83, 18.44],
+                [86, 18.44],
+                [86, 19.23],
+                [87, 19.23],
+                [87, 22.45],
+                [86, 22.45],
+                [86, 24.08],
+                [87, 24.08],
+                [87, 24.91],
+                [88, 24.91],
+                [88, 25.74],
+                [90, 25.74],
+                [90, 24.91],
+                [92, 24.91],
+                [92, 26.57],
+                [89, 26.57],
+                [89, 27.42],
+                [85, 27.42],
+                [85, 28.27],
+                [83, 28.27],
+                [83, 29.12],
+                [81, 29.12],
+                [81, 29.99],
+                [80, 29.99],
+                [80, 30.86],
+                [78, 30.86],
+                [78, 31.74],
+                [77, 31.74],
+                [77, 32.62],
+                [76, 32.62],
+                [76, 33.52],
+                [74, 33.52],
+                [74, 34.42],
+                [70, 34.42],
+                [70, 30.86],
+                [72, 30.86],
+                [72, 29.99],
+                [74, 29.99],
+                [74, 29.12],
+                [75, 29.12],
+                [75, 28.27],
+                [67, 28.27],
+                [67, 25.74],
+                [66, 25.74],
+                [66, 24.08]
+              ]
+            ]
+          ]
+        }
+      }
+    ]
+  }
+}

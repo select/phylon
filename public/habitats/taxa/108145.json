@@ -1,0 +1,76 @@
+{
+  "schemaVersion": 1,
+  "taxid": 108145,
+  "scientificName": "Dipodomys nelsoni",
+  "primarySource": "phylacine-1.2",
+  "geometryKind": "expert_polygon",
+  "bbox": [-106, 23.26, -99, 29.12],
+  "centroid": [-103.09, 26.11],
+  "summary": {
+    "areaKm2": 306420,
+    "bbox": [-106, 23.26, -99, 29.12],
+    "centroid": [-103.09, 26.11],
+    "realms": ["terrestrial"],
+    "realm": "terrestrial",
+    "iucnStatus": null,
+    "quality": "expert"
+  },
+  "provenance": {
+    "sources": [
+      {
+        "sourceId": "phylacine-1.2",
+        "role": "range",
+        "sourceName": "PHYLACINE 1.2.1 (Current Mammal Ranges)",
+        "shortLabel": "PHYLACINE 1.2",
+        "sourceUrl": "https://github.com/MegaPast2Future/PHYLACINE_1.2/blob/master/Data/Ranges/Current/Dipodomys_nelsoni.tif",
+        "license": "CC-BY-4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+        "datasetVersion": "1.2.1",
+        "fetchedAt": "2026-12-14",
+        "matchMethod": "exact_binomial",
+        "externalTaxonKey": "Dipodomys_nelsoni",
+        "matchedName": "Dipodomys nelsoni",
+        "granularity": "96.5 km Behrmann equal-area grid vectorized to WGS84",
+        "citation": "Faurby, S., Davis, M., Pedersen, R. Ø., Schowanek, S. D., Antonelli, A., & Svenning, J.-C. (2018). PHYLACINE 1.2: The Phylogenetic Atlas of Mammal Macroecology. Ecology, 99(11), 2626. [Dipodomys nelsoni; key: Dipodomys_nelsoni]"
+      }
+    ],
+    "method": "96.5 km Behrmann equal-area grid vectorized to WGS84",
+    "updated": "2026-12-14"
+  },
+  "range": {
+    "type": "FeatureCollection",
+    "features": [
+      {
+        "type": "Feature",
+        "properties": {
+          "presence": "native",
+          "origin": "native",
+          "sourceId": "phylacine-1.2",
+          "geometryKind": "expert_polygon"
+        },
+        "geometry": {
+          "type": "Polygon",
+          "coordinates": [
+            [
+              [-106, 24.91],
+              [-105, 24.91],
+              [-105, 24.08],
+              [-103, 24.08],
+              [-103, 23.26],
+              [-99, 23.26],
+              [-99, 24.08],
+              [-100, 24.08],
+              [-100, 25.74],
+              [-101, 25.74],
+              [-101, 27.42],
+              [-102, 27.42],
+              [-102, 29.12],
+              [-106, 29.12],
+              [-106, 24.91]
+            ]
+          ]
+        }
+      }
+    ]
+  }
+}

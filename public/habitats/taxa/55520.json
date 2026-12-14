@@ -1,0 +1,95 @@
+{
+  "schemaVersion": 1,
+  "taxid": 55520,
+  "scientificName": "Ctenomys talarum",
+  "primarySource": "phylacine-1.2",
+  "geometryKind": "expert_polygon",
+  "bbox": [-66, -39.82, -56, -34.17],
+  "centroid": [-58.81, -37.23],
+  "summary": {
+    "areaKm2": 223059,
+    "bbox": [-66, -39.82, -56, -34.17],
+    "centroid": [-58.81, -37.23],
+    "realms": ["terrestrial"],
+    "realm": "terrestrial",
+    "iucnStatus": null,
+    "quality": "expert"
+  },
+  "provenance": {
+    "sources": [
+      {
+        "sourceId": "phylacine-1.2",
+        "role": "range",
+        "sourceName": "PHYLACINE 1.2.1 (Current Mammal Ranges)",
+        "shortLabel": "PHYLACINE 1.2",
+        "sourceUrl": "https://github.com/MegaPast2Future/PHYLACINE_1.2/blob/master/Data/Ranges/Current/Ctenomys_talarum.tif",
+        "license": "CC-BY-4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+        "datasetVersion": "1.2.1",
+        "fetchedAt": "2026-12-14",
+        "matchMethod": "exact_binomial",
+        "externalTaxonKey": "Ctenomys_talarum",
+        "matchedName": "Ctenomys talarum",
+        "granularity": "96.5 km Behrmann equal-area grid vectorized to WGS84",
+        "citation": "Faurby, S., Davis, M., Pedersen, R. Ø., Schowanek, S. D., Antonelli, A., & Svenning, J.-C. (2018). PHYLACINE 1.2: The Phylogenetic Atlas of Mammal Macroecology. Ecology, 99(11), 2626. [Ctenomys talarum; key: Ctenomys_talarum]"
+      }
+    ],
+    "method": "96.5 km Behrmann equal-area grid vectorized to WGS84",
+    "updated": "2026-12-14"
+  },
+  "range": {
+    "type": "FeatureCollection",
+    "features": [
+      {
+        "type": "Feature",
+        "properties": {
+          "presence": "native",
+          "origin": "native",
+          "sourceId": "phylacine-1.2",
+          "geometryKind": "expert_polygon"
+        },
+        "geometry": {
+          "type": "MultiPolygon",
+          "coordinates": [
+            [
+              [
+                [-66, -37.89],
+                [-64, -37.89],
+                [-64, -36.94],
+                [-63, -36.94],
+                [-63, -36.01],
+                [-64, -36.01],
+                [-64, -35.09],
+                [-66, -35.09],
+                [-66, -37.89]
+              ]
+            ],
+            [
+              [
+                [-63, -38.85],
+                [-62, -38.85],
+                [-62, -39.82],
+                [-61, -39.82],
+                [-61, -38.85],
+                [-57, -38.85],
+                [-57, -37.89],
+                [-56, -37.89],
+                [-56, -36.01],
+                [-57, -36.01],
+                [-57, -34.17],
+                [-59, -34.17],
+                [-59, -36.01],
+                [-58, -36.01],
+                [-58, -36.94],
+                [-60, -36.94],
+                [-60, -37.89],
+                [-63, -37.89],
+                [-63, -38.85]
+              ]
+            ]
+          ]
+        }
+      }
+    ]
+  }
+}

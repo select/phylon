@@ -1,0 +1,76 @@
+{
+  "schemaVersion": 1,
+  "taxid": 144773,
+  "scientificName": "Sorex portenkoi",
+  "primarySource": "phylacine-1.2",
+  "geometryKind": "expert_polygon",
+  "bbox": [172, 61.62, 180, 68.79],
+  "centroid": [175.72, 65.42],
+  "summary": {
+    "areaKm2": 232266,
+    "bbox": [172, 61.62, 180, 68.79],
+    "centroid": [175.72, 65.42],
+    "realms": ["terrestrial"],
+    "realm": "terrestrial",
+    "iucnStatus": null,
+    "quality": "expert"
+  },
+  "provenance": {
+    "sources": [
+      {
+        "sourceId": "phylacine-1.2",
+        "role": "range",
+        "sourceName": "PHYLACINE 1.2.1 (Current Mammal Ranges)",
+        "shortLabel": "PHYLACINE 1.2",
+        "sourceUrl": "https://github.com/MegaPast2Future/PHYLACINE_1.2/blob/master/Data/Ranges/Current/Sorex_portenkoi.tif",
+        "license": "CC-BY-4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+        "datasetVersion": "1.2.1",
+        "fetchedAt": "2026-12-14",
+        "matchMethod": "exact_binomial",
+        "externalTaxonKey": "Sorex_portenkoi",
+        "matchedName": "Sorex portenkoi",
+        "granularity": "96.5 km Behrmann equal-area grid vectorized to WGS84",
+        "citation": "Faurby, S., Davis, M., Pedersen, R. Ø., Schowanek, S. D., Antonelli, A., & Svenning, J.-C. (2018). PHYLACINE 1.2: The Phylogenetic Atlas of Mammal Macroecology. Ecology, 99(11), 2626. [Sorex portenkoi; key: Sorex_portenkoi]"
+      }
+    ],
+    "method": "96.5 km Behrmann equal-area grid vectorized to WGS84",
+    "updated": "2026-12-14"
+  },
+  "range": {
+    "type": "FeatureCollection",
+    "features": [
+      {
+        "type": "Feature",
+        "properties": {
+          "presence": "native",
+          "origin": "native",
+          "sourceId": "phylacine-1.2",
+          "geometryKind": "expert_polygon"
+        },
+        "geometry": {
+          "type": "Polygon",
+          "coordinates": [
+            [
+              [172, 63.24],
+              [173, 63.24],
+              [173, 61.62],
+              [177, 61.62],
+              [177, 63.24],
+              [179, 63.24],
+              [179, 64.96],
+              [180, 64.96],
+              [180, 66.8],
+              [179, 66.8],
+              [179, 68.79],
+              [173, 68.79],
+              [173, 66.8],
+              [172, 66.8],
+              [172, 63.24]
+            ]
+          ]
+        }
+      }
+    ]
+  }
+}

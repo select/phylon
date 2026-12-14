@@ -1,0 +1,165 @@
+{
+  "schemaVersion": 1,
+  "taxid": 69302,
+  "scientificName": "Gazella gazella",
+  "primarySource": "phylacine-1.2",
+  "geometryKind": "expert_polygon",
+  "bbox": [34, 12.21, 60, 33.52],
+  "centroid": [41.28, 20.23],
+  "summary": {
+    "areaKm2": 844266,
+    "bbox": [34, 12.21, 60, 33.52],
+    "centroid": [41.28, 20.23],
+    "realms": ["terrestrial"],
+    "realm": "terrestrial",
+    "iucnStatus": null,
+    "quality": "expert"
+  },
+  "provenance": {
+    "sources": [
+      {
+        "sourceId": "phylacine-1.2",
+        "role": "range",
+        "sourceName": "PHYLACINE 1.2.1 (Current Mammal Ranges)",
+        "shortLabel": "PHYLACINE 1.2",
+        "sourceUrl": "https://github.com/MegaPast2Future/PHYLACINE_1.2/blob/master/Data/Ranges/Current/Gazella_gazella.tif",
+        "license": "CC-BY-4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+        "datasetVersion": "1.2.1",
+        "fetchedAt": "2026-12-14",
+        "matchMethod": "exact_binomial",
+        "externalTaxonKey": "Gazella_gazella",
+        "matchedName": "Gazella gazella",
+        "granularity": "96.5 km Behrmann equal-area grid vectorized to WGS84",
+        "citation": "Faurby, S., Davis, M., Pedersen, R. Ø., Schowanek, S. D., Antonelli, A., & Svenning, J.-C. (2018). PHYLACINE 1.2: The Phylogenetic Atlas of Mammal Macroecology. Ecology, 99(11), 2626. [Gazella gazella; key: Gazella_gazella]"
+      }
+    ],
+    "method": "96.5 km Behrmann equal-area grid vectorized to WGS84",
+    "updated": "2026-12-14"
+  },
+  "range": {
+    "type": "FeatureCollection",
+    "features": [
+      {
+        "type": "Feature",
+        "properties": {
+          "presence": "native",
+          "origin": "native",
+          "sourceId": "phylacine-1.2",
+          "geometryKind": "expert_polygon"
+        },
+        "geometry": {
+          "type": "MultiPolygon",
+          "coordinates": [
+            [
+              [
+                [34, 29.12],
+                [36, 29.12],
+                [36, 29.99],
+                [35, 29.99],
+                [35, 30.86],
+                [37, 30.86],
+                [37, 31.74],
+                [36, 31.74],
+                [36, 33.52],
+                [35, 33.52],
+                [35, 32.62],
+                [34, 32.62],
+                [34, 29.12]
+              ]
+            ],
+            [
+              [
+                [37, 27.42],
+                [40, 27.42],
+                [40, 29.12],
+                [37, 29.12],
+                [37, 27.42]
+              ]
+            ],
+            [
+              [
+                [38, 21.64],
+                [39, 21.64],
+                [39, 20.03],
+                [40, 20.03],
+                [40, 18.44],
+                [41, 18.44],
+                [41, 17.65],
+                [42, 17.65],
+                [42, 16.86],
+                [44, 16.86],
+                [44, 20.03],
+                [43, 20.03],
+                [43, 21.64],
+                [42, 21.64],
+                [42, 22.45],
+                [41, 22.45],
+                [41, 23.26],
+                [38, 23.26],
+                [38, 21.64]
+              ]
+            ],
+            [
+              [
+                [43, 12.21],
+                [45, 12.21],
+                [45, 16.08],
+                [43, 16.08],
+                [43, 12.21]
+              ]
+            ],
+            [
+              [
+                [45, 18.44],
+                [47, 18.44],
+                [47, 20.03],
+                [45, 20.03],
+                [45, 18.44]
+              ]
+            ],
+            [
+              [
+                [46, 22.45],
+                [48, 22.45],
+                [48, 24.08],
+                [46, 24.08],
+                [46, 22.45]
+              ]
+            ],
+            [
+              [
+                [52, 22.45],
+                [57, 22.45],
+                [57, 21.64],
+                [60, 21.64],
+                [60, 23.26],
+                [59, 23.26],
+                [59, 24.08],
+                [57, 24.08],
+                [57, 25.74],
+                [55, 25.74],
+                [55, 24.91],
+                [54, 24.91],
+                [54, 24.08],
+                [52, 24.08],
+                [52, 22.45]
+              ]
+            ],
+            [
+              [
+                [56, 18.44],
+                [58, 18.44],
+                [58, 20.03],
+                [59, 20.03],
+                [59, 20.83],
+                [56, 20.83],
+                [56, 18.44]
+              ]
+            ]
+          ]
+        }
+      }
+    ]
+  }
+}

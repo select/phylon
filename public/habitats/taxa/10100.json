@@ -1,0 +1,118 @@
+{
+  "schemaVersion": 1,
+  "taxid": 10100,
+  "scientificName": "Mus macedonicus",
+  "primarySource": "phylacine-1.2",
+  "geometryKind": "expert_polygon",
+  "bbox": [19, 30.86, 50, 43.1],
+  "centroid": [35.27, 38.34],
+  "summary": {
+    "areaKm2": 1912623,
+    "bbox": [19, 30.86, 50, 43.1],
+    "centroid": [35.27, 38.34],
+    "realms": ["terrestrial"],
+    "realm": "terrestrial",
+    "iucnStatus": null,
+    "quality": "expert"
+  },
+  "provenance": {
+    "sources": [
+      {
+        "sourceId": "phylacine-1.2",
+        "role": "range",
+        "sourceName": "PHYLACINE 1.2.1 (Current Mammal Ranges)",
+        "shortLabel": "PHYLACINE 1.2",
+        "sourceUrl": "https://github.com/MegaPast2Future/PHYLACINE_1.2/blob/master/Data/Ranges/Current/Mus_macedonicus.tif",
+        "license": "CC-BY-4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+        "datasetVersion": "1.2.1",
+        "fetchedAt": "2026-12-14",
+        "matchMethod": "exact_binomial",
+        "externalTaxonKey": "Mus_macedonicus",
+        "matchedName": "Mus macedonicus",
+        "granularity": "96.5 km Behrmann equal-area grid vectorized to WGS84",
+        "citation": "Faurby, S., Davis, M., Pedersen, R. Ø., Schowanek, S. D., Antonelli, A., & Svenning, J.-C. (2018). PHYLACINE 1.2: The Phylogenetic Atlas of Mammal Macroecology. Ecology, 99(11), 2626. [Mus macedonicus; key: Mus_macedonicus]"
+      }
+    ],
+    "method": "96.5 km Behrmann equal-area grid vectorized to WGS84",
+    "updated": "2026-12-14"
+  },
+  "range": {
+    "type": "FeatureCollection",
+    "features": [
+      {
+        "type": "Feature",
+        "properties": {
+          "presence": "native",
+          "origin": "native",
+          "sourceId": "phylacine-1.2",
+          "geometryKind": "expert_polygon"
+        },
+        "geometry": {
+          "type": "Polygon",
+          "coordinates": [
+            [
+              [19, 39.11],
+              [20, 39.11],
+              [20, 38.15],
+              [21, 38.15],
+              [21, 37.2],
+              [25, 37.2],
+              [25, 38.15],
+              [24, 38.15],
+              [24, 39.11],
+              [26, 39.11],
+              [26, 37.2],
+              [27, 37.2],
+              [27, 35.34],
+              [31, 35.34],
+              [31, 36.26],
+              [32, 36.26],
+              [32, 35.34],
+              [35, 35.34],
+              [35, 32.62],
+              [34, 32.62],
+              [34, 30.86],
+              [36, 30.86],
+              [36, 31.74],
+              [38, 31.74],
+              [38, 32.62],
+              [39, 32.62],
+              [39, 33.52],
+              [40, 33.52],
+              [40, 34.42],
+              [45, 34.42],
+              [45, 35.34],
+              [47, 35.34],
+              [47, 36.26],
+              [48, 36.26],
+              [48, 37.2],
+              [49, 37.2],
+              [49, 38.15],
+              [50, 38.15],
+              [50, 40.09],
+              [49, 40.09],
+              [49, 41.07],
+              [47, 41.07],
+              [47, 42.08],
+              [41, 42.08],
+              [41, 41.07],
+              [37, 41.07],
+              [37, 42.08],
+              [31, 42.08],
+              [31, 41.07],
+              [29, 41.07],
+              [29, 42.08],
+              [28, 42.08],
+              [28, 43.1],
+              [25, 43.1],
+              [25, 42.08],
+              [19, 42.08],
+              [19, 39.11]
+            ]
+          ]
+        }
+      }
+    ]
+  }
+}

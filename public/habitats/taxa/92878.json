@@ -1,0 +1,147 @@
+{
+  "schemaVersion": 1,
+  "taxid": 92878,
+  "scientificName": "Acomys cineraceus",
+  "primarySource": "phylacine-1.2",
+  "geometryKind": "expert_polygon",
+  "bbox": [23, 3.11, 44, 16.86],
+  "centroid": [33.89, 9.89],
+  "summary": {
+    "areaKm2": 1540628,
+    "bbox": [23, 3.11, 44, 16.86],
+    "centroid": [33.89, 9.89],
+    "realms": ["terrestrial"],
+    "realm": "terrestrial",
+    "iucnStatus": null,
+    "quality": "expert"
+  },
+  "provenance": {
+    "sources": [
+      {
+        "sourceId": "phylacine-1.2",
+        "role": "range",
+        "sourceName": "PHYLACINE 1.2.1 (Current Mammal Ranges)",
+        "shortLabel": "PHYLACINE 1.2",
+        "sourceUrl": "https://github.com/MegaPast2Future/PHYLACINE_1.2/blob/master/Data/Ranges/Current/Acomys_cineraceus.tif",
+        "license": "CC-BY-4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+        "datasetVersion": "1.2.1",
+        "fetchedAt": "2026-12-14",
+        "matchMethod": "exact_binomial",
+        "externalTaxonKey": "Acomys_cineraceus",
+        "matchedName": "Acomys cineraceus",
+        "granularity": "96.5 km Behrmann equal-area grid vectorized to WGS84",
+        "citation": "Faurby, S., Davis, M., Pedersen, R. Ø., Schowanek, S. D., Antonelli, A., & Svenning, J.-C. (2018). PHYLACINE 1.2: The Phylogenetic Atlas of Mammal Macroecology. Ecology, 99(11), 2626. [Acomys cineraceus; key: Acomys_cineraceus]"
+      }
+    ],
+    "method": "96.5 km Behrmann equal-area grid vectorized to WGS84",
+    "updated": "2026-12-14"
+  },
+  "range": {
+    "type": "FeatureCollection",
+    "features": [
+      {
+        "type": "Feature",
+        "properties": {
+          "presence": "native",
+          "origin": "native",
+          "sourceId": "phylacine-1.2",
+          "geometryKind": "expert_polygon"
+        },
+        "geometry": {
+          "type": "MultiPolygon",
+          "coordinates": [
+            [
+              [
+                [23, 11.44],
+                [25, 11.44],
+                [25, 12.21],
+                [26, 12.21],
+                [26, 13.75],
+                [27, 13.75],
+                [27, 16.08],
+                [25, 16.08],
+                [25, 15.3],
+                [24, 15.3],
+                [24, 14.52],
+                [23, 14.52],
+                [23, 11.44]
+              ]
+            ],
+            [
+              [
+                [25, 6.88],
+                [26, 6.88],
+                [26, 6.12],
+                [29, 6.12],
+                [29, 8.39],
+                [26, 8.39],
+                [26, 7.63],
+                [25, 7.63],
+                [25, 6.88]
+              ]
+            ],
+            [
+              [
+                [27, 11.44],
+                [29, 11.44],
+                [29, 10.68],
+                [30, 10.68],
+                [30, 9.15],
+                [31, 9.15],
+                [31, 8.39],
+                [34, 8.39],
+                [34, 6.88],
+                [33, 6.88],
+                [33, 6.12],
+                [31, 6.12],
+                [31, 5.37],
+                [30, 5.37],
+                [30, 3.86],
+                [31, 3.86],
+                [31, 3.11],
+                [38, 3.11],
+                [38, 6.88],
+                [39, 6.88],
+                [39, 8.39],
+                [40, 8.39],
+                [40, 9.91],
+                [39, 9.91],
+                [39, 10.68],
+                [38, 10.68],
+                [38, 11.44],
+                [37, 11.44],
+                [37, 15.3],
+                [36, 15.3],
+                [36, 16.08],
+                [34, 16.08],
+                [34, 16.86],
+                [32, 16.86],
+                [32, 16.08],
+                [31, 16.08],
+                [31, 15.3],
+                [30, 15.3],
+                [30, 14.52],
+                [29, 14.52],
+                [29, 13.75],
+                [27, 13.75],
+                [27, 11.44]
+              ]
+            ],
+            [
+              [
+                [41, 10.68],
+                [43, 10.68],
+                [43, 11.44],
+                [44, 11.44],
+                [44, 12.21],
+                [41, 12.21],
+                [41, 10.68]
+              ]
+            ]
+          ]
+        }
+      }
+    ]
+  }
+}

@@ -1,0 +1,101 @@
+{
+  "schemaVersion": 1,
+  "taxid": 100182,
+  "scientificName": "Lepus granatensis",
+  "primarySource": "phylacine-1.2",
+  "geometryKind": "expert_polygon",
+  "bbox": [-10, 35.34, 4, 44.14],
+  "centroid": [-4.28, 39.89],
+  "summary": {
+    "areaKm2": 696889,
+    "bbox": [-10, 35.34, 4, 44.14],
+    "centroid": [-4.28, 39.89],
+    "realms": ["terrestrial"],
+    "realm": "terrestrial",
+    "iucnStatus": null,
+    "quality": "expert"
+  },
+  "provenance": {
+    "sources": [
+      {
+        "sourceId": "phylacine-1.2",
+        "role": "range",
+        "sourceName": "PHYLACINE 1.2.1 (Current Mammal Ranges)",
+        "shortLabel": "PHYLACINE 1.2",
+        "sourceUrl": "https://github.com/MegaPast2Future/PHYLACINE_1.2/blob/master/Data/Ranges/Current/Lepus_granatensis.tif",
+        "license": "CC-BY-4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+        "datasetVersion": "1.2.1",
+        "fetchedAt": "2026-12-14",
+        "matchMethod": "exact_binomial",
+        "externalTaxonKey": "Lepus_granatensis",
+        "matchedName": "Lepus granatensis",
+        "granularity": "96.5 km Behrmann equal-area grid vectorized to WGS84",
+        "citation": "Faurby, S., Davis, M., Pedersen, R. Ø., Schowanek, S. D., Antonelli, A., & Svenning, J.-C. (2018). PHYLACINE 1.2: The Phylogenetic Atlas of Mammal Macroecology. Ecology, 99(11), 2626. [Lepus granatensis; key: Lepus_granatensis]"
+      }
+    ],
+    "method": "96.5 km Behrmann equal-area grid vectorized to WGS84",
+    "updated": "2026-12-14"
+  },
+  "range": {
+    "type": "FeatureCollection",
+    "features": [
+      {
+        "type": "Feature",
+        "properties": {
+          "presence": "native",
+          "origin": "native",
+          "sourceId": "phylacine-1.2",
+          "geometryKind": "expert_polygon"
+        },
+        "geometry": {
+          "type": "MultiPolygon",
+          "coordinates": [
+            [
+              [
+                [-10, 42.08],
+                [-9, 42.08],
+                [-9, 41.07],
+                [-7, 41.07],
+                [-7, 40.09],
+                [-9, 40.09],
+                [-9, 37.2],
+                [-8, 37.2],
+                [-8, 36.26],
+                [-7, 36.26],
+                [-7, 35.34],
+                [-4, 35.34],
+                [-4, 36.26],
+                [-1, 36.26],
+                [-1, 37.2],
+                [0, 37.2],
+                [0, 39.11],
+                [1, 39.11],
+                [1, 40.09],
+                [2, 40.09],
+                [2, 41.07],
+                [1, 41.07],
+                [1, 43.1],
+                [-6, 43.1],
+                [-6, 44.14],
+                [-9, 44.14],
+                [-9, 43.1],
+                [-10, 43.1],
+                [-10, 42.08]
+              ]
+            ],
+            [
+              [
+                [2, 38.15],
+                [4, 38.15],
+                [4, 40.09],
+                [2, 40.09],
+                [2, 38.15]
+              ]
+            ]
+          ]
+        }
+      }
+    ]
+  }
+}

@@ -1,0 +1,119 @@
+{
+  "schemaVersion": 1,
+  "taxid": 121570,
+  "scientificName": "Otomys irroratus",
+  "primarySource": "phylacine-1.2",
+  "geometryKind": "expert_polygon",
+  "bbox": [17, -35.09, 34, -17.43],
+  "centroid": [26.91, -29.53],
+  "summary": {
+    "areaKm2": 900561,
+    "bbox": [17, -35.09, 34, -17.43],
+    "centroid": [26.91, -29.53],
+    "realms": ["terrestrial"],
+    "realm": "terrestrial",
+    "iucnStatus": null,
+    "quality": "expert"
+  },
+  "provenance": {
+    "sources": [
+      {
+        "sourceId": "phylacine-1.2",
+        "role": "range",
+        "sourceName": "PHYLACINE 1.2.1 (Current Mammal Ranges)",
+        "shortLabel": "PHYLACINE 1.2",
+        "sourceUrl": "https://github.com/MegaPast2Future/PHYLACINE_1.2/blob/master/Data/Ranges/Current/Otomys_irroratus.tif",
+        "license": "CC-BY-4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+        "datasetVersion": "1.2.1",
+        "fetchedAt": "2026-12-14",
+        "matchMethod": "exact_binomial",
+        "externalTaxonKey": "Otomys_irroratus",
+        "matchedName": "Otomys irroratus",
+        "granularity": "96.5 km Behrmann equal-area grid vectorized to WGS84",
+        "citation": "Faurby, S., Davis, M., Pedersen, R. Ø., Schowanek, S. D., Antonelli, A., & Svenning, J.-C. (2018). PHYLACINE 1.2: The Phylogenetic Atlas of Mammal Macroecology. Ecology, 99(11), 2626. [Otomys irroratus; key: Otomys_irroratus]"
+      }
+    ],
+    "method": "96.5 km Behrmann equal-area grid vectorized to WGS84",
+    "updated": "2026-12-14"
+  },
+  "range": {
+    "type": "FeatureCollection",
+    "features": [
+      {
+        "type": "Feature",
+        "properties": {
+          "presence": "native",
+          "origin": "native",
+          "sourceId": "phylacine-1.2",
+          "geometryKind": "expert_polygon"
+        },
+        "geometry": {
+          "type": "MultiPolygon",
+          "coordinates": [
+            [
+              [
+                [17, -33.27],
+                [18, -33.27],
+                [18, -34.17],
+                [19, -34.17],
+                [19, -35.09],
+                [22, -35.09],
+                [22, -34.17],
+                [28, -34.17],
+                [28, -33.27],
+                [29, -33.27],
+                [29, -32.38],
+                [30, -32.38],
+                [30, -31.49],
+                [31, -31.49],
+                [31, -29.75],
+                [32, -29.75],
+                [32, -28.89],
+                [33, -28.89],
+                [33, -26.34],
+                [32, -26.34],
+                [32, -23.86],
+                [31, -23.86],
+                [31, -22.22],
+                [29, -22.22],
+                [29, -24.68],
+                [26, -24.68],
+                [26, -28.03],
+                [25, -28.03],
+                [25, -29.75],
+                [26, -29.75],
+                [26, -30.62],
+                [25, -30.62],
+                [25, -31.49],
+                [24, -31.49],
+                [24, -32.38],
+                [23, -32.38],
+                [23, -33.27],
+                [21, -33.27],
+                [21, -32.38],
+                [20, -32.38],
+                [20, -31.49],
+                [19, -31.49],
+                [19, -30.62],
+                [18, -30.62],
+                [18, -32.38],
+                [17, -32.38],
+                [17, -33.27]
+              ]
+            ],
+            [
+              [
+                [32, -19.81],
+                [34, -19.81],
+                [34, -17.43],
+                [32, -17.43],
+                [32, -19.81]
+              ]
+            ]
+          ]
+        }
+      }
+    ]
+  }
+}

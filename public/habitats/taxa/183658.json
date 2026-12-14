@@ -1,0 +1,122 @@
+{
+  "schemaVersion": 1,
+  "taxid": 183658,
+  "scientificName": "Blarina carolinensis",
+  "primarySource": "phylacine-1.2",
+  "geometryKind": "expert_polygon",
+  "bbox": [-97, 26.57, -75, 38.15],
+  "centroid": [-86.38, 32.52],
+  "summary": {
+    "areaKm2": 1308690,
+    "bbox": [-97, 26.57, -75, 38.15],
+    "centroid": [-86.38, 32.52],
+    "realms": ["terrestrial"],
+    "realm": "terrestrial",
+    "iucnStatus": null,
+    "quality": "expert"
+  },
+  "provenance": {
+    "sources": [
+      {
+        "sourceId": "phylacine-1.2",
+        "role": "range",
+        "sourceName": "PHYLACINE 1.2.1 (Current Mammal Ranges)",
+        "shortLabel": "PHYLACINE 1.2",
+        "sourceUrl": "https://github.com/MegaPast2Future/PHYLACINE_1.2/blob/master/Data/Ranges/Current/Blarina_carolinensis.tif",
+        "license": "CC-BY-4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+        "datasetVersion": "1.2.1",
+        "fetchedAt": "2026-12-14",
+        "matchMethod": "exact_binomial",
+        "externalTaxonKey": "Blarina_carolinensis",
+        "matchedName": "Blarina carolinensis",
+        "granularity": "96.5 km Behrmann equal-area grid vectorized to WGS84",
+        "citation": "Faurby, S., Davis, M., Pedersen, R. Ø., Schowanek, S. D., Antonelli, A., & Svenning, J.-C. (2018). PHYLACINE 1.2: The Phylogenetic Atlas of Mammal Macroecology. Ecology, 99(11), 2626. [Blarina carolinensis; key: Blarina_carolinensis]"
+      }
+    ],
+    "method": "96.5 km Behrmann equal-area grid vectorized to WGS84",
+    "updated": "2026-12-14"
+  },
+  "range": {
+    "type": "FeatureCollection",
+    "features": [
+      {
+        "type": "Feature",
+        "properties": {
+          "presence": "native",
+          "origin": "native",
+          "sourceId": "phylacine-1.2",
+          "geometryKind": "expert_polygon"
+        },
+        "geometry": {
+          "type": "Polygon",
+          "coordinates": [
+            [
+              [-97, 27.42],
+              [-96, 27.42],
+              [-96, 28.27],
+              [-94, 28.27],
+              [-94, 29.12],
+              [-92, 29.12],
+              [-92, 28.27],
+              [-88, 28.27],
+              [-88, 29.12],
+              [-89, 29.12],
+              [-89, 29.99],
+              [-86, 29.99],
+              [-86, 29.12],
+              [-84, 29.12],
+              [-84, 28.27],
+              [-83, 28.27],
+              [-83, 26.57],
+              [-80, 26.57],
+              [-80, 29.12],
+              [-81, 29.12],
+              [-81, 30.86],
+              [-80, 30.86],
+              [-80, 31.74],
+              [-79, 31.74],
+              [-79, 32.62],
+              [-78, 32.62],
+              [-78, 33.52],
+              [-77, 33.52],
+              [-77, 34.42],
+              [-75, 34.42],
+              [-75, 37.2],
+              [-77, 37.2],
+              [-77, 38.15],
+              [-79, 38.15],
+              [-79, 36.26],
+              [-80, 36.26],
+              [-80, 35.34],
+              [-81, 35.34],
+              [-81, 34.42],
+              [-82, 34.42],
+              [-82, 33.52],
+              [-84, 33.52],
+              [-84, 32.62],
+              [-85, 32.62],
+              [-85, 33.52],
+              [-87, 33.52],
+              [-87, 38.15],
+              [-91, 38.15],
+              [-91, 37.2],
+              [-92, 37.2],
+              [-92, 35.34],
+              [-93, 35.34],
+              [-93, 34.42],
+              [-94, 34.42],
+              [-94, 33.52],
+              [-95, 33.52],
+              [-95, 30.86],
+              [-96, 30.86],
+              [-96, 29.12],
+              [-97, 29.12],
+              [-97, 27.42]
+            ]
+          ]
+        }
+      }
+    ]
+  }
+}

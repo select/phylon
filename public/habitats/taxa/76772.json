@@ -1,0 +1,156 @@
+{
+  "schemaVersion": 1,
+  "taxid": 76772,
+  "scientificName": "Callospermophilus lateralis",
+  "primarySource": "phylacine-1.2",
+  "geometryKind": "expert_polygon",
+  "bbox": [-125, 31.74, -104, 57.19],
+  "centroid": [-114.79, 42.52],
+  "summary": {
+    "areaKm2": 2506558,
+    "bbox": [-125, 31.74, -104, 57.19],
+    "centroid": [-114.79, 42.52],
+    "realms": ["terrestrial"],
+    "realm": "terrestrial",
+    "iucnStatus": null,
+    "quality": "expert"
+  },
+  "provenance": {
+    "sources": [
+      {
+        "sourceId": "phylacine-1.2",
+        "role": "range",
+        "sourceName": "PHYLACINE 1.2.1 (Current Mammal Ranges)",
+        "shortLabel": "PHYLACINE 1.2",
+        "sourceUrl": "https://github.com/MegaPast2Future/PHYLACINE_1.2/blob/master/Data/Ranges/Current/Callospermophilus_lateralis.tif",
+        "license": "CC-BY-4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+        "datasetVersion": "1.2.1",
+        "fetchedAt": "2026-12-14",
+        "matchMethod": "exact_binomial",
+        "externalTaxonKey": "Callospermophilus_lateralis",
+        "matchedName": "Callospermophilus lateralis",
+        "granularity": "96.5 km Behrmann equal-area grid vectorized to WGS84",
+        "citation": "Faurby, S., Davis, M., Pedersen, R. Ø., Schowanek, S. D., Antonelli, A., & Svenning, J.-C. (2018). PHYLACINE 1.2: The Phylogenetic Atlas of Mammal Macroecology. Ecology, 99(11), 2626. [Callospermophilus lateralis; key: Callospermophilus_lateralis]"
+      }
+    ],
+    "method": "96.5 km Behrmann equal-area grid vectorized to WGS84",
+    "updated": "2026-12-14"
+  },
+  "range": {
+    "type": "FeatureCollection",
+    "features": [
+      {
+        "type": "Feature",
+        "properties": {
+          "presence": "native",
+          "origin": "native",
+          "sourceId": "phylacine-1.2",
+          "geometryKind": "expert_polygon"
+        },
+        "geometry": {
+          "type": "Polygon",
+          "coordinates": [
+            [
+              [-125, 39.11],
+              [-123, 39.11],
+              [-123, 38.15],
+              [-121, 38.15],
+              [-121, 36.26],
+              [-120, 36.26],
+              [-120, 35.34],
+              [-118, 35.34],
+              [-118, 33.52],
+              [-116, 33.52],
+              [-116, 34.42],
+              [-114, 34.42],
+              [-114, 36.26],
+              [-113, 36.26],
+              [-113, 33.52],
+              [-111, 33.52],
+              [-111, 32.62],
+              [-109, 32.62],
+              [-109, 31.74],
+              [-107, 31.74],
+              [-107, 34.42],
+              [-104, 34.42],
+              [-104, 43.1],
+              [-106, 43.1],
+              [-106, 42.08],
+              [-108, 42.08],
+              [-108, 44.14],
+              [-109, 44.14],
+              [-109, 46.27],
+              [-110, 46.27],
+              [-110, 47.36],
+              [-112, 47.36],
+              [-112, 49.63],
+              [-113, 49.63],
+              [-113, 50.8],
+              [-114, 50.8],
+              [-114, 52.01],
+              [-115, 52.01],
+              [-115, 53.24],
+              [-117, 53.24],
+              [-117, 54.52],
+              [-119, 54.52],
+              [-119, 55.83],
+              [-122, 55.83],
+              [-122, 57.19],
+              [-124, 57.19],
+              [-124, 54.52],
+              [-122, 54.52],
+              [-122, 53.24],
+              [-123, 53.24],
+              [-123, 52.01],
+              [-122, 52.01],
+              [-122, 50.8],
+              [-120, 50.8],
+              [-120, 52.01],
+              [-119, 52.01],
+              [-119, 48.48],
+              [-118, 48.48],
+              [-118, 47.36],
+              [-120, 47.36],
+              [-120, 46.27],
+              [-123, 46.27],
+              [-123, 45.19],
+              [-124, 45.19],
+              [-124, 43.1],
+              [-125, 43.1],
+              [-125, 39.11]
+            ],
+            [
+              [-114, 36.26],
+              [-115, 36.26],
+              [-115, 37.2],
+              [-114, 37.2],
+              [-114, 36.26]
+            ],
+            [
+              [-107, 34.42],
+              [-109, 34.42],
+              [-109, 35.34],
+              [-107, 35.34],
+              [-107, 34.42]
+            ],
+            [
+              [-117, 36.26],
+              [-117, 38.15],
+              [-116, 38.15],
+              [-116, 36.26],
+              [-117, 36.26]
+            ],
+            [
+              [-111, 35.34],
+              [-111, 38.15],
+              [-110, 38.15],
+              [-110, 35.34],
+              [-111, 35.34]
+            ]
+          ]
+        }
+      }
+    ]
+  }
+}

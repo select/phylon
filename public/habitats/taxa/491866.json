@@ -1,0 +1,128 @@
+{
+  "schemaVersion": 1,
+  "taxid": 491866,
+  "scientificName": "Pogonomys loriae",
+  "primarySource": "phylacine-1.2",
+  "geometryKind": "expert_polygon",
+  "bbox": [133, -10.47, 150, -0.65],
+  "centroid": [145.13, -7.01],
+  "summary": {
+    "areaKm2": 398998,
+    "bbox": [133, -10.47, 150, -0.65],
+    "centroid": [145.13, -7.01],
+    "realms": ["terrestrial"],
+    "realm": "terrestrial",
+    "iucnStatus": null,
+    "quality": "expert"
+  },
+  "provenance": {
+    "sources": [
+      {
+        "sourceId": "phylacine-1.2",
+        "role": "range",
+        "sourceName": "PHYLACINE 1.2.1 (Current Mammal Ranges)",
+        "shortLabel": "PHYLACINE 1.2",
+        "sourceUrl": "https://github.com/MegaPast2Future/PHYLACINE_1.2/blob/master/Data/Ranges/Current/Pogonomys_loriae.tif",
+        "license": "CC-BY-4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+        "datasetVersion": "1.2.1",
+        "fetchedAt": "2026-12-14",
+        "matchMethod": "exact_binomial",
+        "externalTaxonKey": "Pogonomys_loriae",
+        "matchedName": "Pogonomys loriae",
+        "granularity": "96.5 km Behrmann equal-area grid vectorized to WGS84",
+        "citation": "Faurby, S., Davis, M., Pedersen, R. Ø., Schowanek, S. D., Antonelli, A., & Svenning, J.-C. (2018). PHYLACINE 1.2: The Phylogenetic Atlas of Mammal Macroecology. Ecology, 99(11), 2626. [Pogonomys loriae; key: Pogonomys_loriae]"
+      }
+    ],
+    "method": "96.5 km Behrmann equal-area grid vectorized to WGS84",
+    "updated": "2026-12-14"
+  },
+  "range": {
+    "type": "FeatureCollection",
+    "features": [
+      {
+        "type": "Feature",
+        "properties": {
+          "presence": "native",
+          "origin": "native",
+          "sourceId": "phylacine-1.2",
+          "geometryKind": "expert_polygon"
+        },
+        "geometry": {
+          "type": "MultiPolygon",
+          "coordinates": [
+            [
+              [
+                [133, -2.15],
+                [135, -2.15],
+                [135, -0.65],
+                [133, -0.65],
+                [133, -2.15]
+              ]
+            ],
+            [
+              [
+                [135, -4.41],
+                [136, -4.41],
+                [136, -3.65],
+                [137, -3.65],
+                [137, -2.9],
+                [135, -2.9],
+                [135, -4.41]
+              ]
+            ],
+            [
+              [
+                [140, -6.67],
+                [143, -6.67],
+                [143, -7.43],
+                [144, -7.43],
+                [144, -8.18],
+                [146, -8.18],
+                [146, -8.94],
+                [147, -8.94],
+                [147, -9.7],
+                [148, -9.7],
+                [148, -10.47],
+                [150, -10.47],
+                [150, -8.94],
+                [149, -8.94],
+                [149, -8.18],
+                [148, -8.18],
+                [148, -7.43],
+                [147, -7.43],
+                [147, -5.91],
+                [146, -5.91],
+                [146, -5.16],
+                [145, -5.16],
+                [145, -4.41],
+                [141, -4.41],
+                [141, -5.91],
+                [140, -5.91],
+                [140, -6.67]
+              ]
+            ],
+            [
+              [
+                [140, -2.9],
+                [141, -2.9],
+                [141, -2.15],
+                [140, -2.15],
+                [140, -2.9]
+              ]
+            ],
+            [
+              [
+                [141, -3.65],
+                [144, -3.65],
+                [144, -2.9],
+                [141, -2.9],
+                [141, -3.65]
+              ]
+            ]
+          ]
+        }
+      }
+    ]
+  }
+}

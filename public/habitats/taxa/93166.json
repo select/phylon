@@ -1,0 +1,108 @@
+{
+  "schemaVersion": 1,
+  "taxid": 93166,
+  "scientificName": "Marmota sibirica",
+  "primarySource": "phylacine-1.2",
+  "geometryKind": "expert_polygon",
+  "bbox": [89, 42.08, 124, 52.01],
+  "centroid": [106.8, 47.72],
+  "summary": {
+    "areaKm2": 2125956,
+    "bbox": [89, 42.08, 124, 52.01],
+    "centroid": [106.8, 47.72],
+    "realms": ["terrestrial"],
+    "realm": "terrestrial",
+    "iucnStatus": null,
+    "quality": "expert"
+  },
+  "provenance": {
+    "sources": [
+      {
+        "sourceId": "phylacine-1.2",
+        "role": "range",
+        "sourceName": "PHYLACINE 1.2.1 (Current Mammal Ranges)",
+        "shortLabel": "PHYLACINE 1.2",
+        "sourceUrl": "https://github.com/MegaPast2Future/PHYLACINE_1.2/blob/master/Data/Ranges/Current/Marmota_sibirica.tif",
+        "license": "CC-BY-4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+        "datasetVersion": "1.2.1",
+        "fetchedAt": "2026-12-14",
+        "matchMethod": "exact_binomial",
+        "externalTaxonKey": "Marmota_sibirica",
+        "matchedName": "Marmota sibirica",
+        "granularity": "96.5 km Behrmann equal-area grid vectorized to WGS84",
+        "citation": "Faurby, S., Davis, M., Pedersen, R. Ø., Schowanek, S. D., Antonelli, A., & Svenning, J.-C. (2018). PHYLACINE 1.2: The Phylogenetic Atlas of Mammal Macroecology. Ecology, 99(11), 2626. [Marmota sibirica; key: Marmota_sibirica]"
+      }
+    ],
+    "method": "96.5 km Behrmann equal-area grid vectorized to WGS84",
+    "updated": "2026-12-14"
+  },
+  "range": {
+    "type": "FeatureCollection",
+    "features": [
+      {
+        "type": "Feature",
+        "properties": {
+          "presence": "native",
+          "origin": "native",
+          "sourceId": "phylacine-1.2",
+          "geometryKind": "expert_polygon"
+        },
+        "geometry": {
+          "type": "Polygon",
+          "coordinates": [
+            [
+              [89, 48.48],
+              [90, 48.48],
+              [90, 45.19],
+              [94, 45.19],
+              [94, 44.14],
+              [99, 44.14],
+              [99, 43.1],
+              [100, 43.1],
+              [100, 44.14],
+              [101, 44.14],
+              [101, 43.1],
+              [105, 43.1],
+              [105, 45.19],
+              [112, 45.19],
+              [112, 44.14],
+              [113, 44.14],
+              [113, 43.1],
+              [115, 43.1],
+              [115, 42.08],
+              [120, 42.08],
+              [120, 43.1],
+              [122, 43.1],
+              [122, 45.19],
+              [124, 45.19],
+              [124, 46.27],
+              [123, 46.27],
+              [123, 52.01],
+              [119, 52.01],
+              [119, 50.8],
+              [118, 50.8],
+              [118, 52.01],
+              [115, 52.01],
+              [115, 50.8],
+              [113, 50.8],
+              [113, 49.63],
+              [111, 49.63],
+              [111, 48.48],
+              [110, 48.48],
+              [110, 52.01],
+              [106, 52.01],
+              [106, 50.8],
+              [104, 50.8],
+              [104, 52.01],
+              [90, 52.01],
+              [90, 50.8],
+              [89, 50.8],
+              [89, 48.48]
+            ]
+          ]
+        }
+      }
+    ]
+  }
+}

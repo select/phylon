@@ -1,0 +1,110 @@
+{
+  "schemaVersion": 1,
+  "taxid": 446353,
+  "scientificName": "Scaptochirus moschatus",
+  "primarySource": "phylacine-1.2",
+  "geometryKind": "expert_polygon",
+  "bbox": [101, 31.74, 126, 47.36],
+  "centroid": [113.63, 38.12],
+  "summary": {
+    "areaKm2": 1605648,
+    "bbox": [101, 31.74, 126, 47.36],
+    "centroid": [113.63, 38.12],
+    "realms": ["terrestrial"],
+    "realm": "terrestrial",
+    "iucnStatus": null,
+    "quality": "expert"
+  },
+  "provenance": {
+    "sources": [
+      {
+        "sourceId": "phylacine-1.2",
+        "role": "range",
+        "sourceName": "PHYLACINE 1.2.1 (Current Mammal Ranges)",
+        "shortLabel": "PHYLACINE 1.2",
+        "sourceUrl": "https://github.com/MegaPast2Future/PHYLACINE_1.2/blob/master/Data/Ranges/Current/Scaptochirus_moschatus.tif",
+        "license": "CC-BY-4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+        "datasetVersion": "1.2.1",
+        "fetchedAt": "2026-12-14",
+        "matchMethod": "exact_binomial",
+        "externalTaxonKey": "Scaptochirus_moschatus",
+        "matchedName": "Scaptochirus moschatus",
+        "granularity": "96.5 km Behrmann equal-area grid vectorized to WGS84",
+        "citation": "Faurby, S., Davis, M., Pedersen, R. Ø., Schowanek, S. D., Antonelli, A., & Svenning, J.-C. (2018). PHYLACINE 1.2: The Phylogenetic Atlas of Mammal Macroecology. Ecology, 99(11), 2626. [Scaptochirus moschatus; key: Scaptochirus_moschatus]"
+      }
+    ],
+    "method": "96.5 km Behrmann equal-area grid vectorized to WGS84",
+    "updated": "2026-12-14"
+  },
+  "range": {
+    "type": "FeatureCollection",
+    "features": [
+      {
+        "type": "Feature",
+        "properties": {
+          "presence": "native",
+          "origin": "native",
+          "sourceId": "phylacine-1.2",
+          "geometryKind": "expert_polygon"
+        },
+        "geometry": {
+          "type": "Polygon",
+          "coordinates": [
+            [
+              [101, 32.62],
+              [104, 32.62],
+              [104, 31.74],
+              [108, 31.74],
+              [108, 32.62],
+              [111, 32.62],
+              [111, 33.52],
+              [118, 33.52],
+              [118, 34.42],
+              [119, 34.42],
+              [119, 35.34],
+              [120, 35.34],
+              [120, 37.2],
+              [119, 37.2],
+              [119, 38.15],
+              [118, 38.15],
+              [118, 39.11],
+              [120, 39.11],
+              [120, 40.09],
+              [126, 40.09],
+              [126, 42.08],
+              [125, 42.08],
+              [125, 45.19],
+              [124, 45.19],
+              [124, 47.36],
+              [123, 47.36],
+              [123, 45.19],
+              [122, 45.19],
+              [122, 43.1],
+              [118, 43.1],
+              [118, 44.14],
+              [115, 44.14],
+              [115, 43.1],
+              [112, 43.1],
+              [112, 41.07],
+              [109, 41.07],
+              [109, 39.11],
+              [106, 39.11],
+              [106, 38.15],
+              [105, 38.15],
+              [105, 37.2],
+              [104, 37.2],
+              [104, 36.26],
+              [103, 36.26],
+              [103, 35.34],
+              [102, 35.34],
+              [102, 34.42],
+              [101, 34.42],
+              [101, 32.62]
+            ]
+          ]
+        }
+      }
+    ]
+  }
+}

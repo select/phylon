@@ -1,0 +1,152 @@
+{
+  "schemaVersion": 1,
+  "taxid": 36800,
+  "scientificName": "Uromys caudimaculatus",
+  "primarySource": "phylacine-1.2",
+  "geometryKind": "expert_polygon",
+  "bbox": [130, -19.81, 152, 0.1],
+  "centroid": [140.54, -5.36],
+  "summary": {
+    "areaKm2": 1577848,
+    "bbox": [130, -19.81, 152, 0.1],
+    "centroid": [140.54, -5.36],
+    "realms": ["terrestrial"],
+    "realm": "terrestrial",
+    "iucnStatus": null,
+    "quality": "expert"
+  },
+  "provenance": {
+    "sources": [
+      {
+        "sourceId": "phylacine-1.2",
+        "role": "range",
+        "sourceName": "PHYLACINE 1.2.1 (Current Mammal Ranges)",
+        "shortLabel": "PHYLACINE 1.2",
+        "sourceUrl": "https://github.com/MegaPast2Future/PHYLACINE_1.2/blob/master/Data/Ranges/Current/Uromys_caudimaculatus.tif",
+        "license": "CC-BY-4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+        "datasetVersion": "1.2.1",
+        "fetchedAt": "2026-12-14",
+        "matchMethod": "exact_binomial",
+        "externalTaxonKey": "Uromys_caudimaculatus",
+        "matchedName": "Uromys caudimaculatus",
+        "granularity": "96.5 km Behrmann equal-area grid vectorized to WGS84",
+        "citation": "Faurby, S., Davis, M., Pedersen, R. Ø., Schowanek, S. D., Antonelli, A., & Svenning, J.-C. (2018). PHYLACINE 1.2: The Phylogenetic Atlas of Mammal Macroecology. Ecology, 99(11), 2626. [Uromys caudimaculatus; key: Uromys_caudimaculatus]"
+      }
+    ],
+    "method": "96.5 km Behrmann equal-area grid vectorized to WGS84",
+    "updated": "2026-12-14"
+  },
+  "range": {
+    "type": "FeatureCollection",
+    "features": [
+      {
+        "type": "Feature",
+        "properties": {
+          "presence": "native",
+          "origin": "native",
+          "sourceId": "phylacine-1.2",
+          "geometryKind": "expert_polygon"
+        },
+        "geometry": {
+          "type": "MultiPolygon",
+          "coordinates": [
+            [
+              [
+                [130, -2.15],
+                [131, -2.15],
+                [131, -3.65],
+                [132, -3.65],
+                [132, -4.41],
+                [135, -4.41],
+                [135, -5.16],
+                [137, -5.16],
+                [137, -5.91],
+                [138, -5.91],
+                [138, -7.43],
+                [137, -7.43],
+                [137, -8.94],
+                [139, -8.94],
+                [139, -8.18],
+                [140, -8.18],
+                [140, -9.7],
+                [144, -9.7],
+                [144, -8.18],
+                [146, -8.18],
+                [146, -9.7],
+                [147, -9.7],
+                [147, -10.47],
+                [149, -10.47],
+                [149, -11.23],
+                [151, -11.23],
+                [151, -10.47],
+                [152, -10.47],
+                [152, -9.7],
+                [151, -9.7],
+                [151, -8.94],
+                [150, -8.94],
+                [150, -8.18],
+                [149, -8.18],
+                [149, -7.43],
+                [148, -7.43],
+                [148, -5.91],
+                [147, -5.91],
+                [147, -5.16],
+                [146, -5.16],
+                [146, -3.65],
+                [144, -3.65],
+                [144, -2.9],
+                [142, -2.9],
+                [142, -2.15],
+                [140, -2.15],
+                [140, -1.4],
+                [135, -1.4],
+                [135, -0.65],
+                [134, -0.65],
+                [134, 0.1],
+                [130, 0.1],
+                [130, -2.15]
+              ]
+            ],
+            [
+              [
+                [134, -7.43],
+                [135, -7.43],
+                [135, -5.16],
+                [134, -5.16],
+                [134, -7.43]
+              ]
+            ],
+            [
+              [
+                [141, -14.31],
+                [143, -14.31],
+                [143, -15.09],
+                [144, -15.09],
+                [144, -16.65],
+                [145, -16.65],
+                [145, -19.81],
+                [148, -19.81],
+                [148, -18.22],
+                [147, -18.22],
+                [147, -16.65],
+                [146, -16.65],
+                [146, -14.31],
+                [145, -14.31],
+                [145, -13.54],
+                [144, -13.54],
+                [144, -11.23],
+                [143, -11.23],
+                [143, -10.47],
+                [142, -10.47],
+                [142, -11.23],
+                [141, -11.23],
+                [141, -14.31]
+              ]
+            ]
+          ]
+        }
+      }
+    ]
+  }
+}

@@ -1,0 +1,107 @@
+{
+  "schemaVersion": 1,
+  "taxid": 75754,
+  "scientificName": "Sminthopsis dolichura",
+  "primarySource": "phylacine-1.2",
+  "geometryKind": "expert_polygon",
+  "bbox": [112, -35.09, 138, -24.68],
+  "centroid": [118.84, -29.86],
+  "summary": {
+    "areaKm2": 853853,
+    "bbox": [112, -35.09, 138, -24.68],
+    "centroid": [118.84, -29.86],
+    "realms": ["terrestrial"],
+    "realm": "terrestrial",
+    "iucnStatus": null,
+    "quality": "expert"
+  },
+  "provenance": {
+    "sources": [
+      {
+        "sourceId": "phylacine-1.2",
+        "role": "range",
+        "sourceName": "PHYLACINE 1.2.1 (Current Mammal Ranges)",
+        "shortLabel": "PHYLACINE 1.2",
+        "sourceUrl": "https://github.com/MegaPast2Future/PHYLACINE_1.2/blob/master/Data/Ranges/Current/Sminthopsis_dolichura.tif",
+        "license": "CC-BY-4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+        "datasetVersion": "1.2.1",
+        "fetchedAt": "2026-12-14",
+        "matchMethod": "exact_binomial",
+        "externalTaxonKey": "Sminthopsis_dolichura",
+        "matchedName": "Sminthopsis dolichura",
+        "granularity": "96.5 km Behrmann equal-area grid vectorized to WGS84",
+        "citation": "Faurby, S., Davis, M., Pedersen, R. Ø., Schowanek, S. D., Antonelli, A., & Svenning, J.-C. (2018). PHYLACINE 1.2: The Phylogenetic Atlas of Mammal Macroecology. Ecology, 99(11), 2626. [Sminthopsis dolichura; key: Sminthopsis_dolichura]"
+      }
+    ],
+    "method": "96.5 km Behrmann equal-area grid vectorized to WGS84",
+    "updated": "2026-12-14"
+  },
+  "range": {
+    "type": "FeatureCollection",
+    "features": [
+      {
+        "type": "Feature",
+        "properties": {
+          "presence": "native",
+          "origin": "native",
+          "sourceId": "phylacine-1.2",
+          "geometryKind": "expert_polygon"
+        },
+        "geometry": {
+          "type": "MultiPolygon",
+          "coordinates": [
+            [
+              [
+                [112, -26.34],
+                [113, -26.34],
+                [113, -27.19],
+                [114, -27.19],
+                [114, -30.62],
+                [115, -30.62],
+                [115, -31.49],
+                [116, -31.49],
+                [116, -32.38],
+                [121, -32.38],
+                [121, -33.27],
+                [125, -33.27],
+                [125, -28.89],
+                [119, -28.89],
+                [119, -28.03],
+                [116, -28.03],
+                [116, -26.34],
+                [115, -26.34],
+                [115, -25.51],
+                [114, -25.51],
+                [114, -24.68],
+                [112, -24.68],
+                [112, -26.34]
+              ]
+            ],
+            [
+              [
+                [129, -31.49],
+                [131, -31.49],
+                [131, -32.38],
+                [134, -32.38],
+                [134, -34.17],
+                [135, -34.17],
+                [135, -35.09],
+                [137, -35.09],
+                [137, -34.17],
+                [138, -34.17],
+                [138, -30.62],
+                [137, -30.62],
+                [137, -29.75],
+                [131, -29.75],
+                [131, -30.62],
+                [129, -30.62],
+                [129, -31.49]
+              ]
+            ]
+          ]
+        }
+      }
+    ]
+  }
+}

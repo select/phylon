@@ -1,0 +1,108 @@
+{
+  "schemaVersion": 1,
+  "taxid": 27682,
+  "scientificName": "Geomys bursarius",
+  "primarySource": "phylacine-1.2",
+  "geometryKind": "expert_polygon",
+  "bbox": [-106, 30.86, -86, 49.63],
+  "centroid": [-97.17, 40.05],
+  "summary": {
+    "areaKm2": 2033133,
+    "bbox": [-106, 30.86, -86, 49.63],
+    "centroid": [-97.17, 40.05],
+    "realms": ["terrestrial"],
+    "realm": "terrestrial",
+    "iucnStatus": null,
+    "quality": "expert"
+  },
+  "provenance": {
+    "sources": [
+      {
+        "sourceId": "phylacine-1.2",
+        "role": "range",
+        "sourceName": "PHYLACINE 1.2.1 (Current Mammal Ranges)",
+        "shortLabel": "PHYLACINE 1.2",
+        "sourceUrl": "https://github.com/MegaPast2Future/PHYLACINE_1.2/blob/master/Data/Ranges/Current/Geomys_bursarius.tif",
+        "license": "CC-BY-4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+        "datasetVersion": "1.2.1",
+        "fetchedAt": "2026-12-14",
+        "matchMethod": "exact_binomial",
+        "externalTaxonKey": "Geomys_bursarius",
+        "matchedName": "Geomys bursarius",
+        "granularity": "96.5 km Behrmann equal-area grid vectorized to WGS84",
+        "citation": "Faurby, S., Davis, M., Pedersen, R. Ø., Schowanek, S. D., Antonelli, A., & Svenning, J.-C. (2018). PHYLACINE 1.2: The Phylogenetic Atlas of Mammal Macroecology. Ecology, 99(11), 2626. [Geomys bursarius; key: Geomys_bursarius]"
+      }
+    ],
+    "method": "96.5 km Behrmann equal-area grid vectorized to WGS84",
+    "updated": "2026-12-14"
+  },
+  "range": {
+    "type": "FeatureCollection",
+    "features": [
+      {
+        "type": "Feature",
+        "properties": {
+          "presence": "native",
+          "origin": "native",
+          "sourceId": "phylacine-1.2",
+          "geometryKind": "expert_polygon"
+        },
+        "geometry": {
+          "type": "Polygon",
+          "coordinates": [
+            [
+              [-106, 39.11],
+              [-105, 39.11],
+              [-105, 37.2],
+              [-104, 37.2],
+              [-104, 35.34],
+              [-103, 35.34],
+              [-103, 33.52],
+              [-105, 33.52],
+              [-105, 30.86],
+              [-97, 30.86],
+              [-97, 33.52],
+              [-96, 33.52],
+              [-96, 37.2],
+              [-95, 37.2],
+              [-95, 38.15],
+              [-93, 38.15],
+              [-93, 35.34],
+              [-90, 35.34],
+              [-90, 36.26],
+              [-89, 36.26],
+              [-89, 37.2],
+              [-88, 37.2],
+              [-88, 39.11],
+              [-87, 39.11],
+              [-87, 40.09],
+              [-86, 40.09],
+              [-86, 41.07],
+              [-87, 41.07],
+              [-87, 42.08],
+              [-89, 42.08],
+              [-89, 44.14],
+              [-90, 44.14],
+              [-90, 46.27],
+              [-92, 46.27],
+              [-92, 47.36],
+              [-95, 47.36],
+              [-95, 49.63],
+              [-99, 49.63],
+              [-99, 47.36],
+              [-100, 47.36],
+              [-100, 45.19],
+              [-99, 45.19],
+              [-99, 43.1],
+              [-100, 43.1],
+              [-100, 44.14],
+              [-106, 44.14],
+              [-106, 39.11]
+            ]
+          ]
+        }
+      }
+    ]
+  }
+}

@@ -1,0 +1,98 @@
+{
+  "schemaVersion": 1,
+  "taxid": 442576,
+  "scientificName": "Lorentzimys nouhuysi",
+  "primarySource": "phylacine-1.2",
+  "geometryKind": "expert_polygon",
+  "bbox": [138, -11.23, 151, -2.9],
+  "centroid": [144.71, -6.49],
+  "summary": {
+    "areaKm2": 529097,
+    "bbox": [138, -11.23, 151, -2.9],
+    "centroid": [144.71, -6.49],
+    "realms": ["terrestrial"],
+    "realm": "terrestrial",
+    "iucnStatus": null,
+    "quality": "expert"
+  },
+  "provenance": {
+    "sources": [
+      {
+        "sourceId": "phylacine-1.2",
+        "role": "range",
+        "sourceName": "PHYLACINE 1.2.1 (Current Mammal Ranges)",
+        "shortLabel": "PHYLACINE 1.2",
+        "sourceUrl": "https://github.com/MegaPast2Future/PHYLACINE_1.2/blob/master/Data/Ranges/Current/Lorentzimys_nouhuysi.tif",
+        "license": "CC-BY-4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+        "datasetVersion": "1.2.1",
+        "fetchedAt": "2026-12-14",
+        "matchMethod": "exact_binomial",
+        "externalTaxonKey": "Lorentzimys_nouhuysi",
+        "matchedName": "Lorentzimys nouhuysi",
+        "granularity": "96.5 km Behrmann equal-area grid vectorized to WGS84",
+        "citation": "Faurby, S., Davis, M., Pedersen, R. Ø., Schowanek, S. D., Antonelli, A., & Svenning, J.-C. (2018). PHYLACINE 1.2: The Phylogenetic Atlas of Mammal Macroecology. Ecology, 99(11), 2626. [Lorentzimys nouhuysi; key: Lorentzimys_nouhuysi]"
+      }
+    ],
+    "method": "96.5 km Behrmann equal-area grid vectorized to WGS84",
+    "updated": "2026-12-14"
+  },
+  "range": {
+    "type": "FeatureCollection",
+    "features": [
+      {
+        "type": "Feature",
+        "properties": {
+          "presence": "native",
+          "origin": "native",
+          "sourceId": "phylacine-1.2",
+          "geometryKind": "expert_polygon"
+        },
+        "geometry": {
+          "type": "Polygon",
+          "coordinates": [
+            [
+              [138, -5.16],
+              [140, -5.16],
+              [140, -5.91],
+              [142, -5.91],
+              [142, -7.43],
+              [143, -7.43],
+              [143, -8.18],
+              [144, -8.18],
+              [144, -7.43],
+              [145, -7.43],
+              [145, -8.18],
+              [146, -8.18],
+              [146, -8.94],
+              [147, -8.94],
+              [147, -10.47],
+              [149, -10.47],
+              [149, -11.23],
+              [151, -11.23],
+              [151, -8.94],
+              [150, -8.94],
+              [150, -8.18],
+              [149, -8.18],
+              [149, -7.43],
+              [148, -7.43],
+              [148, -5.91],
+              [147, -5.91],
+              [147, -5.16],
+              [146, -5.16],
+              [146, -3.65],
+              [145, -3.65],
+              [145, -4.41],
+              [142, -4.41],
+              [142, -3.65],
+              [144, -3.65],
+              [144, -2.9],
+              [138, -2.9],
+              [138, -5.16]
+            ]
+          ]
+        }
+      }
+    ]
+  }
+}

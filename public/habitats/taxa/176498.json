@@ -1,0 +1,100 @@
+{
+  "schemaVersion": 1,
+  "taxid": 176498,
+  "scientificName": "Clyomys laticeps",
+  "primarySource": "phylacine-1.2",
+  "geometryKind": "expert_polygon",
+  "bbox": [-59, -26.34, -42, -11.23],
+  "centroid": [-49.83, -19],
+  "summary": {
+    "areaKm2": 2014190,
+    "bbox": [-59, -26.34, -42, -11.23],
+    "centroid": [-49.83, -19],
+    "realms": ["terrestrial"],
+    "realm": "terrestrial",
+    "iucnStatus": null,
+    "quality": "expert"
+  },
+  "provenance": {
+    "sources": [
+      {
+        "sourceId": "phylacine-1.2",
+        "role": "range",
+        "sourceName": "PHYLACINE 1.2.1 (Current Mammal Ranges)",
+        "shortLabel": "PHYLACINE 1.2",
+        "sourceUrl": "https://github.com/MegaPast2Future/PHYLACINE_1.2/blob/master/Data/Ranges/Current/Clyomys_laticeps.tif",
+        "license": "CC-BY-4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+        "datasetVersion": "1.2.1",
+        "fetchedAt": "2026-12-14",
+        "matchMethod": "exact_binomial",
+        "externalTaxonKey": "Clyomys_laticeps",
+        "matchedName": "Clyomys laticeps",
+        "granularity": "96.5 km Behrmann equal-area grid vectorized to WGS84",
+        "citation": "Faurby, S., Davis, M., Pedersen, R. Ø., Schowanek, S. D., Antonelli, A., & Svenning, J.-C. (2018). PHYLACINE 1.2: The Phylogenetic Atlas of Mammal Macroecology. Ecology, 99(11), 2626. [Clyomys laticeps; key: Clyomys_laticeps]"
+      }
+    ],
+    "method": "96.5 km Behrmann equal-area grid vectorized to WGS84",
+    "updated": "2026-12-14"
+  },
+  "range": {
+    "type": "FeatureCollection",
+    "features": [
+      {
+        "type": "Feature",
+        "properties": {
+          "presence": "native",
+          "origin": "native",
+          "sourceId": "phylacine-1.2",
+          "geometryKind": "expert_polygon"
+        },
+        "geometry": {
+          "type": "Polygon",
+          "coordinates": [
+            [
+              [-59, -20.61],
+              [-58, -20.61],
+              [-58, -24.68],
+              [-56, -24.68],
+              [-56, -25.51],
+              [-54, -25.51],
+              [-54, -26.34],
+              [-49, -26.34],
+              [-49, -25.51],
+              [-48, -25.51],
+              [-48, -23.86],
+              [-47, -23.86],
+              [-47, -23.04],
+              [-46, -23.04],
+              [-46, -22.22],
+              [-45, -22.22],
+              [-45, -21.42],
+              [-43, -21.42],
+              [-43, -20.61],
+              [-42, -20.61],
+              [-42, -12],
+              [-43, -12],
+              [-43, -11.23],
+              [-45, -11.23],
+              [-45, -12],
+              [-51, -12],
+              [-51, -14.31],
+              [-52, -14.31],
+              [-52, -15.09],
+              [-53, -15.09],
+              [-53, -15.87],
+              [-54, -15.87],
+              [-54, -16.65],
+              [-57, -16.65],
+              [-57, -17.43],
+              [-58, -17.43],
+              [-58, -19.02],
+              [-59, -19.02],
+              [-59, -20.61]
+            ]
+          ]
+        }
+      }
+    ]
+  }
+}

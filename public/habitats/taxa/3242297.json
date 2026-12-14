@@ -1,0 +1,117 @@
+{
+  "schemaVersion": 1,
+  "taxid": 3242297,
+  "scientificName": "Kerivoula phalaena",
+  "primarySource": "phylacine-1.2",
+  "geometryKind": "expert_polygon",
+  "bbox": [-11, -2.15, 31, 9.15],
+  "centroid": [20.18, 1.05],
+  "summary": {
+    "areaKm2": 1625078,
+    "bbox": [-11, -2.15, 31, 9.15],
+    "centroid": [20.18, 1.05],
+    "realms": ["terrestrial"],
+    "realm": "terrestrial",
+    "iucnStatus": null,
+    "quality": "expert"
+  },
+  "provenance": {
+    "sources": [
+      {
+        "sourceId": "phylacine-1.2",
+        "role": "range",
+        "sourceName": "PHYLACINE 1.2.1 (Current Mammal Ranges)",
+        "shortLabel": "PHYLACINE 1.2",
+        "sourceUrl": "https://github.com/MegaPast2Future/PHYLACINE_1.2/blob/master/Data/Ranges/Current/Kerivoula_phalaena.tif",
+        "license": "CC-BY-4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+        "datasetVersion": "1.2.1",
+        "fetchedAt": "2026-12-14",
+        "matchMethod": "exact_binomial",
+        "externalTaxonKey": "Kerivoula_phalaena",
+        "matchedName": "Kerivoula phalaena",
+        "granularity": "96.5 km Behrmann equal-area grid vectorized to WGS84",
+        "citation": "Faurby, S., Davis, M., Pedersen, R. Ø., Schowanek, S. D., Antonelli, A., & Svenning, J.-C. (2018). PHYLACINE 1.2: The Phylogenetic Atlas of Mammal Macroecology. Ecology, 99(11), 2626. [Kerivoula phalaena; key: Kerivoula_phalaena]"
+      }
+    ],
+    "method": "96.5 km Behrmann equal-area grid vectorized to WGS84",
+    "updated": "2026-12-14"
+  },
+  "range": {
+    "type": "FeatureCollection",
+    "features": [
+      {
+        "type": "Feature",
+        "properties": {
+          "presence": "native",
+          "origin": "native",
+          "sourceId": "phylacine-1.2",
+          "geometryKind": "expert_polygon"
+        },
+        "geometry": {
+          "type": "MultiPolygon",
+          "coordinates": [
+            [
+              [
+                [-11, 5.37],
+                [-10, 5.37],
+                [-10, 4.61],
+                [-9, 4.61],
+                [-9, 3.86],
+                [-6, 3.86],
+                [-6, 4.61],
+                [-2, 4.61],
+                [-2, 9.15],
+                [-6, 9.15],
+                [-6, 8.39],
+                [-7, 8.39],
+                [-7, 9.15],
+                [-10, 9.15],
+                [-10, 8.39],
+                [-11, 8.39],
+                [-11, 5.37]
+              ]
+            ],
+            [
+              [
+                [8, 3.86],
+                [9, 3.86],
+                [9, 3.11],
+                [10, 3.11],
+                [10, 2.36],
+                [11, 2.36],
+                [11, 1.6],
+                [12, 1.6],
+                [12, 0.85],
+                [13, 0.85],
+                [13, 0.1],
+                [15, 0.1],
+                [15, -0.65],
+                [17, -0.65],
+                [17, -1.4],
+                [20, -1.4],
+                [20, -2.15],
+                [30, -2.15],
+                [30, -0.65],
+                [31, -0.65],
+                [31, 1.6],
+                [28, 1.6],
+                [28, 2.36],
+                [23, 2.36],
+                [23, 3.11],
+                [16, 3.11],
+                [16, 3.86],
+                [13, 3.86],
+                [13, 4.61],
+                [11, 4.61],
+                [11, 5.37],
+                [8, 5.37],
+                [8, 3.86]
+              ]
+            ]
+          ]
+        }
+      }
+    ]
+  }
+}

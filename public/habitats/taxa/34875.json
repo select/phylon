@@ -1,0 +1,130 @@
+{
+  "schemaVersion": 1,
+  "taxid": 34875,
+  "scientificName": "Saiga tatarica",
+  "primarySource": "phylacine-1.2",
+  "geometryKind": "expert_polygon",
+  "bbox": [44, 42.08, 96, 50.8],
+  "centroid": [69.01, 46.11],
+  "summary": {
+    "areaKm2": 1270692,
+    "bbox": [44, 42.08, 96, 50.8],
+    "centroid": [69.01, 46.11],
+    "realms": ["terrestrial"],
+    "realm": "terrestrial",
+    "iucnStatus": null,
+    "quality": "expert"
+  },
+  "provenance": {
+    "sources": [
+      {
+        "sourceId": "phylacine-1.2",
+        "role": "range",
+        "sourceName": "PHYLACINE 1.2.1 (Current Mammal Ranges)",
+        "shortLabel": "PHYLACINE 1.2",
+        "sourceUrl": "https://github.com/MegaPast2Future/PHYLACINE_1.2/blob/master/Data/Ranges/Current/Saiga_tatarica.tif",
+        "license": "CC-BY-4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+        "datasetVersion": "1.2.1",
+        "fetchedAt": "2026-12-14",
+        "matchMethod": "exact_binomial",
+        "externalTaxonKey": "Saiga_tatarica",
+        "matchedName": "Saiga tatarica",
+        "granularity": "96.5 km Behrmann equal-area grid vectorized to WGS84",
+        "citation": "Faurby, S., Davis, M., Pedersen, R. Ø., Schowanek, S. D., Antonelli, A., & Svenning, J.-C. (2018). PHYLACINE 1.2: The Phylogenetic Atlas of Mammal Macroecology. Ecology, 99(11), 2626. [Saiga tatarica; key: Saiga_tatarica]"
+      }
+    ],
+    "method": "96.5 km Behrmann equal-area grid vectorized to WGS84",
+    "updated": "2026-12-14"
+  },
+  "range": {
+    "type": "FeatureCollection",
+    "features": [
+      {
+        "type": "Feature",
+        "properties": {
+          "presence": "native",
+          "origin": "native",
+          "sourceId": "phylacine-1.2",
+          "geometryKind": "expert_polygon"
+        },
+        "geometry": {
+          "type": "MultiPolygon",
+          "coordinates": [
+            [
+              [
+                [44, 45.19],
+                [45, 45.19],
+                [45, 44.14],
+                [48, 44.14],
+                [48, 46.27],
+                [51, 46.27],
+                [51, 47.36],
+                [53, 47.36],
+                [53, 45.19],
+                [54, 45.19],
+                [54, 42.08],
+                [59, 42.08],
+                [59, 45.19],
+                [58, 45.19],
+                [58, 47.36],
+                [57, 47.36],
+                [57, 48.48],
+                [52, 48.48],
+                [52, 49.63],
+                [51, 49.63],
+                [51, 50.8],
+                [46, 50.8],
+                [46, 47.36],
+                [44, 47.36],
+                [44, 45.19]
+              ]
+            ],
+            [
+              [
+                [63, 45.19],
+                [64, 45.19],
+                [64, 44.14],
+                [66, 44.14],
+                [66, 43.1],
+                [68, 43.1],
+                [68, 42.08],
+                [74, 42.08],
+                [74, 43.1],
+                [76, 43.1],
+                [76, 44.14],
+                [74, 44.14],
+                [74, 47.36],
+                [73, 47.36],
+                [73, 48.48],
+                [72, 48.48],
+                [72, 49.63],
+                [69, 49.63],
+                [69, 50.8],
+                [66, 50.8],
+                [66, 49.63],
+                [65, 49.63],
+                [65, 48.48],
+                [63, 48.48],
+                [63, 45.19]
+              ]
+            ],
+            [
+              [
+                [92, 46.27],
+                [94, 46.27],
+                [94, 45.19],
+                [96, 45.19],
+                [96, 47.36],
+                [94, 47.36],
+                [94, 48.48],
+                [92, 48.48],
+                [92, 46.27]
+              ]
+            ]
+          ]
+        }
+      }
+    ]
+  }
+}

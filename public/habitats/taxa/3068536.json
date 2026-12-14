@@ -1,0 +1,92 @@
+{
+  "schemaVersion": 1,
+  "taxid": 3068536,
+  "scientificName": "Rhinolophus bocharicus",
+  "primarySource": "phylacine-1.2",
+  "geometryKind": "expert_polygon",
+  "bbox": [56, 34.42, 75, 44.14],
+  "centroid": [64.7, 39.46],
+  "summary": {
+    "areaKm2": 1170639,
+    "bbox": [56, 34.42, 75, 44.14],
+    "centroid": [64.7, 39.46],
+    "realms": ["terrestrial"],
+    "realm": "terrestrial",
+    "iucnStatus": null,
+    "quality": "expert"
+  },
+  "provenance": {
+    "sources": [
+      {
+        "sourceId": "phylacine-1.2",
+        "role": "range",
+        "sourceName": "PHYLACINE 1.2.1 (Current Mammal Ranges)",
+        "shortLabel": "PHYLACINE 1.2",
+        "sourceUrl": "https://github.com/MegaPast2Future/PHYLACINE_1.2/blob/master/Data/Ranges/Current/Rhinolophus_bocharicus.tif",
+        "license": "CC-BY-4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+        "datasetVersion": "1.2.1",
+        "fetchedAt": "2026-12-14",
+        "matchMethod": "exact_binomial",
+        "externalTaxonKey": "Rhinolophus_bocharicus",
+        "matchedName": "Rhinolophus bocharicus",
+        "granularity": "96.5 km Behrmann equal-area grid vectorized to WGS84",
+        "citation": "Faurby, S., Davis, M., Pedersen, R. Ø., Schowanek, S. D., Antonelli, A., & Svenning, J.-C. (2018). PHYLACINE 1.2: The Phylogenetic Atlas of Mammal Macroecology. Ecology, 99(11), 2626. [Rhinolophus bocharicus; key: Rhinolophus_bocharicus]"
+      }
+    ],
+    "method": "96.5 km Behrmann equal-area grid vectorized to WGS84",
+    "updated": "2026-12-14"
+  },
+  "range": {
+    "type": "FeatureCollection",
+    "features": [
+      {
+        "type": "Feature",
+        "properties": {
+          "presence": "native",
+          "origin": "native",
+          "sourceId": "phylacine-1.2",
+          "geometryKind": "expert_polygon"
+        },
+        "geometry": {
+          "type": "Polygon",
+          "coordinates": [
+            [
+              [56, 39.11],
+              [57, 39.11],
+              [57, 36.26],
+              [60, 36.26],
+              [60, 35.34],
+              [61, 35.34],
+              [61, 34.42],
+              [65, 34.42],
+              [65, 35.34],
+              [67, 35.34],
+              [67, 36.26],
+              [72, 36.26],
+              [72, 39.11],
+              [73, 39.11],
+              [73, 40.09],
+              [74, 40.09],
+              [74, 41.07],
+              [75, 41.07],
+              [75, 43.1],
+              [69, 43.1],
+              [69, 42.08],
+              [65, 42.08],
+              [65, 43.1],
+              [61, 43.1],
+              [61, 44.14],
+              [59, 44.14],
+              [59, 43.1],
+              [57, 43.1],
+              [57, 42.08],
+              [56, 42.08],
+              [56, 39.11]
+            ]
+          ]
+        }
+      }
+    ]
+  }
+}

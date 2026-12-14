@@ -1,0 +1,164 @@
+{
+  "schemaVersion": 1,
+  "taxid": 258929,
+  "scientificName": "Lasiurus seminolus",
+  "primarySource": "phylacine-1.2",
+  "geometryKind": "expert_polygon",
+  "bbox": [-102, 24.91, -75, 43.1],
+  "centroid": [-87.55, 32.2],
+  "summary": {
+    "areaKm2": 1781744,
+    "bbox": [-102, 24.91, -75, 43.1],
+    "centroid": [-87.55, 32.2],
+    "realms": ["terrestrial"],
+    "realm": "terrestrial",
+    "iucnStatus": null,
+    "quality": "expert"
+  },
+  "provenance": {
+    "sources": [
+      {
+        "sourceId": "phylacine-1.2",
+        "role": "range",
+        "sourceName": "PHYLACINE 1.2.1 (Current Mammal Ranges)",
+        "shortLabel": "PHYLACINE 1.2",
+        "sourceUrl": "https://github.com/MegaPast2Future/PHYLACINE_1.2/blob/master/Data/Ranges/Current/Lasiurus_seminolus.tif",
+        "license": "CC-BY-4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+        "datasetVersion": "1.2.1",
+        "fetchedAt": "2026-12-14",
+        "matchMethod": "exact_binomial",
+        "externalTaxonKey": "Lasiurus_seminolus",
+        "matchedName": "Lasiurus seminolus",
+        "granularity": "96.5 km Behrmann equal-area grid vectorized to WGS84",
+        "citation": "Faurby, S., Davis, M., Pedersen, R. Ø., Schowanek, S. D., Antonelli, A., & Svenning, J.-C. (2018). PHYLACINE 1.2: The Phylogenetic Atlas of Mammal Macroecology. Ecology, 99(11), 2626. [Lasiurus seminolus; key: Lasiurus_seminolus]"
+      }
+    ],
+    "method": "96.5 km Behrmann equal-area grid vectorized to WGS84",
+    "updated": "2026-12-14"
+  },
+  "range": {
+    "type": "FeatureCollection",
+    "features": [
+      {
+        "type": "Feature",
+        "properties": {
+          "presence": "native",
+          "origin": "native",
+          "sourceId": "phylacine-1.2",
+          "geometryKind": "expert_polygon"
+        },
+        "geometry": {
+          "type": "MultiPolygon",
+          "coordinates": [
+            [
+              [
+                [-102, 29.12],
+                [-101, 29.12],
+                [-101, 28.27],
+                [-100, 28.27],
+                [-100, 29.12],
+                [-97, 29.12],
+                [-97, 28.27],
+                [-94, 28.27],
+                [-94, 29.12],
+                [-92, 29.12],
+                [-92, 28.27],
+                [-88, 28.27],
+                [-88, 29.12],
+                [-89, 29.12],
+                [-89, 29.99],
+                [-86, 29.99],
+                [-86, 29.12],
+                [-84, 29.12],
+                [-84, 28.27],
+                [-83, 28.27],
+                [-83, 25.74],
+                [-82, 25.74],
+                [-82, 24.91],
+                [-80, 24.91],
+                [-80, 29.12],
+                [-81, 29.12],
+                [-81, 30.86],
+                [-80, 30.86],
+                [-80, 31.74],
+                [-79, 31.74],
+                [-79, 32.62],
+                [-78, 32.62],
+                [-78, 33.52],
+                [-77, 33.52],
+                [-77, 34.42],
+                [-75, 34.42],
+                [-75, 37.2],
+                [-76, 37.2],
+                [-76, 38.15],
+                [-77, 38.15],
+                [-77, 37.2],
+                [-78, 37.2],
+                [-78, 35.34],
+                [-80, 35.34],
+                [-80, 36.26],
+                [-85, 36.26],
+                [-85, 37.2],
+                [-87, 37.2],
+                [-87, 36.26],
+                [-94, 36.26],
+                [-94, 35.34],
+                [-95, 35.34],
+                [-95, 33.52],
+                [-97, 33.52],
+                [-97, 32.62],
+                [-98, 32.62],
+                [-98, 31.74],
+                [-100, 31.74],
+                [-100, 30.86],
+                [-101, 30.86],
+                [-101, 29.99],
+                [-102, 29.99],
+                [-102, 29.12]
+              ]
+            ],
+            [
+              [
+                [-99, 25.74],
+                [-97, 25.74],
+                [-97, 27.42],
+                [-99, 27.42],
+                [-99, 25.74]
+              ]
+            ],
+            [
+              [
+                [-98, 33.52],
+                [-97, 33.52],
+                [-97, 34.42],
+                [-98, 34.42],
+                [-98, 33.52]
+              ]
+            ],
+            [
+              [
+                [-88, 37.2],
+                [-87, 37.2],
+                [-87, 38.15],
+                [-88, 38.15],
+                [-88, 37.2]
+              ]
+            ],
+            [
+              [
+                [-77, 41.07],
+                [-76, 41.07],
+                [-76, 39.11],
+                [-75, 39.11],
+                [-75, 43.1],
+                [-77, 43.1],
+                [-77, 41.07]
+              ]
+            ]
+          ]
+        }
+      }
+    ]
+  }
+}

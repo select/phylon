@@ -1,0 +1,82 @@
+{
+  "schemaVersion": 1,
+  "taxid": 1269259,
+  "scientificName": "Molossus currentium",
+  "primarySource": "phylacine-1.2",
+  "geometryKind": "expert_polygon",
+  "bbox": [-61, -36.01, -56, -2.15],
+  "centroid": [-58.86, -19.16],
+  "summary": {
+    "areaKm2": 1531875,
+    "bbox": [-61, -36.01, -56, -2.15],
+    "centroid": [-58.86, -19.16],
+    "realms": ["terrestrial"],
+    "realm": "terrestrial",
+    "iucnStatus": null,
+    "quality": "expert"
+  },
+  "provenance": {
+    "sources": [
+      {
+        "sourceId": "phylacine-1.2",
+        "role": "range",
+        "sourceName": "PHYLACINE 1.2.1 (Current Mammal Ranges)",
+        "shortLabel": "PHYLACINE 1.2",
+        "sourceUrl": "https://github.com/MegaPast2Future/PHYLACINE_1.2/blob/master/Data/Ranges/Current/Molossus_currentium.tif",
+        "license": "CC-BY-4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+        "datasetVersion": "1.2.1",
+        "fetchedAt": "2026-12-14",
+        "matchMethod": "exact_binomial",
+        "externalTaxonKey": "Molossus_currentium",
+        "matchedName": "Molossus currentium",
+        "granularity": "96.5 km Behrmann equal-area grid vectorized to WGS84",
+        "citation": "Faurby, S., Davis, M., Pedersen, R. Ø., Schowanek, S. D., Antonelli, A., & Svenning, J.-C. (2018). PHYLACINE 1.2: The Phylogenetic Atlas of Mammal Macroecology. Ecology, 99(11), 2626. [Molossus currentium; key: Molossus_currentium]"
+      }
+    ],
+    "method": "96.5 km Behrmann equal-area grid vectorized to WGS84",
+    "updated": "2026-12-14"
+  },
+  "range": {
+    "type": "FeatureCollection",
+    "features": [
+      {
+        "type": "Feature",
+        "properties": {
+          "presence": "native",
+          "origin": "native",
+          "sourceId": "phylacine-1.2",
+          "geometryKind": "expert_polygon"
+        },
+        "geometry": {
+          "type": "Polygon",
+          "coordinates": [
+            [
+              [-61, -33.27],
+              [-60, -33.27],
+              [-60, -35.09],
+              [-59, -35.09],
+              [-59, -36.01],
+              [-58, -36.01],
+              [-58, -35.09],
+              [-57, -35.09],
+              [-57, -25.51],
+              [-56, -25.51],
+              [-56, -17.43],
+              [-57, -17.43],
+              [-57, -6.67],
+              [-58, -6.67],
+              [-58, -2.15],
+              [-61, -2.15],
+              [-61, -19.81],
+              [-60, -19.81],
+              [-60, -21.42],
+              [-61, -21.42],
+              [-61, -33.27]
+            ]
+          ]
+        }
+      }
+    ]
+  }
+}

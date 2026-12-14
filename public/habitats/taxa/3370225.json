@@ -1,0 +1,74 @@
+{
+  "schemaVersion": 1,
+  "taxid": 3370225,
+  "scientificName": "Melomys dollmani",
+  "primarySource": "phylacine-1.2",
+  "geometryKind": "expert_polygon",
+  "bbox": [142, -8.18, 147, -5.16],
+  "centroid": [144.96, -6.64],
+  "summary": {
+    "areaKm2": 120839,
+    "bbox": [142, -8.18, 147, -5.16],
+    "centroid": [144.96, -6.64],
+    "realms": ["terrestrial"],
+    "realm": "terrestrial",
+    "iucnStatus": null,
+    "quality": "expert"
+  },
+  "provenance": {
+    "sources": [
+      {
+        "sourceId": "phylacine-1.2",
+        "role": "range",
+        "sourceName": "PHYLACINE 1.2.1 (Current Mammal Ranges)",
+        "shortLabel": "PHYLACINE 1.2",
+        "sourceUrl": "https://github.com/MegaPast2Future/PHYLACINE_1.2/blob/master/Data/Ranges/Current/Melomys_dollmani.tif",
+        "license": "CC-BY-4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+        "datasetVersion": "1.2.1",
+        "fetchedAt": "2026-12-14",
+        "matchMethod": "exact_binomial",
+        "externalTaxonKey": "Melomys_dollmani",
+        "matchedName": "Melomys dollmani",
+        "granularity": "96.5 km Behrmann equal-area grid vectorized to WGS84",
+        "citation": "Faurby, S., Davis, M., Pedersen, R. Ø., Schowanek, S. D., Antonelli, A., & Svenning, J.-C. (2018). PHYLACINE 1.2: The Phylogenetic Atlas of Mammal Macroecology. Ecology, 99(11), 2626. [Melomys dollmani; key: Melomys_dollmani]"
+      }
+    ],
+    "method": "96.5 km Behrmann equal-area grid vectorized to WGS84",
+    "updated": "2026-12-14"
+  },
+  "range": {
+    "type": "FeatureCollection",
+    "features": [
+      {
+        "type": "Feature",
+        "properties": {
+          "presence": "native",
+          "origin": "native",
+          "sourceId": "phylacine-1.2",
+          "geometryKind": "expert_polygon"
+        },
+        "geometry": {
+          "type": "Polygon",
+          "coordinates": [
+            [
+              [142, -6.67],
+              [143, -6.67],
+              [143, -7.43],
+              [145, -7.43],
+              [145, -8.18],
+              [147, -8.18],
+              [147, -5.91],
+              [146, -5.91],
+              [146, -5.16],
+              [144, -5.16],
+              [144, -5.91],
+              [142, -5.91],
+              [142, -6.67]
+            ]
+          ]
+        }
+      }
+    ]
+  }
+}

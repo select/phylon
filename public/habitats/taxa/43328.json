@@ -1,0 +1,108 @@
+{
+  "schemaVersion": 1,
+  "taxid": 43328,
+  "scientificName": "Rucervus duvaucelii",
+  "primarySource": "phylacine-1.2",
+  "geometryKind": "expert_polygon",
+  "bbox": [77, 21.64, 94, 30.86],
+  "centroid": [81.5, 27.84],
+  "summary": {
+    "areaKm2": 176550,
+    "bbox": [77, 21.64, 94, 30.86],
+    "centroid": [81.5, 27.84],
+    "realms": ["terrestrial"],
+    "realm": "terrestrial",
+    "iucnStatus": null,
+    "quality": "expert"
+  },
+  "provenance": {
+    "sources": [
+      {
+        "sourceId": "phylacine-1.2",
+        "role": "range",
+        "sourceName": "PHYLACINE 1.2.1 (Current Mammal Ranges)",
+        "shortLabel": "PHYLACINE 1.2",
+        "sourceUrl": "https://github.com/MegaPast2Future/PHYLACINE_1.2/blob/master/Data/Ranges/Current/Rucervus_duvaucelii.tif",
+        "license": "CC-BY-4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+        "datasetVersion": "1.2.1",
+        "fetchedAt": "2026-12-14",
+        "matchMethod": "exact_binomial",
+        "externalTaxonKey": "Rucervus_duvaucelii",
+        "matchedName": "Rucervus duvaucelii",
+        "granularity": "96.5 km Behrmann equal-area grid vectorized to WGS84",
+        "citation": "Faurby, S., Davis, M., Pedersen, R. Ø., Schowanek, S. D., Antonelli, A., & Svenning, J.-C. (2018). PHYLACINE 1.2: The Phylogenetic Atlas of Mammal Macroecology. Ecology, 99(11), 2626. [Rucervus duvaucelii; key: Rucervus_duvaucelii]"
+      }
+    ],
+    "method": "96.5 km Behrmann equal-area grid vectorized to WGS84",
+    "updated": "2026-12-14"
+  },
+  "range": {
+    "type": "FeatureCollection",
+    "features": [
+      {
+        "type": "Feature",
+        "properties": {
+          "presence": "native",
+          "origin": "native",
+          "sourceId": "phylacine-1.2",
+          "geometryKind": "expert_polygon"
+        },
+        "geometry": {
+          "type": "MultiPolygon",
+          "coordinates": [
+            [
+              [
+                [77, 29.12],
+                [79, 29.12],
+                [79, 30.86],
+                [77, 30.86],
+                [77, 29.12]
+              ]
+            ],
+            [
+              [
+                [79, 27.42],
+                [81, 27.42],
+                [81, 26.57],
+                [84, 26.57],
+                [84, 28.27],
+                [82, 28.27],
+                [82, 29.12],
+                [79, 29.12],
+                [79, 27.42]
+              ]
+            ],
+            [
+              [
+                [80, 21.64],
+                [81, 21.64],
+                [81, 22.45],
+                [80, 22.45],
+                [80, 21.64]
+              ]
+            ],
+            [
+              [
+                [90, 25.74],
+                [91, 25.74],
+                [91, 27.42],
+                [90, 27.42],
+                [90, 25.74]
+              ]
+            ],
+            [
+              [
+                [93, 25.74],
+                [94, 25.74],
+                [94, 26.57],
+                [93, 26.57],
+                [93, 25.74]
+              ]
+            ]
+          ]
+        }
+      }
+    ]
+  }
+}

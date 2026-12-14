@@ -1,0 +1,109 @@
+{
+  "schemaVersion": 1,
+  "taxid": 3148834,
+  "scientificName": "Berylmys mackenziei",
+  "primarySource": "phylacine-1.2",
+  "geometryKind": "expert_polygon",
+  "bbox": [91, 10.68, 109, 29.99],
+  "centroid": [93.99, 25.35],
+  "summary": {
+    "areaKm2": 278335,
+    "bbox": [91, 10.68, 109, 29.99],
+    "centroid": [93.99, 25.35],
+    "realms": ["terrestrial"],
+    "realm": "terrestrial",
+    "iucnStatus": null,
+    "quality": "expert"
+  },
+  "provenance": {
+    "sources": [
+      {
+        "sourceId": "phylacine-1.2",
+        "role": "range",
+        "sourceName": "PHYLACINE 1.2.1 (Current Mammal Ranges)",
+        "shortLabel": "PHYLACINE 1.2",
+        "sourceUrl": "https://github.com/MegaPast2Future/PHYLACINE_1.2/blob/master/Data/Ranges/Current/Berylmys_mackenziei.tif",
+        "license": "CC-BY-4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+        "datasetVersion": "1.2.1",
+        "fetchedAt": "2026-12-14",
+        "matchMethod": "exact_binomial",
+        "externalTaxonKey": "Berylmys_mackenziei",
+        "matchedName": "Berylmys mackenziei",
+        "granularity": "96.5 km Behrmann equal-area grid vectorized to WGS84",
+        "citation": "Faurby, S., Davis, M., Pedersen, R. Ø., Schowanek, S. D., Antonelli, A., & Svenning, J.-C. (2018). PHYLACINE 1.2: The Phylogenetic Atlas of Mammal Macroecology. Ecology, 99(11), 2626. [Berylmys mackenziei; key: Berylmys_mackenziei]"
+      }
+    ],
+    "method": "96.5 km Behrmann equal-area grid vectorized to WGS84",
+    "updated": "2026-12-14"
+  },
+  "range": {
+    "type": "FeatureCollection",
+    "features": [
+      {
+        "type": "Feature",
+        "properties": {
+          "presence": "native",
+          "origin": "native",
+          "sourceId": "phylacine-1.2",
+          "geometryKind": "expert_polygon"
+        },
+        "geometry": {
+          "type": "MultiPolygon",
+          "coordinates": [
+            [
+              [
+                [91, 24.91],
+                [92, 24.91],
+                [92, 22.45],
+                [94, 22.45],
+                [94, 23.26],
+                [95, 23.26],
+                [95, 24.91],
+                [96, 24.91],
+                [96, 25.74],
+                [97, 25.74],
+                [97, 28.27],
+                [96, 28.27],
+                [96, 27.42],
+                [94, 27.42],
+                [94, 26.57],
+                [91, 26.57],
+                [91, 24.91]
+              ]
+            ],
+            [
+              [
+                [98, 15.3],
+                [99, 15.3],
+                [99, 16.86],
+                [98, 16.86],
+                [98, 15.3]
+              ]
+            ],
+            [
+              [
+                [103, 28.27],
+                [104, 28.27],
+                [104, 29.99],
+                [103, 29.99],
+                [103, 28.27]
+              ]
+            ],
+            [
+              [
+                [107, 11.44],
+                [108, 11.44],
+                [108, 10.68],
+                [109, 10.68],
+                [109, 12.21],
+                [107, 12.21],
+                [107, 11.44]
+              ]
+            ]
+          ]
+        }
+      }
+    ]
+  }
+}

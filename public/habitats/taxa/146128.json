@@ -1,0 +1,101 @@
+{
+  "schemaVersion": 1,
+  "taxid": 146128,
+  "scientificName": "Myospalax myospalax",
+  "primarySource": "phylacine-1.2",
+  "geometryKind": "expert_polygon",
+  "bbox": [77, 45.19, 88, 57.19],
+  "centroid": [82.66, 50.83],
+  "summary": {
+    "areaKm2": 593959,
+    "bbox": [77, 45.19, 88, 57.19],
+    "centroid": [82.66, 50.83],
+    "realms": ["terrestrial"],
+    "realm": "terrestrial",
+    "iucnStatus": null,
+    "quality": "expert"
+  },
+  "provenance": {
+    "sources": [
+      {
+        "sourceId": "phylacine-1.2",
+        "role": "range",
+        "sourceName": "PHYLACINE 1.2.1 (Current Mammal Ranges)",
+        "shortLabel": "PHYLACINE 1.2",
+        "sourceUrl": "https://github.com/MegaPast2Future/PHYLACINE_1.2/blob/master/Data/Ranges/Current/Myospalax_myospalax.tif",
+        "license": "CC-BY-4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+        "datasetVersion": "1.2.1",
+        "fetchedAt": "2026-12-14",
+        "matchMethod": "exact_binomial",
+        "externalTaxonKey": "Myospalax_myospalax",
+        "matchedName": "Myospalax myospalax",
+        "granularity": "96.5 km Behrmann equal-area grid vectorized to WGS84",
+        "citation": "Faurby, S., Davis, M., Pedersen, R. Ø., Schowanek, S. D., Antonelli, A., & Svenning, J.-C. (2018). PHYLACINE 1.2: The Phylogenetic Atlas of Mammal Macroecology. Ecology, 99(11), 2626. [Myospalax myospalax; key: Myospalax_myospalax]"
+      }
+    ],
+    "method": "96.5 km Behrmann equal-area grid vectorized to WGS84",
+    "updated": "2026-12-14"
+  },
+  "range": {
+    "type": "FeatureCollection",
+    "features": [
+      {
+        "type": "Feature",
+        "properties": {
+          "presence": "native",
+          "origin": "native",
+          "sourceId": "phylacine-1.2",
+          "geometryKind": "expert_polygon"
+        },
+        "geometry": {
+          "type": "Polygon",
+          "coordinates": [
+            [
+              [77, 50.8],
+              [78, 50.8],
+              [78, 49.63],
+              [81, 49.63],
+              [81, 48.48],
+              [79, 48.48],
+              [79, 47.36],
+              [80, 47.36],
+              [80, 46.27],
+              [81, 46.27],
+              [81, 45.19],
+              [83, 45.19],
+              [83, 46.27],
+              [86, 46.27],
+              [86, 47.36],
+              [88, 47.36],
+              [88, 50.8],
+              [87, 50.8],
+              [87, 52.01],
+              [86, 52.01],
+              [86, 53.24],
+              [84, 53.24],
+              [84, 54.52],
+              [85, 54.52],
+              [85, 57.19],
+              [83, 57.19],
+              [83, 55.83],
+              [81, 55.83],
+              [81, 54.52],
+              [78, 54.52],
+              [78, 53.24],
+              [77, 53.24],
+              [77, 50.8]
+            ],
+            [
+              [83, 47.36],
+              [83, 48.48],
+              [84, 48.48],
+              [84, 47.36],
+              [83, 47.36]
+            ]
+          ]
+        }
+      }
+    ]
+  }
+}

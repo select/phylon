@@ -1,0 +1,102 @@
+{
+  "schemaVersion": 1,
+  "taxid": 126292,
+  "scientificName": "Lestodelphys halli",
+  "primarySource": "phylacine-1.2",
+  "geometryKind": "expert_polygon",
+  "bbox": [-72, -49.31, -65, -32.38],
+  "centroid": [-68.5, -44.39],
+  "summary": {
+    "areaKm2": 500972,
+    "bbox": [-72, -49.31, -65, -32.38],
+    "centroid": [-68.5, -44.39],
+    "realms": ["terrestrial"],
+    "realm": "terrestrial",
+    "iucnStatus": null,
+    "quality": "expert"
+  },
+  "provenance": {
+    "sources": [
+      {
+        "sourceId": "phylacine-1.2",
+        "role": "range",
+        "sourceName": "PHYLACINE 1.2.1 (Current Mammal Ranges)",
+        "shortLabel": "PHYLACINE 1.2",
+        "sourceUrl": "https://github.com/MegaPast2Future/PHYLACINE_1.2/blob/master/Data/Ranges/Current/Lestodelphys_halli.tif",
+        "license": "CC-BY-4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+        "datasetVersion": "1.2.1",
+        "fetchedAt": "2026-12-14",
+        "matchMethod": "exact_binomial",
+        "externalTaxonKey": "Lestodelphys_halli",
+        "matchedName": "Lestodelphys halli",
+        "granularity": "96.5 km Behrmann equal-area grid vectorized to WGS84",
+        "citation": "Faurby, S., Davis, M., Pedersen, R. Ø., Schowanek, S. D., Antonelli, A., & Svenning, J.-C. (2018). PHYLACINE 1.2: The Phylogenetic Atlas of Mammal Macroecology. Ecology, 99(11), 2626. [Lestodelphys halli; key: Lestodelphys_halli]"
+      }
+    ],
+    "method": "96.5 km Behrmann equal-area grid vectorized to WGS84",
+    "updated": "2026-12-14"
+  },
+  "range": {
+    "type": "FeatureCollection",
+    "features": [
+      {
+        "type": "Feature",
+        "properties": {
+          "presence": "native",
+          "origin": "native",
+          "sourceId": "phylacine-1.2",
+          "geometryKind": "expert_polygon"
+        },
+        "geometry": {
+          "type": "MultiPolygon",
+          "coordinates": [
+            [
+              [
+                [-72, -43.85],
+                [-71, -43.85],
+                [-71, -48.17],
+                [-69, -48.17],
+                [-69, -49.31],
+                [-66, -49.31],
+                [-66, -48.17],
+                [-65, -48.17],
+                [-65, -45.97],
+                [-66, -45.97],
+                [-66, -44.9],
+                [-65, -44.9],
+                [-65, -42.82],
+                [-66, -42.82],
+                [-66, -41.8],
+                [-67, -41.8],
+                [-67, -39.82],
+                [-72, -39.82],
+                [-72, -43.85]
+              ]
+            ],
+            [
+              [
+                [-70, -34.17],
+                [-68, -34.17],
+                [-68, -32.38],
+                [-69, -32.38],
+                [-69, -33.27],
+                [-70, -33.27],
+                [-70, -34.17]
+              ]
+            ],
+            [
+              [
+                [-66, -38.85],
+                [-65, -38.85],
+                [-65, -36.94],
+                [-66, -36.94],
+                [-66, -38.85]
+              ]
+            ]
+          ]
+        }
+      }
+    ]
+  }
+}

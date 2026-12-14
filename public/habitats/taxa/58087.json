@@ -1,0 +1,133 @@
+{
+  "schemaVersion": 1,
+  "taxid": 58087,
+  "scientificName": "Thoopterus nigrescens",
+  "primarySource": "phylacine-1.2",
+  "geometryKind": "expert_polygon",
+  "bbox": [118, -5.91, 129, 4.61],
+  "centroid": [121.64, -1.82],
+  "summary": {
+    "areaKm2": 556668,
+    "bbox": [118, -5.91, 129, 4.61],
+    "centroid": [121.64, -1.82],
+    "realms": ["terrestrial"],
+    "realm": "terrestrial",
+    "iucnStatus": null,
+    "quality": "expert"
+  },
+  "provenance": {
+    "sources": [
+      {
+        "sourceId": "phylacine-1.2",
+        "role": "range",
+        "sourceName": "PHYLACINE 1.2.1 (Current Mammal Ranges)",
+        "shortLabel": "PHYLACINE 1.2",
+        "sourceUrl": "https://github.com/MegaPast2Future/PHYLACINE_1.2/blob/master/Data/Ranges/Current/Thoopterus_nigrescens.tif",
+        "license": "CC-BY-4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+        "datasetVersion": "1.2.1",
+        "fetchedAt": "2026-12-14",
+        "matchMethod": "exact_binomial",
+        "externalTaxonKey": "Thoopterus_nigrescens",
+        "matchedName": "Thoopterus nigrescens",
+        "granularity": "96.5 km Behrmann equal-area grid vectorized to WGS84",
+        "citation": "Faurby, S., Davis, M., Pedersen, R. Ø., Schowanek, S. D., Antonelli, A., & Svenning, J.-C. (2018). PHYLACINE 1.2: The Phylogenetic Atlas of Mammal Macroecology. Ecology, 99(11), 2626. [Thoopterus nigrescens; key: Thoopterus_nigrescens]"
+      }
+    ],
+    "method": "96.5 km Behrmann equal-area grid vectorized to WGS84",
+    "updated": "2026-12-14"
+  },
+  "range": {
+    "type": "FeatureCollection",
+    "features": [
+      {
+        "type": "Feature",
+        "properties": {
+          "presence": "native",
+          "origin": "native",
+          "sourceId": "phylacine-1.2",
+          "geometryKind": "expert_polygon"
+        },
+        "geometry": {
+          "type": "MultiPolygon",
+          "coordinates": [
+            [
+              [
+                [118, -3.65],
+                [119, -3.65],
+                [119, -5.91],
+                [121, -5.91],
+                [121, -5.16],
+                [122, -5.16],
+                [122, -5.91],
+                [124, -5.91],
+                [124, -3.65],
+                [123, -3.65],
+                [123, -1.4],
+                [124, -1.4],
+                [124, 0.1],
+                [125, 0.1],
+                [125, 0.85],
+                [126, 0.85],
+                [126, 2.36],
+                [124, 2.36],
+                [124, 1.6],
+                [120, 1.6],
+                [120, 0.85],
+                [119, 0.85],
+                [119, -2.15],
+                [118, -2.15],
+                [118, -3.65]
+              ],
+              [
+                [121, -0.65],
+                [121, 0.1],
+                [122, 0.1],
+                [122, -0.65],
+                [121, -0.65]
+              ]
+            ],
+            [
+              [
+                [124, -2.15],
+                [125, -2.15],
+                [125, -2.9],
+                [127, -2.9],
+                [127, -1.4],
+                [124, -1.4],
+                [124, -2.15]
+              ]
+            ],
+            [
+              [
+                [125, 3.11],
+                [126, 3.11],
+                [126, 3.86],
+                [125, 3.86],
+                [125, 3.11]
+              ]
+            ],
+            [
+              [
+                [126, 3.86],
+                [127, 3.86],
+                [127, 4.61],
+                [126, 4.61],
+                [126, 3.86]
+              ]
+            ],
+            [
+              [
+                [128, 1.6],
+                [129, 1.6],
+                [129, 3.11],
+                [128, 3.11],
+                [128, 1.6]
+              ]
+            ]
+          ]
+        }
+      }
+    ]
+  }
+}

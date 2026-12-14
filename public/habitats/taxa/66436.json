@@ -1,0 +1,122 @@
+{
+  "schemaVersion": 1,
+  "taxid": 66436,
+  "scientificName": "Raphicerus sharpei",
+  "primarySource": "phylacine-1.2",
+  "geometryKind": "expert_polygon",
+  "bbox": [23, -27.19, 41, -2.9],
+  "centroid": [31.88, -14.73],
+  "summary": {
+    "areaKm2": 2971306,
+    "bbox": [23, -27.19, 41, -2.9],
+    "centroid": [31.88, -14.73],
+    "realms": ["terrestrial"],
+    "realm": "terrestrial",
+    "iucnStatus": null,
+    "quality": "expert"
+  },
+  "provenance": {
+    "sources": [
+      {
+        "sourceId": "phylacine-1.2",
+        "role": "range",
+        "sourceName": "PHYLACINE 1.2.1 (Current Mammal Ranges)",
+        "shortLabel": "PHYLACINE 1.2",
+        "sourceUrl": "https://github.com/MegaPast2Future/PHYLACINE_1.2/blob/master/Data/Ranges/Current/Raphicerus_sharpei.tif",
+        "license": "CC-BY-4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+        "datasetVersion": "1.2.1",
+        "fetchedAt": "2026-12-14",
+        "matchMethod": "exact_binomial",
+        "externalTaxonKey": "Raphicerus_sharpei",
+        "matchedName": "Raphicerus sharpei",
+        "granularity": "96.5 km Behrmann equal-area grid vectorized to WGS84",
+        "citation": "Faurby, S., Davis, M., Pedersen, R. Ø., Schowanek, S. D., Antonelli, A., & Svenning, J.-C. (2018). PHYLACINE 1.2: The Phylogenetic Atlas of Mammal Macroecology. Ecology, 99(11), 2626. [Raphicerus sharpei; key: Raphicerus_sharpei]"
+      }
+    ],
+    "method": "96.5 km Behrmann equal-area grid vectorized to WGS84",
+    "updated": "2026-12-14"
+  },
+  "range": {
+    "type": "FeatureCollection",
+    "features": [
+      {
+        "type": "Feature",
+        "properties": {
+          "presence": "native",
+          "origin": "native",
+          "sourceId": "phylacine-1.2",
+          "geometryKind": "expert_polygon"
+        },
+        "geometry": {
+          "type": "Polygon",
+          "coordinates": [
+            [
+              [23, -17.43],
+              [24, -17.43],
+              [24, -18.22],
+              [25, -18.22],
+              [25, -19.02],
+              [26, -19.02],
+              [26, -19.81],
+              [27, -19.81],
+              [27, -20.61],
+              [28, -20.61],
+              [28, -22.22],
+              [27, -22.22],
+              [27, -23.04],
+              [26, -23.04],
+              [26, -24.68],
+              [29, -24.68],
+              [29, -23.86],
+              [30, -23.86],
+              [30, -25.51],
+              [31, -25.51],
+              [31, -27.19],
+              [33, -27.19],
+              [33, -25.51],
+              [34, -25.51],
+              [34, -24.68],
+              [36, -24.68],
+              [36, -22.22],
+              [35, -22.22],
+              [35, -19.02],
+              [36, -19.02],
+              [36, -17.43],
+              [39, -17.43],
+              [39, -16.65],
+              [40, -16.65],
+              [40, -15.87],
+              [41, -15.87],
+              [41, -10.47],
+              [40, -10.47],
+              [40, -8.94],
+              [38, -8.94],
+              [38, -8.18],
+              [37, -8.18],
+              [37, -7.43],
+              [36, -7.43],
+              [36, -5.91],
+              [35, -5.91],
+              [35, -4.41],
+              [34, -4.41],
+              [34, -2.9],
+              [31, -2.9],
+              [31, -5.91],
+              [30, -5.91],
+              [30, -8.18],
+              [26, -8.18],
+              [26, -8.94],
+              [25, -8.94],
+              [25, -11.23],
+              [24, -11.23],
+              [24, -12.77],
+              [23, -12.77],
+              [23, -17.43]
+            ]
+          ]
+        }
+      }
+    ]
+  }
+}

@@ -1,0 +1,88 @@
+{
+  "schemaVersion": 1,
+  "taxid": 400185,
+  "scientificName": "Alticola barakshin",
+  "primarySource": "phylacine-1.2",
+  "geometryKind": "expert_polygon",
+  "bbox": [88, 42.08, 105, 50.8],
+  "centroid": [95.26, 45.55],
+  "summary": {
+    "areaKm2": 584508,
+    "bbox": [88, 42.08, 105, 50.8],
+    "centroid": [95.26, 45.55],
+    "realms": ["terrestrial"],
+    "realm": "terrestrial",
+    "iucnStatus": null,
+    "quality": "expert"
+  },
+  "provenance": {
+    "sources": [
+      {
+        "sourceId": "phylacine-1.2",
+        "role": "range",
+        "sourceName": "PHYLACINE 1.2.1 (Current Mammal Ranges)",
+        "shortLabel": "PHYLACINE 1.2",
+        "sourceUrl": "https://github.com/MegaPast2Future/PHYLACINE_1.2/blob/master/Data/Ranges/Current/Alticola_barakshin.tif",
+        "license": "CC-BY-4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+        "datasetVersion": "1.2.1",
+        "fetchedAt": "2026-12-14",
+        "matchMethod": "exact_binomial",
+        "externalTaxonKey": "Alticola_barakshin",
+        "matchedName": "Alticola barakshin",
+        "granularity": "96.5 km Behrmann equal-area grid vectorized to WGS84",
+        "citation": "Faurby, S., Davis, M., Pedersen, R. Ø., Schowanek, S. D., Antonelli, A., & Svenning, J.-C. (2018). PHYLACINE 1.2: The Phylogenetic Atlas of Mammal Macroecology. Ecology, 99(11), 2626. [Alticola barakshin; key: Alticola_barakshin]"
+      }
+    ],
+    "method": "96.5 km Behrmann equal-area grid vectorized to WGS84",
+    "updated": "2026-12-14"
+  },
+  "range": {
+    "type": "FeatureCollection",
+    "features": [
+      {
+        "type": "Feature",
+        "properties": {
+          "presence": "native",
+          "origin": "native",
+          "sourceId": "phylacine-1.2",
+          "geometryKind": "expert_polygon"
+        },
+        "geometry": {
+          "type": "Polygon",
+          "coordinates": [
+            [
+              [88, 47.36],
+              [89, 47.36],
+              [89, 46.27],
+              [90, 46.27],
+              [90, 44.14],
+              [91, 44.14],
+              [91, 43.1],
+              [94, 43.1],
+              [94, 44.14],
+              [96, 44.14],
+              [96, 42.08],
+              [105, 42.08],
+              [105, 44.14],
+              [102, 44.14],
+              [102, 45.19],
+              [99, 45.19],
+              [99, 46.27],
+              [97, 46.27],
+              [97, 47.36],
+              [93, 47.36],
+              [93, 49.63],
+              [92, 49.63],
+              [92, 50.8],
+              [89, 50.8],
+              [89, 49.63],
+              [88, 49.63],
+              [88, 47.36]
+            ]
+          ]
+        }
+      }
+    ]
+  }
+}

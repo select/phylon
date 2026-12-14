@@ -1,0 +1,97 @@
+{
+  "schemaVersion": 1,
+  "taxid": 2721787,
+  "scientificName": "Pteropus chrysoproctus",
+  "primarySource": "phylacine-1.2",
+  "geometryKind": "expert_polygon",
+  "bbox": [125, -5.16, 132, 0.1],
+  "centroid": [128.56, -3.19],
+  "summary": {
+    "areaKm2": 176540,
+    "bbox": [125, -5.16, 132, 0.1],
+    "centroid": [128.56, -3.19],
+    "realms": ["terrestrial"],
+    "realm": "terrestrial",
+    "iucnStatus": null,
+    "quality": "expert"
+  },
+  "provenance": {
+    "sources": [
+      {
+        "sourceId": "phylacine-1.2",
+        "role": "range",
+        "sourceName": "PHYLACINE 1.2.1 (Current Mammal Ranges)",
+        "shortLabel": "PHYLACINE 1.2",
+        "sourceUrl": "https://github.com/MegaPast2Future/PHYLACINE_1.2/blob/master/Data/Ranges/Current/Pteropus_chrysoproctus.tif",
+        "license": "CC-BY-4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+        "datasetVersion": "1.2.1",
+        "fetchedAt": "2026-12-14",
+        "matchMethod": "exact_binomial",
+        "externalTaxonKey": "Pteropus_chrysoproctus",
+        "matchedName": "Pteropus chrysoproctus",
+        "granularity": "96.5 km Behrmann equal-area grid vectorized to WGS84",
+        "citation": "Faurby, S., Davis, M., Pedersen, R. Ø., Schowanek, S. D., Antonelli, A., & Svenning, J.-C. (2018). PHYLACINE 1.2: The Phylogenetic Atlas of Mammal Macroecology. Ecology, 99(11), 2626. [Pteropus chrysoproctus; key: Pteropus_chrysoproctus]"
+      }
+    ],
+    "method": "96.5 km Behrmann equal-area grid vectorized to WGS84",
+    "updated": "2026-12-14"
+  },
+  "range": {
+    "type": "FeatureCollection",
+    "features": [
+      {
+        "type": "Feature",
+        "properties": {
+          "presence": "native",
+          "origin": "native",
+          "sourceId": "phylacine-1.2",
+          "geometryKind": "expert_polygon"
+        },
+        "geometry": {
+          "type": "MultiPolygon",
+          "coordinates": [
+            [
+              [
+                [125, -3.65],
+                [126, -3.65],
+                [126, -4.41],
+                [129, -4.41],
+                [129, -3.65],
+                [130, -3.65],
+                [130, -4.41],
+                [131, -4.41],
+                [131, -5.16],
+                [132, -5.16],
+                [132, -3.65],
+                [131, -3.65],
+                [131, -2.9],
+                [130, -2.9],
+                [130, -2.15],
+                [129, -2.15],
+                [129, -1.4],
+                [128, -1.4],
+                [128, -0.65],
+                [127, -0.65],
+                [127, -2.15],
+                [128, -2.15],
+                [128, -2.9],
+                [125, -2.9],
+                [125, -3.65]
+              ]
+            ],
+            [
+              [
+                [129, -1.4],
+                [130, -1.4],
+                [130, 0.1],
+                [129, 0.1],
+                [129, -1.4]
+              ]
+            ]
+          ]
+        }
+      }
+    ]
+  }
+}

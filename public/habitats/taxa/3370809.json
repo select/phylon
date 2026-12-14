@@ -1,0 +1,76 @@
+{
+  "schemaVersion": 1,
+  "taxid": 3370809,
+  "scientificName": "Sorex mediopua",
+  "primarySource": "phylacine-1.2",
+  "geometryKind": "expert_polygon",
+  "bbox": [-106, 16.86, -99, 20.83],
+  "centroid": [-101.92, 19.22],
+  "summary": {
+    "areaKm2": 157833,
+    "bbox": [-106, 16.86, -99, 20.83],
+    "centroid": [-101.92, 19.22],
+    "realms": ["terrestrial"],
+    "realm": "terrestrial",
+    "iucnStatus": null,
+    "quality": "expert"
+  },
+  "provenance": {
+    "sources": [
+      {
+        "sourceId": "phylacine-1.2",
+        "role": "range",
+        "sourceName": "PHYLACINE 1.2.1 (Current Mammal Ranges)",
+        "shortLabel": "PHYLACINE 1.2",
+        "sourceUrl": "https://github.com/MegaPast2Future/PHYLACINE_1.2/blob/master/Data/Ranges/Current/Sorex_mediopua.tif",
+        "license": "CC-BY-4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+        "datasetVersion": "1.2.1",
+        "fetchedAt": "2026-12-14",
+        "matchMethod": "exact_binomial",
+        "externalTaxonKey": "Sorex_mediopua",
+        "matchedName": "Sorex mediopua",
+        "granularity": "96.5 km Behrmann equal-area grid vectorized to WGS84",
+        "citation": "Faurby, S., Davis, M., Pedersen, R. Ø., Schowanek, S. D., Antonelli, A., & Svenning, J.-C. (2018). PHYLACINE 1.2: The Phylogenetic Atlas of Mammal Macroecology. Ecology, 99(11), 2626. [Sorex mediopua; key: Sorex_mediopua]"
+      }
+    ],
+    "method": "96.5 km Behrmann equal-area grid vectorized to WGS84",
+    "updated": "2026-12-14"
+  },
+  "range": {
+    "type": "FeatureCollection",
+    "features": [
+      {
+        "type": "Feature",
+        "properties": {
+          "presence": "native",
+          "origin": "native",
+          "sourceId": "phylacine-1.2",
+          "geometryKind": "expert_polygon"
+        },
+        "geometry": {
+          "type": "Polygon",
+          "coordinates": [
+            [
+              [-106, 20.03],
+              [-105, 20.03],
+              [-105, 19.23],
+              [-104, 19.23],
+              [-104, 18.44],
+              [-101, 18.44],
+              [-101, 17.65],
+              [-100, 17.65],
+              [-100, 16.86],
+              [-99, 16.86],
+              [-99, 20.03],
+              [-103, 20.03],
+              [-103, 20.83],
+              [-106, 20.83],
+              [-106, 20.03]
+            ]
+          ]
+        }
+      }
+    ]
+  }
+}

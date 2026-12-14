@@ -1,0 +1,114 @@
+{
+  "schemaVersion": 1,
+  "taxid": 1785724,
+  "scientificName": "Marmosops bishopi",
+  "primarySource": "phylacine-1.2",
+  "geometryKind": "expert_polygon",
+  "bbox": [-74, -18.22, -49, -5.16],
+  "centroid": [-62.25, -11.6],
+  "summary": {
+    "areaKm2": 2572230,
+    "bbox": [-74, -18.22, -49, -5.16],
+    "centroid": [-62.25, -11.6],
+    "realms": ["terrestrial"],
+    "realm": "terrestrial",
+    "iucnStatus": null,
+    "quality": "expert"
+  },
+  "provenance": {
+    "sources": [
+      {
+        "sourceId": "phylacine-1.2",
+        "role": "range",
+        "sourceName": "PHYLACINE 1.2.1 (Current Mammal Ranges)",
+        "shortLabel": "PHYLACINE 1.2",
+        "sourceUrl": "https://github.com/MegaPast2Future/PHYLACINE_1.2/blob/master/Data/Ranges/Current/Marmosops_bishopi.tif",
+        "license": "CC-BY-4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+        "datasetVersion": "1.2.1",
+        "fetchedAt": "2026-12-14",
+        "matchMethod": "exact_binomial",
+        "externalTaxonKey": "Marmosops_bishopi",
+        "matchedName": "Marmosops bishopi",
+        "granularity": "96.5 km Behrmann equal-area grid vectorized to WGS84",
+        "citation": "Faurby, S., Davis, M., Pedersen, R. Ø., Schowanek, S. D., Antonelli, A., & Svenning, J.-C. (2018). PHYLACINE 1.2: The Phylogenetic Atlas of Mammal Macroecology. Ecology, 99(11), 2626. [Marmosops bishopi; key: Marmosops_bishopi]"
+      }
+    ],
+    "method": "96.5 km Behrmann equal-area grid vectorized to WGS84",
+    "updated": "2026-12-14"
+  },
+  "range": {
+    "type": "FeatureCollection",
+    "features": [
+      {
+        "type": "Feature",
+        "properties": {
+          "presence": "native",
+          "origin": "native",
+          "sourceId": "phylacine-1.2",
+          "geometryKind": "expert_polygon"
+        },
+        "geometry": {
+          "type": "Polygon",
+          "coordinates": [
+            [
+              [-74, -12.77],
+              [-72, -12.77],
+              [-72, -13.54],
+              [-70, -13.54],
+              [-70, -14.31],
+              [-69, -14.31],
+              [-69, -15.09],
+              [-68, -15.09],
+              [-68, -16.65],
+              [-67, -16.65],
+              [-67, -17.43],
+              [-66, -17.43],
+              [-66, -18.22],
+              [-61, -18.22],
+              [-61, -17.43],
+              [-60, -17.43],
+              [-60, -16.65],
+              [-59, -16.65],
+              [-59, -15.87],
+              [-50, -15.87],
+              [-50, -15.09],
+              [-49, -15.09],
+              [-49, -12.77],
+              [-50, -12.77],
+              [-50, -12],
+              [-51, -12],
+              [-51, -11.23],
+              [-52, -11.23],
+              [-52, -10.47],
+              [-53, -10.47],
+              [-53, -9.7],
+              [-54, -9.7],
+              [-54, -8.94],
+              [-55, -8.94],
+              [-55, -8.18],
+              [-56, -8.18],
+              [-56, -7.43],
+              [-57, -7.43],
+              [-57, -6.67],
+              [-58, -6.67],
+              [-58, -5.91],
+              [-62, -5.91],
+              [-62, -5.16],
+              [-65, -5.16],
+              [-65, -5.91],
+              [-69, -5.91],
+              [-69, -6.67],
+              [-71, -6.67],
+              [-71, -7.43],
+              [-73, -7.43],
+              [-73, -8.18],
+              [-74, -8.18],
+              [-74, -12.77]
+            ]
+          ]
+        }
+      }
+    ]
+  }
+}

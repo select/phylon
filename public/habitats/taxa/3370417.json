@@ -1,0 +1,91 @@
+{
+  "schemaVersion": 1,
+  "taxid": 3370417,
+  "scientificName": "Nycteris parisii",
+  "primarySource": "phylacine-1.2",
+  "geometryKind": "expert_polygon",
+  "bbox": [12, 0.85, 44, 9.15],
+  "centroid": [40.14, 3.03],
+  "summary": {
+    "areaKm2": 278793,
+    "bbox": [12, 0.85, 44, 9.15],
+    "centroid": [40.14, 3.03],
+    "realms": ["terrestrial"],
+    "realm": "terrestrial",
+    "iucnStatus": null,
+    "quality": "expert"
+  },
+  "provenance": {
+    "sources": [
+      {
+        "sourceId": "phylacine-1.2",
+        "role": "range",
+        "sourceName": "PHYLACINE 1.2.1 (Current Mammal Ranges)",
+        "shortLabel": "PHYLACINE 1.2",
+        "sourceUrl": "https://github.com/MegaPast2Future/PHYLACINE_1.2/blob/master/Data/Ranges/Current/Nycteris_parisii.tif",
+        "license": "CC-BY-4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+        "datasetVersion": "1.2.1",
+        "fetchedAt": "2026-12-14",
+        "matchMethod": "exact_binomial",
+        "externalTaxonKey": "Nycteris_parisii",
+        "matchedName": "Nycteris parisii",
+        "granularity": "96.5 km Behrmann equal-area grid vectorized to WGS84",
+        "citation": "Faurby, S., Davis, M., Pedersen, R. Ø., Schowanek, S. D., Antonelli, A., & Svenning, J.-C. (2018). PHYLACINE 1.2: The Phylogenetic Atlas of Mammal Macroecology. Ecology, 99(11), 2626. [Nycteris parisii; key: Nycteris_parisii]"
+      }
+    ],
+    "method": "96.5 km Behrmann equal-area grid vectorized to WGS84",
+    "updated": "2026-12-14"
+  },
+  "range": {
+    "type": "FeatureCollection",
+    "features": [
+      {
+        "type": "Feature",
+        "properties": {
+          "presence": "native",
+          "origin": "native",
+          "sourceId": "phylacine-1.2",
+          "geometryKind": "expert_polygon"
+        },
+        "geometry": {
+          "type": "MultiPolygon",
+          "coordinates": [
+            [
+              [
+                [12, 8.39],
+                [14, 8.39],
+                [14, 9.15],
+                [12, 9.15],
+                [12, 8.39]
+              ]
+            ],
+            [
+              [
+                [36, 3.86],
+                [37, 3.86],
+                [37, 3.11],
+                [38, 3.11],
+                [38, 2.36],
+                [39, 2.36],
+                [39, 1.6],
+                [40, 1.6],
+                [40, 0.85],
+                [44, 0.85],
+                [44, 3.11],
+                [42, 3.11],
+                [42, 3.86],
+                [41, 3.86],
+                [41, 4.61],
+                [39, 4.61],
+                [39, 5.37],
+                [36, 5.37],
+                [36, 3.86]
+              ]
+            ]
+          ]
+        }
+      }
+    ]
+  }
+}

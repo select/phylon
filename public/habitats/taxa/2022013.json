@@ -1,0 +1,109 @@
+{
+  "schemaVersion": 1,
+  "taxid": 2022013,
+  "scientificName": "Anomalurus pusillus",
+  "primarySource": "phylacine-1.2",
+  "geometryKind": "expert_polygon",
+  "bbox": [9, -3.65, 31, 4.61],
+  "centroid": [26.31, 0.48],
+  "summary": {
+    "areaKm2": 872979,
+    "bbox": [9, -3.65, 31, 4.61],
+    "centroid": [26.31, 0.48],
+    "realms": ["terrestrial"],
+    "realm": "terrestrial",
+    "iucnStatus": null,
+    "quality": "expert"
+  },
+  "provenance": {
+    "sources": [
+      {
+        "sourceId": "phylacine-1.2",
+        "role": "range",
+        "sourceName": "PHYLACINE 1.2.1 (Current Mammal Ranges)",
+        "shortLabel": "PHYLACINE 1.2",
+        "sourceUrl": "https://github.com/MegaPast2Future/PHYLACINE_1.2/blob/master/Data/Ranges/Current/Anomalurus_pusillus.tif",
+        "license": "CC-BY-4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+        "datasetVersion": "1.2.1",
+        "fetchedAt": "2026-12-14",
+        "matchMethod": "exact_binomial",
+        "externalTaxonKey": "Anomalurus_pusillus",
+        "matchedName": "Anomalurus pusillus",
+        "granularity": "96.5 km Behrmann equal-area grid vectorized to WGS84",
+        "citation": "Faurby, S., Davis, M., Pedersen, R. Ø., Schowanek, S. D., Antonelli, A., & Svenning, J.-C. (2018). PHYLACINE 1.2: The Phylogenetic Atlas of Mammal Macroecology. Ecology, 99(11), 2626. [Anomalurus pusillus; key: Anomalurus_pusillus]"
+      }
+    ],
+    "method": "96.5 km Behrmann equal-area grid vectorized to WGS84",
+    "updated": "2026-12-14"
+  },
+  "range": {
+    "type": "FeatureCollection",
+    "features": [
+      {
+        "type": "Feature",
+        "properties": {
+          "presence": "native",
+          "origin": "native",
+          "sourceId": "phylacine-1.2",
+          "geometryKind": "expert_polygon"
+        },
+        "geometry": {
+          "type": "MultiPolygon",
+          "coordinates": [
+            [
+              [
+                [9, -0.65],
+                [12, -0.65],
+                [12, 0.1],
+                [13, 0.1],
+                [13, 0.85],
+                [14, 0.85],
+                [14, 3.11],
+                [13, 3.11],
+                [13, 3.86],
+                [12, 3.86],
+                [12, 4.61],
+                [9, 4.61],
+                [9, -0.65]
+              ]
+            ],
+            [
+              [
+                [21, 1.6],
+                [22, 1.6],
+                [22, 0.1],
+                [23, 0.1],
+                [23, -1.4],
+                [24, -1.4],
+                [24, -2.15],
+                [26, -2.15],
+                [26, -2.9],
+                [27, -2.9],
+                [27, -3.65],
+                [29, -3.65],
+                [29, -2.9],
+                [30, -2.9],
+                [30, 0.1],
+                [31, 0.1],
+                [31, 2.36],
+                [30, 2.36],
+                [30, 3.11],
+                [28, 3.11],
+                [28, 2.36],
+                [27, 2.36],
+                [27, 3.11],
+                [25, 3.11],
+                [25, 3.86],
+                [22, 3.86],
+                [22, 3.11],
+                [21, 3.11],
+                [21, 1.6]
+              ]
+            ]
+          ]
+        }
+      }
+    ]
+  }
+}

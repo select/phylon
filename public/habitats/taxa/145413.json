@@ -1,0 +1,92 @@
+{
+  "schemaVersion": 1,
+  "taxid": 145413,
+  "scientificName": "Chaetodipus spinatus",
+  "primarySource": "phylacine-1.2",
+  "geometryKind": "expert_polygon",
+  "bbox": [-117, 22.45, -109, 35.34],
+  "centroid": [-113.32, 28.49],
+  "summary": {
+    "areaKm2": 352737,
+    "bbox": [-117, 22.45, -109, 35.34],
+    "centroid": [-113.32, 28.49],
+    "realms": ["terrestrial"],
+    "realm": "terrestrial",
+    "iucnStatus": null,
+    "quality": "expert"
+  },
+  "provenance": {
+    "sources": [
+      {
+        "sourceId": "phylacine-1.2",
+        "role": "range",
+        "sourceName": "PHYLACINE 1.2.1 (Current Mammal Ranges)",
+        "shortLabel": "PHYLACINE 1.2",
+        "sourceUrl": "https://github.com/MegaPast2Future/PHYLACINE_1.2/blob/master/Data/Ranges/Current/Chaetodipus_spinatus.tif",
+        "license": "CC-BY-4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+        "datasetVersion": "1.2.1",
+        "fetchedAt": "2026-12-14",
+        "matchMethod": "exact_binomial",
+        "externalTaxonKey": "Chaetodipus_spinatus",
+        "matchedName": "Chaetodipus spinatus",
+        "granularity": "96.5 km Behrmann equal-area grid vectorized to WGS84",
+        "citation": "Faurby, S., Davis, M., Pedersen, R. Ø., Schowanek, S. D., Antonelli, A., & Svenning, J.-C. (2018). PHYLACINE 1.2: The Phylogenetic Atlas of Mammal Macroecology. Ecology, 99(11), 2626. [Chaetodipus spinatus; key: Chaetodipus_spinatus]"
+      }
+    ],
+    "method": "96.5 km Behrmann equal-area grid vectorized to WGS84",
+    "updated": "2026-12-14"
+  },
+  "range": {
+    "type": "FeatureCollection",
+    "features": [
+      {
+        "type": "Feature",
+        "properties": {
+          "presence": "native",
+          "origin": "native",
+          "sourceId": "phylacine-1.2",
+          "geometryKind": "expert_polygon"
+        },
+        "geometry": {
+          "type": "Polygon",
+          "coordinates": [
+            [
+              [-117, 31.74],
+              [-116, 31.74],
+              [-116, 29.12],
+              [-115, 29.12],
+              [-115, 28.27],
+              [-114, 28.27],
+              [-114, 25.74],
+              [-113, 25.74],
+              [-113, 24.08],
+              [-112, 24.08],
+              [-112, 23.26],
+              [-111, 23.26],
+              [-111, 22.45],
+              [-109, 22.45],
+              [-109, 24.08],
+              [-110, 24.08],
+              [-110, 25.74],
+              [-111, 25.74],
+              [-111, 27.42],
+              [-112, 27.42],
+              [-112, 29.12],
+              [-113, 29.12],
+              [-113, 29.99],
+              [-114, 29.99],
+              [-114, 35.34],
+              [-115, 35.34],
+              [-115, 33.52],
+              [-116, 33.52],
+              [-116, 34.42],
+              [-117, 34.42],
+              [-117, 31.74]
+            ]
+          ]
+        }
+      }
+    ]
+  }
+}

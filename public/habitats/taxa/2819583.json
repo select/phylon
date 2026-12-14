@@ -1,0 +1,88 @@
+{
+  "schemaVersion": 1,
+  "taxid": 2819583,
+  "scientificName": "Aethomys bocagei",
+  "primarySource": "phylacine-1.2",
+  "geometryKind": "expert_polygon",
+  "bbox": [12, -13.54, 18, -4.41],
+  "centroid": [14.57, -9.44],
+  "summary": {
+    "areaKm2": 436421,
+    "bbox": [12, -13.54, 18, -4.41],
+    "centroid": [14.57, -9.44],
+    "realms": ["terrestrial"],
+    "realm": "terrestrial",
+    "iucnStatus": null,
+    "quality": "expert"
+  },
+  "provenance": {
+    "sources": [
+      {
+        "sourceId": "phylacine-1.2",
+        "role": "range",
+        "sourceName": "PHYLACINE 1.2.1 (Current Mammal Ranges)",
+        "shortLabel": "PHYLACINE 1.2",
+        "sourceUrl": "https://github.com/MegaPast2Future/PHYLACINE_1.2/blob/master/Data/Ranges/Current/Aethomys_bocagei.tif",
+        "license": "CC-BY-4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+        "datasetVersion": "1.2.1",
+        "fetchedAt": "2026-12-14",
+        "matchMethod": "exact_binomial",
+        "externalTaxonKey": "Aethomys_bocagei",
+        "matchedName": "Aethomys bocagei",
+        "granularity": "96.5 km Behrmann equal-area grid vectorized to WGS84",
+        "citation": "Faurby, S., Davis, M., Pedersen, R. Ø., Schowanek, S. D., Antonelli, A., & Svenning, J.-C. (2018). PHYLACINE 1.2: The Phylogenetic Atlas of Mammal Macroecology. Ecology, 99(11), 2626. [Aethomys bocagei; key: Aethomys_bocagei]"
+      }
+    ],
+    "method": "96.5 km Behrmann equal-area grid vectorized to WGS84",
+    "updated": "2026-12-14"
+  },
+  "range": {
+    "type": "FeatureCollection",
+    "features": [
+      {
+        "type": "Feature",
+        "properties": {
+          "presence": "native",
+          "origin": "native",
+          "sourceId": "phylacine-1.2",
+          "geometryKind": "expert_polygon"
+        },
+        "geometry": {
+          "type": "Polygon",
+          "coordinates": [
+            [
+              [12, -13.54],
+              [16, -13.54],
+              [16, -12],
+              [17, -12],
+              [17, -10.47],
+              [18, -10.47],
+              [18, -8.18],
+              [17, -8.18],
+              [17, -7.43],
+              [16, -7.43],
+              [16, -6.67],
+              [15, -6.67],
+              [15, -5.91],
+              [14, -5.91],
+              [14, -5.16],
+              [13, -5.16],
+              [13, -4.41],
+              [12, -4.41],
+              [12, -8.18],
+              [13, -8.18],
+              [13, -8.94],
+              [12, -8.94],
+              [12, -9.7],
+              [13, -9.7],
+              [13, -12],
+              [12, -12],
+              [12, -13.54]
+            ]
+          ]
+        }
+      }
+    ]
+  }
+}

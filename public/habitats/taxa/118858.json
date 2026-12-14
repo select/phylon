@@ -1,0 +1,74 @@
+{
+  "schemaVersion": 1,
+  "taxid": 118858,
+  "scientificName": "Andalgalomys olrogi",
+  "primarySource": "phylacine-1.2",
+  "geometryKind": "expert_polygon",
+  "bbox": [-68, -34.17, -65, -27.19],
+  "centroid": [-66.44, -30.69],
+  "summary": {
+    "areaKm2": 139111,
+    "bbox": [-68, -34.17, -65, -27.19],
+    "centroid": [-66.44, -30.69],
+    "realms": ["terrestrial"],
+    "realm": "terrestrial",
+    "iucnStatus": null,
+    "quality": "expert"
+  },
+  "provenance": {
+    "sources": [
+      {
+        "sourceId": "phylacine-1.2",
+        "role": "range",
+        "sourceName": "PHYLACINE 1.2.1 (Current Mammal Ranges)",
+        "shortLabel": "PHYLACINE 1.2",
+        "sourceUrl": "https://github.com/MegaPast2Future/PHYLACINE_1.2/blob/master/Data/Ranges/Current/Andalgalomys_olrogi.tif",
+        "license": "CC-BY-4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+        "datasetVersion": "1.2.1",
+        "fetchedAt": "2026-12-14",
+        "matchMethod": "exact_binomial",
+        "externalTaxonKey": "Andalgalomys_olrogi",
+        "matchedName": "Andalgalomys olrogi",
+        "granularity": "96.5 km Behrmann equal-area grid vectorized to WGS84",
+        "citation": "Faurby, S., Davis, M., Pedersen, R. Ø., Schowanek, S. D., Antonelli, A., & Svenning, J.-C. (2018). PHYLACINE 1.2: The Phylogenetic Atlas of Mammal Macroecology. Ecology, 99(11), 2626. [Andalgalomys olrogi; key: Andalgalomys_olrogi]"
+      }
+    ],
+    "method": "96.5 km Behrmann equal-area grid vectorized to WGS84",
+    "updated": "2026-12-14"
+  },
+  "range": {
+    "type": "FeatureCollection",
+    "features": [
+      {
+        "type": "Feature",
+        "properties": {
+          "presence": "native",
+          "origin": "native",
+          "sourceId": "phylacine-1.2",
+          "geometryKind": "expert_polygon"
+        },
+        "geometry": {
+          "type": "Polygon",
+          "coordinates": [
+            [
+              [-68, -33.27],
+              [-67, -33.27],
+              [-67, -34.17],
+              [-66, -34.17],
+              [-66, -31.49],
+              [-65, -31.49],
+              [-65, -28.03],
+              [-66, -28.03],
+              [-66, -27.19],
+              [-67, -27.19],
+              [-67, -30.62],
+              [-68, -30.62],
+              [-68, -33.27]
+            ]
+          ]
+        }
+      }
+    ]
+  }
+}

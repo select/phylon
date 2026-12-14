@@ -1,0 +1,80 @@
+{
+  "schemaVersion": 1,
+  "taxid": 3369950,
+  "scientificName": "Dorcopsulus macleayi",
+  "primarySource": "phylacine-1.2",
+  "geometryKind": "expert_polygon",
+  "bbox": [144, -10.47, 151, -5.91],
+  "centroid": [147.01, -8.46],
+  "summary": {
+    "areaKm2": 130330,
+    "bbox": [144, -10.47, 151, -5.91],
+    "centroid": [147.01, -8.46],
+    "realms": ["terrestrial"],
+    "realm": "terrestrial",
+    "iucnStatus": null,
+    "quality": "expert"
+  },
+  "provenance": {
+    "sources": [
+      {
+        "sourceId": "phylacine-1.2",
+        "role": "range",
+        "sourceName": "PHYLACINE 1.2.1 (Current Mammal Ranges)",
+        "shortLabel": "PHYLACINE 1.2",
+        "sourceUrl": "https://github.com/MegaPast2Future/PHYLACINE_1.2/blob/master/Data/Ranges/Current/Dorcopsulus_macleayi.tif",
+        "license": "CC-BY-4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+        "datasetVersion": "1.2.1",
+        "fetchedAt": "2026-12-14",
+        "matchMethod": "exact_binomial",
+        "externalTaxonKey": "Dorcopsulus_macleayi",
+        "matchedName": "Dorcopsulus macleayi",
+        "granularity": "96.5 km Behrmann equal-area grid vectorized to WGS84",
+        "citation": "Faurby, S., Davis, M., Pedersen, R. Ø., Schowanek, S. D., Antonelli, A., & Svenning, J.-C. (2018). PHYLACINE 1.2: The Phylogenetic Atlas of Mammal Macroecology. Ecology, 99(11), 2626. [Dorcopsulus macleayi; key: Dorcopsulus_macleayi]"
+      }
+    ],
+    "method": "96.5 km Behrmann equal-area grid vectorized to WGS84",
+    "updated": "2026-12-14"
+  },
+  "range": {
+    "type": "FeatureCollection",
+    "features": [
+      {
+        "type": "Feature",
+        "properties": {
+          "presence": "native",
+          "origin": "native",
+          "sourceId": "phylacine-1.2",
+          "geometryKind": "expert_polygon"
+        },
+        "geometry": {
+          "type": "Polygon",
+          "coordinates": [
+            [
+              [144, -7.43],
+              [145, -7.43],
+              [145, -8.18],
+              [146, -8.18],
+              [146, -8.94],
+              [147, -8.94],
+              [147, -10.47],
+              [151, -10.47],
+              [151, -9.7],
+              [149, -9.7],
+              [149, -8.94],
+              [148, -8.94],
+              [148, -8.18],
+              [147, -8.18],
+              [147, -7.43],
+              [146, -7.43],
+              [146, -5.91],
+              [144, -5.91],
+              [144, -7.43]
+            ]
+          ]
+        }
+      }
+    ]
+  }
+}

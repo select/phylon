@@ -1,0 +1,129 @@
+{
+  "schemaVersion": 1,
+  "taxid": 101671,
+  "scientificName": "Napaeozapus insignis",
+  "primarySource": "phylacine-1.2",
+  "geometryKind": "expert_polygon",
+  "bbox": [-97, 33.52, -55, 54.52],
+  "centroid": [-77.16, 46.27],
+  "summary": {
+    "areaKm2": 2998041,
+    "bbox": [-97, 33.52, -55, 54.52],
+    "centroid": [-77.16, 46.27],
+    "realms": ["terrestrial"],
+    "realm": "terrestrial",
+    "iucnStatus": null,
+    "quality": "expert"
+  },
+  "provenance": {
+    "sources": [
+      {
+        "sourceId": "phylacine-1.2",
+        "role": "range",
+        "sourceName": "PHYLACINE 1.2.1 (Current Mammal Ranges)",
+        "shortLabel": "PHYLACINE 1.2",
+        "sourceUrl": "https://github.com/MegaPast2Future/PHYLACINE_1.2/blob/master/Data/Ranges/Current/Napaeozapus_insignis.tif",
+        "license": "CC-BY-4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+        "datasetVersion": "1.2.1",
+        "fetchedAt": "2026-12-14",
+        "matchMethod": "exact_binomial",
+        "externalTaxonKey": "Napaeozapus_insignis",
+        "matchedName": "Napaeozapus insignis",
+        "granularity": "96.5 km Behrmann equal-area grid vectorized to WGS84",
+        "citation": "Faurby, S., Davis, M., Pedersen, R. Ø., Schowanek, S. D., Antonelli, A., & Svenning, J.-C. (2018). PHYLACINE 1.2: The Phylogenetic Atlas of Mammal Macroecology. Ecology, 99(11), 2626. [Napaeozapus insignis; key: Napaeozapus_insignis]"
+      }
+    ],
+    "method": "96.5 km Behrmann equal-area grid vectorized to WGS84",
+    "updated": "2026-12-14"
+  },
+  "range": {
+    "type": "FeatureCollection",
+    "features": [
+      {
+        "type": "Feature",
+        "properties": {
+          "presence": "native",
+          "origin": "native",
+          "sourceId": "phylacine-1.2",
+          "geometryKind": "expert_polygon"
+        },
+        "geometry": {
+          "type": "Polygon",
+          "coordinates": [
+            [
+              [-97, 48.48],
+              [-96, 48.48],
+              [-96, 46.27],
+              [-95, 46.27],
+              [-95, 45.19],
+              [-93, 45.19],
+              [-93, 44.14],
+              [-91, 44.14],
+              [-91, 43.1],
+              [-83, 43.1],
+              [-83, 42.08],
+              [-84, 42.08],
+              [-84, 41.07],
+              [-82, 41.07],
+              [-82, 39.11],
+              [-83, 39.11],
+              [-83, 37.2],
+              [-84, 37.2],
+              [-84, 36.26],
+              [-85, 36.26],
+              [-85, 33.52],
+              [-82, 33.52],
+              [-82, 35.34],
+              [-81, 35.34],
+              [-81, 36.26],
+              [-80, 36.26],
+              [-80, 37.2],
+              [-78, 37.2],
+              [-78, 39.11],
+              [-76, 39.11],
+              [-76, 40.09],
+              [-71, 40.09],
+              [-71, 43.1],
+              [-63, 43.1],
+              [-63, 44.14],
+              [-60, 44.14],
+              [-60, 45.19],
+              [-61, 45.19],
+              [-61, 46.27],
+              [-64, 46.27],
+              [-64, 49.63],
+              [-58, 49.63],
+              [-58, 50.8],
+              [-55, 50.8],
+              [-55, 53.24],
+              [-56, 53.24],
+              [-56, 54.52],
+              [-62, 54.52],
+              [-62, 52.01],
+              [-60, 52.01],
+              [-60, 50.8],
+              [-72, 50.8],
+              [-72, 52.01],
+              [-86, 52.01],
+              [-86, 50.8],
+              [-90, 50.8],
+              [-90, 49.63],
+              [-94, 49.63],
+              [-94, 50.8],
+              [-97, 50.8],
+              [-97, 48.48]
+            ],
+            [
+              [-83, 43.1],
+              [-83, 45.19],
+              [-82, 45.19],
+              [-82, 43.1],
+              [-83, 43.1]
+            ]
+          ]
+        }
+      }
+    ]
+  }
+}

@@ -1,0 +1,98 @@
+{
+  "schemaVersion": 1,
+  "taxid": 3370773,
+  "scientificName": "Scleronycteris ega",
+  "primarySource": "phylacine-1.2",
+  "geometryKind": "expert_polygon",
+  "bbox": [-72, -4.41, -54, 4.61],
+  "centroid": [-63.86, -0.35],
+  "summary": {
+    "areaKm2": 1252733,
+    "bbox": [-72, -4.41, -54, 4.61],
+    "centroid": [-63.86, -0.35],
+    "realms": ["terrestrial"],
+    "realm": "terrestrial",
+    "iucnStatus": null,
+    "quality": "expert"
+  },
+  "provenance": {
+    "sources": [
+      {
+        "sourceId": "phylacine-1.2",
+        "role": "range",
+        "sourceName": "PHYLACINE 1.2.1 (Current Mammal Ranges)",
+        "shortLabel": "PHYLACINE 1.2",
+        "sourceUrl": "https://github.com/MegaPast2Future/PHYLACINE_1.2/blob/master/Data/Ranges/Current/Scleronycteris_ega.tif",
+        "license": "CC-BY-4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+        "datasetVersion": "1.2.1",
+        "fetchedAt": "2026-12-14",
+        "matchMethod": "exact_binomial",
+        "externalTaxonKey": "Scleronycteris_ega",
+        "matchedName": "Scleronycteris ega",
+        "granularity": "96.5 km Behrmann equal-area grid vectorized to WGS84",
+        "citation": "Faurby, S., Davis, M., Pedersen, R. Ø., Schowanek, S. D., Antonelli, A., & Svenning, J.-C. (2018). PHYLACINE 1.2: The Phylogenetic Atlas of Mammal Macroecology. Ecology, 99(11), 2626. [Scleronycteris ega; key: Scleronycteris_ega]"
+      }
+    ],
+    "method": "96.5 km Behrmann equal-area grid vectorized to WGS84",
+    "updated": "2026-12-14"
+  },
+  "range": {
+    "type": "FeatureCollection",
+    "features": [
+      {
+        "type": "Feature",
+        "properties": {
+          "presence": "native",
+          "origin": "native",
+          "sourceId": "phylacine-1.2",
+          "geometryKind": "expert_polygon"
+        },
+        "geometry": {
+          "type": "Polygon",
+          "coordinates": [
+            [
+              [-72, -0.65],
+              [-71, -0.65],
+              [-71, -1.4],
+              [-70, -1.4],
+              [-70, -2.9],
+              [-68, -2.9],
+              [-68, -3.65],
+              [-66, -3.65],
+              [-66, -4.41],
+              [-63, -4.41],
+              [-63, -3.65],
+              [-54, -3.65],
+              [-54, -1.4],
+              [-55, -1.4],
+              [-55, -0.65],
+              [-57, -0.65],
+              [-57, 0.1],
+              [-58, 0.1],
+              [-58, 0.85],
+              [-59, 0.85],
+              [-59, 1.6],
+              [-61, 1.6],
+              [-61, 2.36],
+              [-62, 2.36],
+              [-62, 3.11],
+              [-63, 3.11],
+              [-63, 3.86],
+              [-64, 3.86],
+              [-64, 4.61],
+              [-67, 4.61],
+              [-67, 3.86],
+              [-69, 3.86],
+              [-69, 3.11],
+              [-70, 3.11],
+              [-70, 2.36],
+              [-72, 2.36],
+              [-72, -0.65]
+            ]
+          ]
+        }
+      }
+    ]
+  }
+}

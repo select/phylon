@@ -1,0 +1,70 @@
+{
+  "schemaVersion": 1,
+  "taxid": 54084,
+  "scientificName": "Petrogale inornata",
+  "primarySource": "phylacine-1.2",
+  "geometryKind": "expert_polygon",
+  "bbox": [147, -23.86, 151, -19.81],
+  "centroid": [148.91, -21.88],
+  "summary": {
+    "areaKm2": 157961,
+    "bbox": [147, -23.86, 151, -19.81],
+    "centroid": [148.91, -21.88],
+    "realms": ["terrestrial"],
+    "realm": "terrestrial",
+    "iucnStatus": null,
+    "quality": "expert"
+  },
+  "provenance": {
+    "sources": [
+      {
+        "sourceId": "phylacine-1.2",
+        "role": "range",
+        "sourceName": "PHYLACINE 1.2.1 (Current Mammal Ranges)",
+        "shortLabel": "PHYLACINE 1.2",
+        "sourceUrl": "https://github.com/MegaPast2Future/PHYLACINE_1.2/blob/master/Data/Ranges/Current/Petrogale_inornata.tif",
+        "license": "CC-BY-4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+        "datasetVersion": "1.2.1",
+        "fetchedAt": "2026-12-14",
+        "matchMethod": "exact_binomial",
+        "externalTaxonKey": "Petrogale_inornata",
+        "matchedName": "Petrogale inornata",
+        "granularity": "96.5 km Behrmann equal-area grid vectorized to WGS84",
+        "citation": "Faurby, S., Davis, M., Pedersen, R. Ø., Schowanek, S. D., Antonelli, A., & Svenning, J.-C. (2018). PHYLACINE 1.2: The Phylogenetic Atlas of Mammal Macroecology. Ecology, 99(11), 2626. [Petrogale inornata; key: Petrogale_inornata]"
+      }
+    ],
+    "method": "96.5 km Behrmann equal-area grid vectorized to WGS84",
+    "updated": "2026-12-14"
+  },
+  "range": {
+    "type": "FeatureCollection",
+    "features": [
+      {
+        "type": "Feature",
+        "properties": {
+          "presence": "native",
+          "origin": "native",
+          "sourceId": "phylacine-1.2",
+          "geometryKind": "expert_polygon"
+        },
+        "geometry": {
+          "type": "Polygon",
+          "coordinates": [
+            [
+              [147, -23.04],
+              [148, -23.04],
+              [148, -23.86],
+              [151, -23.86],
+              [151, -21.42],
+              [150, -21.42],
+              [150, -19.81],
+              [147, -19.81],
+              [147, -23.04]
+            ]
+          ]
+        }
+      }
+    ]
+  }
+}

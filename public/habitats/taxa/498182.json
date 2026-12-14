@@ -1,0 +1,76 @@
+{
+  "schemaVersion": 1,
+  "taxid": 498182,
+  "scientificName": "Eligmodontia moreni",
+  "primarySource": "phylacine-1.2",
+  "geometryKind": "expert_polygon",
+  "bbox": [-69, -32.38, -65, -24.68],
+  "centroid": [-66.88, -28.72],
+  "summary": {
+    "areaKm2": 176502,
+    "bbox": [-69, -32.38, -65, -24.68],
+    "centroid": [-66.88, -28.72],
+    "realms": ["terrestrial"],
+    "realm": "terrestrial",
+    "iucnStatus": null,
+    "quality": "expert"
+  },
+  "provenance": {
+    "sources": [
+      {
+        "sourceId": "phylacine-1.2",
+        "role": "range",
+        "sourceName": "PHYLACINE 1.2.1 (Current Mammal Ranges)",
+        "shortLabel": "PHYLACINE 1.2",
+        "sourceUrl": "https://github.com/MegaPast2Future/PHYLACINE_1.2/blob/master/Data/Ranges/Current/Eligmodontia_moreni.tif",
+        "license": "CC-BY-4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+        "datasetVersion": "1.2.1",
+        "fetchedAt": "2026-12-14",
+        "matchMethod": "exact_binomial",
+        "externalTaxonKey": "Eligmodontia_moreni",
+        "matchedName": "Eligmodontia moreni",
+        "granularity": "96.5 km Behrmann equal-area grid vectorized to WGS84",
+        "citation": "Faurby, S., Davis, M., Pedersen, R. Ø., Schowanek, S. D., Antonelli, A., & Svenning, J.-C. (2018). PHYLACINE 1.2: The Phylogenetic Atlas of Mammal Macroecology. Ecology, 99(11), 2626. [Eligmodontia moreni; key: Eligmodontia_moreni]"
+      }
+    ],
+    "method": "96.5 km Behrmann equal-area grid vectorized to WGS84",
+    "updated": "2026-12-14"
+  },
+  "range": {
+    "type": "FeatureCollection",
+    "features": [
+      {
+        "type": "Feature",
+        "properties": {
+          "presence": "native",
+          "origin": "native",
+          "sourceId": "phylacine-1.2",
+          "geometryKind": "expert_polygon"
+        },
+        "geometry": {
+          "type": "Polygon",
+          "coordinates": [
+            [
+              [-69, -32.38],
+              [-66, -32.38],
+              [-66, -31.49],
+              [-67, -31.49],
+              [-67, -30.62],
+              [-66, -30.62],
+              [-66, -27.19],
+              [-65, -27.19],
+              [-65, -24.68],
+              [-67, -24.68],
+              [-67, -27.19],
+              [-68, -27.19],
+              [-68, -30.62],
+              [-69, -30.62],
+              [-69, -32.38]
+            ]
+          ]
+        }
+      }
+    ]
+  }
+}

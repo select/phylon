@@ -1,0 +1,108 @@
+{
+  "schemaVersion": 1,
+  "taxid": 2716774,
+  "scientificName": "Xenuromys barbatus",
+  "primarySource": "phylacine-1.2",
+  "geometryKind": "expert_polygon",
+  "bbox": [130, -11.23, 151, 0.1],
+  "centroid": [140.72, -4.84],
+  "summary": {
+    "areaKm2": 1002521,
+    "bbox": [130, -11.23, 151, 0.1],
+    "centroid": [140.72, -4.84],
+    "realms": ["terrestrial"],
+    "realm": "terrestrial",
+    "iucnStatus": null,
+    "quality": "expert"
+  },
+  "provenance": {
+    "sources": [
+      {
+        "sourceId": "phylacine-1.2",
+        "role": "range",
+        "sourceName": "PHYLACINE 1.2.1 (Current Mammal Ranges)",
+        "shortLabel": "PHYLACINE 1.2",
+        "sourceUrl": "https://github.com/MegaPast2Future/PHYLACINE_1.2/blob/master/Data/Ranges/Current/Xenuromys_barbatus.tif",
+        "license": "CC-BY-4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+        "datasetVersion": "1.2.1",
+        "fetchedAt": "2026-12-14",
+        "matchMethod": "exact_binomial",
+        "externalTaxonKey": "Xenuromys_barbatus",
+        "matchedName": "Xenuromys barbatus",
+        "granularity": "96.5 km Behrmann equal-area grid vectorized to WGS84",
+        "citation": "Faurby, S., Davis, M., Pedersen, R. Ø., Schowanek, S. D., Antonelli, A., & Svenning, J.-C. (2018). PHYLACINE 1.2: The Phylogenetic Atlas of Mammal Macroecology. Ecology, 99(11), 2626. [Xenuromys barbatus; key: Xenuromys_barbatus]"
+      }
+    ],
+    "method": "96.5 km Behrmann equal-area grid vectorized to WGS84",
+    "updated": "2026-12-14"
+  },
+  "range": {
+    "type": "FeatureCollection",
+    "features": [
+      {
+        "type": "Feature",
+        "properties": {
+          "presence": "native",
+          "origin": "native",
+          "sourceId": "phylacine-1.2",
+          "geometryKind": "expert_polygon"
+        },
+        "geometry": {
+          "type": "Polygon",
+          "coordinates": [
+            [
+              [130, -2.15],
+              [131, -2.15],
+              [131, -3.65],
+              [132, -3.65],
+              [132, -4.41],
+              [135, -4.41],
+              [135, -5.16],
+              [140, -5.16],
+              [140, -5.91],
+              [141, -5.91],
+              [141, -6.67],
+              [142, -6.67],
+              [142, -7.43],
+              [143, -7.43],
+              [143, -8.18],
+              [146, -8.18],
+              [146, -9.7],
+              [147, -9.7],
+              [147, -10.47],
+              [149, -10.47],
+              [149, -11.23],
+              [151, -11.23],
+              [151, -8.94],
+              [150, -8.94],
+              [150, -8.18],
+              [149, -8.18],
+              [149, -7.43],
+              [148, -7.43],
+              [148, -5.16],
+              [146, -5.16],
+              [146, -3.65],
+              [144, -3.65],
+              [144, -2.9],
+              [142, -2.9],
+              [142, -2.15],
+              [140, -2.15],
+              [140, -1.4],
+              [136, -1.4],
+              [136, -2.15],
+              [135, -2.15],
+              [135, -0.65],
+              [134, -0.65],
+              [134, 0.1],
+              [131, 0.1],
+              [131, -0.65],
+              [130, -0.65],
+              [130, -2.15]
+            ]
+          ]
+        }
+      }
+    ]
+  }
+}

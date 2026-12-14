@@ -1,0 +1,74 @@
+{
+  "schemaVersion": 1,
+  "taxid": 202257,
+  "scientificName": "Galemys pyrenaicus",
+  "primarySource": "phylacine-1.2",
+  "geometryKind": "expert_polygon",
+  "bbox": [-10, 39.11, 3, 44.14],
+  "centroid": [-4.39, 41.9],
+  "summary": {
+    "areaKm2": 390663,
+    "bbox": [-10, 39.11, 3, 44.14],
+    "centroid": [-4.39, 41.9],
+    "realms": ["terrestrial"],
+    "realm": "terrestrial",
+    "iucnStatus": null,
+    "quality": "expert"
+  },
+  "provenance": {
+    "sources": [
+      {
+        "sourceId": "phylacine-1.2",
+        "role": "range",
+        "sourceName": "PHYLACINE 1.2.1 (Current Mammal Ranges)",
+        "shortLabel": "PHYLACINE 1.2",
+        "sourceUrl": "https://github.com/MegaPast2Future/PHYLACINE_1.2/blob/master/Data/Ranges/Current/Galemys_pyrenaicus.tif",
+        "license": "CC-BY-4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+        "datasetVersion": "1.2.1",
+        "fetchedAt": "2026-12-14",
+        "matchMethod": "exact_binomial",
+        "externalTaxonKey": "Galemys_pyrenaicus",
+        "matchedName": "Galemys pyrenaicus",
+        "granularity": "96.5 km Behrmann equal-area grid vectorized to WGS84",
+        "citation": "Faurby, S., Davis, M., Pedersen, R. Ø., Schowanek, S. D., Antonelli, A., & Svenning, J.-C. (2018). PHYLACINE 1.2: The Phylogenetic Atlas of Mammal Macroecology. Ecology, 99(11), 2626. [Galemys pyrenaicus; key: Galemys_pyrenaicus]"
+      }
+    ],
+    "method": "96.5 km Behrmann equal-area grid vectorized to WGS84",
+    "updated": "2026-12-14"
+  },
+  "range": {
+    "type": "FeatureCollection",
+    "features": [
+      {
+        "type": "Feature",
+        "properties": {
+          "presence": "native",
+          "origin": "native",
+          "sourceId": "phylacine-1.2",
+          "geometryKind": "expert_polygon"
+        },
+        "geometry": {
+          "type": "Polygon",
+          "coordinates": [
+            [
+              [-10, 42.08],
+              [-9, 42.08],
+              [-9, 39.11],
+              [-4, 39.11],
+              [-4, 41.07],
+              [3, 41.07],
+              [3, 43.1],
+              [-2, 43.1],
+              [-2, 44.14],
+              [-9, 44.14],
+              [-9, 43.1],
+              [-10, 43.1],
+              [-10, 42.08]
+            ]
+          ]
+        }
+      }
+    ]
+  }
+}

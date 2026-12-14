@@ -1,0 +1,90 @@
+{
+  "schemaVersion": 1,
+  "taxid": 1300117,
+  "scientificName": "Scapanulus oweni",
+  "primarySource": "phylacine-1.2",
+  "geometryKind": "expert_polygon",
+  "bbox": [101, 29.12, 111, 37.2],
+  "centroid": [106.37, 33.39],
+  "summary": {
+    "areaKm2": 556447,
+    "bbox": [101, 29.12, 111, 37.2],
+    "centroid": [106.37, 33.39],
+    "realms": ["terrestrial"],
+    "realm": "terrestrial",
+    "iucnStatus": null,
+    "quality": "expert"
+  },
+  "provenance": {
+    "sources": [
+      {
+        "sourceId": "phylacine-1.2",
+        "role": "range",
+        "sourceName": "PHYLACINE 1.2.1 (Current Mammal Ranges)",
+        "shortLabel": "PHYLACINE 1.2",
+        "sourceUrl": "https://github.com/MegaPast2Future/PHYLACINE_1.2/blob/master/Data/Ranges/Current/Scapanulus_oweni.tif",
+        "license": "CC-BY-4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+        "datasetVersion": "1.2.1",
+        "fetchedAt": "2026-12-14",
+        "matchMethod": "exact_binomial",
+        "externalTaxonKey": "Scapanulus_oweni",
+        "matchedName": "Scapanulus oweni",
+        "granularity": "96.5 km Behrmann equal-area grid vectorized to WGS84",
+        "citation": "Faurby, S., Davis, M., Pedersen, R. Ø., Schowanek, S. D., Antonelli, A., & Svenning, J.-C. (2018). PHYLACINE 1.2: The Phylogenetic Atlas of Mammal Macroecology. Ecology, 99(11), 2626. [Scapanulus oweni; key: Scapanulus_oweni]"
+      }
+    ],
+    "method": "96.5 km Behrmann equal-area grid vectorized to WGS84",
+    "updated": "2026-12-14"
+  },
+  "range": {
+    "type": "FeatureCollection",
+    "features": [
+      {
+        "type": "Feature",
+        "properties": {
+          "presence": "native",
+          "origin": "native",
+          "sourceId": "phylacine-1.2",
+          "geometryKind": "expert_polygon"
+        },
+        "geometry": {
+          "type": "Polygon",
+          "coordinates": [
+            [
+              [101, 34.42],
+              [102, 34.42],
+              [102, 33.52],
+              [103, 33.52],
+              [103, 32.62],
+              [102, 32.62],
+              [102, 29.99],
+              [104, 29.99],
+              [104, 30.86],
+              [105, 30.86],
+              [105, 31.74],
+              [107, 31.74],
+              [107, 30.86],
+              [108, 30.86],
+              [108, 29.99],
+              [109, 29.99],
+              [109, 29.12],
+              [111, 29.12],
+              [111, 34.42],
+              [110, 34.42],
+              [110, 35.34],
+              [109, 35.34],
+              [109, 36.26],
+              [108, 36.26],
+              [108, 37.2],
+              [105, 37.2],
+              [105, 36.26],
+              [101, 36.26],
+              [101, 34.42]
+            ]
+          ]
+        }
+      }
+    ]
+  }
+}

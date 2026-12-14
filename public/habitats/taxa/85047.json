@@ -1,0 +1,88 @@
+{
+  "schemaVersion": 1,
+  "taxid": 85047,
+  "scientificName": "Neotoma magister",
+  "primarySource": "phylacine-1.2",
+  "geometryKind": "expert_polygon",
+  "bbox": [-86, 33.52, -74, 42.08],
+  "centroid": [-80.32, 37.77],
+  "summary": {
+    "areaKm2": 510548,
+    "bbox": [-86, 33.52, -74, 42.08],
+    "centroid": [-80.32, 37.77],
+    "realms": ["terrestrial"],
+    "realm": "terrestrial",
+    "iucnStatus": null,
+    "quality": "expert"
+  },
+  "provenance": {
+    "sources": [
+      {
+        "sourceId": "phylacine-1.2",
+        "role": "range",
+        "sourceName": "PHYLACINE 1.2.1 (Current Mammal Ranges)",
+        "shortLabel": "PHYLACINE 1.2",
+        "sourceUrl": "https://github.com/MegaPast2Future/PHYLACINE_1.2/blob/master/Data/Ranges/Current/Neotoma_magister.tif",
+        "license": "CC-BY-4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+        "datasetVersion": "1.2.1",
+        "fetchedAt": "2026-12-14",
+        "matchMethod": "exact_binomial",
+        "externalTaxonKey": "Neotoma_magister",
+        "matchedName": "Neotoma magister",
+        "granularity": "96.5 km Behrmann equal-area grid vectorized to WGS84",
+        "citation": "Faurby, S., Davis, M., Pedersen, R. Ø., Schowanek, S. D., Antonelli, A., & Svenning, J.-C. (2018). PHYLACINE 1.2: The Phylogenetic Atlas of Mammal Macroecology. Ecology, 99(11), 2626. [Neotoma magister; key: Neotoma_magister]"
+      }
+    ],
+    "method": "96.5 km Behrmann equal-area grid vectorized to WGS84",
+    "updated": "2026-12-14"
+  },
+  "range": {
+    "type": "FeatureCollection",
+    "features": [
+      {
+        "type": "Feature",
+        "properties": {
+          "presence": "native",
+          "origin": "native",
+          "sourceId": "phylacine-1.2",
+          "geometryKind": "expert_polygon"
+        },
+        "geometry": {
+          "type": "Polygon",
+          "coordinates": [
+            [
+              [-86, 33.52],
+              [-83, 33.52],
+              [-83, 34.42],
+              [-81, 34.42],
+              [-81, 35.34],
+              [-78, 35.34],
+              [-78, 37.2],
+              [-77, 37.2],
+              [-77, 38.15],
+              [-76, 38.15],
+              [-76, 39.11],
+              [-74, 39.11],
+              [-74, 41.07],
+              [-75, 41.07],
+              [-75, 42.08],
+              [-78, 42.08],
+              [-78, 41.07],
+              [-80, 41.07],
+              [-80, 40.09],
+              [-81, 40.09],
+              [-81, 39.11],
+              [-83, 39.11],
+              [-83, 38.15],
+              [-85, 38.15],
+              [-85, 37.2],
+              [-86, 37.2],
+              [-86, 33.52]
+            ]
+          ]
+        }
+      }
+    ]
+  }
+}

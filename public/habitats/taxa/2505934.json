@@ -1,0 +1,115 @@
+{
+  "schemaVersion": 1,
+  "taxid": 2505934,
+  "scientificName": "Callosciurus pygerythrus",
+  "primarySource": "phylacine-1.2",
+  "geometryKind": "expert_polygon",
+  "bbox": [85, 16.08, 105, 29.99],
+  "centroid": [93.55, 24.22],
+  "summary": {
+    "areaKm2": 937987,
+    "bbox": [85, 16.08, 105, 29.99],
+    "centroid": [93.55, 24.22],
+    "realms": ["terrestrial"],
+    "realm": "terrestrial",
+    "iucnStatus": null,
+    "quality": "expert"
+  },
+  "provenance": {
+    "sources": [
+      {
+        "sourceId": "phylacine-1.2",
+        "role": "range",
+        "sourceName": "PHYLACINE 1.2.1 (Current Mammal Ranges)",
+        "shortLabel": "PHYLACINE 1.2",
+        "sourceUrl": "https://github.com/MegaPast2Future/PHYLACINE_1.2/blob/master/Data/Ranges/Current/Callosciurus_pygerythrus.tif",
+        "license": "CC-BY-4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+        "datasetVersion": "1.2.1",
+        "fetchedAt": "2026-12-14",
+        "matchMethod": "exact_binomial",
+        "externalTaxonKey": "Callosciurus_pygerythrus",
+        "matchedName": "Callosciurus pygerythrus",
+        "granularity": "96.5 km Behrmann equal-area grid vectorized to WGS84",
+        "citation": "Faurby, S., Davis, M., Pedersen, R. Ø., Schowanek, S. D., Antonelli, A., & Svenning, J.-C. (2018). PHYLACINE 1.2: The Phylogenetic Atlas of Mammal Macroecology. Ecology, 99(11), 2626. [Callosciurus pygerythrus; key: Callosciurus_pygerythrus]"
+      }
+    ],
+    "method": "96.5 km Behrmann equal-area grid vectorized to WGS84",
+    "updated": "2026-12-14"
+  },
+  "range": {
+    "type": "FeatureCollection",
+    "features": [
+      {
+        "type": "Feature",
+        "properties": {
+          "presence": "native",
+          "origin": "native",
+          "sourceId": "phylacine-1.2",
+          "geometryKind": "expert_polygon"
+        },
+        "geometry": {
+          "type": "MultiPolygon",
+          "coordinates": [
+            [
+              [
+                [85, 26.57],
+                [87, 26.57],
+                [87, 25.74],
+                [89, 25.74],
+                [89, 24.91],
+                [91, 24.91],
+                [91, 24.08],
+                [92, 24.08],
+                [92, 19.23],
+                [94, 19.23],
+                [94, 17.65],
+                [95, 17.65],
+                [95, 16.86],
+                [96, 16.86],
+                [96, 16.08],
+                [97, 16.08],
+                [97, 20.83],
+                [96, 20.83],
+                [96, 23.26],
+                [97, 23.26],
+                [97, 24.08],
+                [98, 24.08],
+                [98, 26.57],
+                [97, 26.57],
+                [97, 27.42],
+                [98, 27.42],
+                [98, 28.27],
+                [96, 28.27],
+                [96, 29.99],
+                [94, 29.99],
+                [94, 29.12],
+                [93, 29.12],
+                [93, 28.27],
+                [92, 28.27],
+                [92, 27.42],
+                [87, 27.42],
+                [87, 28.27],
+                [85, 28.27],
+                [85, 26.57]
+              ]
+            ],
+            [
+              [
+                [100, 21.64],
+                [101, 21.64],
+                [101, 20.83],
+                [102, 20.83],
+                [102, 22.45],
+                [105, 22.45],
+                [105, 24.08],
+                [100, 24.08],
+                [100, 21.64]
+              ]
+            ]
+          ]
+        }
+      }
+    ]
+  }
+}

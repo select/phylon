@@ -1,0 +1,100 @@
+{
+  "schemaVersion": 1,
+  "taxid": 1246547,
+  "scientificName": "Proechimys semispinosus",
+  "primarySource": "phylacine-1.2",
+  "geometryKind": "expert_polygon",
+  "bbox": [-86, -4.41, -76, 16.08],
+  "centroid": [-80.79, 6.7],
+  "summary": {
+    "areaKm2": 807547,
+    "bbox": [-86, -4.41, -76, 16.08],
+    "centroid": [-80.79, 6.7],
+    "realms": ["terrestrial"],
+    "realm": "terrestrial",
+    "iucnStatus": null,
+    "quality": "expert"
+  },
+  "provenance": {
+    "sources": [
+      {
+        "sourceId": "phylacine-1.2",
+        "role": "range",
+        "sourceName": "PHYLACINE 1.2.1 (Current Mammal Ranges)",
+        "shortLabel": "PHYLACINE 1.2",
+        "sourceUrl": "https://github.com/MegaPast2Future/PHYLACINE_1.2/blob/master/Data/Ranges/Current/Proechimys_semispinosus.tif",
+        "license": "CC-BY-4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+        "datasetVersion": "1.2.1",
+        "fetchedAt": "2026-12-14",
+        "matchMethod": "exact_binomial",
+        "externalTaxonKey": "Proechimys_semispinosus",
+        "matchedName": "Proechimys semispinosus",
+        "granularity": "96.5 km Behrmann equal-area grid vectorized to WGS84",
+        "citation": "Faurby, S., Davis, M., Pedersen, R. Ø., Schowanek, S. D., Antonelli, A., & Svenning, J.-C. (2018). PHYLACINE 1.2: The Phylogenetic Atlas of Mammal Macroecology. Ecology, 99(11), 2626. [Proechimys semispinosus; key: Proechimys_semispinosus]"
+      }
+    ],
+    "method": "96.5 km Behrmann equal-area grid vectorized to WGS84",
+    "updated": "2026-12-14"
+  },
+  "range": {
+    "type": "FeatureCollection",
+    "features": [
+      {
+        "type": "Feature",
+        "properties": {
+          "presence": "native",
+          "origin": "native",
+          "sourceId": "phylacine-1.2",
+          "geometryKind": "expert_polygon"
+        },
+        "geometry": {
+          "type": "Polygon",
+          "coordinates": [
+            [
+              [-86, 9.91],
+              [-85, 9.91],
+              [-85, 9.15],
+              [-84, 9.15],
+              [-84, 7.63],
+              [-82, 7.63],
+              [-82, 6.88],
+              [-78, 6.88],
+              [-78, 3.11],
+              [-79, 3.11],
+              [-79, 2.36],
+              [-80, 2.36],
+              [-80, 0.85],
+              [-81, 0.85],
+              [-81, -2.15],
+              [-82, -2.15],
+              [-82, -2.9],
+              [-81, -2.9],
+              [-81, -4.41],
+              [-79, -4.41],
+              [-79, -0.65],
+              [-78, -0.65],
+              [-78, 0.85],
+              [-77, 0.85],
+              [-77, 2.36],
+              [-76, 2.36],
+              [-76, 8.39],
+              [-77, 8.39],
+              [-77, 9.15],
+              [-78, 9.15],
+              [-78, 9.91],
+              [-81, 9.91],
+              [-81, 9.15],
+              [-82, 9.15],
+              [-82, 9.91],
+              [-83, 9.91],
+              [-83, 16.08],
+              [-86, 16.08],
+              [-86, 9.91]
+            ]
+          ]
+        }
+      }
+    ]
+  }
+}

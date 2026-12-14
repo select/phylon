@@ -1,0 +1,90 @@
+{
+  "schemaVersion": 1,
+  "taxid": 196087,
+  "scientificName": "Oxymycterus quaestor",
+  "primarySource": "phylacine-1.2",
+  "geometryKind": "expert_polygon",
+  "bbox": [-56, -28.89, -44, -18.22],
+  "centroid": [-50.47, -23.08],
+  "summary": {
+    "areaKm2": 1030309,
+    "bbox": [-56, -28.89, -44, -18.22],
+    "centroid": [-50.47, -23.08],
+    "realms": ["terrestrial"],
+    "realm": "terrestrial",
+    "iucnStatus": null,
+    "quality": "expert"
+  },
+  "provenance": {
+    "sources": [
+      {
+        "sourceId": "phylacine-1.2",
+        "role": "range",
+        "sourceName": "PHYLACINE 1.2.1 (Current Mammal Ranges)",
+        "shortLabel": "PHYLACINE 1.2",
+        "sourceUrl": "https://github.com/MegaPast2Future/PHYLACINE_1.2/blob/master/Data/Ranges/Current/Oxymycterus_quaestor.tif",
+        "license": "CC-BY-4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+        "datasetVersion": "1.2.1",
+        "fetchedAt": "2026-12-14",
+        "matchMethod": "exact_binomial",
+        "externalTaxonKey": "Oxymycterus_quaestor",
+        "matchedName": "Oxymycterus quaestor",
+        "granularity": "96.5 km Behrmann equal-area grid vectorized to WGS84",
+        "citation": "Faurby, S., Davis, M., Pedersen, R. Ø., Schowanek, S. D., Antonelli, A., & Svenning, J.-C. (2018). PHYLACINE 1.2: The Phylogenetic Atlas of Mammal Macroecology. Ecology, 99(11), 2626. [Oxymycterus quaestor; key: Oxymycterus_quaestor]"
+      }
+    ],
+    "method": "96.5 km Behrmann equal-area grid vectorized to WGS84",
+    "updated": "2026-12-14"
+  },
+  "range": {
+    "type": "FeatureCollection",
+    "features": [
+      {
+        "type": "Feature",
+        "properties": {
+          "presence": "native",
+          "origin": "native",
+          "sourceId": "phylacine-1.2",
+          "geometryKind": "expert_polygon"
+        },
+        "geometry": {
+          "type": "Polygon",
+          "coordinates": [
+            [
+              [-56, -28.03],
+              [-54, -28.03],
+              [-54, -27.19],
+              [-53, -27.19],
+              [-53, -28.03],
+              [-51, -28.03],
+              [-51, -28.89],
+              [-48, -28.89],
+              [-48, -25.51],
+              [-47, -25.51],
+              [-47, -23.86],
+              [-46, -23.86],
+              [-46, -23.04],
+              [-45, -23.04],
+              [-45, -22.22],
+              [-44, -22.22],
+              [-44, -19.02],
+              [-46, -19.02],
+              [-46, -18.22],
+              [-49, -18.22],
+              [-49, -19.02],
+              [-55, -19.02],
+              [-55, -19.81],
+              [-56, -19.81],
+              [-56, -23.04],
+              [-55, -23.04],
+              [-55, -26.34],
+              [-56, -26.34],
+              [-56, -28.03]
+            ]
+          ]
+        }
+      }
+    ]
+  }
+}

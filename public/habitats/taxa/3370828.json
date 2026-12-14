@@ -1,0 +1,90 @@
+{
+  "schemaVersion": 1,
+  "taxid": 3370828,
+  "scientificName": "Steatomys caurinus",
+  "primarySource": "phylacine-1.2",
+  "geometryKind": "expert_polygon",
+  "bbox": [-18, 7.63, 9, 15.3],
+  "centroid": [-2.6, 11.59],
+  "summary": {
+    "areaKm2": 1410780,
+    "bbox": [-18, 7.63, 9, 15.3],
+    "centroid": [-2.6, 11.59],
+    "realms": ["terrestrial"],
+    "realm": "terrestrial",
+    "iucnStatus": null,
+    "quality": "expert"
+  },
+  "provenance": {
+    "sources": [
+      {
+        "sourceId": "phylacine-1.2",
+        "role": "range",
+        "sourceName": "PHYLACINE 1.2.1 (Current Mammal Ranges)",
+        "shortLabel": "PHYLACINE 1.2",
+        "sourceUrl": "https://github.com/MegaPast2Future/PHYLACINE_1.2/blob/master/Data/Ranges/Current/Steatomys_caurinus.tif",
+        "license": "CC-BY-4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+        "datasetVersion": "1.2.1",
+        "fetchedAt": "2026-12-14",
+        "matchMethod": "exact_binomial",
+        "externalTaxonKey": "Steatomys_caurinus",
+        "matchedName": "Steatomys caurinus",
+        "granularity": "96.5 km Behrmann equal-area grid vectorized to WGS84",
+        "citation": "Faurby, S., Davis, M., Pedersen, R. Ø., Schowanek, S. D., Antonelli, A., & Svenning, J.-C. (2018). PHYLACINE 1.2: The Phylogenetic Atlas of Mammal Macroecology. Ecology, 99(11), 2626. [Steatomys caurinus; key: Steatomys_caurinus]"
+      }
+    ],
+    "method": "96.5 km Behrmann equal-area grid vectorized to WGS84",
+    "updated": "2026-12-14"
+  },
+  "range": {
+    "type": "FeatureCollection",
+    "features": [
+      {
+        "type": "Feature",
+        "properties": {
+          "presence": "native",
+          "origin": "native",
+          "sourceId": "phylacine-1.2",
+          "geometryKind": "expert_polygon"
+        },
+        "geometry": {
+          "type": "Polygon",
+          "coordinates": [
+            [
+              [-18, 13.75],
+              [-17, 13.75],
+              [-17, 12.98],
+              [-13, 12.98],
+              [-13, 12.21],
+              [-9, 12.21],
+              [-9, 10.68],
+              [-8, 10.68],
+              [-8, 9.15],
+              [-7, 9.15],
+              [-7, 8.39],
+              [0, 8.39],
+              [0, 7.63],
+              [5, 7.63],
+              [5, 8.39],
+              [8, 8.39],
+              [8, 10.68],
+              [9, 10.68],
+              [9, 11.44],
+              [8, 11.44],
+              [8, 12.98],
+              [6, 12.98],
+              [6, 13.75],
+              [-1, 13.75],
+              [-1, 14.52],
+              [-14, 14.52],
+              [-14, 15.3],
+              [-18, 15.3],
+              [-18, 13.75]
+            ]
+          ]
+        }
+      }
+    ]
+  }
+}

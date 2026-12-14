@@ -1,0 +1,139 @@
+{
+  "schemaVersion": 1,
+  "taxid": 77233,
+  "scientificName": "Megaerops niphanae",
+  "primarySource": "phylacine-1.2",
+  "geometryKind": "expert_polygon",
+  "bbox": [88, 8.39, 110, 29.12],
+  "centroid": [103.96, 16.17],
+  "summary": {
+    "areaKm2": 1884656,
+    "bbox": [88, 8.39, 110, 29.12],
+    "centroid": [103.96, 16.17],
+    "realms": ["terrestrial"],
+    "realm": "terrestrial",
+    "iucnStatus": null,
+    "quality": "expert"
+  },
+  "provenance": {
+    "sources": [
+      {
+        "sourceId": "phylacine-1.2",
+        "role": "range",
+        "sourceName": "PHYLACINE 1.2.1 (Current Mammal Ranges)",
+        "shortLabel": "PHYLACINE 1.2",
+        "sourceUrl": "https://github.com/MegaPast2Future/PHYLACINE_1.2/blob/master/Data/Ranges/Current/Megaerops_niphanae.tif",
+        "license": "CC-BY-4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+        "datasetVersion": "1.2.1",
+        "fetchedAt": "2026-12-14",
+        "matchMethod": "exact_binomial",
+        "externalTaxonKey": "Megaerops_niphanae",
+        "matchedName": "Megaerops niphanae",
+        "granularity": "96.5 km Behrmann equal-area grid vectorized to WGS84",
+        "citation": "Faurby, S., Davis, M., Pedersen, R. Ø., Schowanek, S. D., Antonelli, A., & Svenning, J.-C. (2018). PHYLACINE 1.2: The Phylogenetic Atlas of Mammal Macroecology. Ecology, 99(11), 2626. [Megaerops niphanae; key: Megaerops_niphanae]"
+      }
+    ],
+    "method": "96.5 km Behrmann equal-area grid vectorized to WGS84",
+    "updated": "2026-12-14"
+  },
+  "range": {
+    "type": "FeatureCollection",
+    "features": [
+      {
+        "type": "Feature",
+        "properties": {
+          "presence": "native",
+          "origin": "native",
+          "sourceId": "phylacine-1.2",
+          "geometryKind": "expert_polygon"
+        },
+        "geometry": {
+          "type": "MultiPolygon",
+          "coordinates": [
+            [
+              [
+                [88, 25.74],
+                [93, 25.74],
+                [93, 24.91],
+                [92, 24.91],
+                [92, 21.64],
+                [94, 21.64],
+                [94, 23.26],
+                [95, 23.26],
+                [95, 24.91],
+                [96, 24.91],
+                [96, 26.57],
+                [97, 26.57],
+                [97, 29.12],
+                [94, 29.12],
+                [94, 28.27],
+                [90, 28.27],
+                [90, 27.42],
+                [89, 27.42],
+                [89, 28.27],
+                [88, 28.27],
+                [88, 25.74]
+              ]
+            ],
+            [
+              [
+                [97, 17.65],
+                [98, 17.65],
+                [98, 13.75],
+                [99, 13.75],
+                [99, 12.98],
+                [100, 12.98],
+                [100, 12.21],
+                [102, 12.21],
+                [102, 10.68],
+                [103, 10.68],
+                [103, 9.91],
+                [104, 9.91],
+                [104, 8.39],
+                [106, 8.39],
+                [106, 9.15],
+                [107, 9.15],
+                [107, 9.91],
+                [109, 9.91],
+                [109, 10.68],
+                [110, 10.68],
+                [110, 15.3],
+                [109, 15.3],
+                [109, 16.86],
+                [108, 16.86],
+                [108, 17.65],
+                [107, 17.65],
+                [107, 18.44],
+                [106, 18.44],
+                [106, 19.23],
+                [107, 19.23],
+                [107, 20.03],
+                [108, 20.03],
+                [108, 20.83],
+                [109, 20.83],
+                [109, 21.64],
+                [108, 21.64],
+                [108, 22.45],
+                [107, 22.45],
+                [107, 23.26],
+                [102, 23.26],
+                [102, 22.45],
+                [101, 22.45],
+                [101, 21.64],
+                [100, 21.64],
+                [100, 20.83],
+                [99, 20.83],
+                [99, 20.03],
+                [98, 20.03],
+                [98, 19.23],
+                [97, 19.23],
+                [97, 17.65]
+              ]
+            ]
+          ]
+        }
+      }
+    ]
+  }
+}

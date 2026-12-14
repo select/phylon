@@ -1,0 +1,82 @@
+{
+  "schemaVersion": 1,
+  "taxid": 700935,
+  "scientificName": "Talpa caucasica",
+  "primarySource": "phylacine-1.2",
+  "geometryKind": "expert_polygon",
+  "bbox": [36, 40.09, 45, 46.27],
+  "centroid": [41.07, 42.94],
+  "summary": {
+    "areaKm2": 259753,
+    "bbox": [36, 40.09, 45, 46.27],
+    "centroid": [41.07, 42.94],
+    "realms": ["terrestrial"],
+    "realm": "terrestrial",
+    "iucnStatus": null,
+    "quality": "expert"
+  },
+  "provenance": {
+    "sources": [
+      {
+        "sourceId": "phylacine-1.2",
+        "role": "range",
+        "sourceName": "PHYLACINE 1.2.1 (Current Mammal Ranges)",
+        "shortLabel": "PHYLACINE 1.2",
+        "sourceUrl": "https://github.com/MegaPast2Future/PHYLACINE_1.2/blob/master/Data/Ranges/Current/Talpa_caucasica.tif",
+        "license": "CC-BY-4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+        "datasetVersion": "1.2.1",
+        "fetchedAt": "2026-12-14",
+        "matchMethod": "exact_binomial",
+        "externalTaxonKey": "Talpa_caucasica",
+        "matchedName": "Talpa caucasica",
+        "granularity": "96.5 km Behrmann equal-area grid vectorized to WGS84",
+        "citation": "Faurby, S., Davis, M., Pedersen, R. Ø., Schowanek, S. D., Antonelli, A., & Svenning, J.-C. (2018). PHYLACINE 1.2: The Phylogenetic Atlas of Mammal Macroecology. Ecology, 99(11), 2626. [Talpa caucasica; key: Talpa_caucasica]"
+      }
+    ],
+    "method": "96.5 km Behrmann equal-area grid vectorized to WGS84",
+    "updated": "2026-12-14"
+  },
+  "range": {
+    "type": "FeatureCollection",
+    "features": [
+      {
+        "type": "Feature",
+        "properties": {
+          "presence": "native",
+          "origin": "native",
+          "sourceId": "phylacine-1.2",
+          "geometryKind": "expert_polygon"
+        },
+        "geometry": {
+          "type": "Polygon",
+          "coordinates": [
+            [
+              [36, 44.14],
+              [38, 44.14],
+              [38, 43.1],
+              [39, 43.1],
+              [39, 42.08],
+              [41, 42.08],
+              [41, 41.07],
+              [40, 41.07],
+              [40, 40.09],
+              [45, 40.09],
+              [45, 43.1],
+              [44, 43.1],
+              [44, 44.14],
+              [41, 44.14],
+              [41, 45.19],
+              [39, 45.19],
+              [39, 46.27],
+              [37, 46.27],
+              [37, 45.19],
+              [36, 45.19],
+              [36, 44.14]
+            ]
+          ]
+        }
+      }
+    ]
+  }
+}

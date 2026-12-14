@@ -1,0 +1,188 @@
+{
+  "schemaVersion": 1,
+  "taxid": 519041,
+  "scientificName": "Rhinolophus simulator",
+  "primarySource": "phylacine-1.2",
+  "geometryKind": "expert_polygon",
+  "bbox": [-11, -31.49, 41, 10.68],
+  "centroid": [33.27, -11.98],
+  "summary": {
+    "areaKm2": 2905412,
+    "bbox": [-11, -31.49, 41, 10.68],
+    "centroid": [33.27, -11.98],
+    "realms": ["terrestrial"],
+    "realm": "terrestrial",
+    "iucnStatus": null,
+    "quality": "expert"
+  },
+  "provenance": {
+    "sources": [
+      {
+        "sourceId": "phylacine-1.2",
+        "role": "range",
+        "sourceName": "PHYLACINE 1.2.1 (Current Mammal Ranges)",
+        "shortLabel": "PHYLACINE 1.2",
+        "sourceUrl": "https://github.com/MegaPast2Future/PHYLACINE_1.2/blob/master/Data/Ranges/Current/Rhinolophus_simulator.tif",
+        "license": "CC-BY-4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+        "datasetVersion": "1.2.1",
+        "fetchedAt": "2026-12-14",
+        "matchMethod": "exact_binomial",
+        "externalTaxonKey": "Rhinolophus_simulator",
+        "matchedName": "Rhinolophus simulator",
+        "granularity": "96.5 km Behrmann equal-area grid vectorized to WGS84",
+        "citation": "Faurby, S., Davis, M., Pedersen, R. Ø., Schowanek, S. D., Antonelli, A., & Svenning, J.-C. (2018). PHYLACINE 1.2: The Phylogenetic Atlas of Mammal Macroecology. Ecology, 99(11), 2626. [Rhinolophus simulator; key: Rhinolophus_simulator]"
+      }
+    ],
+    "method": "96.5 km Behrmann equal-area grid vectorized to WGS84",
+    "updated": "2026-12-14"
+  },
+  "range": {
+    "type": "FeatureCollection",
+    "features": [
+      {
+        "type": "Feature",
+        "properties": {
+          "presence": "native",
+          "origin": "native",
+          "sourceId": "phylacine-1.2",
+          "geometryKind": "expert_polygon"
+        },
+        "geometry": {
+          "type": "MultiPolygon",
+          "coordinates": [
+            [
+              [
+                [-11, 7.63],
+                [-9, 7.63],
+                [-9, 6.88],
+                [-8, 6.88],
+                [-8, 8.39],
+                [-11, 8.39],
+                [-11, 7.63]
+              ]
+            ],
+            [
+              [
+                [7, 9.15],
+                [8, 9.15],
+                [8, 8.39],
+                [10, 8.39],
+                [10, 10.68],
+                [8, 10.68],
+                [8, 9.91],
+                [7, 9.91],
+                [7, 9.15]
+              ]
+            ],
+            [
+              [
+                [8, 3.86],
+                [10, 3.86],
+                [10, 6.12],
+                [8, 6.12],
+                [8, 3.86]
+              ]
+            ],
+            [
+              [
+                [25, -25.51],
+                [26, -25.51],
+                [26, -26.34],
+                [29, -26.34],
+                [29, -31.49],
+                [31, -31.49],
+                [31, -29.75],
+                [32, -29.75],
+                [32, -28.89],
+                [33, -28.89],
+                [33, -25.51],
+                [34, -25.51],
+                [34, -23.04],
+                [33, -23.04],
+                [33, -22.22],
+                [36, -22.22],
+                [36, -19.81],
+                [35, -19.81],
+                [35, -18.22],
+                [34, -18.22],
+                [34, -16.65],
+                [35, -16.65],
+                [35, -15.87],
+                [36, -15.87],
+                [36, -10.47],
+                [37, -10.47],
+                [37, -9.7],
+                [38, -9.7],
+                [38, -7.43],
+                [39, -7.43],
+                [39, -5.16],
+                [40, -5.16],
+                [40, -2.9],
+                [39, -2.9],
+                [39, -1.4],
+                [38, -1.4],
+                [38, 2.36],
+                [39, 2.36],
+                [39, 3.11],
+                [40, 3.11],
+                [40, 3.86],
+                [41, 3.86],
+                [41, 6.88],
+                [40, 6.88],
+                [40, 9.15],
+                [38, 9.15],
+                [38, 7.63],
+                [37, 7.63],
+                [37, 6.88],
+                [36, 6.88],
+                [36, 6.12],
+                [35, 6.12],
+                [35, 5.37],
+                [33, 5.37],
+                [33, 4.61],
+                [32, 4.61],
+                [32, 3.11],
+                [33, 3.11],
+                [33, 2.36],
+                [34, 2.36],
+                [34, 0.1],
+                [35, 0.1],
+                [35, -2.15],
+                [36, -2.15],
+                [36, -6.67],
+                [35, -6.67],
+                [35, -7.43],
+                [31, -7.43],
+                [31, -8.18],
+                [30, -8.18],
+                [30, -9.7],
+                [29, -9.7],
+                [29, -12.77],
+                [28, -12.77],
+                [28, -14.31],
+                [27, -14.31],
+                [27, -19.81],
+                [29, -19.81],
+                [29, -23.04],
+                [28, -23.04],
+                [28, -23.86],
+                [27, -23.86],
+                [27, -23.04],
+                [25, -23.04],
+                [25, -25.51]
+              ],
+              [
+                [30, -26.34],
+                [30, -25.51],
+                [31, -25.51],
+                [31, -26.34],
+                [30, -26.34]
+              ]
+            ]
+          ]
+        }
+      }
+    ]
+  }
+}

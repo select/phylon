@@ -1,0 +1,128 @@
+{
+  "schemaVersion": 1,
+  "taxid": 112018,
+  "scientificName": "Lepus oiostolus",
+  "primarySource": "phylacine-1.2",
+  "geometryKind": "expert_polygon",
+  "bbox": [73, 24.91, 106, 41.07],
+  "centroid": [90.75, 33.73],
+  "summary": {
+    "areaKm2": 3406092,
+    "bbox": [73, 24.91, 106, 41.07],
+    "centroid": [90.75, 33.73],
+    "realms": ["terrestrial"],
+    "realm": "terrestrial",
+    "iucnStatus": null,
+    "quality": "expert"
+  },
+  "provenance": {
+    "sources": [
+      {
+        "sourceId": "phylacine-1.2",
+        "role": "range",
+        "sourceName": "PHYLACINE 1.2.1 (Current Mammal Ranges)",
+        "shortLabel": "PHYLACINE 1.2",
+        "sourceUrl": "https://github.com/MegaPast2Future/PHYLACINE_1.2/blob/master/Data/Ranges/Current/Lepus_oiostolus.tif",
+        "license": "CC-BY-4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+        "datasetVersion": "1.2.1",
+        "fetchedAt": "2026-12-14",
+        "matchMethod": "exact_binomial",
+        "externalTaxonKey": "Lepus_oiostolus",
+        "matchedName": "Lepus oiostolus",
+        "granularity": "96.5 km Behrmann equal-area grid vectorized to WGS84",
+        "citation": "Faurby, S., Davis, M., Pedersen, R. Ø., Schowanek, S. D., Antonelli, A., & Svenning, J.-C. (2018). PHYLACINE 1.2: The Phylogenetic Atlas of Mammal Macroecology. Ecology, 99(11), 2626. [Lepus oiostolus; key: Lepus_oiostolus]"
+      }
+    ],
+    "method": "96.5 km Behrmann equal-area grid vectorized to WGS84",
+    "updated": "2026-12-14"
+  },
+  "range": {
+    "type": "FeatureCollection",
+    "features": [
+      {
+        "type": "Feature",
+        "properties": {
+          "presence": "native",
+          "origin": "native",
+          "sourceId": "phylacine-1.2",
+          "geometryKind": "expert_polygon"
+        },
+        "geometry": {
+          "type": "Polygon",
+          "coordinates": [
+            [
+              [73, 38.15],
+              [74, 38.15],
+              [74, 36.26],
+              [75, 36.26],
+              [75, 35.34],
+              [77, 35.34],
+              [77, 31.74],
+              [78, 31.74],
+              [78, 30.86],
+              [79, 30.86],
+              [79, 29.99],
+              [81, 29.99],
+              [81, 29.12],
+              [82, 29.12],
+              [82, 28.27],
+              [83, 28.27],
+              [83, 27.42],
+              [87, 27.42],
+              [87, 26.57],
+              [90, 26.57],
+              [90, 27.42],
+              [94, 27.42],
+              [94, 28.27],
+              [96, 28.27],
+              [96, 27.42],
+              [98, 27.42],
+              [98, 24.91],
+              [101, 24.91],
+              [101, 27.42],
+              [102, 27.42],
+              [102, 28.27],
+              [103, 28.27],
+              [103, 29.12],
+              [104, 29.12],
+              [104, 30.86],
+              [105, 30.86],
+              [105, 31.74],
+              [106, 31.74],
+              [106, 34.42],
+              [105, 34.42],
+              [105, 35.34],
+              [104, 35.34],
+              [104, 36.26],
+              [103, 36.26],
+              [103, 38.15],
+              [100, 38.15],
+              [100, 40.09],
+              [96, 40.09],
+              [96, 41.07],
+              [90, 41.07],
+              [90, 40.09],
+              [88, 40.09],
+              [88, 39.11],
+              [87, 39.11],
+              [87, 38.15],
+              [85, 38.15],
+              [85, 37.2],
+              [83, 37.2],
+              [83, 36.26],
+              [81, 36.26],
+              [81, 37.2],
+              [79, 37.2],
+              [79, 41.07],
+              [74, 41.07],
+              [74, 40.09],
+              [73, 40.09],
+              [73, 38.15]
+            ]
+          ]
+        }
+      }
+    ]
+  }
+}

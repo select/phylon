@@ -1,0 +1,98 @@
+{
+  "schemaVersion": 1,
+  "taxid": 184259,
+  "scientificName": "Microtus savii",
+  "primarySource": "phylacine-1.2",
+  "geometryKind": "expert_polygon",
+  "bbox": [6, 36.26, 19, 46.27],
+  "centroid": [12.92, 41.8],
+  "summary": {
+    "areaKm2": 501546,
+    "bbox": [6, 36.26, 19, 46.27],
+    "centroid": [12.92, 41.8],
+    "realms": ["terrestrial"],
+    "realm": "terrestrial",
+    "iucnStatus": null,
+    "quality": "expert"
+  },
+  "provenance": {
+    "sources": [
+      {
+        "sourceId": "phylacine-1.2",
+        "role": "range",
+        "sourceName": "PHYLACINE 1.2.1 (Current Mammal Ranges)",
+        "shortLabel": "PHYLACINE 1.2",
+        "sourceUrl": "https://github.com/MegaPast2Future/PHYLACINE_1.2/blob/master/Data/Ranges/Current/Microtus_savii.tif",
+        "license": "CC-BY-4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+        "datasetVersion": "1.2.1",
+        "fetchedAt": "2026-12-14",
+        "matchMethod": "exact_binomial",
+        "externalTaxonKey": "Microtus_savii",
+        "matchedName": "Microtus savii",
+        "granularity": "96.5 km Behrmann equal-area grid vectorized to WGS84",
+        "citation": "Faurby, S., Davis, M., Pedersen, R. Ø., Schowanek, S. D., Antonelli, A., & Svenning, J.-C. (2018). PHYLACINE 1.2: The Phylogenetic Atlas of Mammal Macroecology. Ecology, 99(11), 2626. [Microtus savii; key: Microtus_savii]"
+      }
+    ],
+    "method": "96.5 km Behrmann equal-area grid vectorized to WGS84",
+    "updated": "2026-12-14"
+  },
+  "range": {
+    "type": "FeatureCollection",
+    "features": [
+      {
+        "type": "Feature",
+        "properties": {
+          "presence": "native",
+          "origin": "native",
+          "sourceId": "phylacine-1.2",
+          "geometryKind": "expert_polygon"
+        },
+        "geometry": {
+          "type": "Polygon",
+          "coordinates": [
+            [
+              [6, 44.14],
+              [7, 44.14],
+              [7, 43.1],
+              [10, 43.1],
+              [10, 42.08],
+              [11, 42.08],
+              [11, 41.07],
+              [12, 41.07],
+              [12, 40.09],
+              [14, 40.09],
+              [14, 39.11],
+              [15, 39.11],
+              [15, 38.15],
+              [12, 38.15],
+              [12, 37.2],
+              [13, 37.2],
+              [13, 36.26],
+              [16, 36.26],
+              [16, 37.2],
+              [17, 37.2],
+              [17, 38.15],
+              [18, 38.15],
+              [18, 39.11],
+              [19, 39.11],
+              [19, 41.07],
+              [17, 41.07],
+              [17, 42.08],
+              [15, 42.08],
+              [15, 43.1],
+              [14, 43.1],
+              [14, 44.14],
+              [13, 44.14],
+              [13, 46.27],
+              [7, 46.27],
+              [7, 45.19],
+              [6, 45.19],
+              [6, 44.14]
+            ]
+          ]
+        }
+      }
+    ]
+  }
+}

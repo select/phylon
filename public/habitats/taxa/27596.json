@@ -1,0 +1,85 @@
+{
+  "schemaVersion": 1,
+  "taxid": 27596,
+  "scientificName": "Bubalus depressicornis",
+  "primarySource": "phylacine-1.2",
+  "geometryKind": "expert_polygon",
+  "bbox": [119, -5.91, 125, 1.6],
+  "centroid": [121.62, -2.92],
+  "summary": {
+    "areaKm2": 324546,
+    "bbox": [119, -5.91, 125, 1.6],
+    "centroid": [121.62, -2.92],
+    "realms": ["terrestrial"],
+    "realm": "terrestrial",
+    "iucnStatus": null,
+    "quality": "expert"
+  },
+  "provenance": {
+    "sources": [
+      {
+        "sourceId": "phylacine-1.2",
+        "role": "range",
+        "sourceName": "PHYLACINE 1.2.1 (Current Mammal Ranges)",
+        "shortLabel": "PHYLACINE 1.2",
+        "sourceUrl": "https://github.com/MegaPast2Future/PHYLACINE_1.2/blob/master/Data/Ranges/Current/Bubalus_depressicornis.tif",
+        "license": "CC-BY-4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+        "datasetVersion": "1.2.1",
+        "fetchedAt": "2026-12-14",
+        "matchMethod": "exact_binomial",
+        "externalTaxonKey": "Bubalus_depressicornis",
+        "matchedName": "Bubalus depressicornis",
+        "granularity": "96.5 km Behrmann equal-area grid vectorized to WGS84",
+        "citation": "Faurby, S., Davis, M., Pedersen, R. Ø., Schowanek, S. D., Antonelli, A., & Svenning, J.-C. (2018). PHYLACINE 1.2: The Phylogenetic Atlas of Mammal Macroecology. Ecology, 99(11), 2626. [Bubalus depressicornis; key: Bubalus_depressicornis]"
+      }
+    ],
+    "method": "96.5 km Behrmann equal-area grid vectorized to WGS84",
+    "updated": "2026-12-14"
+  },
+  "range": {
+    "type": "FeatureCollection",
+    "features": [
+      {
+        "type": "Feature",
+        "properties": {
+          "presence": "native",
+          "origin": "native",
+          "sourceId": "phylacine-1.2",
+          "geometryKind": "expert_polygon"
+        },
+        "geometry": {
+          "type": "MultiPolygon",
+          "coordinates": [
+            [
+              [
+                [119, -3.65],
+                [121, -3.65],
+                [121, -5.16],
+                [122, -5.16],
+                [122, -5.91],
+                [124, -5.91],
+                [124, -3.65],
+                [123, -3.65],
+                [123, -1.4],
+                [124, -1.4],
+                [124, -0.65],
+                [119, -0.65],
+                [119, -3.65]
+              ]
+            ],
+            [
+              [
+                [120, 0.1],
+                [125, 0.1],
+                [125, 1.6],
+                [120, 1.6],
+                [120, 0.1]
+              ]
+            ]
+          ]
+        }
+      }
+    ]
+  }
+}

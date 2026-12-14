@@ -61,6 +61,11 @@ export default defineConfig({
           --theme-border: #e9e9e7;
           --theme-hover: rgba(55, 53, 47, 0.06);
           --theme-selection: rgba(35, 131, 226, 0.14);
+          /* Keep in sync with HABITAT_PALETTE in app/utils/habitatStyle.ts */
+          --habitat-fill-strong: rgba(224, 62, 62, 0.30);
+          --habitat-fill-weak: rgba(224, 62, 62, 0.14);
+          --habitat-stroke: #c4302b;
+          --habitat-point: #b42822;
           color-scheme: light;
         }
         .dark {
@@ -76,6 +81,11 @@ export default defineConfig({
           --theme-border: #2f2f2f;
           --theme-hover: rgba(255, 255, 255, 0.055);
           --theme-selection: rgba(35, 131, 226, 0.28);
+          /* Keep in sync with HABITAT_PALETTE in app/utils/habitatStyle.ts */
+          --habitat-fill-strong: rgba(255, 92, 77, 0.34);
+          --habitat-fill-weak: rgba(255, 92, 77, 0.16);
+          --habitat-stroke: #ff7b6e;
+          --habitat-point: #ff8a7e;
           color-scheme: dark;
         }
         ::selection {

@@ -1,0 +1,86 @@
+{
+  "schemaVersion": 1,
+  "taxid": 163861,
+  "scientificName": "Pudu puda",
+  "primarySource": "phylacine-1.2",
+  "geometryKind": "expert_polygon",
+  "bbox": [-75, -48.17, -70, -35.09],
+  "centroid": [-72.59, -41.28],
+  "summary": {
+    "areaKm2": 399043,
+    "bbox": [-75, -48.17, -70, -35.09],
+    "centroid": [-72.59, -41.28],
+    "realms": ["terrestrial"],
+    "realm": "terrestrial",
+    "iucnStatus": null,
+    "quality": "expert"
+  },
+  "provenance": {
+    "sources": [
+      {
+        "sourceId": "phylacine-1.2",
+        "role": "range",
+        "sourceName": "PHYLACINE 1.2.1 (Current Mammal Ranges)",
+        "shortLabel": "PHYLACINE 1.2",
+        "sourceUrl": "https://github.com/MegaPast2Future/PHYLACINE_1.2/blob/master/Data/Ranges/Current/Pudu_puda.tif",
+        "license": "CC-BY-4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+        "datasetVersion": "1.2.1",
+        "fetchedAt": "2026-12-14",
+        "matchMethod": "exact_binomial",
+        "externalTaxonKey": "Pudu_puda",
+        "matchedName": "Pudu puda",
+        "granularity": "96.5 km Behrmann equal-area grid vectorized to WGS84",
+        "citation": "Faurby, S., Davis, M., Pedersen, R. Ø., Schowanek, S. D., Antonelli, A., & Svenning, J.-C. (2018). PHYLACINE 1.2: The Phylogenetic Atlas of Mammal Macroecology. Ecology, 99(11), 2626. [Pudu puda; key: Pudu_puda]"
+      }
+    ],
+    "method": "96.5 km Behrmann equal-area grid vectorized to WGS84",
+    "updated": "2026-12-14"
+  },
+  "range": {
+    "type": "FeatureCollection",
+    "features": [
+      {
+        "type": "Feature",
+        "properties": {
+          "presence": "native",
+          "origin": "native",
+          "sourceId": "phylacine-1.2",
+          "geometryKind": "expert_polygon"
+        },
+        "geometry": {
+          "type": "Polygon",
+          "coordinates": [
+            [
+              [-75, -48.17],
+              [-73, -48.17],
+              [-73, -45.97],
+              [-71, -45.97],
+              [-71, -44.9],
+              [-70, -44.9],
+              [-70, -43.85],
+              [-71, -43.85],
+              [-71, -38.85],
+              [-70, -38.85],
+              [-70, -37.89],
+              [-71, -37.89],
+              [-71, -36.94],
+              [-70, -36.94],
+              [-70, -35.09],
+              [-73, -35.09],
+              [-73, -36.01],
+              [-74, -36.01],
+              [-74, -40.8],
+              [-75, -40.8],
+              [-75, -43.85],
+              [-74, -43.85],
+              [-74, -45.97],
+              [-75, -45.97],
+              [-75, -48.17]
+            ]
+          ]
+        }
+      }
+    ]
+  }
+}

@@ -1,0 +1,84 @@
+{
+  "schemaVersion": 1,
+  "taxid": 458317,
+  "scientificName": "Crocidura negligens",
+  "primarySource": "phylacine-1.2",
+  "geometryKind": "expert_polygon",
+  "bbox": [98, 0.85, 105, 10.68],
+  "centroid": [101.43, 5.52],
+  "summary": {
+    "areaKm2": 408779,
+    "bbox": [98, 0.85, 105, 10.68],
+    "centroid": [101.43, 5.52],
+    "realms": ["terrestrial"],
+    "realm": "terrestrial",
+    "iucnStatus": null,
+    "quality": "expert"
+  },
+  "provenance": {
+    "sources": [
+      {
+        "sourceId": "phylacine-1.2",
+        "role": "range",
+        "sourceName": "PHYLACINE 1.2.1 (Current Mammal Ranges)",
+        "shortLabel": "PHYLACINE 1.2",
+        "sourceUrl": "https://github.com/MegaPast2Future/PHYLACINE_1.2/blob/master/Data/Ranges/Current/Crocidura_negligens.tif",
+        "license": "CC-BY-4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+        "datasetVersion": "1.2.1",
+        "fetchedAt": "2026-12-14",
+        "matchMethod": "exact_binomial",
+        "externalTaxonKey": "Crocidura_negligens",
+        "matchedName": "Crocidura negligens",
+        "granularity": "96.5 km Behrmann equal-area grid vectorized to WGS84",
+        "citation": "Faurby, S., Davis, M., Pedersen, R. Ø., Schowanek, S. D., Antonelli, A., & Svenning, J.-C. (2018). PHYLACINE 1.2: The Phylogenetic Atlas of Mammal Macroecology. Ecology, 99(11), 2626. [Crocidura negligens; key: Crocidura_negligens]"
+      }
+    ],
+    "method": "96.5 km Behrmann equal-area grid vectorized to WGS84",
+    "updated": "2026-12-14"
+  },
+  "range": {
+    "type": "FeatureCollection",
+    "features": [
+      {
+        "type": "Feature",
+        "properties": {
+          "presence": "native",
+          "origin": "native",
+          "sourceId": "phylacine-1.2",
+          "geometryKind": "expert_polygon"
+        },
+        "geometry": {
+          "type": "Polygon",
+          "coordinates": [
+            [
+              [98, 7.63],
+              [99, 7.63],
+              [99, 6.12],
+              [100, 6.12],
+              [100, 3.11],
+              [101, 3.11],
+              [101, 1.6],
+              [103, 1.6],
+              [103, 0.85],
+              [105, 0.85],
+              [105, 3.11],
+              [104, 3.11],
+              [104, 6.12],
+              [103, 6.12],
+              [103, 6.88],
+              [102, 6.88],
+              [102, 7.63],
+              [101, 7.63],
+              [101, 9.91],
+              [100, 9.91],
+              [100, 10.68],
+              [98, 10.68],
+              [98, 7.63]
+            ]
+          ]
+        }
+      }
+    ]
+  }
+}

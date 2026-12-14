@@ -1,0 +1,82 @@
+{
+  "schemaVersion": 1,
+  "taxid": 62894,
+  "scientificName": "Sorex granarius",
+  "primarySource": "phylacine-1.2",
+  "geometryKind": "expert_polygon",
+  "bbox": [-10, 38.15, -3, 44.14],
+  "centroid": [-7.11, 40.89],
+  "summary": {
+    "areaKm2": 213619,
+    "bbox": [-10, 38.15, -3, 44.14],
+    "centroid": [-7.11, 40.89],
+    "realms": ["terrestrial"],
+    "realm": "terrestrial",
+    "iucnStatus": null,
+    "quality": "expert"
+  },
+  "provenance": {
+    "sources": [
+      {
+        "sourceId": "phylacine-1.2",
+        "role": "range",
+        "sourceName": "PHYLACINE 1.2.1 (Current Mammal Ranges)",
+        "shortLabel": "PHYLACINE 1.2",
+        "sourceUrl": "https://github.com/MegaPast2Future/PHYLACINE_1.2/blob/master/Data/Ranges/Current/Sorex_granarius.tif",
+        "license": "CC-BY-4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+        "datasetVersion": "1.2.1",
+        "fetchedAt": "2026-12-14",
+        "matchMethod": "exact_binomial",
+        "externalTaxonKey": "Sorex_granarius",
+        "matchedName": "Sorex granarius",
+        "granularity": "96.5 km Behrmann equal-area grid vectorized to WGS84",
+        "citation": "Faurby, S., Davis, M., Pedersen, R. Ø., Schowanek, S. D., Antonelli, A., & Svenning, J.-C. (2018). PHYLACINE 1.2: The Phylogenetic Atlas of Mammal Macroecology. Ecology, 99(11), 2626. [Sorex granarius; key: Sorex_granarius]"
+      }
+    ],
+    "method": "96.5 km Behrmann equal-area grid vectorized to WGS84",
+    "updated": "2026-12-14"
+  },
+  "range": {
+    "type": "FeatureCollection",
+    "features": [
+      {
+        "type": "Feature",
+        "properties": {
+          "presence": "native",
+          "origin": "native",
+          "sourceId": "phylacine-1.2",
+          "geometryKind": "expert_polygon"
+        },
+        "geometry": {
+          "type": "Polygon",
+          "coordinates": [
+            [
+              [-10, 38.15],
+              [-8, 38.15],
+              [-8, 39.11],
+              [-4, 39.11],
+              [-4, 40.09],
+              [-3, 40.09],
+              [-3, 42.08],
+              [-4, 42.08],
+              [-4, 41.07],
+              [-6, 41.07],
+              [-6, 42.08],
+              [-7, 42.08],
+              [-7, 44.14],
+              [-9, 44.14],
+              [-9, 43.1],
+              [-10, 43.1],
+              [-10, 42.08],
+              [-9, 42.08],
+              [-9, 40.09],
+              [-10, 40.09],
+              [-10, 38.15]
+            ]
+          ]
+        }
+      }
+    ]
+  }
+}

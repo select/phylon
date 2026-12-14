@@ -1,0 +1,120 @@
+{
+  "schemaVersion": 1,
+  "taxid": 30624,
+  "scientificName": "Isothrix bistriata",
+  "primarySource": "phylacine-1.2",
+  "geometryKind": "expert_polygon",
+  "bbox": [-79, -16.65, -55, 1.6],
+  "centroid": [-68.58, -8.74],
+  "summary": {
+    "areaKm2": 2311867,
+    "bbox": [-79, -16.65, -55, 1.6],
+    "centroid": [-68.58, -8.74],
+    "realms": ["terrestrial"],
+    "realm": "terrestrial",
+    "iucnStatus": null,
+    "quality": "expert"
+  },
+  "provenance": {
+    "sources": [
+      {
+        "sourceId": "phylacine-1.2",
+        "role": "range",
+        "sourceName": "PHYLACINE 1.2.1 (Current Mammal Ranges)",
+        "shortLabel": "PHYLACINE 1.2",
+        "sourceUrl": "https://github.com/MegaPast2Future/PHYLACINE_1.2/blob/master/Data/Ranges/Current/Isothrix_bistriata.tif",
+        "license": "CC-BY-4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+        "datasetVersion": "1.2.1",
+        "fetchedAt": "2026-12-14",
+        "matchMethod": "exact_binomial",
+        "externalTaxonKey": "Isothrix_bistriata",
+        "matchedName": "Isothrix bistriata",
+        "granularity": "96.5 km Behrmann equal-area grid vectorized to WGS84",
+        "citation": "Faurby, S., Davis, M., Pedersen, R. Ø., Schowanek, S. D., Antonelli, A., & Svenning, J.-C. (2018). PHYLACINE 1.2: The Phylogenetic Atlas of Mammal Macroecology. Ecology, 99(11), 2626. [Isothrix bistriata; key: Isothrix_bistriata]"
+      }
+    ],
+    "method": "96.5 km Behrmann equal-area grid vectorized to WGS84",
+    "updated": "2026-12-14"
+  },
+  "range": {
+    "type": "FeatureCollection",
+    "features": [
+      {
+        "type": "Feature",
+        "properties": {
+          "presence": "native",
+          "origin": "native",
+          "sourceId": "phylacine-1.2",
+          "geometryKind": "expert_polygon"
+        },
+        "geometry": {
+          "type": "Polygon",
+          "coordinates": [
+            [
+              [-79, -5.91],
+              [-78, -5.91],
+              [-78, -7.43],
+              [-77, -7.43],
+              [-77, -9.7],
+              [-76, -9.7],
+              [-76, -11.23],
+              [-75, -11.23],
+              [-75, -12],
+              [-71, -12],
+              [-71, -12.77],
+              [-69, -12.77],
+              [-69, -13.54],
+              [-68, -13.54],
+              [-68, -14.31],
+              [-66, -14.31],
+              [-66, -15.09],
+              [-61, -15.09],
+              [-61, -15.87],
+              [-59, -15.87],
+              [-59, -16.65],
+              [-55, -16.65],
+              [-55, -13.54],
+              [-56, -13.54],
+              [-56, -12.77],
+              [-57, -12.77],
+              [-57, -12],
+              [-58, -12],
+              [-58, -11.23],
+              [-59, -11.23],
+              [-59, -10.47],
+              [-60, -10.47],
+              [-60, -9.7],
+              [-61, -9.7],
+              [-61, -8.18],
+              [-62, -8.18],
+              [-62, -6.67],
+              [-66, -6.67],
+              [-66, -5.91],
+              [-69, -5.91],
+              [-69, -5.16],
+              [-70, -5.16],
+              [-70, -4.41],
+              [-71, -4.41],
+              [-71, -3.65],
+              [-72, -3.65],
+              [-72, -2.15],
+              [-73, -2.15],
+              [-73, -0.65],
+              [-74, -0.65],
+              [-74, 0.85],
+              [-75, 0.85],
+              [-75, 1.6],
+              [-77, 1.6],
+              [-77, 0.85],
+              [-78, 0.85],
+              [-78, -0.65],
+              [-79, -0.65],
+              [-79, -5.91]
+            ]
+          ]
+        }
+      }
+    ]
+  }
+}

@@ -1,0 +1,93 @@
+{
+  "schemaVersion": 1,
+  "taxid": 9546,
+  "scientificName": "Macaca sylvanus",
+  "primarySource": "phylacine-1.2",
+  "geometryKind": "expert_polygon",
+  "bbox": [-7, 30.86, 7, 37.2],
+  "centroid": [-5, 33.11],
+  "summary": {
+    "areaKm2": 213229,
+    "bbox": [-7, 30.86, 7, 37.2],
+    "centroid": [-5, 33.11],
+    "realms": ["terrestrial"],
+    "realm": "terrestrial",
+    "iucnStatus": null,
+    "quality": "expert"
+  },
+  "provenance": {
+    "sources": [
+      {
+        "sourceId": "phylacine-1.2",
+        "role": "range",
+        "sourceName": "PHYLACINE 1.2.1 (Current Mammal Ranges)",
+        "shortLabel": "PHYLACINE 1.2",
+        "sourceUrl": "https://github.com/MegaPast2Future/PHYLACINE_1.2/blob/master/Data/Ranges/Current/Macaca_sylvanus.tif",
+        "license": "CC-BY-4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+        "datasetVersion": "1.2.1",
+        "fetchedAt": "2026-12-14",
+        "matchMethod": "exact_binomial",
+        "externalTaxonKey": "Macaca_sylvanus",
+        "matchedName": "Macaca sylvanus",
+        "granularity": "96.5 km Behrmann equal-area grid vectorized to WGS84",
+        "citation": "Faurby, S., Davis, M., Pedersen, R. Ø., Schowanek, S. D., Antonelli, A., & Svenning, J.-C. (2018). PHYLACINE 1.2: The Phylogenetic Atlas of Mammal Macroecology. Ecology, 99(11), 2626. [Macaca sylvanus; key: Macaca_sylvanus]"
+      }
+    ],
+    "method": "96.5 km Behrmann equal-area grid vectorized to WGS84",
+    "updated": "2026-12-14"
+  },
+  "range": {
+    "type": "FeatureCollection",
+    "features": [
+      {
+        "type": "Feature",
+        "properties": {
+          "presence": "native",
+          "origin": "native",
+          "sourceId": "phylacine-1.2",
+          "geometryKind": "expert_polygon"
+        },
+        "geometry": {
+          "type": "MultiPolygon",
+          "coordinates": [
+            [
+              [
+                [-7, 30.86],
+                [-4, 30.86],
+                [-4, 32.62],
+                [-3, 32.62],
+                [-3, 34.42],
+                [-4, 34.42],
+                [-4, 35.34],
+                [-5, 35.34],
+                [-5, 36.26],
+                [-6, 36.26],
+                [-6, 34.42],
+                [-5, 34.42],
+                [-5, 33.52],
+                [-6, 33.52],
+                [-6, 32.62],
+                [-7, 32.62],
+                [-7, 30.86]
+              ]
+            ],
+            [
+              [
+                [2, 35.34],
+                [7, 35.34],
+                [7, 37.2],
+                [5, 37.2],
+                [5, 36.26],
+                [4, 36.26],
+                [4, 37.2],
+                [2, 37.2],
+                [2, 35.34]
+              ]
+            ]
+          ]
+        }
+      }
+    ]
+  }
+}

@@ -1,0 +1,116 @@
+{
+  "schemaVersion": 1,
+  "taxid": 3369710,
+  "scientificName": "Amorphochilus schnablii",
+  "primarySource": "phylacine-1.2",
+  "geometryKind": "expert_polygon",
+  "bbox": [-82, -22.22, -69, -0.65],
+  "centroid": [-76.02, -11.69],
+  "summary": {
+    "areaKm2": 584802,
+    "bbox": [-82, -22.22, -69, -0.65],
+    "centroid": [-76.02, -11.69],
+    "realms": ["terrestrial"],
+    "realm": "terrestrial",
+    "iucnStatus": null,
+    "quality": "expert"
+  },
+  "provenance": {
+    "sources": [
+      {
+        "sourceId": "phylacine-1.2",
+        "role": "range",
+        "sourceName": "PHYLACINE 1.2.1 (Current Mammal Ranges)",
+        "shortLabel": "PHYLACINE 1.2",
+        "sourceUrl": "https://github.com/MegaPast2Future/PHYLACINE_1.2/blob/master/Data/Ranges/Current/Amorphochilus_schnablii.tif",
+        "license": "CC-BY-4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+        "datasetVersion": "1.2.1",
+        "fetchedAt": "2026-12-14",
+        "matchMethod": "exact_binomial",
+        "externalTaxonKey": "Amorphochilus_schnablii",
+        "matchedName": "Amorphochilus schnablii",
+        "granularity": "96.5 km Behrmann equal-area grid vectorized to WGS84",
+        "citation": "Faurby, S., Davis, M., Pedersen, R. Ø., Schowanek, S. D., Antonelli, A., & Svenning, J.-C. (2018). PHYLACINE 1.2: The Phylogenetic Atlas of Mammal Macroecology. Ecology, 99(11), 2626. [Amorphochilus schnablii; key: Amorphochilus_schnablii]"
+      }
+    ],
+    "method": "96.5 km Behrmann equal-area grid vectorized to WGS84",
+    "updated": "2026-12-14"
+  },
+  "range": {
+    "type": "FeatureCollection",
+    "features": [
+      {
+        "type": "Feature",
+        "properties": {
+          "presence": "native",
+          "origin": "native",
+          "sourceId": "phylacine-1.2",
+          "geometryKind": "expert_polygon"
+        },
+        "geometry": {
+          "type": "Polygon",
+          "coordinates": [
+            [
+              [-82, -6.67],
+              [-81, -6.67],
+              [-81, -7.43],
+              [-80, -7.43],
+              [-80, -8.18],
+              [-79, -8.18],
+              [-79, -10.47],
+              [-78, -10.47],
+              [-78, -12.77],
+              [-77, -12.77],
+              [-77, -15.09],
+              [-76, -15.09],
+              [-76, -15.87],
+              [-75, -15.87],
+              [-75, -16.65],
+              [-73, -16.65],
+              [-73, -17.43],
+              [-72, -17.43],
+              [-72, -18.22],
+              [-71, -18.22],
+              [-71, -22.22],
+              [-69, -22.22],
+              [-69, -17.43],
+              [-70, -17.43],
+              [-70, -16.65],
+              [-71, -16.65],
+              [-71, -15.87],
+              [-73, -15.87],
+              [-73, -15.09],
+              [-74, -15.09],
+              [-74, -14.31],
+              [-75, -14.31],
+              [-75, -12.77],
+              [-76, -12.77],
+              [-76, -11.23],
+              [-77, -11.23],
+              [-77, -8.94],
+              [-78, -8.94],
+              [-78, -7.43],
+              [-79, -7.43],
+              [-79, -5.16],
+              [-80, -5.16],
+              [-80, -4.41],
+              [-79, -4.41],
+              [-79, -1.4],
+              [-80, -1.4],
+              [-80, -0.65],
+              [-81, -0.65],
+              [-81, -2.15],
+              [-82, -2.15],
+              [-82, -2.9],
+              [-81, -2.9],
+              [-81, -3.65],
+              [-82, -3.65],
+              [-82, -6.67]
+            ]
+          ]
+        }
+      }
+    ]
+  }
+}

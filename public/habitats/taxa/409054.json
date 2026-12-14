@@ -1,0 +1,86 @@
+{
+  "schemaVersion": 1,
+  "taxid": 409054,
+  "scientificName": "Saccopteryx gymnura",
+  "primarySource": "phylacine-1.2",
+  "geometryKind": "expert_polygon",
+  "bbox": [-60, -3.65, -49, 6.88],
+  "centroid": [-55.21, 1.52],
+  "summary": {
+    "areaKm2": 1002402,
+    "bbox": [-60, -3.65, -49, 6.88],
+    "centroid": [-55.21, 1.52],
+    "realms": ["terrestrial"],
+    "realm": "terrestrial",
+    "iucnStatus": null,
+    "quality": "expert"
+  },
+  "provenance": {
+    "sources": [
+      {
+        "sourceId": "phylacine-1.2",
+        "role": "range",
+        "sourceName": "PHYLACINE 1.2.1 (Current Mammal Ranges)",
+        "shortLabel": "PHYLACINE 1.2",
+        "sourceUrl": "https://github.com/MegaPast2Future/PHYLACINE_1.2/blob/master/Data/Ranges/Current/Saccopteryx_gymnura.tif",
+        "license": "CC-BY-4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+        "datasetVersion": "1.2.1",
+        "fetchedAt": "2026-12-14",
+        "matchMethod": "exact_binomial",
+        "externalTaxonKey": "Saccopteryx_gymnura",
+        "matchedName": "Saccopteryx gymnura",
+        "granularity": "96.5 km Behrmann equal-area grid vectorized to WGS84",
+        "citation": "Faurby, S., Davis, M., Pedersen, R. Ø., Schowanek, S. D., Antonelli, A., & Svenning, J.-C. (2018). PHYLACINE 1.2: The Phylogenetic Atlas of Mammal Macroecology. Ecology, 99(11), 2626. [Saccopteryx gymnura; key: Saccopteryx_gymnura]"
+      }
+    ],
+    "method": "96.5 km Behrmann equal-area grid vectorized to WGS84",
+    "updated": "2026-12-14"
+  },
+  "range": {
+    "type": "FeatureCollection",
+    "features": [
+      {
+        "type": "Feature",
+        "properties": {
+          "presence": "native",
+          "origin": "native",
+          "sourceId": "phylacine-1.2",
+          "geometryKind": "expert_polygon"
+        },
+        "geometry": {
+          "type": "Polygon",
+          "coordinates": [
+            [
+              [-60, -0.65],
+              [-59, -0.65],
+              [-59, -1.4],
+              [-58, -1.4],
+              [-58, -2.15],
+              [-57, -2.15],
+              [-57, -2.9],
+              [-55, -2.9],
+              [-55, -3.65],
+              [-52, -3.65],
+              [-52, -2.9],
+              [-49, -2.9],
+              [-49, -1.4],
+              [-51, -1.4],
+              [-51, 4.61],
+              [-52, 4.61],
+              [-52, 5.37],
+              [-53, 5.37],
+              [-53, 6.12],
+              [-57, 6.12],
+              [-57, 6.88],
+              [-59, 6.88],
+              [-59, 6.12],
+              [-60, 6.12],
+              [-60, -0.65]
+            ]
+          ]
+        }
+      }
+    ]
+  }
+}

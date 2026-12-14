@@ -1,0 +1,90 @@
+{
+  "schemaVersion": 1,
+  "taxid": 442617,
+  "scientificName": "Pseudomys patrius",
+  "primarySource": "phylacine-1.2",
+  "geometryKind": "expert_polygon",
+  "bbox": [143, -27.19, 153, -16.65],
+  "centroid": [147.7, -22.17],
+  "summary": {
+    "areaKm2": 621811,
+    "bbox": [143, -27.19, 153, -16.65],
+    "centroid": [147.7, -22.17],
+    "realms": ["terrestrial"],
+    "realm": "terrestrial",
+    "iucnStatus": null,
+    "quality": "expert"
+  },
+  "provenance": {
+    "sources": [
+      {
+        "sourceId": "phylacine-1.2",
+        "role": "range",
+        "sourceName": "PHYLACINE 1.2.1 (Current Mammal Ranges)",
+        "shortLabel": "PHYLACINE 1.2",
+        "sourceUrl": "https://github.com/MegaPast2Future/PHYLACINE_1.2/blob/master/Data/Ranges/Current/Pseudomys_patrius.tif",
+        "license": "CC-BY-4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+        "datasetVersion": "1.2.1",
+        "fetchedAt": "2026-12-14",
+        "matchMethod": "exact_binomial",
+        "externalTaxonKey": "Pseudomys_patrius",
+        "matchedName": "Pseudomys patrius",
+        "granularity": "96.5 km Behrmann equal-area grid vectorized to WGS84",
+        "citation": "Faurby, S., Davis, M., Pedersen, R. Ø., Schowanek, S. D., Antonelli, A., & Svenning, J.-C. (2018). PHYLACINE 1.2: The Phylogenetic Atlas of Mammal Macroecology. Ecology, 99(11), 2626. [Pseudomys patrius; key: Pseudomys_patrius]"
+      }
+    ],
+    "method": "96.5 km Behrmann equal-area grid vectorized to WGS84",
+    "updated": "2026-12-14"
+  },
+  "range": {
+    "type": "FeatureCollection",
+    "features": [
+      {
+        "type": "Feature",
+        "properties": {
+          "presence": "native",
+          "origin": "native",
+          "sourceId": "phylacine-1.2",
+          "geometryKind": "expert_polygon"
+        },
+        "geometry": {
+          "type": "Polygon",
+          "coordinates": [
+            [
+              [143, -21.42],
+              [144, -21.42],
+              [144, -22.22],
+              [145, -22.22],
+              [145, -23.04],
+              [146, -23.04],
+              [146, -25.51],
+              [147, -25.51],
+              [147, -26.34],
+              [152, -26.34],
+              [152, -27.19],
+              [153, -27.19],
+              [153, -23.86],
+              [152, -23.86],
+              [152, -23.04],
+              [151, -23.04],
+              [151, -22.22],
+              [150, -22.22],
+              [150, -20.61],
+              [149, -20.61],
+              [149, -19.02],
+              [147, -19.02],
+              [147, -17.43],
+              [146, -17.43],
+              [146, -16.65],
+              [144, -16.65],
+              [144, -18.22],
+              [143, -18.22],
+              [143, -21.42]
+            ]
+          ]
+        }
+      }
+    ]
+  }
+}

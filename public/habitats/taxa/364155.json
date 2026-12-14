@@ -1,0 +1,141 @@
+{
+  "schemaVersion": 1,
+  "taxid": 364155,
+  "scientificName": "Synaptomys cooperi",
+  "primarySource": "phylacine-1.2",
+  "geometryKind": "expert_polygon",
+  "bbox": [-102, 34.42, -59, 52.01],
+  "centroid": [-82.27, 43.79],
+  "summary": {
+    "areaKm2": 4317377,
+    "bbox": [-102, 34.42, -59, 52.01],
+    "centroid": [-82.27, 43.79],
+    "realms": ["terrestrial"],
+    "realm": "terrestrial",
+    "iucnStatus": null,
+    "quality": "expert"
+  },
+  "provenance": {
+    "sources": [
+      {
+        "sourceId": "phylacine-1.2",
+        "role": "range",
+        "sourceName": "PHYLACINE 1.2.1 (Current Mammal Ranges)",
+        "shortLabel": "PHYLACINE 1.2",
+        "sourceUrl": "https://github.com/MegaPast2Future/PHYLACINE_1.2/blob/master/Data/Ranges/Current/Synaptomys_cooperi.tif",
+        "license": "CC-BY-4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+        "datasetVersion": "1.2.1",
+        "fetchedAt": "2026-12-14",
+        "matchMethod": "exact_binomial",
+        "externalTaxonKey": "Synaptomys_cooperi",
+        "matchedName": "Synaptomys cooperi",
+        "granularity": "96.5 km Behrmann equal-area grid vectorized to WGS84",
+        "citation": "Faurby, S., Davis, M., Pedersen, R. Ø., Schowanek, S. D., Antonelli, A., & Svenning, J.-C. (2018). PHYLACINE 1.2: The Phylogenetic Atlas of Mammal Macroecology. Ecology, 99(11), 2626. [Synaptomys cooperi; key: Synaptomys_cooperi]"
+      }
+    ],
+    "method": "96.5 km Behrmann equal-area grid vectorized to WGS84",
+    "updated": "2026-12-14"
+  },
+  "range": {
+    "type": "FeatureCollection",
+    "features": [
+      {
+        "type": "Feature",
+        "properties": {
+          "presence": "native",
+          "origin": "native",
+          "sourceId": "phylacine-1.2",
+          "geometryKind": "expert_polygon"
+        },
+        "geometry": {
+          "type": "Polygon",
+          "coordinates": [
+            [
+              [-102, 36.26],
+              [-94, 36.26],
+              [-94, 37.2],
+              [-93, 37.2],
+              [-93, 36.26],
+              [-92, 36.26],
+              [-92, 34.42],
+              [-90, 34.42],
+              [-90, 35.34],
+              [-89, 35.34],
+              [-89, 36.26],
+              [-87, 36.26],
+              [-87, 37.2],
+              [-85, 37.2],
+              [-85, 34.42],
+              [-81, 34.42],
+              [-81, 35.34],
+              [-80, 35.34],
+              [-80, 36.26],
+              [-78, 36.26],
+              [-78, 35.34],
+              [-75, 35.34],
+              [-75, 38.15],
+              [-74, 38.15],
+              [-74, 39.11],
+              [-73, 39.11],
+              [-73, 40.09],
+              [-71, 40.09],
+              [-71, 41.07],
+              [-69, 41.07],
+              [-69, 42.08],
+              [-70, 42.08],
+              [-70, 43.1],
+              [-63, 43.1],
+              [-63, 44.14],
+              [-60, 44.14],
+              [-60, 45.19],
+              [-59, 45.19],
+              [-59, 46.27],
+              [-60, 46.27],
+              [-60, 47.36],
+              [-62, 47.36],
+              [-62, 46.27],
+              [-64, 46.27],
+              [-64, 49.63],
+              [-62, 49.63],
+              [-62, 50.8],
+              [-65, 50.8],
+              [-65, 52.01],
+              [-74, 52.01],
+              [-74, 50.8],
+              [-80, 50.8],
+              [-80, 49.63],
+              [-84, 49.63],
+              [-84, 50.8],
+              [-97, 50.8],
+              [-97, 49.63],
+              [-98, 49.63],
+              [-98, 48.48],
+              [-97, 48.48],
+              [-97, 46.27],
+              [-96, 46.27],
+              [-96, 44.14],
+              [-98, 44.14],
+              [-98, 43.1],
+              [-102, 43.1],
+              [-102, 42.08],
+              [-101, 42.08],
+              [-101, 39.11],
+              [-100, 39.11],
+              [-100, 38.15],
+              [-102, 38.15],
+              [-102, 36.26]
+            ],
+            [
+              [-83, 44.14],
+              [-83, 45.19],
+              [-82, 45.19],
+              [-82, 44.14],
+              [-83, 44.14]
+            ]
+          ]
+        }
+      }
+    ]
+  }
+}

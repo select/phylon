@@ -1,0 +1,149 @@
+{
+  "schemaVersion": 1,
+  "taxid": 9540,
+  "scientificName": "Macaca arctoides",
+  "primarySource": "phylacine-1.2",
+  "geometryKind": "expert_polygon",
+  "bbox": [89, 6.12, 114, 29.12],
+  "centroid": [102.12, 20.71],
+  "summary": {
+    "areaKm2": 2274968,
+    "bbox": [89, 6.12, 114, 29.12],
+    "centroid": [102.12, 20.71],
+    "realms": ["terrestrial"],
+    "realm": "terrestrial",
+    "iucnStatus": null,
+    "quality": "expert"
+  },
+  "provenance": {
+    "sources": [
+      {
+        "sourceId": "phylacine-1.2",
+        "role": "range",
+        "sourceName": "PHYLACINE 1.2.1 (Current Mammal Ranges)",
+        "shortLabel": "PHYLACINE 1.2",
+        "sourceUrl": "https://github.com/MegaPast2Future/PHYLACINE_1.2/blob/master/Data/Ranges/Current/Macaca_arctoides.tif",
+        "license": "CC-BY-4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+        "datasetVersion": "1.2.1",
+        "fetchedAt": "2026-12-14",
+        "matchMethod": "exact_binomial",
+        "externalTaxonKey": "Macaca_arctoides",
+        "matchedName": "Macaca arctoides",
+        "granularity": "96.5 km Behrmann equal-area grid vectorized to WGS84",
+        "citation": "Faurby, S., Davis, M., Pedersen, R. Ø., Schowanek, S. D., Antonelli, A., & Svenning, J.-C. (2018). PHYLACINE 1.2: The Phylogenetic Atlas of Mammal Macroecology. Ecology, 99(11), 2626. [Macaca arctoides; key: Macaca_arctoides]"
+      }
+    ],
+    "method": "96.5 km Behrmann equal-area grid vectorized to WGS84",
+    "updated": "2026-12-14"
+  },
+  "range": {
+    "type": "FeatureCollection",
+    "features": [
+      {
+        "type": "Feature",
+        "properties": {
+          "presence": "native",
+          "origin": "native",
+          "sourceId": "phylacine-1.2",
+          "geometryKind": "expert_polygon"
+        },
+        "geometry": {
+          "type": "MultiPolygon",
+          "coordinates": [
+            [
+              [
+                [89, 24.91],
+                [91, 24.91],
+                [91, 22.45],
+                [92, 22.45],
+                [92, 23.26],
+                [95, 23.26],
+                [95, 24.08],
+                [97, 24.08],
+                [97, 23.26],
+                [99, 23.26],
+                [99, 21.64],
+                [100, 21.64],
+                [100, 20.03],
+                [98, 20.03],
+                [98, 19.23],
+                [97, 19.23],
+                [97, 13.75],
+                [98, 13.75],
+                [98, 7.63],
+                [99, 7.63],
+                [99, 6.12],
+                [101, 6.12],
+                [101, 7.63],
+                [100, 7.63],
+                [100, 16.86],
+                [102, 16.86],
+                [102, 17.65],
+                [105, 17.65],
+                [105, 16.08],
+                [106, 16.08],
+                [106, 13.75],
+                [108, 13.75],
+                [108, 12.98],
+                [106, 12.98],
+                [106, 10.68],
+                [109, 10.68],
+                [109, 11.44],
+                [110, 11.44],
+                [110, 14.52],
+                [109, 14.52],
+                [109, 16.08],
+                [108, 16.08],
+                [108, 16.86],
+                [107, 16.86],
+                [107, 18.44],
+                [106, 18.44],
+                [106, 20.03],
+                [108, 20.03],
+                [108, 20.83],
+                [110, 20.83],
+                [110, 21.64],
+                [112, 21.64],
+                [112, 22.45],
+                [113, 22.45],
+                [113, 23.26],
+                [114, 23.26],
+                [114, 24.91],
+                [113, 24.91],
+                [113, 25.74],
+                [102, 25.74],
+                [102, 27.42],
+                [101, 27.42],
+                [101, 28.27],
+                [98, 28.27],
+                [98, 29.12],
+                [95, 29.12],
+                [95, 27.42],
+                [93, 27.42],
+                [93, 26.57],
+                [90, 26.57],
+                [90, 25.74],
+                [89, 25.74],
+                [89, 24.91]
+              ]
+            ],
+            [
+              [
+                [102, 11.44],
+                [103, 11.44],
+                [103, 9.91],
+                [105, 9.91],
+                [105, 12.21],
+                [104, 12.21],
+                [104, 12.98],
+                [102, 12.98],
+                [102, 11.44]
+              ]
+            ]
+          ]
+        }
+      }
+    ]
+  }
+}

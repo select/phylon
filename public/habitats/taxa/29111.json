@@ -1,0 +1,88 @@
+{
+  "schemaVersion": 1,
+  "taxid": 29111,
+  "scientificName": "Geoxus valdivianus",
+  "primarySource": "phylacine-1.2",
+  "geometryKind": "expert_polygon",
+  "bbox": [-75, -52.9, -70, -34.17],
+  "centroid": [-72.28, -42.77],
+  "summary": {
+    "areaKm2": 510727,
+    "bbox": [-75, -52.9, -70, -34.17],
+    "centroid": [-72.28, -42.77],
+    "realms": ["terrestrial"],
+    "realm": "terrestrial",
+    "iucnStatus": null,
+    "quality": "expert"
+  },
+  "provenance": {
+    "sources": [
+      {
+        "sourceId": "phylacine-1.2",
+        "role": "range",
+        "sourceName": "PHYLACINE 1.2.1 (Current Mammal Ranges)",
+        "shortLabel": "PHYLACINE 1.2",
+        "sourceUrl": "https://github.com/MegaPast2Future/PHYLACINE_1.2/blob/master/Data/Ranges/Current/Geoxus_valdivianus.tif",
+        "license": "CC-BY-4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+        "datasetVersion": "1.2.1",
+        "fetchedAt": "2026-12-14",
+        "matchMethod": "exact_binomial",
+        "externalTaxonKey": "Geoxus_valdivianus",
+        "matchedName": "Geoxus valdivianus",
+        "granularity": "96.5 km Behrmann equal-area grid vectorized to WGS84",
+        "citation": "Faurby, S., Davis, M., Pedersen, R. Ø., Schowanek, S. D., Antonelli, A., & Svenning, J.-C. (2018). PHYLACINE 1.2: The Phylogenetic Atlas of Mammal Macroecology. Ecology, 99(11), 2626. [Geoxus valdivianus; key: Geoxus_valdivianus]"
+      }
+    ],
+    "method": "96.5 km Behrmann equal-area grid vectorized to WGS84",
+    "updated": "2026-12-14"
+  },
+  "range": {
+    "type": "FeatureCollection",
+    "features": [
+      {
+        "type": "Feature",
+        "properties": {
+          "presence": "native",
+          "origin": "native",
+          "sourceId": "phylacine-1.2",
+          "geometryKind": "expert_polygon"
+        },
+        "geometry": {
+          "type": "Polygon",
+          "coordinates": [
+            [
+              [-75, -43.85],
+              [-74, -43.85],
+              [-74, -44.9],
+              [-73, -44.9],
+              [-73, -48.17],
+              [-74, -48.17],
+              [-74, -50.48],
+              [-73, -50.48],
+              [-73, -52.9],
+              [-70, -52.9],
+              [-70, -51.67],
+              [-71, -51.67],
+              [-71, -50.48],
+              [-72, -50.48],
+              [-72, -49.31],
+              [-71, -49.31],
+              [-71, -39.82],
+              [-70, -39.82],
+              [-70, -35.09],
+              [-71, -35.09],
+              [-71, -34.17],
+              [-73, -34.17],
+              [-73, -36.01],
+              [-74, -36.01],
+              [-74, -40.8],
+              [-75, -40.8],
+              [-75, -43.85]
+            ]
+          ]
+        }
+      }
+    ]
+  }
+}

@@ -1,0 +1,108 @@
+{
+  "schemaVersion": 1,
+  "taxid": 258942,
+  "scientificName": "Vespadelus vulturnus",
+  "primarySource": "phylacine-1.2",
+  "geometryKind": "expert_polygon",
+  "bbox": [138, -43.85, 154, -23.86],
+  "centroid": [146.62, -32.98],
+  "summary": {
+    "areaKm2": 1838282,
+    "bbox": [138, -43.85, 154, -23.86],
+    "centroid": [146.62, -32.98],
+    "realms": ["terrestrial"],
+    "realm": "terrestrial",
+    "iucnStatus": null,
+    "quality": "expert"
+  },
+  "provenance": {
+    "sources": [
+      {
+        "sourceId": "phylacine-1.2",
+        "role": "range",
+        "sourceName": "PHYLACINE 1.2.1 (Current Mammal Ranges)",
+        "shortLabel": "PHYLACINE 1.2",
+        "sourceUrl": "https://github.com/MegaPast2Future/PHYLACINE_1.2/blob/master/Data/Ranges/Current/Vespadelus_vulturnus.tif",
+        "license": "CC-BY-4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+        "datasetVersion": "1.2.1",
+        "fetchedAt": "2026-12-14",
+        "matchMethod": "exact_binomial",
+        "externalTaxonKey": "Vespadelus_vulturnus",
+        "matchedName": "Vespadelus vulturnus",
+        "granularity": "96.5 km Behrmann equal-area grid vectorized to WGS84",
+        "citation": "Faurby, S., Davis, M., Pedersen, R. Ø., Schowanek, S. D., Antonelli, A., & Svenning, J.-C. (2018). PHYLACINE 1.2: The Phylogenetic Atlas of Mammal Macroecology. Ecology, 99(11), 2626. [Vespadelus vulturnus; key: Vespadelus_vulturnus]"
+      }
+    ],
+    "method": "96.5 km Behrmann equal-area grid vectorized to WGS84",
+    "updated": "2026-12-14"
+  },
+  "range": {
+    "type": "FeatureCollection",
+    "features": [
+      {
+        "type": "Feature",
+        "properties": {
+          "presence": "native",
+          "origin": "native",
+          "sourceId": "phylacine-1.2",
+          "geometryKind": "expert_polygon"
+        },
+        "geometry": {
+          "type": "Polygon",
+          "coordinates": [
+            [
+              [138, -36.01],
+              [139, -36.01],
+              [139, -37.89],
+              [141, -37.89],
+              [141, -38.85],
+              [146, -38.85],
+              [146, -39.82],
+              [144, -39.82],
+              [144, -41.8],
+              [146, -41.8],
+              [146, -43.85],
+              [149, -43.85],
+              [149, -38.85],
+              [148, -38.85],
+              [148, -37.89],
+              [151, -37.89],
+              [151, -34.17],
+              [152, -34.17],
+              [152, -33.27],
+              [153, -33.27],
+              [153, -31.49],
+              [154, -31.49],
+              [154, -27.19],
+              [153, -27.19],
+              [153, -26.34],
+              [152, -26.34],
+              [152, -25.51],
+              [151, -25.51],
+              [151, -24.68],
+              [149, -24.68],
+              [149, -23.86],
+              [147, -23.86],
+              [147, -24.68],
+              [145, -24.68],
+              [145, -26.34],
+              [144, -26.34],
+              [144, -27.19],
+              [143, -27.19],
+              [143, -28.03],
+              [142, -28.03],
+              [142, -29.75],
+              [141, -29.75],
+              [141, -33.27],
+              [139, -33.27],
+              [139, -34.17],
+              [138, -34.17],
+              [138, -36.01]
+            ]
+          ]
+        }
+      }
+    ]
+  }
+}

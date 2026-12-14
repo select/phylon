@@ -1,0 +1,78 @@
+{
+  "schemaVersion": 1,
+  "taxid": 565071,
+  "scientificName": "Scotophilus marovaza",
+  "primarySource": "phylacine-1.2",
+  "geometryKind": "expert_polygon",
+  "bbox": [43, -20.61, 48, -14.31],
+  "centroid": [45.45, -17.36],
+  "summary": {
+    "areaKm2": 194761,
+    "bbox": [43, -20.61, 48, -14.31],
+    "centroid": [45.45, -17.36],
+    "realms": ["terrestrial"],
+    "realm": "terrestrial",
+    "iucnStatus": null,
+    "quality": "expert"
+  },
+  "provenance": {
+    "sources": [
+      {
+        "sourceId": "phylacine-1.2",
+        "role": "range",
+        "sourceName": "PHYLACINE 1.2.1 (Current Mammal Ranges)",
+        "shortLabel": "PHYLACINE 1.2",
+        "sourceUrl": "https://github.com/MegaPast2Future/PHYLACINE_1.2/blob/master/Data/Ranges/Current/Scotophilus_marovaza.tif",
+        "license": "CC-BY-4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+        "datasetVersion": "1.2.1",
+        "fetchedAt": "2026-12-14",
+        "matchMethod": "exact_binomial",
+        "externalTaxonKey": "Scotophilus_marovaza",
+        "matchedName": "Scotophilus marovaza",
+        "granularity": "96.5 km Behrmann equal-area grid vectorized to WGS84",
+        "citation": "Faurby, S., Davis, M., Pedersen, R. Ø., Schowanek, S. D., Antonelli, A., & Svenning, J.-C. (2018). PHYLACINE 1.2: The Phylogenetic Atlas of Mammal Macroecology. Ecology, 99(11), 2626. [Scotophilus marovaza; key: Scotophilus_marovaza]"
+      }
+    ],
+    "method": "96.5 km Behrmann equal-area grid vectorized to WGS84",
+    "updated": "2026-12-14"
+  },
+  "range": {
+    "type": "FeatureCollection",
+    "features": [
+      {
+        "type": "Feature",
+        "properties": {
+          "presence": "native",
+          "origin": "native",
+          "sourceId": "phylacine-1.2",
+          "geometryKind": "expert_polygon"
+        },
+        "geometry": {
+          "type": "Polygon",
+          "coordinates": [
+            [
+              [43, -18.22],
+              [44, -18.22],
+              [44, -20.61],
+              [46, -20.61],
+              [46, -17.43],
+              [47, -17.43],
+              [47, -16.65],
+              [48, -16.65],
+              [48, -14.31],
+              [47, -14.31],
+              [47, -15.09],
+              [45, -15.09],
+              [45, -15.87],
+              [44, -15.87],
+              [44, -16.65],
+              [43, -16.65],
+              [43, -18.22]
+            ]
+          ]
+        }
+      }
+    ]
+  }
+}

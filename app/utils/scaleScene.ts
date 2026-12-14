@@ -13,6 +13,7 @@ import { MeshoptDecoder } from 'three/examples/jsm/libs/meshopt_decoder.module.j
 import { GLTFLoader, type GLTF } from 'three/examples/jsm/loaders/GLTFLoader.js'
 import { mergeGeometries } from 'three/examples/jsm/utils/BufferGeometryUtils.js'
 import { clone as cloneSkinned } from 'three/examples/jsm/utils/SkeletonUtils.js'
+import { SCENE_PALETTE, OUTLINE_THICKNESS, makeGradientMap, noOutline } from '~/utils/sceneStyle'
 import type { ScaleReference } from '~/utils/scaleReferences'
 
 export interface ScaleSceneOptions {
@@ -32,62 +33,26 @@ export interface ScaleSceneOptions {
 
 export interface ScaleSceneHandle {
   /** `boxM` = [length (x), height (y), width (z)] of the subject box in meters. */
-  setComparison: (boxM: readonly [number, number, number], ref: ScaleReference) => void
+  setComparison: (
+    boxM: readonly [number, number, number],
+    ref: ScaleReference,
+    subjectModelUrl?: string | null
+  ) => void
   setDark: (dark: boolean) => void
   setAccent: (hex: string) => void
   resetView: () => void
   dispose: () => void
 }
 
-const PALETTE = {
-  light: {
-    grid: '#d6d1ca',
-    gridOpacity: 0.75,
-    shadow: 0.13,
-    outline: [0.22, 0.2, 0.18] as [number, number, number],
-    outlineAlpha: 1,
-    hemiSky: '#ffffff',
-    hemiGround: '#d9d3ca',
-    hemi: 1.5,
-    sun: 1.9,
-    lightLo: 0.32,
-    lightHi: 0.76,
-  },
-  dark: {
-    grid: '#383533',
-    gridOpacity: 0.7,
-    shadow: 0.32,
-    outline: [0.78, 0.76, 0.72] as [number, number, number],
-    outlineAlpha: 0.55,
-    hemiSky: '#e7e5e4',
-    hemiGround: '#2a2725',
-    hemi: 1.2,
-    sun: 1.6,
-    lightLo: 0.3,
-    lightHi: 0.66,
-  },
-} as const
-
 /** Largest object spans this many world units, so lights, shadows and grid stay fixed. */
 const WORLD_TARGET = 2
 const GAP = 0.34
 const TINY = 0.045
 const UP = new THREE.Vector3(0, 1, 0)
-const OUTLINE_THICKNESS = 0.0042
 
 /* ------------------------------------------------------------------ */
 /* Toon materials + recolouring                                        */
 /* ------------------------------------------------------------------ */
-
-function makeGradientMap(): THREE.DataTexture {
-  const tones = new Uint8Array([70, 140, 205, 255])
-  const tex = new THREE.DataTexture(tones, tones.length, 1, THREE.RedFormat)
-  tex.minFilter = THREE.NearestFilter
-  tex.magFilter = THREE.NearestFilter
-  tex.generateMipmaps = false
-  tex.needsUpdate = true
-  return tex
-}
 
 interface ToonUserData {
   /** Original (pre-tint) colour in sRGB. */
@@ -103,7 +68,7 @@ function srgbLuminance(c: THREE.Color): number {
 
 /** Recolour every toon material under `root` onto `tint`, keeping relative lightness. */
 function stylize(root: THREE.Object3D, tint: string, dark: boolean) {
-  const p = dark ? PALETTE.dark : PALETTE.light
+  const p = dark ? SCENE_PALETTE.dark : SCENE_PALETTE.light
   const tintHsl = { h: 0, s: 0, l: 0 }
   new THREE.Color(tint).getHSL(tintHsl)
   const sat = Math.min(tintHsl.s * 1.25, 0.3)
@@ -392,7 +357,6 @@ export function createScaleScene(opts: ScaleSceneOptions): ScaleSceneHandle | nu
   sun.shadow.radius = 5
   scene.add(sun)
 
-  const noOutline = { visible: false }
   const groundMat = new THREE.ShadowMaterial({ opacity: 0.15 })
   groundMat.userData.outlineParameters = noOutline
   const ground = new THREE.Mesh(new THREE.CircleGeometry(4, 48), groundMat)
@@ -433,6 +397,8 @@ export function createScaleScene(opts: ScaleSceneOptions): ScaleSceneHandle | nu
 
   let current: Instance | null = null
   let currentRef: ScaleReference | null = null
+  let currentSubject: Instance | null = null
+  let currentSubjectUrl: string | null = null
   /** World-space boxes the overlay labels must stay clear of. */
   const cubeAnchor = new THREE.Box3()
   const refAnchor = new THREE.Box3()
@@ -443,7 +409,7 @@ export function createScaleScene(opts: ScaleSceneOptions): ScaleSceneHandle | nu
   function styleCube() {
     const hsl = { h: 0, s: 0, l: 0 }
     new THREE.Color(accent).getHSL(hsl)
-    const p = dark ? PALETTE.dark : PALETTE.light
+    const p = dark ? SCENE_PALETTE.dark : SCENE_PALETTE.light
     cubeMat.color.setHSL(hsl.h, Math.min(hsl.s, 0.34), dark ? 0.56 : 0.68)
     cubeMat.userData.outlineParameters = {
       thickness: OUTLINE_THICKNESS,
@@ -454,7 +420,7 @@ export function createScaleScene(opts: ScaleSceneOptions): ScaleSceneHandle | nu
   }
 
   function applyTheme() {
-    const p = dark ? PALETTE.dark : PALETTE.light
+    const p = dark ? SCENE_PALETTE.dark : SCENE_PALETTE.light
     groundMat.opacity = p.shadow
     hemi.color.set(p.hemiSky)
     hemi.groundColor.set(p.hemiGround)
@@ -462,6 +428,7 @@ export function createScaleScene(opts: ScaleSceneOptions): ScaleSceneHandle | nu
     sun.intensity = p.sun
     styleCube()
     if (current && currentRef) stylize(current.group, currentRef.tint, dark)
+    if (currentSubject) stylize(currentSubject.group, accent, dark)
 
     if (grid) {
       scene.remove(grid)
@@ -482,14 +449,29 @@ export function createScaleScene(opts: ScaleSceneOptions): ScaleSceneHandle | nu
   const loader = new GLTFLoader()
   loader.setMeshoptDecoder(MeshoptDecoder)
   const gltfCache = new Map<string, Promise<GLTF>>()
-  function loadGltf(file: string): Promise<GLTF> {
-    let p = gltfCache.get(file)
+  function loadGltfUrl(url: string): Promise<GLTF> {
+    let p = gltfCache.get(url)
     if (!p) {
-      p = loader.loadAsync(opts.modelBaseUrl + file)
-      gltfCache.set(file, p)
-      p.catch(() => gltfCache.delete(file))
+      p = loader.loadAsync(url)
+      gltfCache.set(url, p)
+      p.catch(() => gltfCache.delete(url))
     }
     return p
+  }
+  function loadGltf(file: string): Promise<GLTF> {
+    return loadGltfUrl(opts.modelBaseUrl + file)
+  }
+
+  async function buildSubjectInstance(url: string): Promise<Instance> {
+    const mats: THREE.Material[] = []
+    const gltf = await loadGltfUrl(url)
+    const group = instantiate(gltf, mats)
+    group.updateMatrixWorld(true)
+    const box = new THREE.Box3().setFromObject(group)
+    const size = box.getSize(new THREE.Vector3())
+    group.userData.box = box
+    group.userData.measure = Math.max(size.x, size.y, size.z) || 1
+    return { group, mixer: null, speed: 0, materials: mats, geometries: [] }
   }
 
   /** Clone a GLB scene and swap every material for a toon material keeping its base colour. */
@@ -511,6 +493,9 @@ export function createScaleScene(opts: ScaleSceneOptions): ScaleSceneHandle | nu
     root.traverse(obj => {
       const mesh = obj as THREE.Mesh
       if (!mesh.isMesh) return
+      if (mesh.geometry && !mesh.geometry.getAttribute('normal')) {
+        mesh.geometry.computeVertexNormals()
+      }
       mesh.castShadow = true
       mesh.receiveShadow = true
       if ((mesh as THREE.SkinnedMesh).isSkinnedMesh) mesh.frustumCulled = false
@@ -755,16 +740,36 @@ export function createScaleScene(opts: ScaleSceneOptions): ScaleSceneHandle | nu
     const cubeZ = front - cd / 2
     const refZ = front - rd / 2
 
+    cube.visible = !currentSubject
     cube.scale.set(cw, ch, cd)
     cube.position.set(cubeX, ch / 2, cubeZ)
     const pinH = Math.max(0.35, Math.min(ch, rh) * 0.5)
     cubePinned = cMax < TINY
     refPinned = false
     const cubeTop = cubePinned ? addMarker(cubeX, cubeZ, pinH) : ch
-    cubeAnchor.set(
-      new THREE.Vector3(cubeX - cw / 2, 0, cubeZ - cd / 2),
-      new THREE.Vector3(cubeX + cw / 2, cubeTop, cubeZ + cd / 2)
-    )
+    if (currentSubject) {
+      const sBox = currentSubject.group.userData.box as THREE.Box3
+      const sMeasure = (currentSubject.group.userData.measure as number) || 1
+      const sScale = (edge * k) / sMeasure
+      const sSize = sBox.getSize(new THREE.Vector3()).multiplyScalar(sScale)
+      const sc = sBox.getCenter(new THREE.Vector3())
+      currentSubject.group.scale.setScalar(sScale)
+      currentSubject.group.position.set(
+        cubeX - sc.x * sScale,
+        -sBox.min.y * sScale,
+        cubeZ - sc.z * sScale
+      )
+      const sTop = cubePinned ? cubeTop : sSize.y
+      cubeAnchor.set(
+        new THREE.Vector3(cubeX - sSize.x / 2, 0, cubeZ - sSize.z / 2),
+        new THREE.Vector3(cubeX + sSize.x / 2, sTop, cubeZ + sSize.z / 2)
+      )
+    } else {
+      cubeAnchor.set(
+        new THREE.Vector3(cubeX - cw / 2, 0, cubeZ - cd / 2),
+        new THREE.Vector3(cubeX + cw / 2, cubeTop, cubeZ + cd / 2)
+      )
+    }
     refAnchor.set(
       new THREE.Vector3(refX - rw / 2, 0, refZ - rd / 2),
       new THREE.Vector3(refX + rw / 2, rh, refZ + rd / 2)
@@ -787,37 +792,74 @@ export function createScaleScene(opts: ScaleSceneOptions): ScaleSceneHandle | nu
   }
 
   let requestId = 0
-  async function setComparison(boxM: readonly [number, number, number], ref: ScaleReference) {
+  async function setComparison(
+    boxM: readonly [number, number, number],
+    ref: ScaleReference,
+    subjectModelUrl?: string | null
+  ) {
     const id = ++requestId
-    const needsLoad = ref.kind === 'glb' || ref.kind === 'cityBlock' || ref.kind === 'city'
+    const wantedSubj = subjectModelUrl ?? null
+    if (currentSubject && currentSubjectUrl !== wantedSubj) {
+      disposeInstance(currentSubject)
+      currentSubject = null
+      currentSubjectUrl = null
+    }
+    const needRef =
+      (!current || currentRef?.id !== ref.id) &&
+      (ref.kind === 'glb' || ref.kind === 'cityBlock' || ref.kind === 'city')
+    const needSubj = Boolean(wantedSubj && currentSubjectUrl !== wantedSubj)
+
     if (current && currentRef?.id !== ref.id) {
       disposeInstance(current)
       current = null
       currentRef = null
     }
-    if (current && currentRef?.id === ref.id) {
+    if (!needRef && !needSubj && current && currentRef?.id === ref.id) {
       layout(boxM, ref, current)
       return
     }
-    layout(boxM, ref, null)
-    if (needsLoad) opts.onLoading?.(true)
-    let inst: Instance
-    try {
-      inst = await buildInstance(ref)
-    } catch {
-      if (id === requestId) opts.onLoading?.(false)
-      return
-    }
+    layout(boxM, ref, current && currentRef?.id === ref.id ? current : null)
+    if (needRef || needSubj) opts.onLoading?.(true)
+
+    const [refRes, subjRes] = await Promise.allSettled([
+      current && currentRef?.id === ref.id ? Promise.resolve(current) : buildInstance(ref),
+      wantedSubj
+        ? currentSubject && currentSubjectUrl === wantedSubj
+          ? Promise.resolve(currentSubject)
+          : buildSubjectInstance(wantedSubj)
+        : Promise.resolve(null),
+    ])
+
     if (id !== requestId || disposed) {
-      disposeInstance(inst)
+      if (refRes.status === 'fulfilled' && refRes.value && refRes.value !== current) {
+        disposeInstance(refRes.value)
+      }
+      if (subjRes.status === 'fulfilled' && subjRes.value && subjRes.value !== currentSubject) {
+        disposeInstance(subjRes.value)
+      }
       return
     }
     opts.onLoading?.(false)
-    stylize(inst.group, ref.tint, dark)
-    scene.add(inst.group)
-    current = inst
-    currentRef = ref
-    layout(boxM, ref, inst)
+
+    if (refRes.status === 'rejected') {
+      console.warn('[scaleScene] ref model failed:', ref.id, refRes.reason)
+    }
+    if (subjRes.status === 'rejected') {
+      console.warn('[scaleScene] subject model failed:', wantedSubj, subjRes.reason)
+    }
+    if (refRes.status === 'fulfilled' && refRes.value && refRes.value !== current) {
+      stylize(refRes.value.group, ref.tint, dark)
+      scene.add(refRes.value.group)
+      current = refRes.value
+      currentRef = ref
+    }
+    if (subjRes.status === 'fulfilled' && subjRes.value && subjRes.value !== currentSubject) {
+      stylize(subjRes.value.group, accent, dark)
+      scene.add(subjRes.value.group)
+      currentSubject = subjRes.value
+      currentSubjectUrl = wantedSubj
+    }
+    layout(boxM, ref, current)
   }
 
   /* ---------------- Interaction ---------------- */
@@ -1006,8 +1048,8 @@ export function createScaleScene(opts: ScaleSceneOptions): ScaleSceneHandle | nu
   start()
 
   return {
-    setComparison(boxM, ref) {
-      void setComparison(boxM, ref)
+    setComparison(boxM, ref, subjectModelUrl) {
+      void setComparison(boxM, ref, subjectModelUrl)
       start()
     },
     setDark(next) {
@@ -1018,6 +1060,7 @@ export function createScaleScene(opts: ScaleSceneOptions): ScaleSceneHandle | nu
     setAccent(hex) {
       accent = hex
       styleCube()
+      if (currentSubject) stylize(currentSubject.group, accent, dark)
     },
     resetView,
     dispose() {
@@ -1037,6 +1080,8 @@ export function createScaleScene(opts: ScaleSceneOptions): ScaleSceneHandle | nu
       canvas.removeEventListener('webglcontextrestored', onContextRestored)
       if (current) disposeInstance(current)
       current = null
+      if (currentSubject) disposeInstance(currentSubject)
+      currentSubject = null
       clearMarkers()
       // Shared GLB geometries live in the cache.
       for (const p of gltfCache.values()) {

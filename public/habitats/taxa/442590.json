@@ -1,0 +1,117 @@
+{
+  "schemaVersion": 1,
+  "taxid": 442590,
+  "scientificName": "Notomys mitchellii",
+  "primarySource": "phylacine-1.2",
+  "geometryKind": "expert_polygon",
+  "bbox": [115, -36.01, 143, -28.03],
+  "centroid": [126.04, -31.44],
+  "summary": {
+    "areaKm2": 1029794,
+    "bbox": [115, -36.01, 143, -28.03],
+    "centroid": [126.04, -31.44],
+    "realms": ["terrestrial"],
+    "realm": "terrestrial",
+    "iucnStatus": null,
+    "quality": "expert"
+  },
+  "provenance": {
+    "sources": [
+      {
+        "sourceId": "phylacine-1.2",
+        "role": "range",
+        "sourceName": "PHYLACINE 1.2.1 (Current Mammal Ranges)",
+        "shortLabel": "PHYLACINE 1.2",
+        "sourceUrl": "https://github.com/MegaPast2Future/PHYLACINE_1.2/blob/master/Data/Ranges/Current/Notomys_mitchellii.tif",
+        "license": "CC-BY-4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+        "datasetVersion": "1.2.1",
+        "fetchedAt": "2026-12-14",
+        "matchMethod": "exact_binomial",
+        "externalTaxonKey": "Notomys_mitchellii",
+        "matchedName": "Notomys mitchellii",
+        "granularity": "96.5 km Behrmann equal-area grid vectorized to WGS84",
+        "citation": "Faurby, S., Davis, M., Pedersen, R. Ø., Schowanek, S. D., Antonelli, A., & Svenning, J.-C. (2018). PHYLACINE 1.2: The Phylogenetic Atlas of Mammal Macroecology. Ecology, 99(11), 2626. [Notomys mitchellii; key: Notomys_mitchellii]"
+      }
+    ],
+    "method": "96.5 km Behrmann equal-area grid vectorized to WGS84",
+    "updated": "2026-12-14"
+  },
+  "range": {
+    "type": "FeatureCollection",
+    "features": [
+      {
+        "type": "Feature",
+        "properties": {
+          "presence": "native",
+          "origin": "native",
+          "sourceId": "phylacine-1.2",
+          "geometryKind": "expert_polygon"
+        },
+        "geometry": {
+          "type": "MultiPolygon",
+          "coordinates": [
+            [
+              [
+                [115, -31.49],
+                [116, -31.49],
+                [116, -33.27],
+                [117, -33.27],
+                [117, -34.17],
+                [118, -34.17],
+                [118, -35.09],
+                [120, -35.09],
+                [120, -34.17],
+                [125, -34.17],
+                [125, -33.27],
+                [126, -33.27],
+                [126, -32.38],
+                [129, -32.38],
+                [129, -31.49],
+                [131, -31.49],
+                [131, -32.38],
+                [134, -32.38],
+                [134, -33.27],
+                [135, -33.27],
+                [135, -34.17],
+                [138, -34.17],
+                [138, -31.49],
+                [137, -31.49],
+                [137, -30.62],
+                [135, -30.62],
+                [135, -29.75],
+                [134, -29.75],
+                [134, -28.89],
+                [132, -28.89],
+                [132, -28.03],
+                [129, -28.03],
+                [129, -28.89],
+                [124, -28.89],
+                [124, -29.75],
+                [123, -29.75],
+                [123, -30.62],
+                [119, -30.62],
+                [119, -29.75],
+                [117, -29.75],
+                [117, -28.89],
+                [115, -28.89],
+                [115, -31.49]
+              ]
+            ],
+            [
+              [
+                [139, -36.01],
+                [143, -36.01],
+                [143, -34.17],
+                [142, -34.17],
+                [142, -33.27],
+                [139, -33.27],
+                [139, -36.01]
+              ]
+            ]
+          ]
+        }
+      }
+    ]
+  }
+}

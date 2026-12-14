@@ -1,0 +1,93 @@
+{
+  "schemaVersion": 1,
+  "taxid": 3051453,
+  "scientificName": "Crocidura serezkyensis",
+  "primarySource": "phylacine-1.2",
+  "geometryKind": "expert_polygon",
+  "bbox": [46, 38.15, 78, 44.14],
+  "centroid": [68.97, 40.16],
+  "summary": {
+    "areaKm2": 575492,
+    "bbox": [46, 38.15, 78, 44.14],
+    "centroid": [68.97, 40.16],
+    "realms": ["terrestrial"],
+    "realm": "terrestrial",
+    "iucnStatus": null,
+    "quality": "expert"
+  },
+  "provenance": {
+    "sources": [
+      {
+        "sourceId": "phylacine-1.2",
+        "role": "range",
+        "sourceName": "PHYLACINE 1.2.1 (Current Mammal Ranges)",
+        "shortLabel": "PHYLACINE 1.2",
+        "sourceUrl": "https://github.com/MegaPast2Future/PHYLACINE_1.2/blob/master/Data/Ranges/Current/Crocidura_serezkyensis.tif",
+        "license": "CC-BY-4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+        "datasetVersion": "1.2.1",
+        "fetchedAt": "2026-12-14",
+        "matchMethod": "exact_binomial",
+        "externalTaxonKey": "Crocidura_serezkyensis",
+        "matchedName": "Crocidura serezkyensis",
+        "granularity": "96.5 km Behrmann equal-area grid vectorized to WGS84",
+        "citation": "Faurby, S., Davis, M., Pedersen, R. Ø., Schowanek, S. D., Antonelli, A., & Svenning, J.-C. (2018). PHYLACINE 1.2: The Phylogenetic Atlas of Mammal Macroecology. Ecology, 99(11), 2626. [Crocidura serezkyensis; key: Crocidura_serezkyensis]"
+      }
+    ],
+    "method": "96.5 km Behrmann equal-area grid vectorized to WGS84",
+    "updated": "2026-12-14"
+  },
+  "range": {
+    "type": "FeatureCollection",
+    "features": [
+      {
+        "type": "Feature",
+        "properties": {
+          "presence": "native",
+          "origin": "native",
+          "sourceId": "phylacine-1.2",
+          "geometryKind": "expert_polygon"
+        },
+        "geometry": {
+          "type": "MultiPolygon",
+          "coordinates": [
+            [
+              [
+                [46, 39.11],
+                [50, 39.11],
+                [50, 41.07],
+                [46, 41.07],
+                [46, 39.11]
+              ]
+            ],
+            [
+              [
+                [59, 38.15],
+                [73, 38.15],
+                [73, 39.11],
+                [74, 39.11],
+                [74, 40.09],
+                [76, 40.09],
+                [76, 41.07],
+                [77, 41.07],
+                [77, 42.08],
+                [78, 42.08],
+                [78, 44.14],
+                [77, 44.14],
+                [77, 43.1],
+                [74, 43.1],
+                [74, 42.08],
+                [70, 42.08],
+                [70, 41.07],
+                [63, 41.07],
+                [63, 40.09],
+                [59, 40.09],
+                [59, 38.15]
+              ]
+            ]
+          ]
+        }
+      }
+    ]
+  }
+}

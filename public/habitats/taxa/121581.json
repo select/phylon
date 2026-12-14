@@ -1,0 +1,148 @@
+{
+  "schemaVersion": 1,
+  "taxid": 121581,
+  "scientificName": "Mylomys dybowskii",
+  "primarySource": "phylacine-1.2",
+  "geometryKind": "expert_polygon",
+  "bbox": [-10, -11.23, 39, 9.15],
+  "centroid": [25.61, 3.26],
+  "summary": {
+    "areaKm2": 1912289,
+    "bbox": [-10, -11.23, 39, 9.15],
+    "centroid": [25.61, 3.26],
+    "realms": ["terrestrial"],
+    "realm": "terrestrial",
+    "iucnStatus": null,
+    "quality": "expert"
+  },
+  "provenance": {
+    "sources": [
+      {
+        "sourceId": "phylacine-1.2",
+        "role": "range",
+        "sourceName": "PHYLACINE 1.2.1 (Current Mammal Ranges)",
+        "shortLabel": "PHYLACINE 1.2",
+        "sourceUrl": "https://github.com/MegaPast2Future/PHYLACINE_1.2/blob/master/Data/Ranges/Current/Mylomys_dybowskii.tif",
+        "license": "CC-BY-4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+        "datasetVersion": "1.2.1",
+        "fetchedAt": "2026-12-14",
+        "matchMethod": "exact_binomial",
+        "externalTaxonKey": "Mylomys_dybowskii",
+        "matchedName": "Mylomys dybowskii",
+        "granularity": "96.5 km Behrmann equal-area grid vectorized to WGS84",
+        "citation": "Faurby, S., Davis, M., Pedersen, R. Ø., Schowanek, S. D., Antonelli, A., & Svenning, J.-C. (2018). PHYLACINE 1.2: The Phylogenetic Atlas of Mammal Macroecology. Ecology, 99(11), 2626. [Mylomys dybowskii; key: Mylomys_dybowskii]"
+      }
+    ],
+    "method": "96.5 km Behrmann equal-area grid vectorized to WGS84",
+    "updated": "2026-12-14"
+  },
+  "range": {
+    "type": "FeatureCollection",
+    "features": [
+      {
+        "type": "Feature",
+        "properties": {
+          "presence": "native",
+          "origin": "native",
+          "sourceId": "phylacine-1.2",
+          "geometryKind": "expert_polygon"
+        },
+        "geometry": {
+          "type": "MultiPolygon",
+          "coordinates": [
+            [
+              [
+                [-10, 7.63],
+                [-9, 7.63],
+                [-9, 6.88],
+                [-1, 6.88],
+                [-1, 8.39],
+                [-6, 8.39],
+                [-6, 9.15],
+                [-9, 9.15],
+                [-9, 8.39],
+                [-10, 8.39],
+                [-10, 7.63]
+              ]
+            ],
+            [
+              [
+                [9, 4.61],
+                [14, 4.61],
+                [14, 3.86],
+                [17, 3.86],
+                [17, 3.11],
+                [24, 3.11],
+                [24, 2.36],
+                [27, 2.36],
+                [27, 1.6],
+                [28, 1.6],
+                [28, -3.65],
+                [30, -3.65],
+                [30, -2.9],
+                [33, -2.9],
+                [33, -0.65],
+                [39, -0.65],
+                [39, 0.1],
+                [38, 0.1],
+                [38, 0.85],
+                [37, 0.85],
+                [37, 0.1],
+                [36, 0.1],
+                [36, 1.6],
+                [35, 1.6],
+                [35, 3.86],
+                [34, 3.86],
+                [34, 4.61],
+                [33, 4.61],
+                [33, 5.37],
+                [32, 5.37],
+                [32, 6.12],
+                [30, 6.12],
+                [30, 6.88],
+                [18, 6.88],
+                [18, 6.12],
+                [16, 6.12],
+                [16, 6.88],
+                [9, 6.88],
+                [9, 4.61]
+              ]
+            ],
+            [
+              [
+                [12, -6.67],
+                [13, -6.67],
+                [13, -5.91],
+                [15, -5.91],
+                [15, -3.65],
+                [13, -3.65],
+                [13, -4.41],
+                [12, -4.41],
+                [12, -6.67]
+              ]
+            ],
+            [
+              [
+                [30, -5.91],
+                [31, -5.91],
+                [31, -5.16],
+                [30, -5.16],
+                [30, -5.91]
+              ]
+            ],
+            [
+              [
+                [33, -11.23],
+                [35, -11.23],
+                [35, -8.18],
+                [33, -8.18],
+                [33, -11.23]
+              ]
+            ]
+          ]
+        }
+      }
+    ]
+  }
+}

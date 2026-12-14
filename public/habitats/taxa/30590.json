@@ -1,0 +1,113 @@
+{
+  "schemaVersion": 1,
+  "taxid": 30590,
+  "scientificName": "Alouatta belzebul",
+  "primarySource": "phylacine-1.2",
+  "geometryKind": "expert_polygon",
+  "bbox": [-55, -11.23, -34, 0.85],
+  "centroid": [-49.6, -4.97],
+  "summary": {
+    "areaKm2": 1216016,
+    "bbox": [-55, -11.23, -34, 0.85],
+    "centroid": [-49.6, -4.97],
+    "realms": ["terrestrial"],
+    "realm": "terrestrial",
+    "iucnStatus": null,
+    "quality": "expert"
+  },
+  "provenance": {
+    "sources": [
+      {
+        "sourceId": "phylacine-1.2",
+        "role": "range",
+        "sourceName": "PHYLACINE 1.2.1 (Current Mammal Ranges)",
+        "shortLabel": "PHYLACINE 1.2",
+        "sourceUrl": "https://github.com/MegaPast2Future/PHYLACINE_1.2/blob/master/Data/Ranges/Current/Alouatta_belzebul.tif",
+        "license": "CC-BY-4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+        "datasetVersion": "1.2.1",
+        "fetchedAt": "2026-12-14",
+        "matchMethod": "exact_binomial",
+        "externalTaxonKey": "Alouatta_belzebul",
+        "matchedName": "Alouatta belzebul",
+        "granularity": "96.5 km Behrmann equal-area grid vectorized to WGS84",
+        "citation": "Faurby, S., Davis, M., Pedersen, R. Ø., Schowanek, S. D., Antonelli, A., & Svenning, J.-C. (2018). PHYLACINE 1.2: The Phylogenetic Atlas of Mammal Macroecology. Ecology, 99(11), 2626. [Alouatta belzebul; key: Alouatta_belzebul]"
+      }
+    ],
+    "method": "96.5 km Behrmann equal-area grid vectorized to WGS84",
+    "updated": "2026-12-14"
+  },
+  "range": {
+    "type": "FeatureCollection",
+    "features": [
+      {
+        "type": "Feature",
+        "properties": {
+          "presence": "native",
+          "origin": "native",
+          "sourceId": "phylacine-1.2",
+          "geometryKind": "expert_polygon"
+        },
+        "geometry": {
+          "type": "MultiPolygon",
+          "coordinates": [
+            [
+              [
+                [-55, -10.47],
+                [-50, -10.47],
+                [-50, -9.7],
+                [-49, -9.7],
+                [-49, -8.94],
+                [-46, -8.94],
+                [-46, -5.91],
+                [-45, -5.91],
+                [-45, -5.16],
+                [-44, -5.16],
+                [-44, -1.4],
+                [-45, -1.4],
+                [-45, -0.65],
+                [-47, -0.65],
+                [-47, 0.1],
+                [-49, 0.1],
+                [-49, 0.85],
+                [-51, 0.85],
+                [-51, -0.65],
+                [-52, -0.65],
+                [-52, -1.4],
+                [-53, -1.4],
+                [-53, -3.65],
+                [-54, -3.65],
+                [-54, -4.41],
+                [-55, -4.41],
+                [-55, -6.67],
+                [-54, -6.67],
+                [-54, -9.7],
+                [-55, -9.7],
+                [-55, -10.47]
+              ]
+            ],
+            [
+              [
+                [-38, -11.23],
+                [-36, -11.23],
+                [-36, -10.47],
+                [-35, -10.47],
+                [-35, -8.94],
+                [-34, -8.94],
+                [-34, -5.91],
+                [-35, -5.91],
+                [-35, -5.16],
+                [-36, -5.16],
+                [-36, -8.18],
+                [-37, -8.18],
+                [-37, -9.7],
+                [-38, -9.7],
+                [-38, -11.23]
+              ]
+            ]
+          ]
+        }
+      }
+    ]
+  }
+}

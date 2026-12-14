@@ -1,0 +1,116 @@
+{
+  "schemaVersion": 1,
+  "taxid": 27674,
+  "scientificName": "Corynorhinus rafinesquii",
+  "primarySource": "phylacine-1.2",
+  "geometryKind": "expert_polygon",
+  "bbox": [-96, 24.08, -75, 41.07],
+  "centroid": [-85.73, 33.6],
+  "summary": {
+    "areaKm2": 1772740,
+    "bbox": [-96, 24.08, -75, 41.07],
+    "centroid": [-85.73, 33.6],
+    "realms": ["terrestrial"],
+    "realm": "terrestrial",
+    "iucnStatus": null,
+    "quality": "expert"
+  },
+  "provenance": {
+    "sources": [
+      {
+        "sourceId": "phylacine-1.2",
+        "role": "range",
+        "sourceName": "PHYLACINE 1.2.1 (Current Mammal Ranges)",
+        "shortLabel": "PHYLACINE 1.2",
+        "sourceUrl": "https://github.com/MegaPast2Future/PHYLACINE_1.2/blob/master/Data/Ranges/Current/Corynorhinus_rafinesquii.tif",
+        "license": "CC-BY-4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+        "datasetVersion": "1.2.1",
+        "fetchedAt": "2026-12-14",
+        "matchMethod": "exact_binomial",
+        "externalTaxonKey": "Corynorhinus_rafinesquii",
+        "matchedName": "Corynorhinus rafinesquii",
+        "granularity": "96.5 km Behrmann equal-area grid vectorized to WGS84",
+        "citation": "Faurby, S., Davis, M., Pedersen, R. Ø., Schowanek, S. D., Antonelli, A., & Svenning, J.-C. (2018). PHYLACINE 1.2: The Phylogenetic Atlas of Mammal Macroecology. Ecology, 99(11), 2626. [Corynorhinus rafinesquii; key: Corynorhinus_rafinesquii]"
+      }
+    ],
+    "method": "96.5 km Behrmann equal-area grid vectorized to WGS84",
+    "updated": "2026-12-14"
+  },
+  "range": {
+    "type": "FeatureCollection",
+    "features": [
+      {
+        "type": "Feature",
+        "properties": {
+          "presence": "native",
+          "origin": "native",
+          "sourceId": "phylacine-1.2",
+          "geometryKind": "expert_polygon"
+        },
+        "geometry": {
+          "type": "Polygon",
+          "coordinates": [
+            [
+              [-96, 30.86],
+              [-95, 30.86],
+              [-95, 29.12],
+              [-92, 29.12],
+              [-92, 28.27],
+              [-88, 28.27],
+              [-88, 29.12],
+              [-89, 29.12],
+              [-89, 29.99],
+              [-86, 29.99],
+              [-86, 29.12],
+              [-84, 29.12],
+              [-84, 28.27],
+              [-83, 28.27],
+              [-83, 25.74],
+              [-82, 25.74],
+              [-82, 24.91],
+              [-81, 24.91],
+              [-81, 24.08],
+              [-80, 24.08],
+              [-80, 29.12],
+              [-81, 29.12],
+              [-81, 30.86],
+              [-80, 30.86],
+              [-80, 31.74],
+              [-79, 31.74],
+              [-79, 32.62],
+              [-78, 32.62],
+              [-78, 33.52],
+              [-77, 33.52],
+              [-77, 34.42],
+              [-75, 34.42],
+              [-75, 37.2],
+              [-82, 37.2],
+              [-82, 39.11],
+              [-83, 39.11],
+              [-83, 40.09],
+              [-86, 40.09],
+              [-86, 41.07],
+              [-89, 41.07],
+              [-89, 40.09],
+              [-90, 40.09],
+              [-90, 38.15],
+              [-91, 38.15],
+              [-91, 36.26],
+              [-92, 36.26],
+              [-92, 35.34],
+              [-93, 35.34],
+              [-93, 33.52],
+              [-94, 33.52],
+              [-94, 34.42],
+              [-95, 34.42],
+              [-95, 33.52],
+              [-96, 33.52],
+              [-96, 30.86]
+            ]
+          ]
+        }
+      }
+    ]
+  }
+}

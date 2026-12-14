@@ -1,0 +1,74 @@
+{
+  "schemaVersion": 1,
+  "taxid": 27683,
+  "scientificName": "Geomys knoxjonesi",
+  "primarySource": "phylacine-1.2",
+  "geometryKind": "expert_polygon",
+  "bbox": [-105, 29.99, -100, 33.52],
+  "centroid": [-102.5, 31.83],
+  "summary": {
+    "areaKm2": 157657,
+    "bbox": [-105, 29.99, -100, 33.52],
+    "centroid": [-102.5, 31.83],
+    "realms": ["terrestrial"],
+    "realm": "terrestrial",
+    "iucnStatus": null,
+    "quality": "expert"
+  },
+  "provenance": {
+    "sources": [
+      {
+        "sourceId": "phylacine-1.2",
+        "role": "range",
+        "sourceName": "PHYLACINE 1.2.1 (Current Mammal Ranges)",
+        "shortLabel": "PHYLACINE 1.2",
+        "sourceUrl": "https://github.com/MegaPast2Future/PHYLACINE_1.2/blob/master/Data/Ranges/Current/Geomys_knoxjonesi.tif",
+        "license": "CC-BY-4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+        "datasetVersion": "1.2.1",
+        "fetchedAt": "2026-12-14",
+        "matchMethod": "exact_binomial",
+        "externalTaxonKey": "Geomys_knoxjonesi",
+        "matchedName": "Geomys knoxjonesi",
+        "granularity": "96.5 km Behrmann equal-area grid vectorized to WGS84",
+        "citation": "Faurby, S., Davis, M., Pedersen, R. Ø., Schowanek, S. D., Antonelli, A., & Svenning, J.-C. (2018). PHYLACINE 1.2: The Phylogenetic Atlas of Mammal Macroecology. Ecology, 99(11), 2626. [Geomys knoxjonesi; key: Geomys_knoxjonesi]"
+      }
+    ],
+    "method": "96.5 km Behrmann equal-area grid vectorized to WGS84",
+    "updated": "2026-12-14"
+  },
+  "range": {
+    "type": "FeatureCollection",
+    "features": [
+      {
+        "type": "Feature",
+        "properties": {
+          "presence": "native",
+          "origin": "native",
+          "sourceId": "phylacine-1.2",
+          "geometryKind": "expert_polygon"
+        },
+        "geometry": {
+          "type": "Polygon",
+          "coordinates": [
+            [
+              [-105, 30.86],
+              [-104, 30.86],
+              [-104, 29.99],
+              [-101, 29.99],
+              [-101, 30.86],
+              [-100, 30.86],
+              [-100, 33.52],
+              [-102, 33.52],
+              [-102, 32.62],
+              [-103, 32.62],
+              [-103, 33.52],
+              [-105, 33.52],
+              [-105, 30.86]
+            ]
+          ]
+        }
+      }
+    ]
+  }
+}

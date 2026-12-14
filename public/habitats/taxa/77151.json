@@ -1,0 +1,86 @@
+{
+  "schemaVersion": 1,
+  "taxid": 77151,
+  "scientificName": "Mustela nigripes",
+  "primarySource": "phylacine-1.2",
+  "geometryKind": "expert_polygon",
+  "bbox": [-110, 39.11, -102, 44.14],
+  "centroid": [-106.5, 41.57],
+  "summary": {
+    "areaKm2": 27987,
+    "bbox": [-110, 39.11, -102, 44.14],
+    "centroid": [-106.5, 41.57],
+    "realms": ["terrestrial"],
+    "realm": "terrestrial",
+    "iucnStatus": null,
+    "quality": "expert"
+  },
+  "provenance": {
+    "sources": [
+      {
+        "sourceId": "phylacine-1.2",
+        "role": "range",
+        "sourceName": "PHYLACINE 1.2.1 (Current Mammal Ranges)",
+        "shortLabel": "PHYLACINE 1.2",
+        "sourceUrl": "https://github.com/MegaPast2Future/PHYLACINE_1.2/blob/master/Data/Ranges/Current/Mustela_nigripes.tif",
+        "license": "CC-BY-4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+        "datasetVersion": "1.2.1",
+        "fetchedAt": "2026-12-14",
+        "matchMethod": "exact_binomial",
+        "externalTaxonKey": "Mustela_nigripes",
+        "matchedName": "Mustela nigripes",
+        "granularity": "96.5 km Behrmann equal-area grid vectorized to WGS84",
+        "citation": "Faurby, S., Davis, M., Pedersen, R. Ø., Schowanek, S. D., Antonelli, A., & Svenning, J.-C. (2018). PHYLACINE 1.2: The Phylogenetic Atlas of Mammal Macroecology. Ecology, 99(11), 2626. [Mustela nigripes; key: Mustela_nigripes]"
+      }
+    ],
+    "method": "96.5 km Behrmann equal-area grid vectorized to WGS84",
+    "updated": "2026-12-14"
+  },
+  "range": {
+    "type": "FeatureCollection",
+    "features": [
+      {
+        "type": "Feature",
+        "properties": {
+          "presence": "native",
+          "origin": "native",
+          "sourceId": "phylacine-1.2",
+          "geometryKind": "expert_polygon"
+        },
+        "geometry": {
+          "type": "MultiPolygon",
+          "coordinates": [
+            [
+              [
+                [-110, 39.11],
+                [-109, 39.11],
+                [-109, 40.09],
+                [-110, 40.09],
+                [-110, 39.11]
+              ]
+            ],
+            [
+              [
+                [-107, 41.07],
+                [-106, 41.07],
+                [-106, 42.08],
+                [-107, 42.08],
+                [-107, 41.07]
+              ]
+            ],
+            [
+              [
+                [-103, 43.1],
+                [-102, 43.1],
+                [-102, 44.14],
+                [-103, 44.14],
+                [-103, 43.1]
+              ]
+            ]
+          ]
+        }
+      }
+    ]
+  }
+}

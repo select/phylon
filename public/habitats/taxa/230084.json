@@ -1,0 +1,86 @@
+{
+  "schemaVersion": 1,
+  "taxid": 230084,
+  "scientificName": "Deltamys kempi",
+  "primarySource": "phylacine-1.2",
+  "geometryKind": "expert_polygon",
+  "bbox": [-60, -35.09, -49, -28.89],
+  "centroid": [-54.73, -32.35],
+  "summary": {
+    "areaKm2": 362089,
+    "bbox": [-60, -35.09, -49, -28.89],
+    "centroid": [-54.73, -32.35],
+    "realms": ["terrestrial"],
+    "realm": "terrestrial",
+    "iucnStatus": null,
+    "quality": "expert"
+  },
+  "provenance": {
+    "sources": [
+      {
+        "sourceId": "phylacine-1.2",
+        "role": "range",
+        "sourceName": "PHYLACINE 1.2.1 (Current Mammal Ranges)",
+        "shortLabel": "PHYLACINE 1.2",
+        "sourceUrl": "https://github.com/MegaPast2Future/PHYLACINE_1.2/blob/master/Data/Ranges/Current/Deltamys_kempi.tif",
+        "license": "CC-BY-4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+        "datasetVersion": "1.2.1",
+        "fetchedAt": "2026-12-14",
+        "matchMethod": "exact_binomial",
+        "externalTaxonKey": "Deltamys_kempi",
+        "matchedName": "Deltamys kempi",
+        "granularity": "96.5 km Behrmann equal-area grid vectorized to WGS84",
+        "citation": "Faurby, S., Davis, M., Pedersen, R. Ø., Schowanek, S. D., Antonelli, A., & Svenning, J.-C. (2018). PHYLACINE 1.2: The Phylogenetic Atlas of Mammal Macroecology. Ecology, 99(11), 2626. [Deltamys kempi; key: Deltamys_kempi]"
+      }
+    ],
+    "method": "96.5 km Behrmann equal-area grid vectorized to WGS84",
+    "updated": "2026-12-14"
+  },
+  "range": {
+    "type": "FeatureCollection",
+    "features": [
+      {
+        "type": "Feature",
+        "properties": {
+          "presence": "native",
+          "origin": "native",
+          "sourceId": "phylacine-1.2",
+          "geometryKind": "expert_polygon"
+        },
+        "geometry": {
+          "type": "Polygon",
+          "coordinates": [
+            [
+              [-60, -35.09],
+              [-53, -35.09],
+              [-53, -33.27],
+              [-52, -33.27],
+              [-52, -32.38],
+              [-51, -32.38],
+              [-51, -31.49],
+              [-50, -31.49],
+              [-50, -29.75],
+              [-49, -29.75],
+              [-49, -28.89],
+              [-52, -28.89],
+              [-52, -30.62],
+              [-53, -30.62],
+              [-53, -31.49],
+              [-54, -31.49],
+              [-54, -30.62],
+              [-56, -30.62],
+              [-56, -29.75],
+              [-58, -29.75],
+              [-58, -31.49],
+              [-57, -31.49],
+              [-57, -33.27],
+              [-60, -33.27],
+              [-60, -35.09]
+            ]
+          ]
+        }
+      }
+    ]
+  }
+}

@@ -1,0 +1,91 @@
+{
+  "schemaVersion": 1,
+  "taxid": 425032,
+  "scientificName": "Niviventer andersoni",
+  "primarySource": "phylacine-1.2",
+  "geometryKind": "expert_polygon",
+  "bbox": [98, 23.26, 109, 34.42],
+  "centroid": [101.05, 27.14],
+  "summary": {
+    "areaKm2": 371504,
+    "bbox": [98, 23.26, 109, 34.42],
+    "centroid": [101.05, 27.14],
+    "realms": ["terrestrial"],
+    "realm": "terrestrial",
+    "iucnStatus": null,
+    "quality": "expert"
+  },
+  "provenance": {
+    "sources": [
+      {
+        "sourceId": "phylacine-1.2",
+        "role": "range",
+        "sourceName": "PHYLACINE 1.2.1 (Current Mammal Ranges)",
+        "shortLabel": "PHYLACINE 1.2",
+        "sourceUrl": "https://github.com/MegaPast2Future/PHYLACINE_1.2/blob/master/Data/Ranges/Current/Niviventer_andersoni.tif",
+        "license": "CC-BY-4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+        "datasetVersion": "1.2.1",
+        "fetchedAt": "2026-12-14",
+        "matchMethod": "exact_binomial",
+        "externalTaxonKey": "Niviventer_andersoni",
+        "matchedName": "Niviventer andersoni",
+        "granularity": "96.5 km Behrmann equal-area grid vectorized to WGS84",
+        "citation": "Faurby, S., Davis, M., Pedersen, R. Ø., Schowanek, S. D., Antonelli, A., & Svenning, J.-C. (2018). PHYLACINE 1.2: The Phylogenetic Atlas of Mammal Macroecology. Ecology, 99(11), 2626. [Niviventer andersoni; key: Niviventer_andersoni]"
+      }
+    ],
+    "method": "96.5 km Behrmann equal-area grid vectorized to WGS84",
+    "updated": "2026-12-14"
+  },
+  "range": {
+    "type": "FeatureCollection",
+    "features": [
+      {
+        "type": "Feature",
+        "properties": {
+          "presence": "native",
+          "origin": "native",
+          "sourceId": "phylacine-1.2",
+          "geometryKind": "expert_polygon"
+        },
+        "geometry": {
+          "type": "MultiPolygon",
+          "coordinates": [
+            [
+              [
+                [98, 24.08],
+                [100, 24.08],
+                [100, 23.26],
+                [102, 23.26],
+                [102, 24.91],
+                [103, 24.91],
+                [103, 28.27],
+                [104, 28.27],
+                [104, 31.74],
+                [103, 31.74],
+                [103, 30.86],
+                [101, 30.86],
+                [101, 29.12],
+                [100, 29.12],
+                [100, 28.27],
+                [98, 28.27],
+                [98, 24.08]
+              ]
+            ],
+            [
+              [
+                [107, 32.62],
+                [108, 32.62],
+                [108, 33.52],
+                [109, 33.52],
+                [109, 34.42],
+                [107, 34.42],
+                [107, 32.62]
+              ]
+            ]
+          ]
+        }
+      }
+    ]
+  }
+}

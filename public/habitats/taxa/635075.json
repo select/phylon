@@ -1,0 +1,78 @@
+{
+  "schemaVersion": 1,
+  "taxid": 635075,
+  "scientificName": "Otomys sloggetti",
+  "primarySource": "phylacine-1.2",
+  "geometryKind": "expert_polygon",
+  "bbox": [26, -32.38, 31, -26.34],
+  "centroid": [28.59, -29.26],
+  "summary": {
+    "areaKm2": 176412,
+    "bbox": [26, -32.38, 31, -26.34],
+    "centroid": [28.59, -29.26],
+    "realms": ["terrestrial"],
+    "realm": "terrestrial",
+    "iucnStatus": null,
+    "quality": "expert"
+  },
+  "provenance": {
+    "sources": [
+      {
+        "sourceId": "phylacine-1.2",
+        "role": "range",
+        "sourceName": "PHYLACINE 1.2.1 (Current Mammal Ranges)",
+        "shortLabel": "PHYLACINE 1.2",
+        "sourceUrl": "https://github.com/MegaPast2Future/PHYLACINE_1.2/blob/master/Data/Ranges/Current/Otomys_sloggetti.tif",
+        "license": "CC-BY-4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+        "datasetVersion": "1.2.1",
+        "fetchedAt": "2026-12-14",
+        "matchMethod": "exact_binomial",
+        "externalTaxonKey": "Otomys_sloggetti",
+        "matchedName": "Otomys sloggetti",
+        "granularity": "96.5 km Behrmann equal-area grid vectorized to WGS84",
+        "citation": "Faurby, S., Davis, M., Pedersen, R. Ø., Schowanek, S. D., Antonelli, A., & Svenning, J.-C. (2018). PHYLACINE 1.2: The Phylogenetic Atlas of Mammal Macroecology. Ecology, 99(11), 2626. [Otomys sloggetti; key: Otomys_sloggetti]"
+      }
+    ],
+    "method": "96.5 km Behrmann equal-area grid vectorized to WGS84",
+    "updated": "2026-12-14"
+  },
+  "range": {
+    "type": "FeatureCollection",
+    "features": [
+      {
+        "type": "Feature",
+        "properties": {
+          "presence": "native",
+          "origin": "native",
+          "sourceId": "phylacine-1.2",
+          "geometryKind": "expert_polygon"
+        },
+        "geometry": {
+          "type": "Polygon",
+          "coordinates": [
+            [
+              [26, -32.38],
+              [27, -32.38],
+              [27, -31.49],
+              [29, -31.49],
+              [29, -30.62],
+              [30, -30.62],
+              [30, -28.89],
+              [31, -28.89],
+              [31, -26.34],
+              [29, -26.34],
+              [29, -27.19],
+              [28, -27.19],
+              [28, -28.89],
+              [27, -28.89],
+              [27, -29.75],
+              [26, -29.75],
+              [26, -32.38]
+            ]
+          ]
+        }
+      }
+    ]
+  }
+}

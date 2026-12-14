@@ -1,0 +1,122 @@
+{
+  "schemaVersion": 1,
+  "taxid": 27668,
+  "scientificName": "Myotis leibii",
+  "primarySource": "phylacine-1.2",
+  "geometryKind": "expert_polygon",
+  "bbox": [-96, 32.62, -66, 48.48],
+  "centroid": [-81.22, 40.22],
+  "summary": {
+    "areaKm2": 1958869,
+    "bbox": [-96, 32.62, -66, 48.48],
+    "centroid": [-81.22, 40.22],
+    "realms": ["terrestrial"],
+    "realm": "terrestrial",
+    "iucnStatus": null,
+    "quality": "expert"
+  },
+  "provenance": {
+    "sources": [
+      {
+        "sourceId": "phylacine-1.2",
+        "role": "range",
+        "sourceName": "PHYLACINE 1.2.1 (Current Mammal Ranges)",
+        "shortLabel": "PHYLACINE 1.2",
+        "sourceUrl": "https://github.com/MegaPast2Future/PHYLACINE_1.2/blob/master/Data/Ranges/Current/Myotis_leibii.tif",
+        "license": "CC-BY-4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+        "datasetVersion": "1.2.1",
+        "fetchedAt": "2026-12-14",
+        "matchMethod": "exact_binomial",
+        "externalTaxonKey": "Myotis_leibii",
+        "matchedName": "Myotis leibii",
+        "granularity": "96.5 km Behrmann equal-area grid vectorized to WGS84",
+        "citation": "Faurby, S., Davis, M., Pedersen, R. Ø., Schowanek, S. D., Antonelli, A., & Svenning, J.-C. (2018). PHYLACINE 1.2: The Phylogenetic Atlas of Mammal Macroecology. Ecology, 99(11), 2626. [Myotis leibii; key: Myotis_leibii]"
+      }
+    ],
+    "method": "96.5 km Behrmann equal-area grid vectorized to WGS84",
+    "updated": "2026-12-14"
+  },
+  "range": {
+    "type": "FeatureCollection",
+    "features": [
+      {
+        "type": "Feature",
+        "properties": {
+          "presence": "native",
+          "origin": "native",
+          "sourceId": "phylacine-1.2",
+          "geometryKind": "expert_polygon"
+        },
+        "geometry": {
+          "type": "Polygon",
+          "coordinates": [
+            [
+              [-96, 33.52],
+              [-95, 33.52],
+              [-95, 32.62],
+              [-94, 32.62],
+              [-94, 33.52],
+              [-93, 33.52],
+              [-93, 34.42],
+              [-89, 34.42],
+              [-89, 33.52],
+              [-81, 33.52],
+              [-81, 34.42],
+              [-80, 34.42],
+              [-80, 35.34],
+              [-79, 35.34],
+              [-79, 36.26],
+              [-78, 36.26],
+              [-78, 37.2],
+              [-75, 37.2],
+              [-75, 38.15],
+              [-74, 38.15],
+              [-74, 39.11],
+              [-73, 39.11],
+              [-73, 40.09],
+              [-71, 40.09],
+              [-71, 41.07],
+              [-69, 41.07],
+              [-69, 42.08],
+              [-70, 42.08],
+              [-70, 43.1],
+              [-67, 43.1],
+              [-67, 44.14],
+              [-66, 44.14],
+              [-66, 45.19],
+              [-72, 45.19],
+              [-72, 46.27],
+              [-79, 46.27],
+              [-79, 47.36],
+              [-82, 47.36],
+              [-82, 48.48],
+              [-86, 48.48],
+              [-86, 46.27],
+              [-85, 46.27],
+              [-85, 45.19],
+              [-82, 45.19],
+              [-82, 43.1],
+              [-83, 43.1],
+              [-83, 42.08],
+              [-85, 42.08],
+              [-85, 41.07],
+              [-86, 41.07],
+              [-86, 40.09],
+              [-88, 40.09],
+              [-88, 39.11],
+              [-91, 39.11],
+              [-91, 38.15],
+              [-94, 38.15],
+              [-94, 37.2],
+              [-95, 37.2],
+              [-95, 35.34],
+              [-96, 35.34],
+              [-96, 33.52]
+            ]
+          ]
+        }
+      }
+    ]
+  }
+}

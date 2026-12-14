@@ -1,0 +1,143 @@
+{
+  "schemaVersion": 1,
+  "taxid": 946209,
+  "scientificName": "Niviventer tenaster",
+  "primarySource": "phylacine-1.2",
+  "geometryKind": "expert_polygon",
+  "bbox": [93, 9.91, 112, 23.26],
+  "centroid": [105.55, 18.32],
+  "summary": {
+    "areaKm2": 687071,
+    "bbox": [93, 9.91, 112, 23.26],
+    "centroid": [105.55, 18.32],
+    "realms": ["terrestrial"],
+    "realm": "terrestrial",
+    "iucnStatus": null,
+    "quality": "expert"
+  },
+  "provenance": {
+    "sources": [
+      {
+        "sourceId": "phylacine-1.2",
+        "role": "range",
+        "sourceName": "PHYLACINE 1.2.1 (Current Mammal Ranges)",
+        "shortLabel": "PHYLACINE 1.2",
+        "sourceUrl": "https://github.com/MegaPast2Future/PHYLACINE_1.2/blob/master/Data/Ranges/Current/Niviventer_tenaster.tif",
+        "license": "CC-BY-4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+        "datasetVersion": "1.2.1",
+        "fetchedAt": "2026-12-14",
+        "matchMethod": "exact_binomial",
+        "externalTaxonKey": "Niviventer_tenaster",
+        "matchedName": "Niviventer tenaster",
+        "granularity": "96.5 km Behrmann equal-area grid vectorized to WGS84",
+        "citation": "Faurby, S., Davis, M., Pedersen, R. Ø., Schowanek, S. D., Antonelli, A., & Svenning, J.-C. (2018). PHYLACINE 1.2: The Phylogenetic Atlas of Mammal Macroecology. Ecology, 99(11), 2626. [Niviventer tenaster; key: Niviventer_tenaster]"
+      }
+    ],
+    "method": "96.5 km Behrmann equal-area grid vectorized to WGS84",
+    "updated": "2026-12-14"
+  },
+  "range": {
+    "type": "FeatureCollection",
+    "features": [
+      {
+        "type": "Feature",
+        "properties": {
+          "presence": "native",
+          "origin": "native",
+          "sourceId": "phylacine-1.2",
+          "geometryKind": "expert_polygon"
+        },
+        "geometry": {
+          "type": "MultiPolygon",
+          "coordinates": [
+            [
+              [
+                [93, 19.23],
+                [94, 19.23],
+                [94, 18.44],
+                [95, 18.44],
+                [95, 21.64],
+                [93, 21.64],
+                [93, 19.23]
+              ]
+            ],
+            [
+              [
+                [98, 15.3],
+                [99, 15.3],
+                [99, 16.86],
+                [98, 16.86],
+                [98, 15.3]
+              ]
+            ],
+            [
+              [
+                [98, 18.44],
+                [99, 18.44],
+                [99, 19.23],
+                [98, 19.23],
+                [98, 18.44]
+              ]
+            ],
+            [
+              [
+                [101, 20.83],
+                [103, 20.83],
+                [103, 18.44],
+                [104, 18.44],
+                [104, 16.86],
+                [105, 16.86],
+                [105, 16.08],
+                [106, 16.08],
+                [106, 15.3],
+                [105, 15.3],
+                [105, 14.52],
+                [107, 14.52],
+                [107, 13.75],
+                [108, 13.75],
+                [108, 12.21],
+                [107, 12.21],
+                [107, 10.68],
+                [109, 10.68],
+                [109, 16.08],
+                [108, 16.08],
+                [108, 16.86],
+                [107, 16.86],
+                [107, 18.44],
+                [106, 18.44],
+                [106, 20.83],
+                [107, 20.83],
+                [107, 23.26],
+                [102, 23.26],
+                [102, 22.45],
+                [101, 22.45],
+                [101, 20.83]
+              ]
+            ],
+            [
+              [
+                [103, 9.91],
+                [105, 9.91],
+                [105, 11.44],
+                [103, 11.44],
+                [103, 9.91]
+              ]
+            ],
+            [
+              [
+                [108, 17.65],
+                [111, 17.65],
+                [111, 19.23],
+                [112, 19.23],
+                [112, 20.03],
+                [108, 20.03],
+                [108, 17.65]
+              ]
+            ]
+          ]
+        }
+      }
+    ]
+  }
+}

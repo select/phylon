@@ -1,0 +1,86 @@
+{
+  "schemaVersion": 1,
+  "taxid": 298888,
+  "scientificName": "Taterillus arenarius",
+  "primarySource": "phylacine-1.2",
+  "geometryKind": "expert_polygon",
+  "bbox": [-17, 12.98, 2, 20.03],
+  "centroid": [-8.3, 17.08],
+  "summary": {
+    "areaKm2": 640716,
+    "bbox": [-17, 12.98, 2, 20.03],
+    "centroid": [-8.3, 17.08],
+    "realms": ["terrestrial"],
+    "realm": "terrestrial",
+    "iucnStatus": null,
+    "quality": "expert"
+  },
+  "provenance": {
+    "sources": [
+      {
+        "sourceId": "phylacine-1.2",
+        "role": "range",
+        "sourceName": "PHYLACINE 1.2.1 (Current Mammal Ranges)",
+        "shortLabel": "PHYLACINE 1.2",
+        "sourceUrl": "https://github.com/MegaPast2Future/PHYLACINE_1.2/blob/master/Data/Ranges/Current/Taterillus_arenarius.tif",
+        "license": "CC-BY-4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+        "datasetVersion": "1.2.1",
+        "fetchedAt": "2026-12-14",
+        "matchMethod": "exact_binomial",
+        "externalTaxonKey": "Taterillus_arenarius",
+        "matchedName": "Taterillus arenarius",
+        "granularity": "96.5 km Behrmann equal-area grid vectorized to WGS84",
+        "citation": "Faurby, S., Davis, M., Pedersen, R. Ø., Schowanek, S. D., Antonelli, A., & Svenning, J.-C. (2018). PHYLACINE 1.2: The Phylogenetic Atlas of Mammal Macroecology. Ecology, 99(11), 2626. [Taterillus arenarius; key: Taterillus_arenarius]"
+      }
+    ],
+    "method": "96.5 km Behrmann equal-area grid vectorized to WGS84",
+    "updated": "2026-12-14"
+  },
+  "range": {
+    "type": "FeatureCollection",
+    "features": [
+      {
+        "type": "Feature",
+        "properties": {
+          "presence": "native",
+          "origin": "native",
+          "sourceId": "phylacine-1.2",
+          "geometryKind": "expert_polygon"
+        },
+        "geometry": {
+          "type": "Polygon",
+          "coordinates": [
+            [
+              [-17, 16.86],
+              [-15, 16.86],
+              [-15, 16.08],
+              [-5, 16.08],
+              [-5, 15.3],
+              [-3, 15.3],
+              [-3, 14.52],
+              [0, 14.52],
+              [0, 12.98],
+              [2, 12.98],
+              [2, 15.3],
+              [1, 15.3],
+              [1, 16.08],
+              [0, 16.08],
+              [0, 16.86],
+              [-2, 16.86],
+              [-2, 17.65],
+              [-6, 17.65],
+              [-6, 18.44],
+              [-10, 18.44],
+              [-10, 19.23],
+              [-11, 19.23],
+              [-11, 20.03],
+              [-17, 20.03],
+              [-17, 16.86]
+            ]
+          ]
+        }
+      }
+    ]
+  }
+}

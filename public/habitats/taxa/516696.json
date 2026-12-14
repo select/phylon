@@ -1,0 +1,76 @@
+{
+  "schemaVersion": 1,
+  "taxid": 516696,
+  "scientificName": "Crocidura latona",
+  "primarySource": "phylacine-1.2",
+  "geometryKind": "expert_polygon",
+  "bbox": [24, -1.4, 29, 3.11],
+  "centroid": [26.62, 0.98],
+  "summary": {
+    "areaKm2": 223100,
+    "bbox": [24, -1.4, 29, 3.11],
+    "centroid": [26.62, 0.98],
+    "realms": ["terrestrial"],
+    "realm": "terrestrial",
+    "iucnStatus": null,
+    "quality": "expert"
+  },
+  "provenance": {
+    "sources": [
+      {
+        "sourceId": "phylacine-1.2",
+        "role": "range",
+        "sourceName": "PHYLACINE 1.2.1 (Current Mammal Ranges)",
+        "shortLabel": "PHYLACINE 1.2",
+        "sourceUrl": "https://github.com/MegaPast2Future/PHYLACINE_1.2/blob/master/Data/Ranges/Current/Crocidura_latona.tif",
+        "license": "CC-BY-4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+        "datasetVersion": "1.2.1",
+        "fetchedAt": "2026-12-14",
+        "matchMethod": "exact_binomial",
+        "externalTaxonKey": "Crocidura_latona",
+        "matchedName": "Crocidura latona",
+        "granularity": "96.5 km Behrmann equal-area grid vectorized to WGS84",
+        "citation": "Faurby, S., Davis, M., Pedersen, R. Ø., Schowanek, S. D., Antonelli, A., & Svenning, J.-C. (2018). PHYLACINE 1.2: The Phylogenetic Atlas of Mammal Macroecology. Ecology, 99(11), 2626. [Crocidura latona; key: Crocidura_latona]"
+      }
+    ],
+    "method": "96.5 km Behrmann equal-area grid vectorized to WGS84",
+    "updated": "2026-12-14"
+  },
+  "range": {
+    "type": "FeatureCollection",
+    "features": [
+      {
+        "type": "Feature",
+        "properties": {
+          "presence": "native",
+          "origin": "native",
+          "sourceId": "phylacine-1.2",
+          "geometryKind": "expert_polygon"
+        },
+        "geometry": {
+          "type": "Polygon",
+          "coordinates": [
+            [
+              [24, 0.1],
+              [25, 0.1],
+              [25, -0.65],
+              [26, -0.65],
+              [26, -1.4],
+              [28, -1.4],
+              [28, -0.65],
+              [29, -0.65],
+              [29, 2.36],
+              [28, 2.36],
+              [28, 3.11],
+              [25, 3.11],
+              [25, 2.36],
+              [24, 2.36],
+              [24, 0.1]
+            ]
+          ]
+        }
+      }
+    ]
+  }
+}

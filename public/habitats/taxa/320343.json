@@ -1,0 +1,124 @@
+{
+  "schemaVersion": 1,
+  "taxid": 320343,
+  "scientificName": "Tupaia javanica",
+  "primarySource": "phylacine-1.2",
+  "geometryKind": "expert_polygon",
+  "bbox": [95, -8.94, 116, 5.37],
+  "centroid": [99.92, 0.62],
+  "summary": {
+    "areaKm2": 630981,
+    "bbox": [95, -8.94, 116, 5.37],
+    "centroid": [99.92, 0.62],
+    "realms": ["terrestrial"],
+    "realm": "terrestrial",
+    "iucnStatus": null,
+    "quality": "expert"
+  },
+  "provenance": {
+    "sources": [
+      {
+        "sourceId": "phylacine-1.2",
+        "role": "range",
+        "sourceName": "PHYLACINE 1.2.1 (Current Mammal Ranges)",
+        "shortLabel": "PHYLACINE 1.2",
+        "sourceUrl": "https://github.com/MegaPast2Future/PHYLACINE_1.2/blob/master/Data/Ranges/Current/Tupaia_javanica.tif",
+        "license": "CC-BY-4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+        "datasetVersion": "1.2.1",
+        "fetchedAt": "2026-12-14",
+        "matchMethod": "exact_binomial",
+        "externalTaxonKey": "Tupaia_javanica",
+        "matchedName": "Tupaia javanica",
+        "granularity": "96.5 km Behrmann equal-area grid vectorized to WGS84",
+        "citation": "Faurby, S., Davis, M., Pedersen, R. Ø., Schowanek, S. D., Antonelli, A., & Svenning, J.-C. (2018). PHYLACINE 1.2: The Phylogenetic Atlas of Mammal Macroecology. Ecology, 99(11), 2626. [Tupaia javanica; key: Tupaia_javanica]"
+      }
+    ],
+    "method": "96.5 km Behrmann equal-area grid vectorized to WGS84",
+    "updated": "2026-12-14"
+  },
+  "range": {
+    "type": "FeatureCollection",
+    "features": [
+      {
+        "type": "Feature",
+        "properties": {
+          "presence": "native",
+          "origin": "native",
+          "sourceId": "phylacine-1.2",
+          "geometryKind": "expert_polygon"
+        },
+        "geometry": {
+          "type": "MultiPolygon",
+          "coordinates": [
+            [
+              [
+                [95, 3.86],
+                [96, 3.86],
+                [96, 3.11],
+                [97, 3.11],
+                [97, 2.36],
+                [98, 2.36],
+                [98, 1.6],
+                [99, 1.6],
+                [99, -0.65],
+                [100, -0.65],
+                [100, -2.15],
+                [101, -2.15],
+                [101, -3.65],
+                [102, -3.65],
+                [102, -4.41],
+                [103, -4.41],
+                [103, -5.16],
+                [104, -5.16],
+                [104, -2.9],
+                [103, -2.9],
+                [103, -0.65],
+                [102, -0.65],
+                [102, 0.85],
+                [101, 0.85],
+                [101, 2.36],
+                [100, 2.36],
+                [100, 3.11],
+                [99, 3.11],
+                [99, 4.61],
+                [98, 4.61],
+                [98, 5.37],
+                [95, 5.37],
+                [95, 3.86]
+              ]
+            ],
+            [
+              [
+                [97, 0.1],
+                [98, 0.1],
+                [98, 1.6],
+                [97, 1.6],
+                [97, 0.1]
+              ]
+            ],
+            [
+              [
+                [105, -7.43],
+                [107, -7.43],
+                [107, -8.18],
+                [110, -8.18],
+                [110, -8.94],
+                [116, -8.94],
+                [116, -7.43],
+                [112, -7.43],
+                [112, -6.67],
+                [109, -6.67],
+                [109, -5.91],
+                [107, -5.91],
+                [107, -5.16],
+                [105, -5.16],
+                [105, -7.43]
+              ]
+            ]
+          ]
+        }
+      }
+    ]
+  }
+}

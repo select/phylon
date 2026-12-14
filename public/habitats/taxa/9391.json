@@ -1,0 +1,90 @@
+{
+  "schemaVersion": 1,
+  "taxid": 9391,
+  "scientificName": "Amblysomus hottentotus",
+  "primarySource": "phylacine-1.2",
+  "geometryKind": "expert_polygon",
+  "bbox": [24, -34.17, 33, -25.51],
+  "centroid": [28.8, -30.16],
+  "summary": {
+    "areaKm2": 389672,
+    "bbox": [24, -34.17, 33, -25.51],
+    "centroid": [28.8, -30.16],
+    "realms": ["terrestrial"],
+    "realm": "terrestrial",
+    "iucnStatus": null,
+    "quality": "expert"
+  },
+  "provenance": {
+    "sources": [
+      {
+        "sourceId": "phylacine-1.2",
+        "role": "range",
+        "sourceName": "PHYLACINE 1.2.1 (Current Mammal Ranges)",
+        "shortLabel": "PHYLACINE 1.2",
+        "sourceUrl": "https://github.com/MegaPast2Future/PHYLACINE_1.2/blob/master/Data/Ranges/Current/Amblysomus_hottentotus.tif",
+        "license": "CC-BY-4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+        "datasetVersion": "1.2.1",
+        "fetchedAt": "2026-12-14",
+        "matchMethod": "exact_binomial",
+        "externalTaxonKey": "Amblysomus_hottentotus",
+        "matchedName": "Amblysomus hottentotus",
+        "granularity": "96.5 km Behrmann equal-area grid vectorized to WGS84",
+        "citation": "Faurby, S., Davis, M., Pedersen, R. Ø., Schowanek, S. D., Antonelli, A., & Svenning, J.-C. (2018). PHYLACINE 1.2: The Phylogenetic Atlas of Mammal Macroecology. Ecology, 99(11), 2626. [Amblysomus hottentotus; key: Amblysomus_hottentotus]"
+      }
+    ],
+    "method": "96.5 km Behrmann equal-area grid vectorized to WGS84",
+    "updated": "2026-12-14"
+  },
+  "range": {
+    "type": "FeatureCollection",
+    "features": [
+      {
+        "type": "Feature",
+        "properties": {
+          "presence": "native",
+          "origin": "native",
+          "sourceId": "phylacine-1.2",
+          "geometryKind": "expert_polygon"
+        },
+        "geometry": {
+          "type": "Polygon",
+          "coordinates": [
+            [
+              [24, -34.17],
+              [28, -34.17],
+              [28, -33.27],
+              [29, -33.27],
+              [29, -32.38],
+              [30, -32.38],
+              [30, -31.49],
+              [31, -31.49],
+              [31, -29.75],
+              [32, -29.75],
+              [32, -28.89],
+              [33, -28.89],
+              [33, -27.19],
+              [32, -27.19],
+              [32, -25.51],
+              [30, -25.51],
+              [30, -26.34],
+              [29, -26.34],
+              [29, -27.19],
+              [28, -27.19],
+              [28, -29.75],
+              [27, -29.75],
+              [27, -30.62],
+              [26, -30.62],
+              [26, -31.49],
+              [25, -31.49],
+              [25, -32.38],
+              [24, -32.38],
+              [24, -34.17]
+            ]
+          ]
+        }
+      }
+    ]
+  }
+}

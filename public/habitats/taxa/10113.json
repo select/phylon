@@ -1,0 +1,120 @@
+{
+  "schemaVersion": 1,
+  "taxid": 10113,
+  "scientificName": "Praomys daltoni",
+  "primarySource": "phylacine-1.2",
+  "geometryKind": "expert_polygon",
+  "bbox": [-18, 5.37, 27, 17.65],
+  "centroid": [2.01, 10.91],
+  "summary": {
+    "areaKm2": 3713686,
+    "bbox": [-18, 5.37, 27, 17.65],
+    "centroid": [2.01, 10.91],
+    "realms": ["terrestrial"],
+    "realm": "terrestrial",
+    "iucnStatus": null,
+    "quality": "expert"
+  },
+  "provenance": {
+    "sources": [
+      {
+        "sourceId": "phylacine-1.2",
+        "role": "range",
+        "sourceName": "PHYLACINE 1.2.1 (Current Mammal Ranges)",
+        "shortLabel": "PHYLACINE 1.2",
+        "sourceUrl": "https://github.com/MegaPast2Future/PHYLACINE_1.2/blob/master/Data/Ranges/Current/Praomys_daltoni.tif",
+        "license": "CC-BY-4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+        "datasetVersion": "1.2.1",
+        "fetchedAt": "2026-12-14",
+        "matchMethod": "exact_binomial",
+        "externalTaxonKey": "Praomys_daltoni",
+        "matchedName": "Praomys daltoni",
+        "granularity": "96.5 km Behrmann equal-area grid vectorized to WGS84",
+        "citation": "Faurby, S., Davis, M., Pedersen, R. Ø., Schowanek, S. D., Antonelli, A., & Svenning, J.-C. (2018). PHYLACINE 1.2: The Phylogenetic Atlas of Mammal Macroecology. Ecology, 99(11), 2626. [Praomys daltoni; key: Praomys_daltoni]"
+      }
+    ],
+    "method": "96.5 km Behrmann equal-area grid vectorized to WGS84",
+    "updated": "2026-12-14"
+  },
+  "range": {
+    "type": "FeatureCollection",
+    "features": [
+      {
+        "type": "Feature",
+        "properties": {
+          "presence": "native",
+          "origin": "native",
+          "sourceId": "phylacine-1.2",
+          "geometryKind": "expert_polygon"
+        },
+        "geometry": {
+          "type": "Polygon",
+          "coordinates": [
+            [
+              [-18, 13.75],
+              [-17, 13.75],
+              [-17, 11.44],
+              [-16, 11.44],
+              [-16, 10.68],
+              [-15, 10.68],
+              [-15, 9.15],
+              [-14, 9.15],
+              [-14, 7.63],
+              [-7, 7.63],
+              [-7, 6.88],
+              [-4, 6.88],
+              [-4, 6.12],
+              [0, 6.12],
+              [0, 5.37],
+              [2, 5.37],
+              [2, 6.12],
+              [8, 6.12],
+              [8, 6.88],
+              [13, 6.88],
+              [13, 7.63],
+              [23, 7.63],
+              [23, 6.88],
+              [27, 6.88],
+              [27, 10.68],
+              [24, 10.68],
+              [24, 11.44],
+              [22, 11.44],
+              [22, 10.68],
+              [21, 10.68],
+              [21, 11.44],
+              [16, 11.44],
+              [16, 12.21],
+              [12, 12.21],
+              [12, 12.98],
+              [9, 12.98],
+              [9, 13.75],
+              [7, 13.75],
+              [7, 14.52],
+              [5, 14.52],
+              [5, 15.3],
+              [3, 15.3],
+              [3, 16.08],
+              [1, 16.08],
+              [1, 16.86],
+              [0, 16.86],
+              [0, 17.65],
+              [-3, 17.65],
+              [-3, 16.86],
+              [-5, 16.86],
+              [-5, 16.08],
+              [-7, 16.08],
+              [-7, 15.3],
+              [-12, 15.3],
+              [-12, 16.08],
+              [-14, 16.08],
+              [-14, 15.3],
+              [-18, 15.3],
+              [-18, 13.75]
+            ]
+          ]
+        }
+      }
+    ]
+  }
+}

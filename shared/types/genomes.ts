@@ -84,6 +84,8 @@ export const SPECIES_SORT_KEYS = [
   'biomass',
   'body_length',
   'body_volume',
+  'model3d',
+  'geo',
   'accession',
 ] as const
 

@@ -1,0 +1,189 @@
+{
+  "schemaVersion": 1,
+  "taxid": 10102,
+  "scientificName": "Mus setulosus",
+  "primarySource": "phylacine-1.2",
+  "geometryKind": "expert_polygon",
+  "bbox": [-13, -5.91, 42, 10.68],
+  "centroid": [-5.49, 6.71],
+  "summary": {
+    "areaKm2": 1596388,
+    "bbox": [-13, -5.91, 42, 10.68],
+    "centroid": [-5.49, 6.71],
+    "realms": ["terrestrial"],
+    "realm": "terrestrial",
+    "iucnStatus": null,
+    "quality": "expert"
+  },
+  "provenance": {
+    "sources": [
+      {
+        "sourceId": "phylacine-1.2",
+        "role": "range",
+        "sourceName": "PHYLACINE 1.2.1 (Current Mammal Ranges)",
+        "shortLabel": "PHYLACINE 1.2",
+        "sourceUrl": "https://github.com/MegaPast2Future/PHYLACINE_1.2/blob/master/Data/Ranges/Current/Mus_setulosus.tif",
+        "license": "CC-BY-4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+        "datasetVersion": "1.2.1",
+        "fetchedAt": "2026-12-14",
+        "matchMethod": "exact_binomial",
+        "externalTaxonKey": "Mus_setulosus",
+        "matchedName": "Mus setulosus",
+        "granularity": "96.5 km Behrmann equal-area grid vectorized to WGS84",
+        "citation": "Faurby, S., Davis, M., Pedersen, R. Ø., Schowanek, S. D., Antonelli, A., & Svenning, J.-C. (2018). PHYLACINE 1.2: The Phylogenetic Atlas of Mammal Macroecology. Ecology, 99(11), 2626. [Mus setulosus; key: Mus_setulosus]"
+      }
+    ],
+    "method": "96.5 km Behrmann equal-area grid vectorized to WGS84",
+    "updated": "2026-12-14"
+  },
+  "range": {
+    "type": "FeatureCollection",
+    "features": [
+      {
+        "type": "Feature",
+        "properties": {
+          "presence": "native",
+          "origin": "native",
+          "sourceId": "phylacine-1.2",
+          "geometryKind": "expert_polygon"
+        },
+        "geometry": {
+          "type": "MultiPolygon",
+          "coordinates": [
+            [
+              [
+                [-13, 6.88],
+                [-12, 6.88],
+                [-12, 6.12],
+                [-11, 6.12],
+                [-11, 5.37],
+                [-10, 5.37],
+                [-10, 4.61],
+                [-9, 4.61],
+                [-9, 3.86],
+                [-6, 3.86],
+                [-6, 4.61],
+                [0, 4.61],
+                [0, 5.37],
+                [2, 5.37],
+                [2, 8.39],
+                [-8, 8.39],
+                [-8, 9.91],
+                [-10, 9.91],
+                [-10, 9.15],
+                [-12, 9.15],
+                [-12, 7.63],
+                [-13, 7.63],
+                [-13, 6.88]
+              ]
+            ],
+            [
+              [
+                [8, 3.86],
+                [9, 3.86],
+                [9, 2.36],
+                [10, 2.36],
+                [10, 1.6],
+                [11, 1.6],
+                [11, 0.1],
+                [13, 0.1],
+                [13, 0.85],
+                [14, 0.85],
+                [14, 1.6],
+                [15, 1.6],
+                [15, 2.36],
+                [16, 2.36],
+                [16, 3.11],
+                [17, 3.11],
+                [17, 4.61],
+                [16, 4.61],
+                [16, 5.37],
+                [14, 5.37],
+                [14, 6.12],
+                [13, 6.12],
+                [13, 6.88],
+                [12, 6.88],
+                [12, 7.63],
+                [10, 7.63],
+                [10, 6.88],
+                [9, 6.88],
+                [9, 5.37],
+                [8, 5.37],
+                [8, 3.86]
+              ]
+            ],
+            [
+              [
+                [13, -5.91],
+                [14, -5.91],
+                [14, -5.16],
+                [13, -5.16],
+                [13, -5.91]
+              ]
+            ],
+            [
+              [
+                [20, 5.37],
+                [21, 5.37],
+                [21, 6.12],
+                [20, 6.12],
+                [20, 5.37]
+              ]
+            ],
+            [
+              [
+                [26, 0.85],
+                [27, 0.85],
+                [27, 1.6],
+                [26, 1.6],
+                [26, 0.85]
+              ]
+            ],
+            [
+              [
+                [26, 2.36],
+                [27, 2.36],
+                [27, 3.11],
+                [26, 3.11],
+                [26, 2.36]
+              ]
+            ],
+            [
+              [
+                [29, 3.86],
+                [30, 3.86],
+                [30, 4.61],
+                [29, 4.61],
+                [29, 3.86]
+              ]
+            ],
+            [
+              [
+                [34, 7.63],
+                [35, 7.63],
+                [35, 6.12],
+                [36, 6.12],
+                [36, 5.37],
+                [38, 5.37],
+                [38, 6.12],
+                [39, 6.12],
+                [39, 6.88],
+                [42, 6.88],
+                [42, 9.15],
+                [41, 9.15],
+                [41, 9.91],
+                [39, 9.91],
+                [39, 10.68],
+                [35, 10.68],
+                [35, 9.15],
+                [34, 9.15],
+                [34, 7.63]
+              ]
+            ]
+          ]
+        }
+      }
+    ]
+  }
+}

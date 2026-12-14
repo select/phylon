@@ -1,0 +1,90 @@
+{
+  "schemaVersion": 1,
+  "taxid": 270774,
+  "scientificName": "Phyllonycteris poeyi",
+  "primarySource": "phylacine-1.2",
+  "geometryKind": "expert_polygon",
+  "bbox": [-85, 16.86, -68, 23.26],
+  "centroid": [-76.48, 20.38],
+  "summary": {
+    "areaKm2": 482898,
+    "bbox": [-85, 16.86, -68, 23.26],
+    "centroid": [-76.48, 20.38],
+    "realms": ["terrestrial"],
+    "realm": "terrestrial",
+    "iucnStatus": null,
+    "quality": "expert"
+  },
+  "provenance": {
+    "sources": [
+      {
+        "sourceId": "phylacine-1.2",
+        "role": "range",
+        "sourceName": "PHYLACINE 1.2.1 (Current Mammal Ranges)",
+        "shortLabel": "PHYLACINE 1.2",
+        "sourceUrl": "https://github.com/MegaPast2Future/PHYLACINE_1.2/blob/master/Data/Ranges/Current/Phyllonycteris_poeyi.tif",
+        "license": "CC-BY-4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+        "datasetVersion": "1.2.1",
+        "fetchedAt": "2026-12-14",
+        "matchMethod": "exact_binomial",
+        "externalTaxonKey": "Phyllonycteris_poeyi",
+        "matchedName": "Phyllonycteris poeyi",
+        "granularity": "96.5 km Behrmann equal-area grid vectorized to WGS84",
+        "citation": "Faurby, S., Davis, M., Pedersen, R. Ø., Schowanek, S. D., Antonelli, A., & Svenning, J.-C. (2018). PHYLACINE 1.2: The Phylogenetic Atlas of Mammal Macroecology. Ecology, 99(11), 2626. [Phyllonycteris poeyi; key: Phyllonycteris_poeyi]"
+      }
+    ],
+    "method": "96.5 km Behrmann equal-area grid vectorized to WGS84",
+    "updated": "2026-12-14"
+  },
+  "range": {
+    "type": "FeatureCollection",
+    "features": [
+      {
+        "type": "Feature",
+        "properties": {
+          "presence": "native",
+          "origin": "native",
+          "sourceId": "phylacine-1.2",
+          "geometryKind": "expert_polygon"
+        },
+        "geometry": {
+          "type": "Polygon",
+          "coordinates": [
+            [
+              [-85, 20.83],
+              [-82, 20.83],
+              [-82, 21.64],
+              [-81, 21.64],
+              [-81, 20.83],
+              [-79, 20.83],
+              [-79, 20.03],
+              [-78, 20.03],
+              [-78, 19.23],
+              [-75, 19.23],
+              [-75, 17.65],
+              [-72, 17.65],
+              [-72, 16.86],
+              [-71, 16.86],
+              [-71, 17.65],
+              [-68, 17.65],
+              [-68, 19.23],
+              [-69, 19.23],
+              [-69, 20.03],
+              [-74, 20.03],
+              [-74, 20.83],
+              [-75, 20.83],
+              [-75, 21.64],
+              [-77, 21.64],
+              [-77, 22.45],
+              [-79, 22.45],
+              [-79, 23.26],
+              [-85, 23.26],
+              [-85, 20.83]
+            ]
+          ]
+        }
+      }
+    ]
+  }
+}

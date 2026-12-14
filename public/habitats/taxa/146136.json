@@ -1,0 +1,80 @@
+{
+  "schemaVersion": 1,
+  "taxid": 146136,
+  "scientificName": "Eospalax rothschildi",
+  "primarySource": "phylacine-1.2",
+  "geometryKind": "expert_polygon",
+  "bbox": [103, 29.12, 113, 35.34],
+  "centroid": [107.95, 32.91],
+  "summary": {
+    "areaKm2": 380240,
+    "bbox": [103, 29.12, 113, 35.34],
+    "centroid": [107.95, 32.91],
+    "realms": ["terrestrial"],
+    "realm": "terrestrial",
+    "iucnStatus": null,
+    "quality": "expert"
+  },
+  "provenance": {
+    "sources": [
+      {
+        "sourceId": "phylacine-1.2",
+        "role": "range",
+        "sourceName": "PHYLACINE 1.2.1 (Current Mammal Ranges)",
+        "shortLabel": "PHYLACINE 1.2",
+        "sourceUrl": "https://github.com/MegaPast2Future/PHYLACINE_1.2/blob/master/Data/Ranges/Current/Eospalax_rothschildi.tif",
+        "license": "CC-BY-4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+        "datasetVersion": "1.2.1",
+        "fetchedAt": "2026-12-14",
+        "matchMethod": "exact_binomial",
+        "externalTaxonKey": "Eospalax_rothschildi",
+        "matchedName": "Eospalax rothschildi",
+        "granularity": "96.5 km Behrmann equal-area grid vectorized to WGS84",
+        "citation": "Faurby, S., Davis, M., Pedersen, R. Ø., Schowanek, S. D., Antonelli, A., & Svenning, J.-C. (2018). PHYLACINE 1.2: The Phylogenetic Atlas of Mammal Macroecology. Ecology, 99(11), 2626. [Eospalax rothschildi; key: Eospalax_rothschildi]"
+      }
+    ],
+    "method": "96.5 km Behrmann equal-area grid vectorized to WGS84",
+    "updated": "2026-12-14"
+  },
+  "range": {
+    "type": "FeatureCollection",
+    "features": [
+      {
+        "type": "Feature",
+        "properties": {
+          "presence": "native",
+          "origin": "native",
+          "sourceId": "phylacine-1.2",
+          "geometryKind": "expert_polygon"
+        },
+        "geometry": {
+          "type": "Polygon",
+          "coordinates": [
+            [
+              [103, 32.62],
+              [104, 32.62],
+              [104, 31.74],
+              [107, 31.74],
+              [107, 30.86],
+              [108, 30.86],
+              [108, 29.99],
+              [110, 29.99],
+              [110, 29.12],
+              [111, 29.12],
+              [111, 31.74],
+              [112, 31.74],
+              [112, 32.62],
+              [113, 32.62],
+              [113, 34.42],
+              [108, 34.42],
+              [108, 35.34],
+              [103, 35.34],
+              [103, 32.62]
+            ]
+          ]
+        }
+      }
+    ]
+  }
+}

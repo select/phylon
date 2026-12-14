@@ -33,6 +33,8 @@ import {
   useTreeSimplified,
   useTreeViewMode,
 } from '~/composables/useSpeciesTree'
+import { TAXA_MODELS } from '~/utils/taxaModels'
+import { useHabitatManifest } from '~/composables/useSpeciesHabitat'
 import { formatGtC } from '~/utils/biomass'
 import {
   TAXON_ICON_BY_TAXID,
@@ -241,6 +243,8 @@ type TableColumnKey =
   | 'biomass'
   | 'body_length'
   | 'body_volume'
+  | 'model3d'
+  | 'geo'
 
 const TABLE_COLUMNS: Array<{
   key: TableColumnKey
@@ -258,7 +262,23 @@ const TABLE_COLUMNS: Array<{
   { key: 'biomass', label: 'Biomass', icon: 'i-mdi-sprout-outline' },
   { key: 'body_length', label: 'Body Length', icon: 'i-mdi-ruler' },
   { key: 'body_volume', label: 'Volume', icon: 'i-mdi-cube-outline' },
+  { key: 'model3d', label: '3D', icon: 'i-carbon-cube' },
+  { key: 'geo', label: 'Geo', icon: 'i-carbon-earth' },
 ]
+
+function getRow3dModel(row: SpeciesRow) {
+  return TAXA_MODELS[row.species_taxid] ?? null
+}
+
+const habitatManifest = useHabitatManifest()
+
+function getRowHabitatSource(row: SpeciesRow): string | null {
+  const m = habitatManifest.value
+  if (!m) return null
+  const entry = m.entries[String(row.species_taxid)]
+  if (!entry) return null
+  return m.sources[entry[0]] ?? 'habitat'
+}
 
 const hiddenColumns = useLocalStorage<TableColumnKey[]>('tol-hidden-columns-v2', ['assembly', 'gc'])
 const notNullColumns = ref<TableColumnKey[]>([])
@@ -306,6 +326,8 @@ const COLUMN_MIN_WIDTH: Record<TableColumnKey, number> = {
   biomass: 128,
   body_length: 128,
   body_volume: 128,
+  model3d: 68,
+  geo: 68,
 }
 
 const AUTO_HIDE_ORDER: readonly TableColumnKey[] = ['family', 'phylum', 'domain']
@@ -1607,6 +1629,34 @@ const COMPOSITION_LEGEND: {
                       />
                     </button>
                   </th>
+                  <th v-if="isColumnVisible('model3d')" class="n-th w-16 pr-3 text-center">
+                    <button
+                      type="button"
+                      class="inline-flex cursor-pointer items-center gap-1 hover:text-theme-text"
+                      @click="toggleColumnSort('model3d')"
+                    >
+                      <span class="i-carbon-cube" />3D
+                      <span
+                        v-if="sort === 'model3d'"
+                        :class="dir === 'asc' ? 'i-carbon-arrow-up' : 'i-carbon-arrow-down'"
+                        class="text-[10px] text-theme-text"
+                      />
+                    </button>
+                  </th>
+                  <th v-if="isColumnVisible('geo')" class="n-th w-16 pr-3 text-center">
+                    <button
+                      type="button"
+                      class="inline-flex cursor-pointer items-center gap-1 hover:text-theme-text"
+                      @click="toggleColumnSort('geo')"
+                    >
+                      <span class="i-carbon-earth" />Geo
+                      <span
+                        v-if="sort === 'geo'"
+                        :class="dir === 'asc' ? 'i-carbon-arrow-up' : 'i-carbon-arrow-down'"
+                        class="text-[10px] text-theme-text"
+                      />
+                    </button>
+                  </th>
                 </tr>
               </thead>
               <tbody>
@@ -1806,6 +1856,26 @@ const COMPOSITION_LEGEND: {
                           />
                         </div>
                       </div>
+                      <span v-else class="text-xs text-theme-textmuted">—</span>
+                    </td>
+                    <td v-if="isColumnVisible('model3d')" class="n-td pr-3 text-center">
+                      <span
+                        v-if="getRow3dModel(slot.row)"
+                        class="inline-flex items-center justify-center text-theme-text"
+                        :title="`3D model: ${getRow3dModel(slot.row)!.title}`"
+                      >
+                        <span class="i-carbon-cube size-3.5" aria-hidden="true" />
+                      </span>
+                      <span v-else class="text-xs text-theme-textmuted">—</span>
+                    </td>
+                    <td v-if="isColumnVisible('geo')" class="n-td pr-3 text-center">
+                      <span
+                        v-if="getRowHabitatSource(slot.row)"
+                        class="inline-flex items-center justify-center text-theme-text"
+                        :title="`Habitat map (${getRowHabitatSource(slot.row)})`"
+                      >
+                        <span class="i-carbon-earth size-3.5" aria-hidden="true" />
+                      </span>
                       <span v-else class="text-xs text-theme-textmuted">—</span>
                     </td>
                   </template>

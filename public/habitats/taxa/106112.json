@@ -1,0 +1,96 @@
+{
+  "schemaVersion": 1,
+  "taxid": 106112,
+  "scientificName": "Akodon montensis",
+  "primarySource": "phylacine-1.2",
+  "geometryKind": "expert_polygon",
+  "bbox": [-59, -30.62, -42, -18.22],
+  "centroid": [-50.84, -24.36],
+  "summary": {
+    "areaKm2": 1364999,
+    "bbox": [-59, -30.62, -42, -18.22],
+    "centroid": [-50.84, -24.36],
+    "realms": ["terrestrial"],
+    "realm": "terrestrial",
+    "iucnStatus": null,
+    "quality": "expert"
+  },
+  "provenance": {
+    "sources": [
+      {
+        "sourceId": "phylacine-1.2",
+        "role": "range",
+        "sourceName": "PHYLACINE 1.2.1 (Current Mammal Ranges)",
+        "shortLabel": "PHYLACINE 1.2",
+        "sourceUrl": "https://github.com/MegaPast2Future/PHYLACINE_1.2/blob/master/Data/Ranges/Current/Akodon_montensis.tif",
+        "license": "CC-BY-4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+        "datasetVersion": "1.2.1",
+        "fetchedAt": "2026-12-14",
+        "matchMethod": "exact_binomial",
+        "externalTaxonKey": "Akodon_montensis",
+        "matchedName": "Akodon montensis",
+        "granularity": "96.5 km Behrmann equal-area grid vectorized to WGS84",
+        "citation": "Faurby, S., Davis, M., Pedersen, R. Ø., Schowanek, S. D., Antonelli, A., & Svenning, J.-C. (2018). PHYLACINE 1.2: The Phylogenetic Atlas of Mammal Macroecology. Ecology, 99(11), 2626. [Akodon montensis; key: Akodon_montensis]"
+      }
+    ],
+    "method": "96.5 km Behrmann equal-area grid vectorized to WGS84",
+    "updated": "2026-12-14"
+  },
+  "range": {
+    "type": "FeatureCollection",
+    "features": [
+      {
+        "type": "Feature",
+        "properties": {
+          "presence": "native",
+          "origin": "native",
+          "sourceId": "phylacine-1.2",
+          "geometryKind": "expert_polygon"
+        },
+        "geometry": {
+          "type": "Polygon",
+          "coordinates": [
+            [
+              [-59, -28.03],
+              [-56, -28.03],
+              [-56, -29.75],
+              [-54, -29.75],
+              [-54, -30.62],
+              [-50, -30.62],
+              [-50, -29.75],
+              [-49, -29.75],
+              [-49, -28.89],
+              [-48, -28.89],
+              [-48, -25.51],
+              [-47, -25.51],
+              [-47, -24.68],
+              [-45, -24.68],
+              [-45, -23.86],
+              [-44, -23.86],
+              [-44, -23.04],
+              [-42, -23.04],
+              [-42, -19.81],
+              [-43, -19.81],
+              [-43, -18.22],
+              [-45, -18.22],
+              [-45, -19.81],
+              [-46, -19.81],
+              [-46, -19.02],
+              [-47, -19.02],
+              [-47, -19.81],
+              [-53, -19.81],
+              [-53, -20.61],
+              [-54, -20.61],
+              [-54, -21.42],
+              [-57, -21.42],
+              [-57, -24.68],
+              [-59, -24.68],
+              [-59, -28.03]
+            ]
+          ]
+        }
+      }
+    ]
+  }
+}

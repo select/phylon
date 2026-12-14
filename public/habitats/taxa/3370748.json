@@ -1,0 +1,108 @@
+{
+  "schemaVersion": 1,
+  "taxid": 3370748,
+  "scientificName": "Rhogeessa minutilla",
+  "primarySource": "phylacine-1.2",
+  "geometryKind": "expert_polygon",
+  "bbox": [-77, 0.85, -60, 12.98],
+  "centroid": [-69.06, 8.15],
+  "summary": {
+    "areaKm2": 1002734,
+    "bbox": [-77, 0.85, -60, 12.98],
+    "centroid": [-69.06, 8.15],
+    "realms": ["terrestrial"],
+    "realm": "terrestrial",
+    "iucnStatus": null,
+    "quality": "expert"
+  },
+  "provenance": {
+    "sources": [
+      {
+        "sourceId": "phylacine-1.2",
+        "role": "range",
+        "sourceName": "PHYLACINE 1.2.1 (Current Mammal Ranges)",
+        "shortLabel": "PHYLACINE 1.2",
+        "sourceUrl": "https://github.com/MegaPast2Future/PHYLACINE_1.2/blob/master/Data/Ranges/Current/Rhogeessa_minutilla.tif",
+        "license": "CC-BY-4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+        "datasetVersion": "1.2.1",
+        "fetchedAt": "2026-12-14",
+        "matchMethod": "exact_binomial",
+        "externalTaxonKey": "Rhogeessa_minutilla",
+        "matchedName": "Rhogeessa minutilla",
+        "granularity": "96.5 km Behrmann equal-area grid vectorized to WGS84",
+        "citation": "Faurby, S., Davis, M., Pedersen, R. Ø., Schowanek, S. D., Antonelli, A., & Svenning, J.-C. (2018). PHYLACINE 1.2: The Phylogenetic Atlas of Mammal Macroecology. Ecology, 99(11), 2626. [Rhogeessa minutilla; key: Rhogeessa_minutilla]"
+      }
+    ],
+    "method": "96.5 km Behrmann equal-area grid vectorized to WGS84",
+    "updated": "2026-12-14"
+  },
+  "range": {
+    "type": "FeatureCollection",
+    "features": [
+      {
+        "type": "Feature",
+        "properties": {
+          "presence": "native",
+          "origin": "native",
+          "sourceId": "phylacine-1.2",
+          "geometryKind": "expert_polygon"
+        },
+        "geometry": {
+          "type": "Polygon",
+          "coordinates": [
+            [
+              [-77, 0.85],
+              [-76, 0.85],
+              [-76, 1.6],
+              [-75, 1.6],
+              [-75, 2.36],
+              [-74, 2.36],
+              [-74, 3.86],
+              [-73, 3.86],
+              [-73, 5.37],
+              [-72, 5.37],
+              [-72, 6.88],
+              [-71, 6.88],
+              [-71, 6.12],
+              [-70, 6.12],
+              [-70, 5.37],
+              [-69, 5.37],
+              [-69, 6.12],
+              [-66, 6.12],
+              [-66, 6.88],
+              [-62, 6.88],
+              [-62, 7.63],
+              [-60, 7.63],
+              [-60, 9.91],
+              [-61, 9.91],
+              [-61, 10.68],
+              [-62, 10.68],
+              [-62, 11.44],
+              [-65, 11.44],
+              [-65, 10.68],
+              [-68, 10.68],
+              [-68, 11.44],
+              [-69, 11.44],
+              [-69, 12.21],
+              [-71, 12.21],
+              [-71, 12.98],
+              [-72, 12.98],
+              [-72, 12.21],
+              [-73, 12.21],
+              [-73, 11.44],
+              [-74, 11.44],
+              [-74, 7.63],
+              [-75, 7.63],
+              [-75, 5.37],
+              [-76, 5.37],
+              [-76, 3.11],
+              [-77, 3.11],
+              [-77, 0.85]
+            ]
+          ]
+        }
+      }
+    ]
+  }
+}

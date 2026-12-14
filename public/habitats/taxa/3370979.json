@@ -1,0 +1,77 @@
+{
+  "schemaVersion": 1,
+  "taxid": 3370979,
+  "scientificName": "Abditomys latidens",
+  "primarySource": "phylacine-1.2",
+  "geometryKind": "expert_polygon",
+  "bbox": [120, 13.75, 122, 17.65],
+  "centroid": [121, 16.87],
+  "summary": {
+    "areaKm2": 46385,
+    "bbox": [120, 13.75, 122, 17.65],
+    "centroid": [121, 16.87],
+    "realms": ["terrestrial"],
+    "realm": "terrestrial",
+    "iucnStatus": null,
+    "quality": "expert"
+  },
+  "provenance": {
+    "sources": [
+      {
+        "sourceId": "phylacine-1.2",
+        "role": "range",
+        "sourceName": "PHYLACINE 1.2.1 (Current Mammal Ranges)",
+        "shortLabel": "PHYLACINE 1.2",
+        "sourceUrl": "https://github.com/MegaPast2Future/PHYLACINE_1.2/blob/master/Data/Ranges/Current/Abditomys_latidens.tif",
+        "license": "CC-BY-4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+        "datasetVersion": "1.2.1",
+        "fetchedAt": "2026-12-14",
+        "matchMethod": "exact_binomial",
+        "externalTaxonKey": "Abditomys_latidens",
+        "matchedName": "Abditomys latidens",
+        "granularity": "96.5 km Behrmann equal-area grid vectorized to WGS84",
+        "citation": "Faurby, S., Davis, M., Pedersen, R. Ø., Schowanek, S. D., Antonelli, A., & Svenning, J.-C. (2018). PHYLACINE 1.2: The Phylogenetic Atlas of Mammal Macroecology. Ecology, 99(11), 2626. [Abditomys latidens; key: Abditomys_latidens]"
+      }
+    ],
+    "method": "96.5 km Behrmann equal-area grid vectorized to WGS84",
+    "updated": "2026-12-14"
+  },
+  "range": {
+    "type": "FeatureCollection",
+    "features": [
+      {
+        "type": "Feature",
+        "properties": {
+          "presence": "native",
+          "origin": "native",
+          "sourceId": "phylacine-1.2",
+          "geometryKind": "expert_polygon"
+        },
+        "geometry": {
+          "type": "MultiPolygon",
+          "coordinates": [
+            [
+              [
+                [120, 16.08],
+                [122, 16.08],
+                [122, 17.65],
+                [120, 17.65],
+                [120, 16.08]
+              ]
+            ],
+            [
+              [
+                [121, 13.75],
+                [122, 13.75],
+                [122, 14.52],
+                [121, 14.52],
+                [121, 13.75]
+              ]
+            ]
+          ]
+        }
+      }
+    ]
+  }
+}

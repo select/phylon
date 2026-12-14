@@ -1,0 +1,92 @@
+{
+  "schemaVersion": 1,
+  "taxid": 511843,
+  "scientificName": "Nephelomys keaysi",
+  "primarySource": "phylacine-1.2",
+  "geometryKind": "expert_polygon",
+  "bbox": [-72, -19.02, -63, -12],
+  "centroid": [-67.83, -15.47],
+  "summary": {
+    "areaKm2": 213306,
+    "bbox": [-72, -19.02, -63, -12],
+    "centroid": [-67.83, -15.47],
+    "realms": ["terrestrial"],
+    "realm": "terrestrial",
+    "iucnStatus": null,
+    "quality": "expert"
+  },
+  "provenance": {
+    "sources": [
+      {
+        "sourceId": "phylacine-1.2",
+        "role": "range",
+        "sourceName": "PHYLACINE 1.2.1 (Current Mammal Ranges)",
+        "shortLabel": "PHYLACINE 1.2",
+        "sourceUrl": "https://github.com/MegaPast2Future/PHYLACINE_1.2/blob/master/Data/Ranges/Current/Nephelomys_keaysi.tif",
+        "license": "CC-BY-4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+        "datasetVersion": "1.2.1",
+        "fetchedAt": "2026-12-14",
+        "matchMethod": "exact_binomial",
+        "externalTaxonKey": "Nephelomys_keaysi",
+        "matchedName": "Nephelomys keaysi",
+        "granularity": "96.5 km Behrmann equal-area grid vectorized to WGS84",
+        "citation": "Faurby, S., Davis, M., Pedersen, R. Ø., Schowanek, S. D., Antonelli, A., & Svenning, J.-C. (2018). PHYLACINE 1.2: The Phylogenetic Atlas of Mammal Macroecology. Ecology, 99(11), 2626. [Nephelomys keaysi; key: Nephelomys_keaysi]"
+      }
+    ],
+    "method": "96.5 km Behrmann equal-area grid vectorized to WGS84",
+    "updated": "2026-12-14"
+  },
+  "range": {
+    "type": "FeatureCollection",
+    "features": [
+      {
+        "type": "Feature",
+        "properties": {
+          "presence": "native",
+          "origin": "native",
+          "sourceId": "phylacine-1.2",
+          "geometryKind": "expert_polygon"
+        },
+        "geometry": {
+          "type": "Polygon",
+          "coordinates": [
+            [
+              [-72, -13.54],
+              [-71, -13.54],
+              [-71, -14.31],
+              [-70, -14.31],
+              [-70, -15.09],
+              [-69, -15.09],
+              [-69, -16.65],
+              [-68, -16.65],
+              [-68, -17.43],
+              [-66, -17.43],
+              [-66, -18.22],
+              [-65, -18.22],
+              [-65, -19.02],
+              [-64, -19.02],
+              [-64, -18.22],
+              [-63, -18.22],
+              [-63, -17.43],
+              [-64, -17.43],
+              [-64, -16.65],
+              [-66, -16.65],
+              [-66, -15.87],
+              [-67, -15.87],
+              [-67, -15.09],
+              [-68, -15.09],
+              [-68, -13.54],
+              [-69, -13.54],
+              [-69, -12.77],
+              [-70, -12.77],
+              [-70, -12],
+              [-72, -12],
+              [-72, -13.54]
+            ]
+          ]
+        }
+      }
+    ]
+  }
+}

@@ -1,0 +1,76 @@
+{
+  "schemaVersion": 1,
+  "taxid": 3370466,
+  "scientificName": "Otomys cuanzensis",
+  "primarySource": "phylacine-1.2",
+  "geometryKind": "expert_polygon",
+  "bbox": [14, -12.77, 18, -6.67],
+  "centroid": [15.95, -9.99],
+  "summary": {
+    "areaKm2": 204378,
+    "bbox": [14, -12.77, 18, -6.67],
+    "centroid": [15.95, -9.99],
+    "realms": ["terrestrial"],
+    "realm": "terrestrial",
+    "iucnStatus": null,
+    "quality": "expert"
+  },
+  "provenance": {
+    "sources": [
+      {
+        "sourceId": "phylacine-1.2",
+        "role": "range",
+        "sourceName": "PHYLACINE 1.2.1 (Current Mammal Ranges)",
+        "shortLabel": "PHYLACINE 1.2",
+        "sourceUrl": "https://github.com/MegaPast2Future/PHYLACINE_1.2/blob/master/Data/Ranges/Current/Otomys_cuanzensis.tif",
+        "license": "CC-BY-4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+        "datasetVersion": "1.2.1",
+        "fetchedAt": "2026-12-14",
+        "matchMethod": "exact_binomial",
+        "externalTaxonKey": "Otomys_cuanzensis",
+        "matchedName": "Otomys cuanzensis",
+        "granularity": "96.5 km Behrmann equal-area grid vectorized to WGS84",
+        "citation": "Faurby, S., Davis, M., Pedersen, R. Ø., Schowanek, S. D., Antonelli, A., & Svenning, J.-C. (2018). PHYLACINE 1.2: The Phylogenetic Atlas of Mammal Macroecology. Ecology, 99(11), 2626. [Otomys cuanzensis; key: Otomys_cuanzensis]"
+      }
+    ],
+    "method": "96.5 km Behrmann equal-area grid vectorized to WGS84",
+    "updated": "2026-12-14"
+  },
+  "range": {
+    "type": "FeatureCollection",
+    "features": [
+      {
+        "type": "Feature",
+        "properties": {
+          "presence": "native",
+          "origin": "native",
+          "sourceId": "phylacine-1.2",
+          "geometryKind": "expert_polygon"
+        },
+        "geometry": {
+          "type": "Polygon",
+          "coordinates": [
+            [
+              [14, -12.77],
+              [16, -12.77],
+              [16, -12],
+              [17, -12],
+              [17, -11.23],
+              [18, -11.23],
+              [18, -8.18],
+              [17, -8.18],
+              [17, -7.43],
+              [16, -7.43],
+              [16, -6.67],
+              [15, -6.67],
+              [15, -9.7],
+              [14, -9.7],
+              [14, -12.77]
+            ]
+          ]
+        }
+      }
+    ]
+  }
+}

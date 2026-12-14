@@ -1,0 +1,131 @@
+{
+  "schemaVersion": 1,
+  "taxid": 294650,
+  "scientificName": "Laephotis wintoni",
+  "primarySource": "phylacine-1.2",
+  "geometryKind": "expert_polygon",
+  "bbox": [25, -30.62, 40, 9.15],
+  "centroid": [33.38, -5.03],
+  "summary": {
+    "areaKm2": 2413625,
+    "bbox": [25, -30.62, 40, 9.15],
+    "centroid": [33.38, -5.03],
+    "realms": ["terrestrial"],
+    "realm": "terrestrial",
+    "iucnStatus": null,
+    "quality": "expert"
+  },
+  "provenance": {
+    "sources": [
+      {
+        "sourceId": "phylacine-1.2",
+        "role": "range",
+        "sourceName": "PHYLACINE 1.2.1 (Current Mammal Ranges)",
+        "shortLabel": "PHYLACINE 1.2",
+        "sourceUrl": "https://github.com/MegaPast2Future/PHYLACINE_1.2/blob/master/Data/Ranges/Current/Laephotis_wintoni.tif",
+        "license": "CC-BY-4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+        "datasetVersion": "1.2.1",
+        "fetchedAt": "2026-12-14",
+        "matchMethod": "exact_binomial",
+        "externalTaxonKey": "Laephotis_wintoni",
+        "matchedName": "Laephotis wintoni",
+        "granularity": "96.5 km Behrmann equal-area grid vectorized to WGS84",
+        "citation": "Faurby, S., Davis, M., Pedersen, R. Ø., Schowanek, S. D., Antonelli, A., & Svenning, J.-C. (2018). PHYLACINE 1.2: The Phylogenetic Atlas of Mammal Macroecology. Ecology, 99(11), 2626. [Laephotis wintoni; key: Laephotis_wintoni]"
+      }
+    ],
+    "method": "96.5 km Behrmann equal-area grid vectorized to WGS84",
+    "updated": "2026-12-14"
+  },
+  "range": {
+    "type": "FeatureCollection",
+    "features": [
+      {
+        "type": "Feature",
+        "properties": {
+          "presence": "native",
+          "origin": "native",
+          "sourceId": "phylacine-1.2",
+          "geometryKind": "expert_polygon"
+        },
+        "geometry": {
+          "type": "MultiPolygon",
+          "coordinates": [
+            [
+              [
+                [25, -18.22],
+                [27, -18.22],
+                [27, -17.43],
+                [28, -17.43],
+                [28, -16.65],
+                [30, -16.65],
+                [30, -15.87],
+                [31, -15.87],
+                [31, -15.09],
+                [32, -15.09],
+                [32, -14.31],
+                [33, -14.31],
+                [33, -13.54],
+                [34, -13.54],
+                [34, -12],
+                [35, -12],
+                [35, -10.47],
+                [36, -10.47],
+                [36, -9.7],
+                [37, -9.7],
+                [37, -8.18],
+                [38, -8.18],
+                [38, -6.67],
+                [39, -6.67],
+                [39, -3.65],
+                [38, -3.65],
+                [38, -2.15],
+                [39, -2.15],
+                [39, 3.11],
+                [40, 3.11],
+                [40, 9.15],
+                [38, 9.15],
+                [38, 8.39],
+                [36, 8.39],
+                [36, 7.63],
+                [35, 7.63],
+                [35, 5.37],
+                [34, 5.37],
+                [34, 3.86],
+                [33, 3.86],
+                [33, 1.6],
+                [32, 1.6],
+                [32, 0.1],
+                [31, 0.1],
+                [31, -2.9],
+                [30, -2.9],
+                [30, -5.16],
+                [29, -5.16],
+                [29, -7.43],
+                [28, -7.43],
+                [28, -9.7],
+                [27, -9.7],
+                [27, -12],
+                [26, -12],
+                [26, -13.54],
+                [25, -13.54],
+                [25, -18.22]
+              ]
+            ],
+            [
+              [
+                [28, -30.62],
+                [31, -30.62],
+                [31, -28.89],
+                [30, -28.89],
+                [30, -28.03],
+                [28, -28.03],
+                [28, -30.62]
+              ]
+            ]
+          ]
+        }
+      }
+    ]
+  }
+}

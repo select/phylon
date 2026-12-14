@@ -1,0 +1,104 @@
+{
+  "schemaVersion": 1,
+  "taxid": 107279,
+  "scientificName": "Petromyscus collinus",
+  "primarySource": "phylacine-1.2",
+  "geometryKind": "expert_polygon",
+  "bbox": [12, -34.17, 24, -14.31],
+  "centroid": [17.81, -25.99],
+  "summary": {
+    "areaKm2": 817039,
+    "bbox": [12, -34.17, 24, -14.31],
+    "centroid": [17.81, -25.99],
+    "realms": ["terrestrial"],
+    "realm": "terrestrial",
+    "iucnStatus": null,
+    "quality": "expert"
+  },
+  "provenance": {
+    "sources": [
+      {
+        "sourceId": "phylacine-1.2",
+        "role": "range",
+        "sourceName": "PHYLACINE 1.2.1 (Current Mammal Ranges)",
+        "shortLabel": "PHYLACINE 1.2",
+        "sourceUrl": "https://github.com/MegaPast2Future/PHYLACINE_1.2/blob/master/Data/Ranges/Current/Petromyscus_collinus.tif",
+        "license": "CC-BY-4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+        "datasetVersion": "1.2.1",
+        "fetchedAt": "2026-12-14",
+        "matchMethod": "exact_binomial",
+        "externalTaxonKey": "Petromyscus_collinus",
+        "matchedName": "Petromyscus collinus",
+        "granularity": "96.5 km Behrmann equal-area grid vectorized to WGS84",
+        "citation": "Faurby, S., Davis, M., Pedersen, R. Ø., Schowanek, S. D., Antonelli, A., & Svenning, J.-C. (2018). PHYLACINE 1.2: The Phylogenetic Atlas of Mammal Macroecology. Ecology, 99(11), 2626. [Petromyscus collinus; key: Petromyscus_collinus]"
+      }
+    ],
+    "method": "96.5 km Behrmann equal-area grid vectorized to WGS84",
+    "updated": "2026-12-14"
+  },
+  "range": {
+    "type": "FeatureCollection",
+    "features": [
+      {
+        "type": "Feature",
+        "properties": {
+          "presence": "native",
+          "origin": "native",
+          "sourceId": "phylacine-1.2",
+          "geometryKind": "expert_polygon"
+        },
+        "geometry": {
+          "type": "Polygon",
+          "coordinates": [
+            [
+              [12, -19.81],
+              [13, -19.81],
+              [13, -21.42],
+              [14, -21.42],
+              [14, -23.86],
+              [15, -23.86],
+              [15, -24.68],
+              [16, -24.68],
+              [16, -28.89],
+              [17, -28.89],
+              [17, -30.62],
+              [18, -30.62],
+              [18, -31.49],
+              [19, -31.49],
+              [19, -33.27],
+              [20, -33.27],
+              [20, -34.17],
+              [23, -34.17],
+              [23, -32.38],
+              [24, -32.38],
+              [24, -29.75],
+              [23, -29.75],
+              [23, -28.89],
+              [22, -28.89],
+              [22, -28.03],
+              [21, -28.03],
+              [21, -27.19],
+              [20, -27.19],
+              [20, -26.34],
+              [19, -26.34],
+              [19, -24.68],
+              [18, -24.68],
+              [18, -22.22],
+              [17, -22.22],
+              [17, -19.81],
+              [15, -19.81],
+              [15, -18.22],
+              [14, -18.22],
+              [14, -15.87],
+              [13, -15.87],
+              [13, -14.31],
+              [12, -14.31],
+              [12, -19.81]
+            ]
+          ]
+        }
+      }
+    ]
+  }
+}

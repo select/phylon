@@ -1,0 +1,76 @@
+{
+  "schemaVersion": 1,
+  "taxid": 175813,
+  "scientificName": "Wyulda squamicaudata",
+  "primarySource": "phylacine-1.2",
+  "geometryKind": "expert_polygon",
+  "bbox": [123, -17.43, 129, -13.54],
+  "centroid": [125.98, -15.63],
+  "summary": {
+    "areaKm2": 194646,
+    "bbox": [123, -17.43, 129, -13.54],
+    "centroid": [125.98, -15.63],
+    "realms": ["terrestrial"],
+    "realm": "terrestrial",
+    "iucnStatus": null,
+    "quality": "expert"
+  },
+  "provenance": {
+    "sources": [
+      {
+        "sourceId": "phylacine-1.2",
+        "role": "range",
+        "sourceName": "PHYLACINE 1.2.1 (Current Mammal Ranges)",
+        "shortLabel": "PHYLACINE 1.2",
+        "sourceUrl": "https://github.com/MegaPast2Future/PHYLACINE_1.2/blob/master/Data/Ranges/Current/Wyulda_squamicaudata.tif",
+        "license": "CC-BY-4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+        "datasetVersion": "1.2.1",
+        "fetchedAt": "2026-12-14",
+        "matchMethod": "exact_binomial",
+        "externalTaxonKey": "Wyulda_squamicaudata",
+        "matchedName": "Wyulda squamicaudata",
+        "granularity": "96.5 km Behrmann equal-area grid vectorized to WGS84",
+        "citation": "Faurby, S., Davis, M., Pedersen, R. Ø., Schowanek, S. D., Antonelli, A., & Svenning, J.-C. (2018). PHYLACINE 1.2: The Phylogenetic Atlas of Mammal Macroecology. Ecology, 99(11), 2626. [Wyulda squamicaudata; key: Wyulda_squamicaudata]"
+      }
+    ],
+    "method": "96.5 km Behrmann equal-area grid vectorized to WGS84",
+    "updated": "2026-12-14"
+  },
+  "range": {
+    "type": "FeatureCollection",
+    "features": [
+      {
+        "type": "Feature",
+        "properties": {
+          "presence": "native",
+          "origin": "native",
+          "sourceId": "phylacine-1.2",
+          "geometryKind": "expert_polygon"
+        },
+        "geometry": {
+          "type": "Polygon",
+          "coordinates": [
+            [
+              [123, -17.43],
+              [126, -17.43],
+              [126, -16.65],
+              [128, -16.65],
+              [128, -17.43],
+              [129, -17.43],
+              [129, -15.87],
+              [128, -15.87],
+              [128, -13.54],
+              [125, -13.54],
+              [125, -14.31],
+              [124, -14.31],
+              [124, -15.87],
+              [123, -15.87],
+              [123, -17.43]
+            ]
+          ]
+        }
+      }
+    ]
+  }
+}

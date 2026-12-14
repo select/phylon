@@ -1,0 +1,128 @@
+{
+  "schemaVersion": 1,
+  "taxid": 192407,
+  "scientificName": "Sturnira magna",
+  "primarySource": "phylacine-1.2",
+  "geometryKind": "expert_polygon",
+  "bbox": [-79, -19.02, -65, 5.37],
+  "centroid": [-72.98, -6.46],
+  "summary": {
+    "areaKm2": 2014761,
+    "bbox": [-79, -19.02, -65, 5.37],
+    "centroid": [-72.98, -6.46],
+    "realms": ["terrestrial"],
+    "realm": "terrestrial",
+    "iucnStatus": null,
+    "quality": "expert"
+  },
+  "provenance": {
+    "sources": [
+      {
+        "sourceId": "phylacine-1.2",
+        "role": "range",
+        "sourceName": "PHYLACINE 1.2.1 (Current Mammal Ranges)",
+        "shortLabel": "PHYLACINE 1.2",
+        "sourceUrl": "https://github.com/MegaPast2Future/PHYLACINE_1.2/blob/master/Data/Ranges/Current/Sturnira_magna.tif",
+        "license": "CC-BY-4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+        "datasetVersion": "1.2.1",
+        "fetchedAt": "2026-12-14",
+        "matchMethod": "exact_binomial",
+        "externalTaxonKey": "Sturnira_magna",
+        "matchedName": "Sturnira magna",
+        "granularity": "96.5 km Behrmann equal-area grid vectorized to WGS84",
+        "citation": "Faurby, S., Davis, M., Pedersen, R. Ø., Schowanek, S. D., Antonelli, A., & Svenning, J.-C. (2018). PHYLACINE 1.2: The Phylogenetic Atlas of Mammal Macroecology. Ecology, 99(11), 2626. [Sturnira magna; key: Sturnira_magna]"
+      }
+    ],
+    "method": "96.5 km Behrmann equal-area grid vectorized to WGS84",
+    "updated": "2026-12-14"
+  },
+  "range": {
+    "type": "FeatureCollection",
+    "features": [
+      {
+        "type": "Feature",
+        "properties": {
+          "presence": "native",
+          "origin": "native",
+          "sourceId": "phylacine-1.2",
+          "geometryKind": "expert_polygon"
+        },
+        "geometry": {
+          "type": "Polygon",
+          "coordinates": [
+            [
+              [-79, -7.43],
+              [-78, -7.43],
+              [-78, -8.94],
+              [-77, -8.94],
+              [-77, -12],
+              [-76, -12],
+              [-76, -12.77],
+              [-75, -12.77],
+              [-75, -13.54],
+              [-74, -13.54],
+              [-74, -15.09],
+              [-73, -15.09],
+              [-73, -15.87],
+              [-71, -15.87],
+              [-71, -16.65],
+              [-70, -16.65],
+              [-70, -17.43],
+              [-69, -17.43],
+              [-69, -18.22],
+              [-68, -18.22],
+              [-68, -19.02],
+              [-65, -19.02],
+              [-65, -15.09],
+              [-66, -15.09],
+              [-66, -14.31],
+              [-67, -14.31],
+              [-67, -13.54],
+              [-68, -13.54],
+              [-68, -12.77],
+              [-69, -12.77],
+              [-69, -11.23],
+              [-70, -11.23],
+              [-70, -10.47],
+              [-71, -10.47],
+              [-71, -9.7],
+              [-72, -9.7],
+              [-72, -8.94],
+              [-73, -8.94],
+              [-73, -5.91],
+              [-72, -5.91],
+              [-72, -5.16],
+              [-71, -5.16],
+              [-71, -4.41],
+              [-70, -4.41],
+              [-70, -3.65],
+              [-69, -3.65],
+              [-69, 0.85],
+              [-70, 0.85],
+              [-70, 3.11],
+              [-71, 3.11],
+              [-71, 5.37],
+              [-72, 5.37],
+              [-72, 4.61],
+              [-73, 4.61],
+              [-73, 5.37],
+              [-74, 5.37],
+              [-74, 4.61],
+              [-75, 4.61],
+              [-75, 3.11],
+              [-76, 3.11],
+              [-76, 2.36],
+              [-77, 2.36],
+              [-77, 1.6],
+              [-78, 1.6],
+              [-78, 0.1],
+              [-79, 0.1],
+              [-79, -7.43]
+            ]
+          ]
+        }
+      }
+    ]
+  }
+}

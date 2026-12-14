@@ -1,0 +1,84 @@
+{
+  "schemaVersion": 1,
+  "taxid": 378216,
+  "scientificName": "Cynopterus nusatenggara",
+  "primarySource": "phylacine-1.2",
+  "geometryKind": "expert_polygon",
+  "bbox": [114, -10.47, 128, -7.43],
+  "centroid": [121.02, -8.66],
+  "summary": {
+    "areaKm2": 361286,
+    "bbox": [114, -10.47, 128, -7.43],
+    "centroid": [121.02, -8.66],
+    "realms": ["terrestrial"],
+    "realm": "terrestrial",
+    "iucnStatus": null,
+    "quality": "expert"
+  },
+  "provenance": {
+    "sources": [
+      {
+        "sourceId": "phylacine-1.2",
+        "role": "range",
+        "sourceName": "PHYLACINE 1.2.1 (Current Mammal Ranges)",
+        "shortLabel": "PHYLACINE 1.2",
+        "sourceUrl": "https://github.com/MegaPast2Future/PHYLACINE_1.2/blob/master/Data/Ranges/Current/Cynopterus_nusatenggara.tif",
+        "license": "CC-BY-4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+        "datasetVersion": "1.2.1",
+        "fetchedAt": "2026-12-14",
+        "matchMethod": "exact_binomial",
+        "externalTaxonKey": "Cynopterus_nusatenggara",
+        "matchedName": "Cynopterus nusatenggara",
+        "granularity": "96.5 km Behrmann equal-area grid vectorized to WGS84",
+        "citation": "Faurby, S., Davis, M., Pedersen, R. Ø., Schowanek, S. D., Antonelli, A., & Svenning, J.-C. (2018). PHYLACINE 1.2: The Phylogenetic Atlas of Mammal Macroecology. Ecology, 99(11), 2626. [Cynopterus nusatenggara; key: Cynopterus_nusatenggara]"
+      }
+    ],
+    "method": "96.5 km Behrmann equal-area grid vectorized to WGS84",
+    "updated": "2026-12-14"
+  },
+  "range": {
+    "type": "FeatureCollection",
+    "features": [
+      {
+        "type": "Feature",
+        "properties": {
+          "presence": "native",
+          "origin": "native",
+          "sourceId": "phylacine-1.2",
+          "geometryKind": "expert_polygon"
+        },
+        "geometry": {
+          "type": "Polygon",
+          "coordinates": [
+            [
+              [114, -8.94],
+              [116, -8.94],
+              [116, -9.7],
+              [119, -9.7],
+              [119, -10.47],
+              [121, -10.47],
+              [121, -8.94],
+              [123, -8.94],
+              [123, -10.47],
+              [125, -10.47],
+              [125, -9.7],
+              [127, -9.7],
+              [127, -8.94],
+              [128, -8.94],
+              [128, -8.18],
+              [127, -8.18],
+              [127, -7.43],
+              [122, -7.43],
+              [122, -8.18],
+              [121, -8.18],
+              [121, -7.43],
+              [114, -7.43],
+              [114, -8.94]
+            ]
+          ]
+        }
+      }
+    ]
+  }
+}

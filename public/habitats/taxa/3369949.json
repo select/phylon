@@ -1,0 +1,90 @@
+{
+  "schemaVersion": 1,
+  "taxid": 3369949,
+  "scientificName": "Dorcopsis muelleri",
+  "primarySource": "phylacine-1.2",
+  "geometryKind": "expert_polygon",
+  "bbox": [129, -5.91, 140, 0.1],
+  "centroid": [134.45, -2.78],
+  "summary": {
+    "areaKm2": 389771,
+    "bbox": [129, -5.91, 140, 0.1],
+    "centroid": [134.45, -2.78],
+    "realms": ["terrestrial"],
+    "realm": "terrestrial",
+    "iucnStatus": null,
+    "quality": "expert"
+  },
+  "provenance": {
+    "sources": [
+      {
+        "sourceId": "phylacine-1.2",
+        "role": "range",
+        "sourceName": "PHYLACINE 1.2.1 (Current Mammal Ranges)",
+        "shortLabel": "PHYLACINE 1.2",
+        "sourceUrl": "https://github.com/MegaPast2Future/PHYLACINE_1.2/blob/master/Data/Ranges/Current/Dorcopsis_muelleri.tif",
+        "license": "CC-BY-4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+        "datasetVersion": "1.2.1",
+        "fetchedAt": "2026-12-14",
+        "matchMethod": "exact_binomial",
+        "externalTaxonKey": "Dorcopsis_muelleri",
+        "matchedName": "Dorcopsis muelleri",
+        "granularity": "96.5 km Behrmann equal-area grid vectorized to WGS84",
+        "citation": "Faurby, S., Davis, M., Pedersen, R. Ø., Schowanek, S. D., Antonelli, A., & Svenning, J.-C. (2018). PHYLACINE 1.2: The Phylogenetic Atlas of Mammal Macroecology. Ecology, 99(11), 2626. [Dorcopsis muelleri; key: Dorcopsis_muelleri]"
+      }
+    ],
+    "method": "96.5 km Behrmann equal-area grid vectorized to WGS84",
+    "updated": "2026-12-14"
+  },
+  "range": {
+    "type": "FeatureCollection",
+    "features": [
+      {
+        "type": "Feature",
+        "properties": {
+          "presence": "native",
+          "origin": "native",
+          "sourceId": "phylacine-1.2",
+          "geometryKind": "expert_polygon"
+        },
+        "geometry": {
+          "type": "Polygon",
+          "coordinates": [
+            [
+              [129, -2.15],
+              [131, -2.15],
+              [131, -3.65],
+              [132, -3.65],
+              [132, -4.41],
+              [135, -4.41],
+              [135, -5.16],
+              [137, -5.16],
+              [137, -5.91],
+              [138, -5.91],
+              [138, -5.16],
+              [140, -5.16],
+              [140, -4.41],
+              [139, -4.41],
+              [139, -3.65],
+              [137, -3.65],
+              [137, -2.9],
+              [138, -2.9],
+              [138, -1.4],
+              [135, -1.4],
+              [135, -0.65],
+              [133, -0.65],
+              [133, 0.1],
+              [131, 0.1],
+              [131, -0.65],
+              [130, -0.65],
+              [130, -1.4],
+              [129, -1.4],
+              [129, -2.15]
+            ]
+          ]
+        }
+      }
+    ]
+  }
+}

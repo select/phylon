@@ -1,0 +1,114 @@
+{
+  "schemaVersion": 1,
+  "taxid": 205597,
+  "scientificName": "Genetta thierryi",
+  "primarySource": "phylacine-1.2",
+  "geometryKind": "expert_polygon",
+  "bbox": [-18, 2.36, 16, 16.08],
+  "centroid": [-0.23, 9.41],
+  "summary": {
+    "areaKm2": 3100517,
+    "bbox": [-18, 2.36, 16, 16.08],
+    "centroid": [-0.23, 9.41],
+    "realms": ["terrestrial"],
+    "realm": "terrestrial",
+    "iucnStatus": null,
+    "quality": "expert"
+  },
+  "provenance": {
+    "sources": [
+      {
+        "sourceId": "phylacine-1.2",
+        "role": "range",
+        "sourceName": "PHYLACINE 1.2.1 (Current Mammal Ranges)",
+        "shortLabel": "PHYLACINE 1.2",
+        "sourceUrl": "https://github.com/MegaPast2Future/PHYLACINE_1.2/blob/master/Data/Ranges/Current/Genetta_thierryi.tif",
+        "license": "CC-BY-4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+        "datasetVersion": "1.2.1",
+        "fetchedAt": "2026-12-14",
+        "matchMethod": "exact_binomial",
+        "externalTaxonKey": "Genetta_thierryi",
+        "matchedName": "Genetta thierryi",
+        "granularity": "96.5 km Behrmann equal-area grid vectorized to WGS84",
+        "citation": "Faurby, S., Davis, M., Pedersen, R. Ø., Schowanek, S. D., Antonelli, A., & Svenning, J.-C. (2018). PHYLACINE 1.2: The Phylogenetic Atlas of Mammal Macroecology. Ecology, 99(11), 2626. [Genetta thierryi; key: Genetta_thierryi]"
+      }
+    ],
+    "method": "96.5 km Behrmann equal-area grid vectorized to WGS84",
+    "updated": "2026-12-14"
+  },
+  "range": {
+    "type": "FeatureCollection",
+    "features": [
+      {
+        "type": "Feature",
+        "properties": {
+          "presence": "native",
+          "origin": "native",
+          "sourceId": "phylacine-1.2",
+          "geometryKind": "expert_polygon"
+        },
+        "geometry": {
+          "type": "Polygon",
+          "coordinates": [
+            [
+              [-18, 13.75],
+              [-17, 13.75],
+              [-17, 11.44],
+              [-16, 11.44],
+              [-16, 10.68],
+              [-15, 10.68],
+              [-15, 9.15],
+              [-14, 9.15],
+              [-14, 7.63],
+              [-12, 7.63],
+              [-12, 6.88],
+              [-10, 6.88],
+              [-10, 6.12],
+              [-8, 6.12],
+              [-8, 5.37],
+              [2, 5.37],
+              [2, 6.12],
+              [7, 6.12],
+              [7, 5.37],
+              [8, 5.37],
+              [8, 3.86],
+              [9, 3.86],
+              [9, 2.36],
+              [12, 2.36],
+              [12, 3.11],
+              [15, 3.11],
+              [15, 4.61],
+              [16, 4.61],
+              [16, 9.91],
+              [15, 9.91],
+              [15, 10.68],
+              [14, 10.68],
+              [14, 11.44],
+              [12, 11.44],
+              [12, 12.21],
+              [9, 12.21],
+              [9, 12.98],
+              [-1, 12.98],
+              [-1, 12.21],
+              [-2, 12.21],
+              [-2, 12.98],
+              [-7, 12.98],
+              [-7, 13.75],
+              [-9, 13.75],
+              [-9, 14.52],
+              [-10, 14.52],
+              [-10, 15.3],
+              [-11, 15.3],
+              [-11, 16.08],
+              [-16, 16.08],
+              [-16, 15.3],
+              [-18, 15.3],
+              [-18, 13.75]
+            ]
+          ]
+        }
+      }
+    ]
+  }
+}

@@ -1,0 +1,98 @@
+{
+  "schemaVersion": 1,
+  "taxid": 181542,
+  "scientificName": "Myoprocta acouchy",
+  "primarySource": "phylacine-1.2",
+  "geometryKind": "expert_polygon",
+  "bbox": [-62, -3.65, -49, 7.63],
+  "centroid": [-56.21, 1.66],
+  "summary": {
+    "areaKm2": 1234758,
+    "bbox": [-62, -3.65, -49, 7.63],
+    "centroid": [-56.21, 1.66],
+    "realms": ["terrestrial"],
+    "realm": "terrestrial",
+    "iucnStatus": null,
+    "quality": "expert"
+  },
+  "provenance": {
+    "sources": [
+      {
+        "sourceId": "phylacine-1.2",
+        "role": "range",
+        "sourceName": "PHYLACINE 1.2.1 (Current Mammal Ranges)",
+        "shortLabel": "PHYLACINE 1.2",
+        "sourceUrl": "https://github.com/MegaPast2Future/PHYLACINE_1.2/blob/master/Data/Ranges/Current/Myoprocta_acouchy.tif",
+        "license": "CC-BY-4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+        "datasetVersion": "1.2.1",
+        "fetchedAt": "2026-12-14",
+        "matchMethod": "exact_binomial",
+        "externalTaxonKey": "Myoprocta_acouchy",
+        "matchedName": "Myoprocta acouchy",
+        "granularity": "96.5 km Behrmann equal-area grid vectorized to WGS84",
+        "citation": "Faurby, S., Davis, M., Pedersen, R. Ø., Schowanek, S. D., Antonelli, A., & Svenning, J.-C. (2018). PHYLACINE 1.2: The Phylogenetic Atlas of Mammal Macroecology. Ecology, 99(11), 2626. [Myoprocta acouchy; key: Myoprocta_acouchy]"
+      }
+    ],
+    "method": "96.5 km Behrmann equal-area grid vectorized to WGS84",
+    "updated": "2026-12-14"
+  },
+  "range": {
+    "type": "FeatureCollection",
+    "features": [
+      {
+        "type": "Feature",
+        "properties": {
+          "presence": "native",
+          "origin": "native",
+          "sourceId": "phylacine-1.2",
+          "geometryKind": "expert_polygon"
+        },
+        "geometry": {
+          "type": "Polygon",
+          "coordinates": [
+            [
+              [-62, -2.15],
+              [-61, -2.15],
+              [-61, -3.65],
+              [-58, -3.65],
+              [-58, -2.9],
+              [-56, -2.9],
+              [-56, -2.15],
+              [-55, -2.15],
+              [-55, -2.9],
+              [-54, -2.9],
+              [-54, -2.15],
+              [-52, -2.15],
+              [-52, -1.4],
+              [-51, -1.4],
+              [-51, -0.65],
+              [-50, -0.65],
+              [-50, 0.85],
+              [-49, 0.85],
+              [-49, 2.36],
+              [-50, 2.36],
+              [-50, 3.11],
+              [-51, 3.11],
+              [-51, 5.37],
+              [-52, 5.37],
+              [-52, 6.12],
+              [-57, 6.12],
+              [-57, 6.88],
+              [-58, 6.88],
+              [-58, 7.63],
+              [-59, 7.63],
+              [-59, 6.88],
+              [-60, 6.88],
+              [-60, 5.37],
+              [-61, 5.37],
+              [-61, 2.36],
+              [-62, 2.36],
+              [-62, -2.15]
+            ]
+          ]
+        }
+      }
+    ]
+  }
+}

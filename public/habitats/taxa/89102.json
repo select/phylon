@@ -1,0 +1,118 @@
+{
+  "schemaVersion": 1,
+  "taxid": 89102,
+  "scientificName": "Reithrodontomys sumichrasti",
+  "primarySource": "phylacine-1.2",
+  "geometryKind": "expert_polygon",
+  "bbox": [-105, 8.39, -82, 21.64],
+  "centroid": [-99.33, 18.37],
+  "summary": {
+    "areaKm2": 751982,
+    "bbox": [-105, 8.39, -82, 21.64],
+    "centroid": [-99.33, 18.37],
+    "realms": ["terrestrial"],
+    "realm": "terrestrial",
+    "iucnStatus": null,
+    "quality": "expert"
+  },
+  "provenance": {
+    "sources": [
+      {
+        "sourceId": "phylacine-1.2",
+        "role": "range",
+        "sourceName": "PHYLACINE 1.2.1 (Current Mammal Ranges)",
+        "shortLabel": "PHYLACINE 1.2",
+        "sourceUrl": "https://github.com/MegaPast2Future/PHYLACINE_1.2/blob/master/Data/Ranges/Current/Reithrodontomys_sumichrasti.tif",
+        "license": "CC-BY-4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+        "datasetVersion": "1.2.1",
+        "fetchedAt": "2026-12-14",
+        "matchMethod": "exact_binomial",
+        "externalTaxonKey": "Reithrodontomys_sumichrasti",
+        "matchedName": "Reithrodontomys sumichrasti",
+        "granularity": "96.5 km Behrmann equal-area grid vectorized to WGS84",
+        "citation": "Faurby, S., Davis, M., Pedersen, R. Ø., Schowanek, S. D., Antonelli, A., & Svenning, J.-C. (2018). PHYLACINE 1.2: The Phylogenetic Atlas of Mammal Macroecology. Ecology, 99(11), 2626. [Reithrodontomys sumichrasti; key: Reithrodontomys_sumichrasti]"
+      }
+    ],
+    "method": "96.5 km Behrmann equal-area grid vectorized to WGS84",
+    "updated": "2026-12-14"
+  },
+  "range": {
+    "type": "FeatureCollection",
+    "features": [
+      {
+        "type": "Feature",
+        "properties": {
+          "presence": "native",
+          "origin": "native",
+          "sourceId": "phylacine-1.2",
+          "geometryKind": "expert_polygon"
+        },
+        "geometry": {
+          "type": "MultiPolygon",
+          "coordinates": [
+            [
+              [
+                [-105, 18.44],
+                [-104, 18.44],
+                [-104, 17.65],
+                [-102, 17.65],
+                [-102, 16.86],
+                [-100, 16.86],
+                [-100, 16.08],
+                [-98, 16.08],
+                [-98, 15.3],
+                [-95, 15.3],
+                [-95, 17.65],
+                [-96, 17.65],
+                [-96, 20.03],
+                [-97, 20.03],
+                [-97, 20.83],
+                [-98, 20.83],
+                [-98, 21.64],
+                [-100, 21.64],
+                [-100, 20.03],
+                [-105, 20.03],
+                [-105, 18.44]
+              ]
+            ],
+            [
+              [
+                [-94, 15.3],
+                [-93, 15.3],
+                [-93, 14.52],
+                [-92, 14.52],
+                [-92, 13.75],
+                [-88, 13.75],
+                [-88, 12.98],
+                [-87, 12.98],
+                [-87, 12.21],
+                [-85, 12.21],
+                [-85, 14.52],
+                [-86, 14.52],
+                [-86, 15.3],
+                [-89, 15.3],
+                [-89, 16.08],
+                [-91, 16.08],
+                [-91, 17.65],
+                [-94, 17.65],
+                [-94, 15.3]
+              ]
+            ],
+            [
+              [
+                [-85, 9.15],
+                [-84, 9.15],
+                [-84, 8.39],
+                [-82, 8.39],
+                [-82, 9.91],
+                [-85, 9.91],
+                [-85, 9.15]
+              ]
+            ]
+          ]
+        }
+      }
+    ]
+  }
+}

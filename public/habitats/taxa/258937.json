@@ -1,0 +1,102 @@
+{
+  "schemaVersion": 1,
+  "taxid": 258937,
+  "scientificName": "Myotis elegans",
+  "primarySource": "phylacine-1.2",
+  "geometryKind": "expert_polygon",
+  "bbox": [-101, 9.15, -83, 23.26],
+  "centroid": [-90.37, 16.11],
+  "summary": {
+    "areaKm2": 955981,
+    "bbox": [-101, 9.15, -83, 23.26],
+    "centroid": [-90.37, 16.11],
+    "realms": ["terrestrial"],
+    "realm": "terrestrial",
+    "iucnStatus": null,
+    "quality": "expert"
+  },
+  "provenance": {
+    "sources": [
+      {
+        "sourceId": "phylacine-1.2",
+        "role": "range",
+        "sourceName": "PHYLACINE 1.2.1 (Current Mammal Ranges)",
+        "shortLabel": "PHYLACINE 1.2",
+        "sourceUrl": "https://github.com/MegaPast2Future/PHYLACINE_1.2/blob/master/Data/Ranges/Current/Myotis_elegans.tif",
+        "license": "CC-BY-4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+        "datasetVersion": "1.2.1",
+        "fetchedAt": "2026-12-14",
+        "matchMethod": "exact_binomial",
+        "externalTaxonKey": "Myotis_elegans",
+        "matchedName": "Myotis elegans",
+        "granularity": "96.5 km Behrmann equal-area grid vectorized to WGS84",
+        "citation": "Faurby, S., Davis, M., Pedersen, R. Ø., Schowanek, S. D., Antonelli, A., & Svenning, J.-C. (2018). PHYLACINE 1.2: The Phylogenetic Atlas of Mammal Macroecology. Ecology, 99(11), 2626. [Myotis elegans; key: Myotis_elegans]"
+      }
+    ],
+    "method": "96.5 km Behrmann equal-area grid vectorized to WGS84",
+    "updated": "2026-12-14"
+  },
+  "range": {
+    "type": "FeatureCollection",
+    "features": [
+      {
+        "type": "Feature",
+        "properties": {
+          "presence": "native",
+          "origin": "native",
+          "sourceId": "phylacine-1.2",
+          "geometryKind": "expert_polygon"
+        },
+        "geometry": {
+          "type": "Polygon",
+          "coordinates": [
+            [
+              [-101, 21.64],
+              [-100, 21.64],
+              [-100, 20.83],
+              [-99, 20.83],
+              [-99, 20.03],
+              [-98, 20.03],
+              [-98, 19.23],
+              [-97, 19.23],
+              [-97, 17.65],
+              [-96, 17.65],
+              [-96, 16.86],
+              [-95, 16.86],
+              [-95, 15.3],
+              [-94, 15.3],
+              [-94, 14.52],
+              [-92, 14.52],
+              [-92, 15.3],
+              [-91, 15.3],
+              [-91, 12.98],
+              [-88, 12.98],
+              [-88, 12.21],
+              [-87, 12.21],
+              [-87, 10.68],
+              [-86, 10.68],
+              [-86, 9.15],
+              [-84, 9.15],
+              [-84, 9.91],
+              [-83, 9.91],
+              [-83, 16.08],
+              [-88, 16.08],
+              [-88, 19.23],
+              [-93, 19.23],
+              [-93, 18.44],
+              [-95, 18.44],
+              [-95, 19.23],
+              [-96, 19.23],
+              [-96, 20.83],
+              [-97, 20.83],
+              [-97, 23.26],
+              [-101, 23.26],
+              [-101, 21.64]
+            ]
+          ]
+        }
+      }
+    ]
+  }
+}

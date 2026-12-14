@@ -1,0 +1,87 @@
+{
+  "schemaVersion": 1,
+  "taxid": 270735,
+  "scientificName": "Hipposideros dinops",
+  "primarySource": "phylacine-1.2",
+  "geometryKind": "expert_polygon",
+  "bbox": [154, -10.47, 162, -5.16],
+  "centroid": [159.67, -8.82],
+  "summary": {
+    "areaKm2": 157762,
+    "bbox": [154, -10.47, 162, -5.16],
+    "centroid": [159.67, -8.82],
+    "realms": ["terrestrial"],
+    "realm": "terrestrial",
+    "iucnStatus": null,
+    "quality": "expert"
+  },
+  "provenance": {
+    "sources": [
+      {
+        "sourceId": "phylacine-1.2",
+        "role": "range",
+        "sourceName": "PHYLACINE 1.2.1 (Current Mammal Ranges)",
+        "shortLabel": "PHYLACINE 1.2",
+        "sourceUrl": "https://github.com/MegaPast2Future/PHYLACINE_1.2/blob/master/Data/Ranges/Current/Hipposideros_dinops.tif",
+        "license": "CC-BY-4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+        "datasetVersion": "1.2.1",
+        "fetchedAt": "2026-12-14",
+        "matchMethod": "exact_binomial",
+        "externalTaxonKey": "Hipposideros_dinops",
+        "matchedName": "Hipposideros dinops",
+        "granularity": "96.5 km Behrmann equal-area grid vectorized to WGS84",
+        "citation": "Faurby, S., Davis, M., Pedersen, R. Ø., Schowanek, S. D., Antonelli, A., & Svenning, J.-C. (2018). PHYLACINE 1.2: The Phylogenetic Atlas of Mammal Macroecology. Ecology, 99(11), 2626. [Hipposideros dinops; key: Hipposideros_dinops]"
+      }
+    ],
+    "method": "96.5 km Behrmann equal-area grid vectorized to WGS84",
+    "updated": "2026-12-14"
+  },
+  "range": {
+    "type": "FeatureCollection",
+    "features": [
+      {
+        "type": "Feature",
+        "properties": {
+          "presence": "native",
+          "origin": "native",
+          "sourceId": "phylacine-1.2",
+          "geometryKind": "expert_polygon"
+        },
+        "geometry": {
+          "type": "MultiPolygon",
+          "coordinates": [
+            [
+              [
+                [154, -6.67],
+                [155, -6.67],
+                [155, -7.43],
+                [156, -7.43],
+                [156, -5.16],
+                [154, -5.16],
+                [154, -6.67]
+              ]
+            ],
+            [
+              [
+                [157, -8.94],
+                [158, -8.94],
+                [158, -8.18],
+                [159, -8.18],
+                [159, -10.47],
+                [161, -10.47],
+                [161, -9.7],
+                [162, -9.7],
+                [162, -8.18],
+                [160, -8.18],
+                [160, -7.43],
+                [157, -7.43],
+                [157, -8.94]
+              ]
+            ]
+          ]
+        }
+      }
+    ]
+  }
+}

@@ -32,6 +32,7 @@ data/*.db
 data/*.db-*
 data/human-pdb/
 data/size-sources/
+data/habitat-sources/
 *.db-journal
 *.db-wal
 *.db-shm
@@ -41,3 +42,6 @@ data/size-sources/
 
 # Generated SQLite WASM assets (copied on postinstall)
 public/sqlite-wasm/
+
+# Generated Natural Earth basemap TopoJSON (copied on postinstall)
+public/geo/

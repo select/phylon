@@ -1,0 +1,83 @@
+{
+  "schemaVersion": 1,
+  "taxid": 349697,
+  "scientificName": "Bullimus luzonicus",
+  "primarySource": "phylacine-1.2",
+  "geometryKind": "expert_polygon",
+  "bbox": [120, 12.98, 124, 18.44],
+  "centroid": [121.32, 16.55],
+  "summary": {
+    "areaKm2": 139140,
+    "bbox": [120, 12.98, 124, 18.44],
+    "centroid": [121.32, 16.55],
+    "realms": ["terrestrial"],
+    "realm": "terrestrial",
+    "iucnStatus": null,
+    "quality": "expert"
+  },
+  "provenance": {
+    "sources": [
+      {
+        "sourceId": "phylacine-1.2",
+        "role": "range",
+        "sourceName": "PHYLACINE 1.2.1 (Current Mammal Ranges)",
+        "shortLabel": "PHYLACINE 1.2",
+        "sourceUrl": "https://github.com/MegaPast2Future/PHYLACINE_1.2/blob/master/Data/Ranges/Current/Bullimus_luzonicus.tif",
+        "license": "CC-BY-4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+        "datasetVersion": "1.2.1",
+        "fetchedAt": "2026-12-14",
+        "matchMethod": "exact_binomial",
+        "externalTaxonKey": "Bullimus_luzonicus",
+        "matchedName": "Bullimus luzonicus",
+        "granularity": "96.5 km Behrmann equal-area grid vectorized to WGS84",
+        "citation": "Faurby, S., Davis, M., Pedersen, R. Ø., Schowanek, S. D., Antonelli, A., & Svenning, J.-C. (2018). PHYLACINE 1.2: The Phylogenetic Atlas of Mammal Macroecology. Ecology, 99(11), 2626. [Bullimus luzonicus; key: Bullimus_luzonicus]"
+      }
+    ],
+    "method": "96.5 km Behrmann equal-area grid vectorized to WGS84",
+    "updated": "2026-12-14"
+  },
+  "range": {
+    "type": "FeatureCollection",
+    "features": [
+      {
+        "type": "Feature",
+        "properties": {
+          "presence": "native",
+          "origin": "native",
+          "sourceId": "phylacine-1.2",
+          "geometryKind": "expert_polygon"
+        },
+        "geometry": {
+          "type": "MultiPolygon",
+          "coordinates": [
+            [
+              [
+                [120, 15.3],
+                [121, 15.3],
+                [121, 14.52],
+                [122, 14.52],
+                [122, 15.3],
+                [123, 15.3],
+                [123, 16.86],
+                [122, 16.86],
+                [122, 18.44],
+                [120, 18.44],
+                [120, 15.3]
+              ]
+            ],
+            [
+              [
+                [122, 12.98],
+                [124, 12.98],
+                [124, 14.52],
+                [122, 14.52],
+                [122, 12.98]
+              ]
+            ]
+          ]
+        }
+      }
+    ]
+  }
+}

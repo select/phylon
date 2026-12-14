@@ -14,6 +14,7 @@ withDefaults(
 const emit = defineEmits<{
   'select-glossary': [termId: GlossaryTermId]
   'select-geo': [span: GeoSpanSelection]
+  'select-place': [lonLat: [number, number]]
 }>()
 </script>
 
@@ -48,6 +49,15 @@ const emit = defineEmits<{
         }"
         :title="`${tok.span.kind}: ${tok.text}`"
         @click="emit('select-geo', tok.span)"
+      >
+        {{ tok.text }}
+      </button>
+      <button
+        v-else-if="tok.kind === 'place'"
+        type="button"
+        class="cursor-pointer underline decoration-[var(--habitat-stroke)] decoration-dotted underline-offset-3 transition-colors hover:text-theme-text"
+        :title="`Focus ${tok.text}`"
+        @click="emit('select-place', tok.lonLat)"
       >
         {{ tok.text }}
       </button>

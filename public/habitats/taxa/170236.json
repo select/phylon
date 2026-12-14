@@ -1,0 +1,191 @@
+{
+  "schemaVersion": 1,
+  "taxid": 170236,
+  "scientificName": "Chironax melanocephalus",
+  "primarySource": "phylacine-1.2",
+  "geometryKind": "expert_polygon",
+  "bbox": [96, -7.43, 125, 8.39],
+  "centroid": [101.95, 4.8],
+  "summary": {
+    "areaKm2": 603407,
+    "bbox": [96, -7.43, 125, 8.39],
+    "centroid": [101.95, 4.8],
+    "realms": ["terrestrial"],
+    "realm": "terrestrial",
+    "iucnStatus": null,
+    "quality": "expert"
+  },
+  "provenance": {
+    "sources": [
+      {
+        "sourceId": "phylacine-1.2",
+        "role": "range",
+        "sourceName": "PHYLACINE 1.2.1 (Current Mammal Ranges)",
+        "shortLabel": "PHYLACINE 1.2",
+        "sourceUrl": "https://github.com/MegaPast2Future/PHYLACINE_1.2/blob/master/Data/Ranges/Current/Chironax_melanocephalus.tif",
+        "license": "CC-BY-4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+        "datasetVersion": "1.2.1",
+        "fetchedAt": "2026-12-14",
+        "matchMethod": "exact_binomial",
+        "externalTaxonKey": "Chironax_melanocephalus",
+        "matchedName": "Chironax melanocephalus",
+        "granularity": "96.5 km Behrmann equal-area grid vectorized to WGS84",
+        "citation": "Faurby, S., Davis, M., Pedersen, R. Ø., Schowanek, S. D., Antonelli, A., & Svenning, J.-C. (2018). PHYLACINE 1.2: The Phylogenetic Atlas of Mammal Macroecology. Ecology, 99(11), 2626. [Chironax melanocephalus; key: Chironax_melanocephalus]"
+      }
+    ],
+    "method": "96.5 km Behrmann equal-area grid vectorized to WGS84",
+    "updated": "2026-12-14"
+  },
+  "range": {
+    "type": "FeatureCollection",
+    "features": [
+      {
+        "type": "Feature",
+        "properties": {
+          "presence": "native",
+          "origin": "native",
+          "sourceId": "phylacine-1.2",
+          "geometryKind": "expert_polygon"
+        },
+        "geometry": {
+          "type": "MultiPolygon",
+          "coordinates": [
+            [
+              [
+                [96, 3.11],
+                [98, 3.11],
+                [98, 4.61],
+                [96, 4.61],
+                [96, 3.11]
+              ]
+            ],
+            [
+              [
+                [97, 0.1],
+                [98, 0.1],
+                [98, 1.6],
+                [97, 1.6],
+                [97, 0.1]
+              ]
+            ],
+            [
+              [
+                [99, 6.12],
+                [100, 6.12],
+                [100, 3.86],
+                [101, 3.86],
+                [101, 2.36],
+                [103, 2.36],
+                [103, 0.85],
+                [105, 0.85],
+                [105, 2.36],
+                [104, 2.36],
+                [104, 6.12],
+                [103, 6.12],
+                [103, 6.88],
+                [102, 6.88],
+                [102, 7.63],
+                [101, 7.63],
+                [101, 8.39],
+                [99, 8.39],
+                [99, 6.12]
+              ]
+            ],
+            [
+              [
+                [103, -5.91],
+                [105, -5.91],
+                [105, -6.67],
+                [106, -6.67],
+                [106, -7.43],
+                [109, -7.43],
+                [109, -6.67],
+                [108, -6.67],
+                [108, -5.91],
+                [106, -5.91],
+                [106, -3.65],
+                [104, -3.65],
+                [104, -5.16],
+                [103, -5.16],
+                [103, -5.91]
+              ]
+            ],
+            [
+              [
+                [110, 0.85],
+                [111, 0.85],
+                [111, 1.6],
+                [110, 1.6],
+                [110, 0.85]
+              ]
+            ],
+            [
+              [
+                [115, -2.15],
+                [117, -2.15],
+                [117, -0.65],
+                [115, -0.65],
+                [115, -2.15]
+              ]
+            ],
+            [
+              [
+                [115, 3.86],
+                [116, 3.86],
+                [116, 5.37],
+                [115, 5.37],
+                [115, 3.86]
+              ]
+            ],
+            [
+              [
+                [117, 0.85],
+                [118, 0.85],
+                [118, 2.36],
+                [117, 2.36],
+                [117, 0.85]
+              ]
+            ],
+            [
+              [
+                [117, 5.37],
+                [119, 5.37],
+                [119, 6.12],
+                [117, 6.12],
+                [117, 5.37]
+              ]
+            ],
+            [
+              [
+                [121, -2.15],
+                [122, -2.15],
+                [122, -1.4],
+                [121, -1.4],
+                [121, -2.15]
+              ]
+            ],
+            [
+              [
+                [122, 0.1],
+                [124, 0.1],
+                [124, 0.85],
+                [122, 0.85],
+                [122, 0.1]
+              ]
+            ],
+            [
+              [
+                [124, 0.85],
+                [125, 0.85],
+                [125, 1.6],
+                [124, 1.6],
+                [124, 0.85]
+              ]
+            ]
+          ]
+        }
+      }
+    ]
+  }
+}

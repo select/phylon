@@ -1,0 +1,72 @@
+{
+  "schemaVersion": 1,
+  "taxid": 2766943,
+  "scientificName": "Euryoryzomys legatus",
+  "primarySource": "phylacine-1.2",
+  "geometryKind": "expert_polygon",
+  "bbox": [-66, -24.68, -62, -18.22],
+  "centroid": [-64.06, -21.18],
+  "summary": {
+    "areaKm2": 167190,
+    "bbox": [-66, -24.68, -62, -18.22],
+    "centroid": [-64.06, -21.18],
+    "realms": ["terrestrial"],
+    "realm": "terrestrial",
+    "iucnStatus": null,
+    "quality": "expert"
+  },
+  "provenance": {
+    "sources": [
+      {
+        "sourceId": "phylacine-1.2",
+        "role": "range",
+        "sourceName": "PHYLACINE 1.2.1 (Current Mammal Ranges)",
+        "shortLabel": "PHYLACINE 1.2",
+        "sourceUrl": "https://github.com/MegaPast2Future/PHYLACINE_1.2/blob/master/Data/Ranges/Current/Euryoryzomys_legatus.tif",
+        "license": "CC-BY-4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+        "datasetVersion": "1.2.1",
+        "fetchedAt": "2026-12-14",
+        "matchMethod": "exact_binomial",
+        "externalTaxonKey": "Euryoryzomys_legatus",
+        "matchedName": "Euryoryzomys legatus",
+        "granularity": "96.5 km Behrmann equal-area grid vectorized to WGS84",
+        "citation": "Faurby, S., Davis, M., Pedersen, R. Ø., Schowanek, S. D., Antonelli, A., & Svenning, J.-C. (2018). PHYLACINE 1.2: The Phylogenetic Atlas of Mammal Macroecology. Ecology, 99(11), 2626. [Euryoryzomys legatus; key: Euryoryzomys_legatus]"
+      }
+    ],
+    "method": "96.5 km Behrmann equal-area grid vectorized to WGS84",
+    "updated": "2026-12-14"
+  },
+  "range": {
+    "type": "FeatureCollection",
+    "features": [
+      {
+        "type": "Feature",
+        "properties": {
+          "presence": "native",
+          "origin": "native",
+          "sourceId": "phylacine-1.2",
+          "geometryKind": "expert_polygon"
+        },
+        "geometry": {
+          "type": "Polygon",
+          "coordinates": [
+            [
+              [-66, -24.68],
+              [-64, -24.68],
+              [-64, -23.04],
+              [-63, -23.04],
+              [-63, -19.81],
+              [-62, -19.81],
+              [-62, -18.22],
+              [-65, -18.22],
+              [-65, -23.04],
+              [-66, -23.04],
+              [-66, -24.68]
+            ]
+          ]
+        }
+      }
+    ]
+  }
+}

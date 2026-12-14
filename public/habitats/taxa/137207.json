@@ -1,0 +1,117 @@
+{
+  "schemaVersion": 1,
+  "taxid": 137207,
+  "scientificName": "Oligoryzomys longicaudatus",
+  "primarySource": "phylacine-1.2",
+  "geometryKind": "expert_polygon",
+  "bbox": [-76, -52.9, -62, -25.51],
+  "centroid": [-72.28, -41.36],
+  "summary": {
+    "areaKm2": 1225261,
+    "bbox": [-76, -52.9, -62, -25.51],
+    "centroid": [-72.28, -41.36],
+    "realms": ["terrestrial"],
+    "realm": "terrestrial",
+    "iucnStatus": null,
+    "quality": "expert"
+  },
+  "provenance": {
+    "sources": [
+      {
+        "sourceId": "phylacine-1.2",
+        "role": "range",
+        "sourceName": "PHYLACINE 1.2.1 (Current Mammal Ranges)",
+        "shortLabel": "PHYLACINE 1.2",
+        "sourceUrl": "https://github.com/MegaPast2Future/PHYLACINE_1.2/blob/master/Data/Ranges/Current/Oligoryzomys_longicaudatus.tif",
+        "license": "CC-BY-4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+        "datasetVersion": "1.2.1",
+        "fetchedAt": "2026-12-14",
+        "matchMethod": "exact_binomial",
+        "externalTaxonKey": "Oligoryzomys_longicaudatus",
+        "matchedName": "Oligoryzomys longicaudatus",
+        "granularity": "96.5 km Behrmann equal-area grid vectorized to WGS84",
+        "citation": "Faurby, S., Davis, M., Pedersen, R. Ø., Schowanek, S. D., Antonelli, A., & Svenning, J.-C. (2018). PHYLACINE 1.2: The Phylogenetic Atlas of Mammal Macroecology. Ecology, 99(11), 2626. [Oligoryzomys longicaudatus; key: Oligoryzomys_longicaudatus]"
+      }
+    ],
+    "method": "96.5 km Behrmann equal-area grid vectorized to WGS84",
+    "updated": "2026-12-14"
+  },
+  "range": {
+    "type": "FeatureCollection",
+    "features": [
+      {
+        "type": "Feature",
+        "properties": {
+          "presence": "native",
+          "origin": "native",
+          "sourceId": "phylacine-1.2",
+          "geometryKind": "expert_polygon"
+        },
+        "geometry": {
+          "type": "MultiPolygon",
+          "coordinates": [
+            [
+              [
+                [-76, -52.9],
+                [-72, -52.9],
+                [-72, -51.67],
+                [-71, -51.67],
+                [-71, -50.48],
+                [-72, -50.48],
+                [-72, -48.17],
+                [-71, -48.17],
+                [-71, -42.82],
+                [-70, -42.82],
+                [-70, -43.85],
+                [-65, -43.85],
+                [-65, -42.82],
+                [-69, -42.82],
+                [-69, -41.8],
+                [-71, -41.8],
+                [-71, -40.8],
+                [-70, -40.8],
+                [-70, -28.03],
+                [-69, -28.03],
+                [-69, -25.51],
+                [-71, -25.51],
+                [-71, -27.19],
+                [-72, -27.19],
+                [-72, -33.27],
+                [-73, -33.27],
+                [-73, -36.01],
+                [-74, -36.01],
+                [-74, -40.8],
+                [-75, -40.8],
+                [-75, -43.85],
+                [-76, -43.85],
+                [-76, -52.9]
+              ]
+            ],
+            [
+              [
+                [-69, -39.82],
+                [-68, -39.82],
+                [-68, -41.8],
+                [-65, -41.8],
+                [-65, -40.8],
+                [-64, -40.8],
+                [-64, -41.8],
+                [-62, -41.8],
+                [-62, -38.85],
+                [-63, -38.85],
+                [-63, -37.89],
+                [-64, -37.89],
+                [-64, -36.94],
+                [-68, -36.94],
+                [-68, -37.89],
+                [-69, -37.89],
+                [-69, -39.82]
+              ]
+            ]
+          ]
+        }
+      }
+    ]
+  }
+}

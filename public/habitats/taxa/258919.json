@@ -1,0 +1,94 @@
+{
+  "schemaVersion": 1,
+  "taxid": 258919,
+  "scientificName": "Histiotus macrotus",
+  "primarySource": "phylacine-1.2",
+  "geometryKind": "expert_polygon",
+  "bbox": [-74, -41.8, -64, -22.22],
+  "centroid": [-68.83, -32.14],
+  "summary": {
+    "areaKm2": 844875,
+    "bbox": [-74, -41.8, -64, -22.22],
+    "centroid": [-68.83, -32.14],
+    "realms": ["terrestrial"],
+    "realm": "terrestrial",
+    "iucnStatus": null,
+    "quality": "expert"
+  },
+  "provenance": {
+    "sources": [
+      {
+        "sourceId": "phylacine-1.2",
+        "role": "range",
+        "sourceName": "PHYLACINE 1.2.1 (Current Mammal Ranges)",
+        "shortLabel": "PHYLACINE 1.2",
+        "sourceUrl": "https://github.com/MegaPast2Future/PHYLACINE_1.2/blob/master/Data/Ranges/Current/Histiotus_macrotus.tif",
+        "license": "CC-BY-4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+        "datasetVersion": "1.2.1",
+        "fetchedAt": "2026-12-14",
+        "matchMethod": "exact_binomial",
+        "externalTaxonKey": "Histiotus_macrotus",
+        "matchedName": "Histiotus macrotus",
+        "granularity": "96.5 km Behrmann equal-area grid vectorized to WGS84",
+        "citation": "Faurby, S., Davis, M., Pedersen, R. Ø., Schowanek, S. D., Antonelli, A., & Svenning, J.-C. (2018). PHYLACINE 1.2: The Phylogenetic Atlas of Mammal Macroecology. Ecology, 99(11), 2626. [Histiotus macrotus; key: Histiotus_macrotus]"
+      }
+    ],
+    "method": "96.5 km Behrmann equal-area grid vectorized to WGS84",
+    "updated": "2026-12-14"
+  },
+  "range": {
+    "type": "FeatureCollection",
+    "features": [
+      {
+        "type": "Feature",
+        "properties": {
+          "presence": "native",
+          "origin": "native",
+          "sourceId": "phylacine-1.2",
+          "geometryKind": "expert_polygon"
+        },
+        "geometry": {
+          "type": "Polygon",
+          "coordinates": [
+            [
+              [-74, -39.82],
+              [-73, -39.82],
+              [-73, -41.8],
+              [-70, -41.8],
+              [-70, -39.82],
+              [-71, -39.82],
+              [-71, -38.85],
+              [-70, -38.85],
+              [-70, -34.17],
+              [-69, -34.17],
+              [-69, -33.27],
+              [-64, -33.27],
+              [-64, -28.03],
+              [-65, -28.03],
+              [-65, -27.19],
+              [-64, -27.19],
+              [-64, -22.22],
+              [-66, -22.22],
+              [-66, -23.04],
+              [-67, -23.04],
+              [-67, -29.75],
+              [-68, -29.75],
+              [-68, -30.62],
+              [-69, -30.62],
+              [-69, -29.75],
+              [-70, -29.75],
+              [-70, -28.03],
+              [-72, -28.03],
+              [-72, -33.27],
+              [-73, -33.27],
+              [-73, -36.01],
+              [-74, -36.01],
+              [-74, -39.82]
+            ]
+          ]
+        }
+      }
+    ]
+  }
+}

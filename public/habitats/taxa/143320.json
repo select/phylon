@@ -1,0 +1,78 @@
+{
+  "schemaVersion": 1,
+  "taxid": 143320,
+  "scientificName": "Fossa fossana",
+  "primarySource": "phylacine-1.2",
+  "geometryKind": "expert_polygon",
+  "bbox": [46, -25.51, 51, -12],
+  "centroid": [48.34, -18.36],
+  "summary": {
+    "areaKm2": 343535,
+    "bbox": [46, -25.51, 51, -12],
+    "centroid": [48.34, -18.36],
+    "realms": ["terrestrial"],
+    "realm": "terrestrial",
+    "iucnStatus": null,
+    "quality": "expert"
+  },
+  "provenance": {
+    "sources": [
+      {
+        "sourceId": "phylacine-1.2",
+        "role": "range",
+        "sourceName": "PHYLACINE 1.2.1 (Current Mammal Ranges)",
+        "shortLabel": "PHYLACINE 1.2",
+        "sourceUrl": "https://github.com/MegaPast2Future/PHYLACINE_1.2/blob/master/Data/Ranges/Current/Fossa_fossana.tif",
+        "license": "CC-BY-4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+        "datasetVersion": "1.2.1",
+        "fetchedAt": "2026-12-14",
+        "matchMethod": "exact_binomial",
+        "externalTaxonKey": "Fossa_fossana",
+        "matchedName": "Fossa fossana",
+        "granularity": "96.5 km Behrmann equal-area grid vectorized to WGS84",
+        "citation": "Faurby, S., Davis, M., Pedersen, R. Ø., Schowanek, S. D., Antonelli, A., & Svenning, J.-C. (2018). PHYLACINE 1.2: The Phylogenetic Atlas of Mammal Macroecology. Ecology, 99(11), 2626. [Fossa fossana; key: Fossa_fossana]"
+      }
+    ],
+    "method": "96.5 km Behrmann equal-area grid vectorized to WGS84",
+    "updated": "2026-12-14"
+  },
+  "range": {
+    "type": "FeatureCollection",
+    "features": [
+      {
+        "type": "Feature",
+        "properties": {
+          "presence": "native",
+          "origin": "native",
+          "sourceId": "phylacine-1.2",
+          "geometryKind": "expert_polygon"
+        },
+        "geometry": {
+          "type": "Polygon",
+          "coordinates": [
+            [
+              [46, -25.51],
+              [48, -25.51],
+              [48, -19.81],
+              [49, -19.81],
+              [49, -19.02],
+              [50, -19.02],
+              [50, -16.65],
+              [51, -16.65],
+              [51, -14.31],
+              [50, -14.31],
+              [50, -12],
+              [48, -12],
+              [48, -17.43],
+              [47, -17.43],
+              [47, -21.42],
+              [46, -21.42],
+              [46, -25.51]
+            ]
+          ]
+        }
+      }
+    ]
+  }
+}

@@ -1,0 +1,82 @@
+{
+  "schemaVersion": 1,
+  "taxid": 99856,
+  "scientificName": "Spermophilus relictus",
+  "primarySource": "phylacine-1.2",
+  "geometryKind": "expert_polygon",
+  "bbox": [69, 39.11, 85, 44.14],
+  "centroid": [76.44, 42.03],
+  "summary": {
+    "areaKm2": 381275,
+    "bbox": [69, 39.11, 85, 44.14],
+    "centroid": [76.44, 42.03],
+    "realms": ["terrestrial"],
+    "realm": "terrestrial",
+    "iucnStatus": null,
+    "quality": "expert"
+  },
+  "provenance": {
+    "sources": [
+      {
+        "sourceId": "phylacine-1.2",
+        "role": "range",
+        "sourceName": "PHYLACINE 1.2.1 (Current Mammal Ranges)",
+        "shortLabel": "PHYLACINE 1.2",
+        "sourceUrl": "https://github.com/MegaPast2Future/PHYLACINE_1.2/blob/master/Data/Ranges/Current/Spermophilus_relictus.tif",
+        "license": "CC-BY-4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+        "datasetVersion": "1.2.1",
+        "fetchedAt": "2026-12-14",
+        "matchMethod": "exact_binomial",
+        "externalTaxonKey": "Spermophilus_relictus",
+        "matchedName": "Spermophilus relictus",
+        "granularity": "96.5 km Behrmann equal-area grid vectorized to WGS84",
+        "citation": "Faurby, S., Davis, M., Pedersen, R. Ø., Schowanek, S. D., Antonelli, A., & Svenning, J.-C. (2018). PHYLACINE 1.2: The Phylogenetic Atlas of Mammal Macroecology. Ecology, 99(11), 2626. [Spermophilus relictus; key: Spermophilus_relictus]"
+      }
+    ],
+    "method": "96.5 km Behrmann equal-area grid vectorized to WGS84",
+    "updated": "2026-12-14"
+  },
+  "range": {
+    "type": "FeatureCollection",
+    "features": [
+      {
+        "type": "Feature",
+        "properties": {
+          "presence": "native",
+          "origin": "native",
+          "sourceId": "phylacine-1.2",
+          "geometryKind": "expert_polygon"
+        },
+        "geometry": {
+          "type": "Polygon",
+          "coordinates": [
+            [
+              [69, 40.09],
+              [70, 40.09],
+              [70, 39.11],
+              [73, 39.11],
+              [73, 40.09],
+              [74, 40.09],
+              [74, 41.07],
+              [81, 41.07],
+              [81, 42.08],
+              [85, 42.08],
+              [85, 44.14],
+              [78, 44.14],
+              [78, 43.1],
+              [74, 43.1],
+              [74, 42.08],
+              [73, 42.08],
+              [73, 43.1],
+              [70, 43.1],
+              [70, 42.08],
+              [69, 42.08],
+              [69, 40.09]
+            ]
+          ]
+        }
+      }
+    ]
+  }
+}

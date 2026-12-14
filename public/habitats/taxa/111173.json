@@ -1,0 +1,119 @@
+{
+  "schemaVersion": 1,
+  "taxid": 111173,
+  "scientificName": "Galago gallarum",
+  "primarySource": "phylacine-1.2",
+  "geometryKind": "expert_polygon",
+  "bbox": [35, -2.9, 46, 9.91],
+  "centroid": [40.65, 2.08],
+  "summary": {
+    "areaKm2": 742928,
+    "bbox": [35, -2.9, 46, 9.91],
+    "centroid": [40.65, 2.08],
+    "realms": ["terrestrial"],
+    "realm": "terrestrial",
+    "iucnStatus": null,
+    "quality": "expert"
+  },
+  "provenance": {
+    "sources": [
+      {
+        "sourceId": "phylacine-1.2",
+        "role": "range",
+        "sourceName": "PHYLACINE 1.2.1 (Current Mammal Ranges)",
+        "shortLabel": "PHYLACINE 1.2",
+        "sourceUrl": "https://github.com/MegaPast2Future/PHYLACINE_1.2/blob/master/Data/Ranges/Current/Galago_gallarum.tif",
+        "license": "CC-BY-4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+        "datasetVersion": "1.2.1",
+        "fetchedAt": "2026-12-14",
+        "matchMethod": "exact_binomial",
+        "externalTaxonKey": "Galago_gallarum",
+        "matchedName": "Galago gallarum",
+        "granularity": "96.5 km Behrmann equal-area grid vectorized to WGS84",
+        "citation": "Faurby, S., Davis, M., Pedersen, R. Ø., Schowanek, S. D., Antonelli, A., & Svenning, J.-C. (2018). PHYLACINE 1.2: The Phylogenetic Atlas of Mammal Macroecology. Ecology, 99(11), 2626. [Galago gallarum; key: Galago_gallarum]"
+      }
+    ],
+    "method": "96.5 km Behrmann equal-area grid vectorized to WGS84",
+    "updated": "2026-12-14"
+  },
+  "range": {
+    "type": "FeatureCollection",
+    "features": [
+      {
+        "type": "Feature",
+        "properties": {
+          "presence": "native",
+          "origin": "native",
+          "sourceId": "phylacine-1.2",
+          "geometryKind": "expert_polygon"
+        },
+        "geometry": {
+          "type": "MultiPolygon",
+          "coordinates": [
+            [
+              [
+                [35, 4.61],
+                [36, 4.61],
+                [36, 3.86],
+                [37, 3.86],
+                [37, 3.11],
+                [36, 3.11],
+                [36, 0.85],
+                [37, 0.85],
+                [37, -0.65],
+                [39, -0.65],
+                [39, -1.4],
+                [40, -1.4],
+                [40, -2.9],
+                [41, -2.9],
+                [41, -2.15],
+                [42, -2.15],
+                [42, -1.4],
+                [43, -1.4],
+                [43, 0.1],
+                [44, 0.1],
+                [44, 0.85],
+                [45, 0.85],
+                [45, 1.6],
+                [46, 1.6],
+                [46, 4.61],
+                [42, 4.61],
+                [42, 5.37],
+                [40, 5.37],
+                [40, 4.61],
+                [39, 4.61],
+                [39, 5.37],
+                [35, 5.37],
+                [35, 4.61]
+              ],
+              [
+                [38, 2.36],
+                [39, 2.36],
+                [39, 1.6],
+                [38, 1.6],
+                [38, 2.36]
+              ],
+              [
+                [37, 3.11],
+                [38, 3.11],
+                [38, 2.36],
+                [37, 2.36],
+                [37, 3.11]
+              ]
+            ],
+            [
+              [
+                [42, 8.39],
+                [46, 8.39],
+                [46, 9.91],
+                [42, 9.91],
+                [42, 8.39]
+              ]
+            ]
+          ]
+        }
+      }
+    ]
+  }
+}

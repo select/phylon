@@ -1,0 +1,126 @@
+{
+  "schemaVersion": 1,
+  "taxid": 13333,
+  "scientificName": "Amborella trichopoda",
+  "primarySource": "kew-wcvp-tdwg",
+  "geometryKind": "region_polygon",
+  "bbox": [159.92, -22.67, 168.13, -19.11],
+  "centroid": [165.44, -21.29],
+  "summary": {
+    "areaKm2": 18888,
+    "bbox": [159.92, -22.67, 168.13, -19.11],
+    "centroid": [165.44, -21.29],
+    "realms": ["terrestrial"],
+    "realm": "terrestrial",
+    "regions": ["New Caledonia"],
+    "tdwgRegions": ["NWC"],
+    "iucnStatus": null,
+    "quality": "expert"
+  },
+  "provenance": {
+    "sources": [
+      {
+        "sourceId": "kew-wcvp-tdwg",
+        "role": "range",
+        "sourceName": "Kew World Checklist of Vascular Plants + TDWG WGSRPD Level 3",
+        "shortLabel": "Kew WCVP + TDWG",
+        "sourceUrl": "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:7867",
+        "license": "CC-BY-3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/3.0/",
+        "datasetVersion": "WCVP / WGSRPD Level 3",
+        "fetchedAt": "2026-12-14",
+        "matchMethod": "exact_binomial",
+        "externalTaxonKey": "7867",
+        "matchedName": "Amborella trichopoda",
+        "granularity": "TDWG Level 3 botanical countries",
+        "citation": "Govaerts, R., Nic Lughadha, E., Black, N., Turner, R., & Paton, A. (2021). The World Checklist of Vascular Plants. Scientific Data, 8, 215; Brummitt, R. K. (2001). World Geographical Scheme for Recording Plant Distributions (TDWG Level 3). [Amborella trichopoda; key: 7867]",
+        "notes": "1 native, 0 introduced TDWG L3 regions"
+      }
+    ],
+    "method": "TDWG Level 3 botanical countries",
+    "updated": "2026-12-14"
+  },
+  "range": {
+    "type": "FeatureCollection",
+    "features": [
+      {
+        "type": "Feature",
+        "properties": {
+          "presence": "native",
+          "origin": "native",
+          "sourceId": "kew-wcvp-tdwg",
+          "geometryKind": "region_polygon"
+        },
+        "geometry": {
+          "type": "MultiPolygon",
+          "coordinates": [
+            [
+              [
+                [159.92, -19.25],
+                [159.94, -19.35],
+                [159.98, -19.17],
+                [159.95, -19.11],
+                [159.92, -19.25]
+              ]
+            ],
+            [
+              [
+                [163.99, -20.09],
+                [164.38, -20.78],
+                [165.26, -21.56],
+                [166.12, -21.95],
+                [166.45, -22.32],
+                [166.92, -22.4],
+                [166.95, -22.09],
+                [165.63, -21.28],
+                [165.22, -20.77],
+                [164.51, -20.31],
+                [163.99, -20.09]
+              ]
+            ],
+            [
+              [
+                [166.5, -20.72],
+                [166.63, -20.6],
+                [166.61, -20.39],
+                [166.56, -20.4],
+                [166.5, -20.72]
+              ]
+            ],
+            [
+              [
+                [167.05, -20.72],
+                [167.19, -20.81],
+                [167.06, -21],
+                [167.36, -21.18],
+                [167.47, -21.06],
+                [167.28, -20.91],
+                [167.31, -20.72],
+                [167.05, -20.72]
+              ]
+            ],
+            [
+              [
+                [167.42, -22.65],
+                [167.5, -22.67],
+                [167.55, -22.61],
+                [167.43, -22.54],
+                [167.42, -22.65]
+              ]
+            ],
+            [
+              [
+                [167.81, -21.38],
+                [167.88, -21.57],
+                [167.99, -21.66],
+                [168.13, -21.62],
+                [168.1, -21.46],
+                [167.81, -21.38]
+              ]
+            ]
+          ]
+        }
+      }
+    ]
+  }
+}

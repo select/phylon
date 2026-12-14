@@ -1,0 +1,143 @@
+{
+  "schemaVersion": 1,
+  "taxid": 362336,
+  "scientificName": "Suncus varilla",
+  "primarySource": "phylacine-1.2",
+  "geometryKind": "expert_polygon",
+  "bbox": [8, -35.09, 35, 10.68],
+  "centroid": [27.57, -22.19],
+  "summary": {
+    "areaKm2": 2580884,
+    "bbox": [8, -35.09, 35, 10.68],
+    "centroid": [27.57, -22.19],
+    "realms": ["terrestrial"],
+    "realm": "terrestrial",
+    "iucnStatus": null,
+    "quality": "expert"
+  },
+  "provenance": {
+    "sources": [
+      {
+        "sourceId": "phylacine-1.2",
+        "role": "range",
+        "sourceName": "PHYLACINE 1.2.1 (Current Mammal Ranges)",
+        "shortLabel": "PHYLACINE 1.2",
+        "sourceUrl": "https://github.com/MegaPast2Future/PHYLACINE_1.2/blob/master/Data/Ranges/Current/Suncus_varilla.tif",
+        "license": "CC-BY-4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+        "datasetVersion": "1.2.1",
+        "fetchedAt": "2026-12-14",
+        "matchMethod": "exact_binomial",
+        "externalTaxonKey": "Suncus_varilla",
+        "matchedName": "Suncus varilla",
+        "granularity": "96.5 km Behrmann equal-area grid vectorized to WGS84",
+        "citation": "Faurby, S., Davis, M., Pedersen, R. Ø., Schowanek, S. D., Antonelli, A., & Svenning, J.-C. (2018). PHYLACINE 1.2: The Phylogenetic Atlas of Mammal Macroecology. Ecology, 99(11), 2626. [Suncus varilla; key: Suncus_varilla]"
+      }
+    ],
+    "method": "96.5 km Behrmann equal-area grid vectorized to WGS84",
+    "updated": "2026-12-14"
+  },
+  "range": {
+    "type": "FeatureCollection",
+    "features": [
+      {
+        "type": "Feature",
+        "properties": {
+          "presence": "native",
+          "origin": "native",
+          "sourceId": "phylacine-1.2",
+          "geometryKind": "expert_polygon"
+        },
+        "geometry": {
+          "type": "MultiPolygon",
+          "coordinates": [
+            [
+              [
+                [8, 9.15],
+                [10, 9.15],
+                [10, 10.68],
+                [8, 10.68],
+                [8, 9.15]
+              ]
+            ],
+            [
+              [
+                [16, -29.75],
+                [17, -29.75],
+                [17, -31.49],
+                [18, -31.49],
+                [18, -32.38],
+                [17, -32.38],
+                [17, -33.27],
+                [18, -33.27],
+                [18, -34.17],
+                [19, -34.17],
+                [19, -35.09],
+                [22, -35.09],
+                [22, -34.17],
+                [28, -34.17],
+                [28, -33.27],
+                [29, -33.27],
+                [29, -32.38],
+                [30, -32.38],
+                [30, -31.49],
+                [31, -31.49],
+                [31, -25.51],
+                [32, -25.51],
+                [32, -23.86],
+                [33, -23.86],
+                [33, -22.22],
+                [34, -22.22],
+                [34, -19.81],
+                [35, -19.81],
+                [35, -12.77],
+                [34, -12.77],
+                [34, -11.23],
+                [33, -11.23],
+                [33, -9.7],
+                [32, -9.7],
+                [32, -5.16],
+                [29, -5.16],
+                [29, -5.91],
+                [27, -5.91],
+                [27, -6.67],
+                [26, -6.67],
+                [26, -8.18],
+                [25, -8.18],
+                [25, -8.94],
+                [26, -8.94],
+                [26, -11.23],
+                [27, -11.23],
+                [27, -12.77],
+                [28, -12.77],
+                [28, -15.09],
+                [29, -15.09],
+                [29, -16.65],
+                [30, -16.65],
+                [30, -19.81],
+                [29, -19.81],
+                [29, -21.42],
+                [28, -21.42],
+                [28, -23.04],
+                [27, -23.04],
+                [27, -24.68],
+                [26, -24.68],
+                [26, -25.51],
+                [24, -25.51],
+                [24, -26.34],
+                [21, -26.34],
+                [21, -27.19],
+                [19, -27.19],
+                [19, -28.03],
+                [18, -28.03],
+                [18, -28.89],
+                [16, -28.89],
+                [16, -29.75]
+              ]
+            ]
+          ]
+        }
+      }
+    ]
+  }
+}

@@ -1,0 +1,78 @@
+{
+  "schemaVersion": 1,
+  "taxid": 3369920,
+  "scientificName": "Dasyprocta mexicana",
+  "primarySource": "phylacine-1.2",
+  "geometryKind": "expert_polygon",
+  "bbox": [-98, 16.08, -92, 20.03],
+  "centroid": [-95.06, 17.85],
+  "summary": {
+    "areaKm2": 148625,
+    "bbox": [-98, 16.08, -92, 20.03],
+    "centroid": [-95.06, 17.85],
+    "realms": ["terrestrial"],
+    "realm": "terrestrial",
+    "iucnStatus": null,
+    "quality": "expert"
+  },
+  "provenance": {
+    "sources": [
+      {
+        "sourceId": "phylacine-1.2",
+        "role": "range",
+        "sourceName": "PHYLACINE 1.2.1 (Current Mammal Ranges)",
+        "shortLabel": "PHYLACINE 1.2",
+        "sourceUrl": "https://github.com/MegaPast2Future/PHYLACINE_1.2/blob/master/Data/Ranges/Current/Dasyprocta_mexicana.tif",
+        "license": "CC-BY-4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+        "datasetVersion": "1.2.1",
+        "fetchedAt": "2026-12-14",
+        "matchMethod": "exact_binomial",
+        "externalTaxonKey": "Dasyprocta_mexicana",
+        "matchedName": "Dasyprocta mexicana",
+        "granularity": "96.5 km Behrmann equal-area grid vectorized to WGS84",
+        "citation": "Faurby, S., Davis, M., Pedersen, R. Ø., Schowanek, S. D., Antonelli, A., & Svenning, J.-C. (2018). PHYLACINE 1.2: The Phylogenetic Atlas of Mammal Macroecology. Ecology, 99(11), 2626. [Dasyprocta mexicana; key: Dasyprocta_mexicana]"
+      }
+    ],
+    "method": "96.5 km Behrmann equal-area grid vectorized to WGS84",
+    "updated": "2026-12-14"
+  },
+  "range": {
+    "type": "FeatureCollection",
+    "features": [
+      {
+        "type": "Feature",
+        "properties": {
+          "presence": "native",
+          "origin": "native",
+          "sourceId": "phylacine-1.2",
+          "geometryKind": "expert_polygon"
+        },
+        "geometry": {
+          "type": "Polygon",
+          "coordinates": [
+            [
+              [-98, 18.44],
+              [-97, 18.44],
+              [-97, 16.86],
+              [-96, 16.86],
+              [-96, 16.08],
+              [-94, 16.08],
+              [-94, 16.86],
+              [-92, 16.86],
+              [-92, 18.44],
+              [-95, 18.44],
+              [-95, 19.23],
+              [-96, 19.23],
+              [-96, 20.03],
+              [-97, 20.03],
+              [-97, 19.23],
+              [-98, 19.23],
+              [-98, 18.44]
+            ]
+          ]
+        }
+      }
+    ]
+  }
+}

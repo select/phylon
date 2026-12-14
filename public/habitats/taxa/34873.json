@@ -1,0 +1,157 @@
+{
+  "schemaVersion": 1,
+  "taxid": 34873,
+  "scientificName": "Oreamnos americanus",
+  "primarySource": "phylacine-1.2",
+  "geometryKind": "expert_polygon",
+  "bbox": [-155, 43.1, -110, 63.24],
+  "centroid": [-127.24, 54.62],
+  "summary": {
+    "areaKm2": 1912311,
+    "bbox": [-155, 43.1, -110, 63.24],
+    "centroid": [-127.24, 54.62],
+    "realms": ["terrestrial"],
+    "realm": "terrestrial",
+    "iucnStatus": null,
+    "quality": "expert"
+  },
+  "provenance": {
+    "sources": [
+      {
+        "sourceId": "phylacine-1.2",
+        "role": "range",
+        "sourceName": "PHYLACINE 1.2.1 (Current Mammal Ranges)",
+        "shortLabel": "PHYLACINE 1.2",
+        "sourceUrl": "https://github.com/MegaPast2Future/PHYLACINE_1.2/blob/master/Data/Ranges/Current/Oreamnos_americanus.tif",
+        "license": "CC-BY-4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+        "datasetVersion": "1.2.1",
+        "fetchedAt": "2026-12-14",
+        "matchMethod": "exact_binomial",
+        "externalTaxonKey": "Oreamnos_americanus",
+        "matchedName": "Oreamnos americanus",
+        "granularity": "96.5 km Behrmann equal-area grid vectorized to WGS84",
+        "citation": "Faurby, S., Davis, M., Pedersen, R. Ø., Schowanek, S. D., Antonelli, A., & Svenning, J.-C. (2018). PHYLACINE 1.2: The Phylogenetic Atlas of Mammal Macroecology. Ecology, 99(11), 2626. [Oreamnos americanus; key: Oreamnos_americanus]"
+      }
+    ],
+    "method": "96.5 km Behrmann equal-area grid vectorized to WGS84",
+    "updated": "2026-12-14"
+  },
+  "range": {
+    "type": "FeatureCollection",
+    "features": [
+      {
+        "type": "Feature",
+        "properties": {
+          "presence": "native",
+          "origin": "native",
+          "sourceId": "phylacine-1.2",
+          "geometryKind": "expert_polygon"
+        },
+        "geometry": {
+          "type": "MultiPolygon",
+          "coordinates": [
+            [
+              [
+                [-155, 55.83],
+                [-152, 55.83],
+                [-152, 58.61],
+                [-155, 58.61],
+                [-155, 55.83]
+              ]
+            ],
+            [
+              [
+                [-152, 58.61],
+                [-147, 58.61],
+                [-147, 60.08],
+                [-146, 60.08],
+                [-146, 58.61],
+                [-139, 58.61],
+                [-139, 57.19],
+                [-137, 57.19],
+                [-137, 55.83],
+                [-133, 55.83],
+                [-133, 54.52],
+                [-131, 54.52],
+                [-131, 53.24],
+                [-130, 53.24],
+                [-130, 52.01],
+                [-128, 52.01],
+                [-128, 50.8],
+                [-127, 50.8],
+                [-127, 49.63],
+                [-124, 49.63],
+                [-124, 48.48],
+                [-122, 48.48],
+                [-122, 45.19],
+                [-120, 45.19],
+                [-120, 47.36],
+                [-119, 47.36],
+                [-119, 48.48],
+                [-118, 48.48],
+                [-118, 47.36],
+                [-117, 47.36],
+                [-117, 45.19],
+                [-119, 45.19],
+                [-119, 44.14],
+                [-117, 44.14],
+                [-117, 43.1],
+                [-110, 43.1],
+                [-110, 47.36],
+                [-112, 47.36],
+                [-112, 48.48],
+                [-113, 48.48],
+                [-113, 49.63],
+                [-115, 49.63],
+                [-115, 52.01],
+                [-117, 52.01],
+                [-117, 53.24],
+                [-118, 53.24],
+                [-118, 54.52],
+                [-121, 54.52],
+                [-121, 55.83],
+                [-122, 55.83],
+                [-122, 57.19],
+                [-121, 57.19],
+                [-121, 58.61],
+                [-124, 58.61],
+                [-124, 61.62],
+                [-126, 61.62],
+                [-126, 63.24],
+                [-131, 63.24],
+                [-131, 61.62],
+                [-133, 61.62],
+                [-133, 60.08],
+                [-134, 60.08],
+                [-134, 61.62],
+                [-151, 61.62],
+                [-151, 60.08],
+                [-152, 60.08],
+                [-152, 58.61]
+              ],
+              [
+                [-126, 53.24],
+                [-126, 54.52],
+                [-123, 54.52],
+                [-123, 53.24],
+                [-122, 53.24],
+                [-122, 52.01],
+                [-125, 52.01],
+                [-125, 53.24],
+                [-126, 53.24]
+              ],
+              [
+                [-122, 49.63],
+                [-122, 50.8],
+                [-120, 50.8],
+                [-120, 49.63],
+                [-122, 49.63]
+              ]
+            ]
+          ]
+        }
+      }
+    ]
+  }
+}

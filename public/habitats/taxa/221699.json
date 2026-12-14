@@ -1,0 +1,88 @@
+{
+  "schemaVersion": 1,
+  "taxid": 221699,
+  "scientificName": "Graphiurus platyops",
+  "primarySource": "phylacine-1.2",
+  "geometryKind": "expert_polygon",
+  "bbox": [26, -27.19, 34, -16.65],
+  "centroid": [29.68, -21.81],
+  "summary": {
+    "areaKm2": 584851,
+    "bbox": [26, -27.19, 34, -16.65],
+    "centroid": [29.68, -21.81],
+    "realms": ["terrestrial"],
+    "realm": "terrestrial",
+    "iucnStatus": null,
+    "quality": "expert"
+  },
+  "provenance": {
+    "sources": [
+      {
+        "sourceId": "phylacine-1.2",
+        "role": "range",
+        "sourceName": "PHYLACINE 1.2.1 (Current Mammal Ranges)",
+        "shortLabel": "PHYLACINE 1.2",
+        "sourceUrl": "https://github.com/MegaPast2Future/PHYLACINE_1.2/blob/master/Data/Ranges/Current/Graphiurus_platyops.tif",
+        "license": "CC-BY-4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+        "datasetVersion": "1.2.1",
+        "fetchedAt": "2026-12-14",
+        "matchMethod": "exact_binomial",
+        "externalTaxonKey": "Graphiurus_platyops",
+        "matchedName": "Graphiurus platyops",
+        "granularity": "96.5 km Behrmann equal-area grid vectorized to WGS84",
+        "citation": "Faurby, S., Davis, M., Pedersen, R. Ø., Schowanek, S. D., Antonelli, A., & Svenning, J.-C. (2018). PHYLACINE 1.2: The Phylogenetic Atlas of Mammal Macroecology. Ecology, 99(11), 2626. [Graphiurus platyops; key: Graphiurus_platyops]"
+      }
+    ],
+    "method": "96.5 km Behrmann equal-area grid vectorized to WGS84",
+    "updated": "2026-12-14"
+  },
+  "range": {
+    "type": "FeatureCollection",
+    "features": [
+      {
+        "type": "Feature",
+        "properties": {
+          "presence": "native",
+          "origin": "native",
+          "sourceId": "phylacine-1.2",
+          "geometryKind": "expert_polygon"
+        },
+        "geometry": {
+          "type": "Polygon",
+          "coordinates": [
+            [
+              [26, -25.51],
+              [27, -25.51],
+              [27, -26.34],
+              [30, -26.34],
+              [30, -27.19],
+              [32, -27.19],
+              [32, -24.68],
+              [31, -24.68],
+              [31, -22.22],
+              [30, -22.22],
+              [30, -21.42],
+              [31, -21.42],
+              [31, -19.81],
+              [32, -19.81],
+              [32, -20.61],
+              [34, -20.61],
+              [34, -16.65],
+              [31, -16.65],
+              [31, -17.43],
+              [30, -17.43],
+              [30, -18.22],
+              [29, -18.22],
+              [29, -19.02],
+              [27, -19.02],
+              [27, -19.81],
+              [26, -19.81],
+              [26, -25.51]
+            ]
+          ]
+        }
+      }
+    ]
+  }
+}

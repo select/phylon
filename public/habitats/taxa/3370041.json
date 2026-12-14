@@ -1,0 +1,88 @@
+{
+  "schemaVersion": 1,
+  "taxid": 3370041,
+  "scientificName": "Graphiurus monardi",
+  "primarySource": "phylacine-1.2",
+  "geometryKind": "expert_polygon",
+  "bbox": [19, -14.31, 27, -8.18],
+  "centroid": [24.95, -12.56],
+  "summary": {
+    "areaKm2": 148317,
+    "bbox": [19, -14.31, 27, -8.18],
+    "centroid": [24.95, -12.56],
+    "realms": ["terrestrial"],
+    "realm": "terrestrial",
+    "iucnStatus": null,
+    "quality": "expert"
+  },
+  "provenance": {
+    "sources": [
+      {
+        "sourceId": "phylacine-1.2",
+        "role": "range",
+        "sourceName": "PHYLACINE 1.2.1 (Current Mammal Ranges)",
+        "shortLabel": "PHYLACINE 1.2",
+        "sourceUrl": "https://github.com/MegaPast2Future/PHYLACINE_1.2/blob/master/Data/Ranges/Current/Graphiurus_monardi.tif",
+        "license": "CC-BY-4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+        "datasetVersion": "1.2.1",
+        "fetchedAt": "2026-12-14",
+        "matchMethod": "exact_binomial",
+        "externalTaxonKey": "Graphiurus_monardi",
+        "matchedName": "Graphiurus monardi",
+        "granularity": "96.5 km Behrmann equal-area grid vectorized to WGS84",
+        "citation": "Faurby, S., Davis, M., Pedersen, R. Ø., Schowanek, S. D., Antonelli, A., & Svenning, J.-C. (2018). PHYLACINE 1.2: The Phylogenetic Atlas of Mammal Macroecology. Ecology, 99(11), 2626. [Graphiurus monardi; key: Graphiurus_monardi]"
+      }
+    ],
+    "method": "96.5 km Behrmann equal-area grid vectorized to WGS84",
+    "updated": "2026-12-14"
+  },
+  "range": {
+    "type": "FeatureCollection",
+    "features": [
+      {
+        "type": "Feature",
+        "properties": {
+          "presence": "native",
+          "origin": "native",
+          "sourceId": "phylacine-1.2",
+          "geometryKind": "expert_polygon"
+        },
+        "geometry": {
+          "type": "MultiPolygon",
+          "coordinates": [
+            [
+              [
+                [19, -11.23],
+                [22, -11.23],
+                [22, -10.47],
+                [19, -10.47],
+                [19, -11.23]
+              ]
+            ],
+            [
+              [
+                [24, -14.31],
+                [26, -14.31],
+                [26, -11.23],
+                [25, -11.23],
+                [25, -10.47],
+                [24, -10.47],
+                [24, -14.31]
+              ]
+            ],
+            [
+              [
+                [25, -9.7],
+                [27, -9.7],
+                [27, -8.18],
+                [25, -8.18],
+                [25, -9.7]
+              ]
+            ]
+          ]
+        }
+      }
+    ]
+  }
+}

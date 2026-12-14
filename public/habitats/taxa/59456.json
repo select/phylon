@@ -1,0 +1,100 @@
+{
+  "schemaVersion": 1,
+  "taxid": 59456,
+  "scientificName": "Leptonycteris nivalis",
+  "primarySource": "phylacine-1.2",
+  "geometryKind": "expert_polygon",
+  "bbox": [-106, 14.52, -92, 30.86],
+  "centroid": [-100.34, 21.6],
+  "summary": {
+    "areaKm2": 1300238,
+    "bbox": [-106, 14.52, -92, 30.86],
+    "centroid": [-100.34, 21.6],
+    "realms": ["terrestrial"],
+    "realm": "terrestrial",
+    "iucnStatus": null,
+    "quality": "expert"
+  },
+  "provenance": {
+    "sources": [
+      {
+        "sourceId": "phylacine-1.2",
+        "role": "range",
+        "sourceName": "PHYLACINE 1.2.1 (Current Mammal Ranges)",
+        "shortLabel": "PHYLACINE 1.2",
+        "sourceUrl": "https://github.com/MegaPast2Future/PHYLACINE_1.2/blob/master/Data/Ranges/Current/Leptonycteris_nivalis.tif",
+        "license": "CC-BY-4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+        "datasetVersion": "1.2.1",
+        "fetchedAt": "2026-12-14",
+        "matchMethod": "exact_binomial",
+        "externalTaxonKey": "Leptonycteris_nivalis",
+        "matchedName": "Leptonycteris nivalis",
+        "granularity": "96.5 km Behrmann equal-area grid vectorized to WGS84",
+        "citation": "Faurby, S., Davis, M., Pedersen, R. Ø., Schowanek, S. D., Antonelli, A., & Svenning, J.-C. (2018). PHYLACINE 1.2: The Phylogenetic Atlas of Mammal Macroecology. Ecology, 99(11), 2626. [Leptonycteris nivalis; key: Leptonycteris_nivalis]"
+      }
+    ],
+    "method": "96.5 km Behrmann equal-area grid vectorized to WGS84",
+    "updated": "2026-12-14"
+  },
+  "range": {
+    "type": "FeatureCollection",
+    "features": [
+      {
+        "type": "Feature",
+        "properties": {
+          "presence": "native",
+          "origin": "native",
+          "sourceId": "phylacine-1.2",
+          "geometryKind": "expert_polygon"
+        },
+        "geometry": {
+          "type": "Polygon",
+          "coordinates": [
+            [
+              [-106, 18.44],
+              [-104, 18.44],
+              [-104, 17.65],
+              [-102, 17.65],
+              [-102, 16.86],
+              [-101, 16.86],
+              [-101, 16.08],
+              [-99, 16.08],
+              [-99, 15.3],
+              [-94, 15.3],
+              [-94, 14.52],
+              [-92, 14.52],
+              [-92, 17.65],
+              [-94, 17.65],
+              [-94, 18.44],
+              [-95, 18.44],
+              [-95, 19.23],
+              [-96, 19.23],
+              [-96, 20.83],
+              [-97, 20.83],
+              [-97, 24.91],
+              [-99, 24.91],
+              [-99, 25.74],
+              [-100, 25.74],
+              [-100, 27.42],
+              [-101, 27.42],
+              [-101, 29.12],
+              [-102, 29.12],
+              [-102, 29.99],
+              [-103, 29.99],
+              [-103, 30.86],
+              [-105, 30.86],
+              [-105, 29.99],
+              [-106, 29.99],
+              [-106, 29.12],
+              [-105, 29.12],
+              [-105, 21.64],
+              [-106, 21.64],
+              [-106, 18.44]
+            ]
+          ]
+        }
+      }
+    ]
+  }
+}

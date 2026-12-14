@@ -1,0 +1,106 @@
+{
+  "schemaVersion": 1,
+  "taxid": 81632,
+  "scientificName": "Acomys johannis",
+  "primarySource": "phylacine-1.2",
+  "geometryKind": "expert_polygon",
+  "bbox": [-6, 8.39, 15, 15.3],
+  "centroid": [-1.22, 12.04],
+  "summary": {
+    "areaKm2": 678098,
+    "bbox": [-6, 8.39, 15, 15.3],
+    "centroid": [-1.22, 12.04],
+    "realms": ["terrestrial"],
+    "realm": "terrestrial",
+    "iucnStatus": null,
+    "quality": "expert"
+  },
+  "provenance": {
+    "sources": [
+      {
+        "sourceId": "phylacine-1.2",
+        "role": "range",
+        "sourceName": "PHYLACINE 1.2.1 (Current Mammal Ranges)",
+        "shortLabel": "PHYLACINE 1.2",
+        "sourceUrl": "https://github.com/MegaPast2Future/PHYLACINE_1.2/blob/master/Data/Ranges/Current/Acomys_johannis.tif",
+        "license": "CC-BY-4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+        "datasetVersion": "1.2.1",
+        "fetchedAt": "2026-12-14",
+        "matchMethod": "exact_binomial",
+        "externalTaxonKey": "Acomys_johannis",
+        "matchedName": "Acomys johannis",
+        "granularity": "96.5 km Behrmann equal-area grid vectorized to WGS84",
+        "citation": "Faurby, S., Davis, M., Pedersen, R. Ø., Schowanek, S. D., Antonelli, A., & Svenning, J.-C. (2018). PHYLACINE 1.2: The Phylogenetic Atlas of Mammal Macroecology. Ecology, 99(11), 2626. [Acomys johannis; key: Acomys_johannis]"
+      }
+    ],
+    "method": "96.5 km Behrmann equal-area grid vectorized to WGS84",
+    "updated": "2026-12-14"
+  },
+  "range": {
+    "type": "FeatureCollection",
+    "features": [
+      {
+        "type": "Feature",
+        "properties": {
+          "presence": "native",
+          "origin": "native",
+          "sourceId": "phylacine-1.2",
+          "geometryKind": "expert_polygon"
+        },
+        "geometry": {
+          "type": "MultiPolygon",
+          "coordinates": [
+            [
+              [
+                [-6, 9.91],
+                [-4, 9.91],
+                [-4, 9.15],
+                [-3, 9.15],
+                [-3, 8.39],
+                [-1, 8.39],
+                [-1, 9.15],
+                [0, 9.15],
+                [0, 9.91],
+                [2, 9.91],
+                [2, 9.15],
+                [3, 9.15],
+                [3, 13.75],
+                [2, 13.75],
+                [2, 14.52],
+                [1, 14.52],
+                [1, 15.3],
+                [-4, 15.3],
+                [-4, 14.52],
+                [-5, 14.52],
+                [-5, 10.68],
+                [-6, 10.68],
+                [-6, 9.91]
+              ]
+            ],
+            [
+              [
+                [8, 9.15],
+                [11, 9.15],
+                [11, 10.68],
+                [8, 10.68],
+                [8, 9.15]
+              ]
+            ],
+            [
+              [
+                [13, 8.39],
+                [14, 8.39],
+                [14, 9.15],
+                [15, 9.15],
+                [15, 11.44],
+                [13, 11.44],
+                [13, 8.39]
+              ]
+            ]
+          ]
+        }
+      }
+    ]
+  }
+}

@@ -1,0 +1,122 @@
+{
+  "schemaVersion": 1,
+  "taxid": 1380339,
+  "scientificName": "Mazama temama",
+  "primarySource": "phylacine-1.2",
+  "geometryKind": "expert_polygon",
+  "bbox": [-100, 6.12, -75, 24.08],
+  "centroid": [-88.29, 15.03],
+  "summary": {
+    "areaKm2": 1410789,
+    "bbox": [-100, 6.12, -75, 24.08],
+    "centroid": [-88.29, 15.03],
+    "realms": ["terrestrial"],
+    "realm": "terrestrial",
+    "iucnStatus": null,
+    "quality": "expert"
+  },
+  "provenance": {
+    "sources": [
+      {
+        "sourceId": "phylacine-1.2",
+        "role": "range",
+        "sourceName": "PHYLACINE 1.2.1 (Current Mammal Ranges)",
+        "shortLabel": "PHYLACINE 1.2",
+        "sourceUrl": "https://github.com/MegaPast2Future/PHYLACINE_1.2/blob/master/Data/Ranges/Current/Mazama_temama.tif",
+        "license": "CC-BY-4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+        "datasetVersion": "1.2.1",
+        "fetchedAt": "2026-12-14",
+        "matchMethod": "exact_binomial",
+        "externalTaxonKey": "Mazama_temama",
+        "matchedName": "Mazama temama",
+        "granularity": "96.5 km Behrmann equal-area grid vectorized to WGS84",
+        "citation": "Faurby, S., Davis, M., Pedersen, R. Ø., Schowanek, S. D., Antonelli, A., & Svenning, J.-C. (2018). PHYLACINE 1.2: The Phylogenetic Atlas of Mammal Macroecology. Ecology, 99(11), 2626. [Mazama temama; key: Mazama_temama]"
+      }
+    ],
+    "method": "96.5 km Behrmann equal-area grid vectorized to WGS84",
+    "updated": "2026-12-14"
+  },
+  "range": {
+    "type": "FeatureCollection",
+    "features": [
+      {
+        "type": "Feature",
+        "properties": {
+          "presence": "native",
+          "origin": "native",
+          "sourceId": "phylacine-1.2",
+          "geometryKind": "expert_polygon"
+        },
+        "geometry": {
+          "type": "Polygon",
+          "coordinates": [
+            [
+              [-100, 20.03],
+              [-99, 20.03],
+              [-99, 19.23],
+              [-98, 19.23],
+              [-98, 17.65],
+              [-96, 17.65],
+              [-96, 16.08],
+              [-95, 16.08],
+              [-95, 15.3],
+              [-94, 15.3],
+              [-94, 14.52],
+              [-93, 14.52],
+              [-93, 13.75],
+              [-89, 13.75],
+              [-89, 12.98],
+              [-88, 12.98],
+              [-88, 12.21],
+              [-87, 12.21],
+              [-87, 11.44],
+              [-86, 11.44],
+              [-86, 9.15],
+              [-84, 9.15],
+              [-84, 7.63],
+              [-82, 7.63],
+              [-82, 6.88],
+              [-78, 6.88],
+              [-78, 6.12],
+              [-76, 6.12],
+              [-76, 7.63],
+              [-75, 7.63],
+              [-75, 9.15],
+              [-78, 9.15],
+              [-78, 9.91],
+              [-81, 9.91],
+              [-81, 9.15],
+              [-82, 9.15],
+              [-82, 9.91],
+              [-83, 9.91],
+              [-83, 16.08],
+              [-88, 16.08],
+              [-88, 17.65],
+              [-87, 17.65],
+              [-87, 20.03],
+              [-86, 20.03],
+              [-86, 21.64],
+              [-88, 21.64],
+              [-88, 20.83],
+              [-91, 20.83],
+              [-91, 19.23],
+              [-93, 19.23],
+              [-93, 18.44],
+              [-95, 18.44],
+              [-95, 19.23],
+              [-96, 19.23],
+              [-96, 20.83],
+              [-97, 20.83],
+              [-97, 24.08],
+              [-99, 24.08],
+              [-99, 23.26],
+              [-100, 23.26],
+              [-100, 20.03]
+            ]
+          ]
+        }
+      }
+    ]
+  }
+}

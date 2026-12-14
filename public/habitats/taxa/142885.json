@@ -1,0 +1,96 @@
+{
+  "schemaVersion": 1,
+  "taxid": 142885,
+  "scientificName": "Spalax microphthalmus",
+  "primarySource": "phylacine-1.2",
+  "geometryKind": "expert_polygon",
+  "bbox": [32, 43.1, 51, 54.52],
+  "centroid": [40.73, 49.52],
+  "summary": {
+    "areaKm2": 1011657,
+    "bbox": [32, 43.1, 51, 54.52],
+    "centroid": [40.73, 49.52],
+    "realms": ["terrestrial"],
+    "realm": "terrestrial",
+    "iucnStatus": null,
+    "quality": "expert"
+  },
+  "provenance": {
+    "sources": [
+      {
+        "sourceId": "phylacine-1.2",
+        "role": "range",
+        "sourceName": "PHYLACINE 1.2.1 (Current Mammal Ranges)",
+        "shortLabel": "PHYLACINE 1.2",
+        "sourceUrl": "https://github.com/MegaPast2Future/PHYLACINE_1.2/blob/master/Data/Ranges/Current/Spalax_microphthalmus.tif",
+        "license": "CC-BY-4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+        "datasetVersion": "1.2.1",
+        "fetchedAt": "2026-12-14",
+        "matchMethod": "exact_binomial",
+        "externalTaxonKey": "Spalax_microphthalmus",
+        "matchedName": "Spalax microphthalmus",
+        "granularity": "96.5 km Behrmann equal-area grid vectorized to WGS84",
+        "citation": "Faurby, S., Davis, M., Pedersen, R. Ø., Schowanek, S. D., Antonelli, A., & Svenning, J.-C. (2018). PHYLACINE 1.2: The Phylogenetic Atlas of Mammal Macroecology. Ecology, 99(11), 2626. [Spalax microphthalmus; key: Spalax_microphthalmus]"
+      }
+    ],
+    "method": "96.5 km Behrmann equal-area grid vectorized to WGS84",
+    "updated": "2026-12-14"
+  },
+  "range": {
+    "type": "FeatureCollection",
+    "features": [
+      {
+        "type": "Feature",
+        "properties": {
+          "presence": "native",
+          "origin": "native",
+          "sourceId": "phylacine-1.2",
+          "geometryKind": "expert_polygon"
+        },
+        "geometry": {
+          "type": "Polygon",
+          "coordinates": [
+            [
+              [32, 48.48],
+              [34, 48.48],
+              [34, 47.36],
+              [33, 47.36],
+              [33, 46.27],
+              [37, 46.27],
+              [37, 44.14],
+              [39, 44.14],
+              [39, 43.1],
+              [45, 43.1],
+              [45, 44.14],
+              [44, 44.14],
+              [44, 47.36],
+              [45, 47.36],
+              [45, 49.63],
+              [46, 49.63],
+              [46, 50.8],
+              [48, 50.8],
+              [48, 52.01],
+              [51, 52.01],
+              [51, 53.24],
+              [50, 53.24],
+              [50, 54.52],
+              [44, 54.52],
+              [44, 53.24],
+              [43, 53.24],
+              [43, 54.52],
+              [39, 54.52],
+              [39, 53.24],
+              [35, 53.24],
+              [35, 52.01],
+              [34, 52.01],
+              [34, 50.8],
+              [32, 50.8],
+              [32, 48.48]
+            ]
+          ]
+        }
+      }
+    ]
+  }
+}

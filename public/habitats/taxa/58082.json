@@ -1,0 +1,113 @@
+{
+  "schemaVersion": 1,
+  "taxid": 58082,
+  "scientificName": "Pteropus admiralitatum",
+  "primarySource": "phylacine-1.2",
+  "geometryKind": "expert_polygon",
+  "bbox": [145, -10.47, 162, -0.65],
+  "centroid": [154.49, -6.04],
+  "summary": {
+    "areaKm2": 519478,
+    "bbox": [145, -10.47, 162, -0.65],
+    "centroid": [154.49, -6.04],
+    "realms": ["terrestrial"],
+    "realm": "terrestrial",
+    "iucnStatus": null,
+    "quality": "expert"
+  },
+  "provenance": {
+    "sources": [
+      {
+        "sourceId": "phylacine-1.2",
+        "role": "range",
+        "sourceName": "PHYLACINE 1.2.1 (Current Mammal Ranges)",
+        "shortLabel": "PHYLACINE 1.2",
+        "sourceUrl": "https://github.com/MegaPast2Future/PHYLACINE_1.2/blob/master/Data/Ranges/Current/Pteropus_admiralitatum.tif",
+        "license": "CC-BY-4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+        "datasetVersion": "1.2.1",
+        "fetchedAt": "2026-12-14",
+        "matchMethod": "exact_binomial",
+        "externalTaxonKey": "Pteropus_admiralitatum",
+        "matchedName": "Pteropus admiralitatum",
+        "granularity": "96.5 km Behrmann equal-area grid vectorized to WGS84",
+        "citation": "Faurby, S., Davis, M., Pedersen, R. Ø., Schowanek, S. D., Antonelli, A., & Svenning, J.-C. (2018). PHYLACINE 1.2: The Phylogenetic Atlas of Mammal Macroecology. Ecology, 99(11), 2626. [Pteropus admiralitatum; key: Pteropus_admiralitatum]"
+      }
+    ],
+    "method": "96.5 km Behrmann equal-area grid vectorized to WGS84",
+    "updated": "2026-12-14"
+  },
+  "range": {
+    "type": "FeatureCollection",
+    "features": [
+      {
+        "type": "Feature",
+        "properties": {
+          "presence": "native",
+          "origin": "native",
+          "sourceId": "phylacine-1.2",
+          "geometryKind": "expert_polygon"
+        },
+        "geometry": {
+          "type": "MultiPolygon",
+          "coordinates": [
+            [
+              [
+                [145, -2.15],
+                [146, -2.15],
+                [146, -2.9],
+                [148, -2.9],
+                [148, -1.4],
+                [145, -1.4],
+                [145, -2.15]
+              ]
+            ],
+            [
+              [
+                [148, -6.67],
+                [152, -6.67],
+                [152, -5.91],
+                [153, -5.91],
+                [153, -5.16],
+                [154, -5.16],
+                [154, -6.67],
+                [155, -6.67],
+                [155, -7.43],
+                [156, -7.43],
+                [156, -8.94],
+                [159, -8.94],
+                [159, -10.47],
+                [161, -10.47],
+                [161, -9.7],
+                [162, -9.7],
+                [162, -8.18],
+                [161, -8.18],
+                [161, -7.43],
+                [158, -7.43],
+                [158, -6.67],
+                [157, -6.67],
+                [157, -5.91],
+                [156, -5.91],
+                [156, -4.41],
+                [154, -4.41],
+                [154, -3.65],
+                [153, -3.65],
+                [153, -2.15],
+                [150, -2.15],
+                [150, -0.65],
+                [149, -0.65],
+                [149, -2.9],
+                [151, -2.9],
+                [151, -4.41],
+                [149, -4.41],
+                [149, -5.16],
+                [148, -5.16],
+                [148, -6.67]
+              ]
+            ]
+          ]
+        }
+      }
+    ]
+  }
+}

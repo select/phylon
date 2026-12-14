@@ -1,0 +1,106 @@
+{
+  "schemaVersion": 1,
+  "taxid": 1871418,
+  "scientificName": "Rhinolophus shortridgei",
+  "primarySource": "phylacine-1.2",
+  "geometryKind": "expert_polygon",
+  "bbox": [93, 19.23, 122, 30.86],
+  "centroid": [106.07, 25.73],
+  "summary": {
+    "areaKm2": 2136673,
+    "bbox": [93, 19.23, 122, 30.86],
+    "centroid": [106.07, 25.73],
+    "realms": ["terrestrial"],
+    "realm": "terrestrial",
+    "iucnStatus": null,
+    "quality": "expert"
+  },
+  "provenance": {
+    "sources": [
+      {
+        "sourceId": "phylacine-1.2",
+        "role": "range",
+        "sourceName": "PHYLACINE 1.2.1 (Current Mammal Ranges)",
+        "shortLabel": "PHYLACINE 1.2",
+        "sourceUrl": "https://github.com/MegaPast2Future/PHYLACINE_1.2/blob/master/Data/Ranges/Current/Rhinolophus_shortridgei.tif",
+        "license": "CC-BY-4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+        "datasetVersion": "1.2.1",
+        "fetchedAt": "2026-12-14",
+        "matchMethod": "exact_binomial",
+        "externalTaxonKey": "Rhinolophus_shortridgei",
+        "matchedName": "Rhinolophus shortridgei",
+        "granularity": "96.5 km Behrmann equal-area grid vectorized to WGS84",
+        "citation": "Faurby, S., Davis, M., Pedersen, R. Ø., Schowanek, S. D., Antonelli, A., & Svenning, J.-C. (2018). PHYLACINE 1.2: The Phylogenetic Atlas of Mammal Macroecology. Ecology, 99(11), 2626. [Rhinolophus shortridgei; key: Rhinolophus_shortridgei]"
+      }
+    ],
+    "method": "96.5 km Behrmann equal-area grid vectorized to WGS84",
+    "updated": "2026-12-14"
+  },
+  "range": {
+    "type": "FeatureCollection",
+    "features": [
+      {
+        "type": "Feature",
+        "properties": {
+          "presence": "native",
+          "origin": "native",
+          "sourceId": "phylacine-1.2",
+          "geometryKind": "expert_polygon"
+        },
+        "geometry": {
+          "type": "Polygon",
+          "coordinates": [
+            [
+              [93, 20.03],
+              [94, 20.03],
+              [94, 19.23],
+              [97, 19.23],
+              [97, 20.03],
+              [100, 20.03],
+              [100, 20.83],
+              [102, 20.83],
+              [102, 21.64],
+              [103, 21.64],
+              [103, 22.45],
+              [107, 22.45],
+              [107, 23.26],
+              [114, 23.26],
+              [114, 24.08],
+              [118, 24.08],
+              [118, 25.74],
+              [119, 25.74],
+              [119, 26.57],
+              [120, 26.57],
+              [120, 27.42],
+              [121, 27.42],
+              [121, 29.12],
+              [122, 29.12],
+              [122, 30.86],
+              [118, 30.86],
+              [118, 29.99],
+              [110, 29.99],
+              [110, 30.86],
+              [107, 30.86],
+              [107, 29.99],
+              [104, 29.99],
+              [104, 29.12],
+              [103, 29.12],
+              [103, 28.27],
+              [102, 28.27],
+              [102, 27.42],
+              [97, 27.42],
+              [97, 28.27],
+              [95, 28.27],
+              [95, 27.42],
+              [94, 27.42],
+              [94, 26.57],
+              [93, 26.57],
+              [93, 20.03]
+            ]
+          ]
+        }
+      }
+    ]
+  }
+}

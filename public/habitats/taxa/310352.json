@@ -1,0 +1,74 @@
+{
+  "schemaVersion": 1,
+  "taxid": 310352,
+  "scientificName": "Pygathrix nigripes",
+  "primarySource": "phylacine-1.2",
+  "geometryKind": "expert_polygon",
+  "bbox": [105, 10.68, 110, 15.3],
+  "centroid": [107.72, 12.77],
+  "summary": {
+    "areaKm2": 213265,
+    "bbox": [105, 10.68, 110, 15.3],
+    "centroid": [107.72, 12.77],
+    "realms": ["terrestrial"],
+    "realm": "terrestrial",
+    "iucnStatus": null,
+    "quality": "expert"
+  },
+  "provenance": {
+    "sources": [
+      {
+        "sourceId": "phylacine-1.2",
+        "role": "range",
+        "sourceName": "PHYLACINE 1.2.1 (Current Mammal Ranges)",
+        "shortLabel": "PHYLACINE 1.2",
+        "sourceUrl": "https://github.com/MegaPast2Future/PHYLACINE_1.2/blob/master/Data/Ranges/Current/Pygathrix_nigripes.tif",
+        "license": "CC-BY-4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+        "datasetVersion": "1.2.1",
+        "fetchedAt": "2026-12-14",
+        "matchMethod": "exact_binomial",
+        "externalTaxonKey": "Pygathrix_nigripes",
+        "matchedName": "Pygathrix nigripes",
+        "granularity": "96.5 km Behrmann equal-area grid vectorized to WGS84",
+        "citation": "Faurby, S., Davis, M., Pedersen, R. Ø., Schowanek, S. D., Antonelli, A., & Svenning, J.-C. (2018). PHYLACINE 1.2: The Phylogenetic Atlas of Mammal Macroecology. Ecology, 99(11), 2626. [Pygathrix nigripes; key: Pygathrix_nigripes]"
+      }
+    ],
+    "method": "96.5 km Behrmann equal-area grid vectorized to WGS84",
+    "updated": "2026-12-14"
+  },
+  "range": {
+    "type": "FeatureCollection",
+    "features": [
+      {
+        "type": "Feature",
+        "properties": {
+          "presence": "native",
+          "origin": "native",
+          "sourceId": "phylacine-1.2",
+          "geometryKind": "expert_polygon"
+        },
+        "geometry": {
+          "type": "Polygon",
+          "coordinates": [
+            [
+              [105, 10.68],
+              [109, 10.68],
+              [109, 11.44],
+              [110, 11.44],
+              [110, 14.52],
+              [109, 14.52],
+              [109, 15.3],
+              [107, 15.3],
+              [107, 14.52],
+              [106, 14.52],
+              [106, 12.21],
+              [105, 12.21],
+              [105, 10.68]
+            ]
+          ]
+        }
+      }
+    ]
+  }
+}

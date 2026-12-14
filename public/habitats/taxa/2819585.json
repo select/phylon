@@ -1,0 +1,97 @@
+{
+  "schemaVersion": 1,
+  "taxid": 2819585,
+  "scientificName": "Gerbilliscus inclusus",
+  "primarySource": "phylacine-1.2",
+  "geometryKind": "expert_polygon",
+  "bbox": [31, -19.81, 41, -8.94],
+  "centroid": [37.63, -10.72],
+  "summary": {
+    "areaKm2": 408976,
+    "bbox": [31, -19.81, 41, -8.94],
+    "centroid": [37.63, -10.72],
+    "realms": ["terrestrial"],
+    "realm": "terrestrial",
+    "iucnStatus": null,
+    "quality": "expert"
+  },
+  "provenance": {
+    "sources": [
+      {
+        "sourceId": "phylacine-1.2",
+        "role": "range",
+        "sourceName": "PHYLACINE 1.2.1 (Current Mammal Ranges)",
+        "shortLabel": "PHYLACINE 1.2",
+        "sourceUrl": "https://github.com/MegaPast2Future/PHYLACINE_1.2/blob/master/Data/Ranges/Current/Gerbilliscus_inclusus.tif",
+        "license": "CC-BY-4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+        "datasetVersion": "1.2.1",
+        "fetchedAt": "2026-12-14",
+        "matchMethod": "exact_binomial",
+        "externalTaxonKey": "Gerbilliscus_inclusus",
+        "matchedName": "Gerbilliscus inclusus",
+        "granularity": "96.5 km Behrmann equal-area grid vectorized to WGS84",
+        "citation": "Faurby, S., Davis, M., Pedersen, R. Ø., Schowanek, S. D., Antonelli, A., & Svenning, J.-C. (2018). PHYLACINE 1.2: The Phylogenetic Atlas of Mammal Macroecology. Ecology, 99(11), 2626. [Gerbilliscus inclusus; key: Gerbilliscus_inclusus]"
+      }
+    ],
+    "method": "96.5 km Behrmann equal-area grid vectorized to WGS84",
+    "updated": "2026-12-14"
+  },
+  "range": {
+    "type": "FeatureCollection",
+    "features": [
+      {
+        "type": "Feature",
+        "properties": {
+          "presence": "native",
+          "origin": "native",
+          "sourceId": "phylacine-1.2",
+          "geometryKind": "expert_polygon"
+        },
+        "geometry": {
+          "type": "MultiPolygon",
+          "coordinates": [
+            [
+              [
+                [31, -19.02],
+                [32, -19.02],
+                [32, -19.81],
+                [36, -19.81],
+                [36, -19.02],
+                [37, -19.02],
+                [37, -15.87],
+                [35, -15.87],
+                [35, -16.65],
+                [34, -16.65],
+                [34, -17.43],
+                [31, -17.43],
+                [31, -19.02]
+              ]
+            ],
+            [
+              [
+                [34, -12],
+                [37, -12],
+                [37, -12.77],
+                [38, -12.77],
+                [38, -12],
+                [40, -12],
+                [40, -11.23],
+                [41, -11.23],
+                [41, -9.7],
+                [40, -9.7],
+                [40, -8.94],
+                [37, -8.94],
+                [37, -9.7],
+                [35, -9.7],
+                [35, -10.47],
+                [34, -10.47],
+                [34, -12]
+              ]
+            ]
+          ]
+        }
+      }
+    ]
+  }
+}

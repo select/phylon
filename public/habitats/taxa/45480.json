@@ -1,0 +1,116 @@
+{
+  "schemaVersion": 1,
+  "taxid": 45480,
+  "scientificName": "Cynomys ludovicianus",
+  "primarySource": "phylacine-1.2",
+  "geometryKind": "expert_polygon",
+  "bbox": [-114, 28.27, -96, 49.63],
+  "centroid": [-103.79, 39.35],
+  "summary": {
+    "areaKm2": 2264911,
+    "bbox": [-114, 28.27, -96, 49.63],
+    "centroid": [-103.79, 39.35],
+    "realms": ["terrestrial"],
+    "realm": "terrestrial",
+    "iucnStatus": null,
+    "quality": "expert"
+  },
+  "provenance": {
+    "sources": [
+      {
+        "sourceId": "phylacine-1.2",
+        "role": "range",
+        "sourceName": "PHYLACINE 1.2.1 (Current Mammal Ranges)",
+        "shortLabel": "PHYLACINE 1.2",
+        "sourceUrl": "https://github.com/MegaPast2Future/PHYLACINE_1.2/blob/master/Data/Ranges/Current/Cynomys_ludovicianus.tif",
+        "license": "CC-BY-4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+        "datasetVersion": "1.2.1",
+        "fetchedAt": "2026-12-14",
+        "matchMethod": "exact_binomial",
+        "externalTaxonKey": "Cynomys_ludovicianus",
+        "matchedName": "Cynomys ludovicianus",
+        "granularity": "96.5 km Behrmann equal-area grid vectorized to WGS84",
+        "citation": "Faurby, S., Davis, M., Pedersen, R. Ø., Schowanek, S. D., Antonelli, A., & Svenning, J.-C. (2018). PHYLACINE 1.2: The Phylogenetic Atlas of Mammal Macroecology. Ecology, 99(11), 2626. [Cynomys ludovicianus; key: Cynomys_ludovicianus]"
+      }
+    ],
+    "method": "96.5 km Behrmann equal-area grid vectorized to WGS84",
+    "updated": "2026-12-14"
+  },
+  "range": {
+    "type": "FeatureCollection",
+    "features": [
+      {
+        "type": "Feature",
+        "properties": {
+          "presence": "native",
+          "origin": "native",
+          "sourceId": "phylacine-1.2",
+          "geometryKind": "expert_polygon"
+        },
+        "geometry": {
+          "type": "Polygon",
+          "coordinates": [
+            [
+              [-114, 46.27],
+              [-113, 46.27],
+              [-113, 44.14],
+              [-110, 44.14],
+              [-110, 43.1],
+              [-109, 43.1],
+              [-109, 42.08],
+              [-107, 42.08],
+              [-107, 39.11],
+              [-106, 39.11],
+              [-106, 36.26],
+              [-107, 36.26],
+              [-107, 34.42],
+              [-108, 34.42],
+              [-108, 33.52],
+              [-110, 33.52],
+              [-110, 32.62],
+              [-111, 32.62],
+              [-111, 29.99],
+              [-109, 29.99],
+              [-109, 29.12],
+              [-107, 29.12],
+              [-107, 29.99],
+              [-105, 29.99],
+              [-105, 29.12],
+              [-104, 29.12],
+              [-104, 28.27],
+              [-103, 28.27],
+              [-103, 29.12],
+              [-97, 29.12],
+              [-97, 29.99],
+              [-98, 29.99],
+              [-98, 32.62],
+              [-97, 32.62],
+              [-97, 36.26],
+              [-96, 36.26],
+              [-96, 43.1],
+              [-97, 43.1],
+              [-97, 44.14],
+              [-98, 44.14],
+              [-98, 45.19],
+              [-99, 45.19],
+              [-99, 46.27],
+              [-100, 46.27],
+              [-100, 47.36],
+              [-102, 47.36],
+              [-102, 48.48],
+              [-107, 48.48],
+              [-107, 49.63],
+              [-110, 49.63],
+              [-110, 48.48],
+              [-111, 48.48],
+              [-111, 49.63],
+              [-114, 49.63],
+              [-114, 46.27]
+            ]
+          ]
+        }
+      }
+    ]
+  }
+}

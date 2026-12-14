@@ -1,0 +1,94 @@
+{
+  "schemaVersion": 1,
+  "taxid": 9572,
+  "scientificName": "Colobus polykomos",
+  "primarySource": "phylacine-1.2",
+  "geometryKind": "expert_polygon",
+  "bbox": [-17, 3.86, -6, 12.98],
+  "centroid": [-10.96, 8.36],
+  "summary": {
+    "areaKm2": 557235,
+    "bbox": [-17, 3.86, -6, 12.98],
+    "centroid": [-10.96, 8.36],
+    "realms": ["terrestrial"],
+    "realm": "terrestrial",
+    "iucnStatus": null,
+    "quality": "expert"
+  },
+  "provenance": {
+    "sources": [
+      {
+        "sourceId": "phylacine-1.2",
+        "role": "range",
+        "sourceName": "PHYLACINE 1.2.1 (Current Mammal Ranges)",
+        "shortLabel": "PHYLACINE 1.2",
+        "sourceUrl": "https://github.com/MegaPast2Future/PHYLACINE_1.2/blob/master/Data/Ranges/Current/Colobus_polykomos.tif",
+        "license": "CC-BY-4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+        "datasetVersion": "1.2.1",
+        "fetchedAt": "2026-12-14",
+        "matchMethod": "exact_binomial",
+        "externalTaxonKey": "Colobus_polykomos",
+        "matchedName": "Colobus polykomos",
+        "granularity": "96.5 km Behrmann equal-area grid vectorized to WGS84",
+        "citation": "Faurby, S., Davis, M., Pedersen, R. Ø., Schowanek, S. D., Antonelli, A., & Svenning, J.-C. (2018). PHYLACINE 1.2: The Phylogenetic Atlas of Mammal Macroecology. Ecology, 99(11), 2626. [Colobus polykomos; key: Colobus_polykomos]"
+      }
+    ],
+    "method": "96.5 km Behrmann equal-area grid vectorized to WGS84",
+    "updated": "2026-12-14"
+  },
+  "range": {
+    "type": "FeatureCollection",
+    "features": [
+      {
+        "type": "Feature",
+        "properties": {
+          "presence": "native",
+          "origin": "native",
+          "sourceId": "phylacine-1.2",
+          "geometryKind": "expert_polygon"
+        },
+        "geometry": {
+          "type": "Polygon",
+          "coordinates": [
+            [
+              [-17, 11.44],
+              [-16, 11.44],
+              [-16, 10.68],
+              [-15, 10.68],
+              [-15, 9.15],
+              [-14, 9.15],
+              [-14, 7.63],
+              [-13, 7.63],
+              [-13, 6.88],
+              [-12, 6.88],
+              [-12, 6.12],
+              [-11, 6.12],
+              [-11, 5.37],
+              [-10, 5.37],
+              [-10, 4.61],
+              [-9, 4.61],
+              [-9, 3.86],
+              [-6, 3.86],
+              [-6, 6.88],
+              [-7, 6.88],
+              [-7, 8.39],
+              [-8, 8.39],
+              [-8, 9.15],
+              [-9, 9.15],
+              [-9, 10.68],
+              [-12, 10.68],
+              [-12, 11.44],
+              [-13, 11.44],
+              [-13, 12.21],
+              [-14, 12.21],
+              [-14, 12.98],
+              [-17, 12.98],
+              [-17, 11.44]
+            ]
+          ]
+        }
+      }
+    ]
+  }
+}

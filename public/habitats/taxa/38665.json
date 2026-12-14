@@ -1,0 +1,136 @@
+{
+  "schemaVersion": 1,
+  "taxid": 38665,
+  "scientificName": "Chaetodipus hispidus",
+  "primarySource": "phylacine-1.2",
+  "geometryKind": "expert_polygon",
+  "bbox": [-112, 19.23, -93, 47.36],
+  "centroid": [-101.54, 33.08],
+  "summary": {
+    "areaKm2": 2952312,
+    "bbox": [-112, 19.23, -93, 47.36],
+    "centroid": [-101.54, 33.08],
+    "realms": ["terrestrial"],
+    "realm": "terrestrial",
+    "iucnStatus": null,
+    "quality": "expert"
+  },
+  "provenance": {
+    "sources": [
+      {
+        "sourceId": "phylacine-1.2",
+        "role": "range",
+        "sourceName": "PHYLACINE 1.2.1 (Current Mammal Ranges)",
+        "shortLabel": "PHYLACINE 1.2",
+        "sourceUrl": "https://github.com/MegaPast2Future/PHYLACINE_1.2/blob/master/Data/Ranges/Current/Chaetodipus_hispidus.tif",
+        "license": "CC-BY-4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+        "datasetVersion": "1.2.1",
+        "fetchedAt": "2026-12-14",
+        "matchMethod": "exact_binomial",
+        "externalTaxonKey": "Chaetodipus_hispidus",
+        "matchedName": "Chaetodipus hispidus",
+        "granularity": "96.5 km Behrmann equal-area grid vectorized to WGS84",
+        "citation": "Faurby, S., Davis, M., Pedersen, R. Ø., Schowanek, S. D., Antonelli, A., & Svenning, J.-C. (2018). PHYLACINE 1.2: The Phylogenetic Atlas of Mammal Macroecology. Ecology, 99(11), 2626. [Chaetodipus hispidus; key: Chaetodipus_hispidus]"
+      }
+    ],
+    "method": "96.5 km Behrmann equal-area grid vectorized to WGS84",
+    "updated": "2026-12-14"
+  },
+  "range": {
+    "type": "FeatureCollection",
+    "features": [
+      {
+        "type": "Feature",
+        "properties": {
+          "presence": "native",
+          "origin": "native",
+          "sourceId": "phylacine-1.2",
+          "geometryKind": "expert_polygon"
+        },
+        "geometry": {
+          "type": "Polygon",
+          "coordinates": [
+            [
+              [-112, 29.99],
+              [-110, 29.99],
+              [-110, 29.12],
+              [-109, 29.12],
+              [-109, 28.27],
+              [-108, 28.27],
+              [-108, 27.42],
+              [-107, 27.42],
+              [-107, 26.57],
+              [-106, 26.57],
+              [-106, 23.26],
+              [-105, 23.26],
+              [-105, 22.45],
+              [-104, 22.45],
+              [-104, 20.83],
+              [-103, 20.83],
+              [-103, 20.03],
+              [-102, 20.03],
+              [-102, 19.23],
+              [-98, 19.23],
+              [-98, 20.83],
+              [-99, 20.83],
+              [-99, 21.64],
+              [-100, 21.64],
+              [-100, 22.45],
+              [-97, 22.45],
+              [-97, 27.42],
+              [-96, 27.42],
+              [-96, 28.27],
+              [-94, 28.27],
+              [-94, 29.99],
+              [-93, 29.99],
+              [-93, 33.52],
+              [-94, 33.52],
+              [-94, 35.34],
+              [-95, 35.34],
+              [-95, 40.09],
+              [-96, 40.09],
+              [-96, 42.08],
+              [-97, 42.08],
+              [-97, 43.1],
+              [-99, 43.1],
+              [-99, 44.14],
+              [-100, 44.14],
+              [-100, 47.36],
+              [-103, 47.36],
+              [-103, 46.27],
+              [-105, 46.27],
+              [-105, 45.19],
+              [-106, 45.19],
+              [-106, 36.26],
+              [-107, 36.26],
+              [-107, 34.42],
+              [-108, 34.42],
+              [-108, 33.52],
+              [-111, 33.52],
+              [-111, 32.62],
+              [-112, 32.62],
+              [-112, 29.99]
+            ],
+            [
+              [-105, 28.27],
+              [-105, 29.12],
+              [-104, 29.12],
+              [-104, 28.27],
+              [-105, 28.27]
+            ],
+            [
+              [-104, 25.74],
+              [-104, 28.27],
+              [-103, 28.27],
+              [-103, 26.57],
+              [-102, 26.57],
+              [-102, 25.74],
+              [-104, 25.74]
+            ]
+          ]
+        }
+      }
+    ]
+  }
+}

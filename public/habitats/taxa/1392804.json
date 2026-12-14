@@ -1,0 +1,137 @@
+{
+  "schemaVersion": 1,
+  "taxid": 1392804,
+  "scientificName": "Steatomys krebsii",
+  "primarySource": "phylacine-1.2",
+  "geometryKind": "expert_polygon",
+  "bbox": [12, -34.17, 33, -11.23],
+  "centroid": [21.93, -14.85],
+  "summary": {
+    "areaKm2": 1495154,
+    "bbox": [12, -34.17, 33, -11.23],
+    "centroid": [21.93, -14.85],
+    "realms": ["terrestrial"],
+    "realm": "terrestrial",
+    "iucnStatus": null,
+    "quality": "expert"
+  },
+  "provenance": {
+    "sources": [
+      {
+        "sourceId": "phylacine-1.2",
+        "role": "range",
+        "sourceName": "PHYLACINE 1.2.1 (Current Mammal Ranges)",
+        "shortLabel": "PHYLACINE 1.2",
+        "sourceUrl": "https://github.com/MegaPast2Future/PHYLACINE_1.2/blob/master/Data/Ranges/Current/Steatomys_krebsii.tif",
+        "license": "CC-BY-4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+        "datasetVersion": "1.2.1",
+        "fetchedAt": "2026-12-14",
+        "matchMethod": "exact_binomial",
+        "externalTaxonKey": "Steatomys_krebsii",
+        "matchedName": "Steatomys krebsii",
+        "granularity": "96.5 km Behrmann equal-area grid vectorized to WGS84",
+        "citation": "Faurby, S., Davis, M., Pedersen, R. Ø., Schowanek, S. D., Antonelli, A., & Svenning, J.-C. (2018). PHYLACINE 1.2: The Phylogenetic Atlas of Mammal Macroecology. Ecology, 99(11), 2626. [Steatomys krebsii; key: Steatomys_krebsii]"
+      }
+    ],
+    "method": "96.5 km Behrmann equal-area grid vectorized to WGS84",
+    "updated": "2026-12-14"
+  },
+  "range": {
+    "type": "FeatureCollection",
+    "features": [
+      {
+        "type": "Feature",
+        "properties": {
+          "presence": "native",
+          "origin": "native",
+          "sourceId": "phylacine-1.2",
+          "geometryKind": "expert_polygon"
+        },
+        "geometry": {
+          "type": "MultiPolygon",
+          "coordinates": [
+            [
+              [
+                [12, -16.65],
+                [13, -16.65],
+                [13, -17.43],
+                [14, -17.43],
+                [14, -16.65],
+                [15, -16.65],
+                [15, -14.31],
+                [13, -14.31],
+                [13, -15.09],
+                [12, -15.09],
+                [12, -16.65]
+              ]
+            ],
+            [
+              [
+                [16, -15.87],
+                [20, -15.87],
+                [20, -16.65],
+                [21, -16.65],
+                [21, -18.22],
+                [22, -18.22],
+                [22, -19.02],
+                [23, -19.02],
+                [23, -19.81],
+                [24, -19.81],
+                [24, -20.61],
+                [26, -20.61],
+                [26, -15.87],
+                [27, -15.87],
+                [27, -13.54],
+                [26, -13.54],
+                [26, -12],
+                [25, -12],
+                [25, -11.23],
+                [16, -11.23],
+                [16, -15.87]
+              ]
+            ],
+            [
+              [
+                [17, -33.27],
+                [18, -33.27],
+                [18, -34.17],
+                [20, -34.17],
+                [20, -30.62],
+                [18, -30.62],
+                [18, -32.38],
+                [17, -32.38],
+                [17, -33.27]
+              ]
+            ],
+            [
+              [
+                [22, -27.19],
+                [23, -27.19],
+                [23, -29.75],
+                [26, -29.75],
+                [26, -28.89],
+                [29, -28.89],
+                [29, -29.75],
+                [31, -29.75],
+                [31, -28.89],
+                [33, -28.89],
+                [33, -26.34],
+                [31, -26.34],
+                [31, -25.51],
+                [30, -25.51],
+                [30, -23.86],
+                [29, -23.86],
+                [29, -23.04],
+                [28, -23.04],
+                [28, -24.68],
+                [22, -24.68],
+                [22, -27.19]
+              ]
+            ]
+          ]
+        }
+      }
+    ]
+  }
+}

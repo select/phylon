@@ -1,0 +1,124 @@
+{
+  "schemaVersion": 1,
+  "taxid": 423060,
+  "scientificName": "Thryonomys gregorianus",
+  "primarySource": "phylacine-1.2",
+  "geometryKind": "expert_polygon",
+  "bbox": [22, -22.22, 40, 5.37],
+  "centroid": [32.05, -8.25],
+  "summary": {
+    "areaKm2": 2868264,
+    "bbox": [22, -22.22, 40, 5.37],
+    "centroid": [32.05, -8.25],
+    "realms": ["terrestrial"],
+    "realm": "terrestrial",
+    "iucnStatus": null,
+    "quality": "expert"
+  },
+  "provenance": {
+    "sources": [
+      {
+        "sourceId": "phylacine-1.2",
+        "role": "range",
+        "sourceName": "PHYLACINE 1.2.1 (Current Mammal Ranges)",
+        "shortLabel": "PHYLACINE 1.2",
+        "sourceUrl": "https://github.com/MegaPast2Future/PHYLACINE_1.2/blob/master/Data/Ranges/Current/Thryonomys_gregorianus.tif",
+        "license": "CC-BY-4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+        "datasetVersion": "1.2.1",
+        "fetchedAt": "2026-12-14",
+        "matchMethod": "exact_binomial",
+        "externalTaxonKey": "Thryonomys_gregorianus",
+        "matchedName": "Thryonomys gregorianus",
+        "granularity": "96.5 km Behrmann equal-area grid vectorized to WGS84",
+        "citation": "Faurby, S., Davis, M., Pedersen, R. Ø., Schowanek, S. D., Antonelli, A., & Svenning, J.-C. (2018). PHYLACINE 1.2: The Phylogenetic Atlas of Mammal Macroecology. Ecology, 99(11), 2626. [Thryonomys gregorianus; key: Thryonomys_gregorianus]"
+      }
+    ],
+    "method": "96.5 km Behrmann equal-area grid vectorized to WGS84",
+    "updated": "2026-12-14"
+  },
+  "range": {
+    "type": "FeatureCollection",
+    "features": [
+      {
+        "type": "Feature",
+        "properties": {
+          "presence": "native",
+          "origin": "native",
+          "sourceId": "phylacine-1.2",
+          "geometryKind": "expert_polygon"
+        },
+        "geometry": {
+          "type": "Polygon",
+          "coordinates": [
+            [
+              [22, -15.09],
+              [23, -15.09],
+              [23, -16.65],
+              [24, -16.65],
+              [24, -17.43],
+              [25, -17.43],
+              [25, -18.22],
+              [26, -18.22],
+              [26, -19.02],
+              [27, -19.02],
+              [27, -20.61],
+              [28, -20.61],
+              [28, -21.42],
+              [30, -21.42],
+              [30, -22.22],
+              [32, -22.22],
+              [32, -21.42],
+              [33, -21.42],
+              [33, -15.87],
+              [34, -15.87],
+              [34, -15.09],
+              [35, -15.09],
+              [35, -8.94],
+              [38, -8.94],
+              [38, -8.18],
+              [40, -8.18],
+              [40, -2.15],
+              [39, -2.15],
+              [39, 0.1],
+              [38, 0.1],
+              [38, 2.36],
+              [37, 2.36],
+              [37, 3.11],
+              [36, 3.11],
+              [36, 4.61],
+              [34, 4.61],
+              [34, 5.37],
+              [32, 5.37],
+              [32, 4.61],
+              [30, 4.61],
+              [30, 3.11],
+              [31, 3.11],
+              [31, 2.36],
+              [30, 2.36],
+              [30, 1.6],
+              [29, 1.6],
+              [29, -5.16],
+              [28, -5.16],
+              [28, -5.91],
+              [29, -5.91],
+              [29, -8.18],
+              [30, -8.18],
+              [30, -10.47],
+              [29, -10.47],
+              [29, -11.23],
+              [27, -11.23],
+              [27, -12],
+              [24, -12],
+              [24, -12.77],
+              [23, -12.77],
+              [23, -14.31],
+              [22, -14.31],
+              [22, -15.09]
+            ]
+          ]
+        }
+      }
+    ]
+  }
+}

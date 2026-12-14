@@ -1,0 +1,91 @@
+{
+  "schemaVersion": 1,
+  "taxid": 568393,
+  "scientificName": "Phaner pallescens",
+  "primarySource": "phylacine-1.2",
+  "geometryKind": "expert_polygon",
+  "bbox": [43, -23.86, 48, -15.09],
+  "centroid": [44.5, -20.8],
+  "summary": {
+    "areaKm2": 204339,
+    "bbox": [43, -23.86, 48, -15.09],
+    "centroid": [44.5, -20.8],
+    "realms": ["terrestrial"],
+    "realm": "terrestrial",
+    "iucnStatus": null,
+    "quality": "expert"
+  },
+  "provenance": {
+    "sources": [
+      {
+        "sourceId": "phylacine-1.2",
+        "role": "range",
+        "sourceName": "PHYLACINE 1.2.1 (Current Mammal Ranges)",
+        "shortLabel": "PHYLACINE 1.2",
+        "sourceUrl": "https://github.com/MegaPast2Future/PHYLACINE_1.2/blob/master/Data/Ranges/Current/Phaner_pallescens.tif",
+        "license": "CC-BY-4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+        "datasetVersion": "1.2.1",
+        "fetchedAt": "2026-12-14",
+        "matchMethod": "exact_binomial",
+        "externalTaxonKey": "Phaner_pallescens",
+        "matchedName": "Phaner pallescens",
+        "granularity": "96.5 km Behrmann equal-area grid vectorized to WGS84",
+        "citation": "Faurby, S., Davis, M., Pedersen, R. Ø., Schowanek, S. D., Antonelli, A., & Svenning, J.-C. (2018). PHYLACINE 1.2: The Phylogenetic Atlas of Mammal Macroecology. Ecology, 99(11), 2626. [Phaner pallescens; key: Phaner_pallescens]"
+      }
+    ],
+    "method": "96.5 km Behrmann equal-area grid vectorized to WGS84",
+    "updated": "2026-12-14"
+  },
+  "range": {
+    "type": "FeatureCollection",
+    "features": [
+      {
+        "type": "Feature",
+        "properties": {
+          "presence": "native",
+          "origin": "native",
+          "sourceId": "phylacine-1.2",
+          "geometryKind": "expert_polygon"
+        },
+        "geometry": {
+          "type": "MultiPolygon",
+          "coordinates": [
+            [
+              [
+                [43, -23.86],
+                [44, -23.86],
+                [44, -23.04],
+                [46, -23.04],
+                [46, -21.42],
+                [45, -21.42],
+                [45, -20.61],
+                [46, -20.61],
+                [46, -18.22],
+                [45, -18.22],
+                [45, -17.43],
+                [44, -17.43],
+                [44, -19.81],
+                [43, -19.81],
+                [43, -23.86]
+              ]
+            ],
+            [
+              [
+                [44, -16.65],
+                [46, -16.65],
+                [46, -15.87],
+                [48, -15.87],
+                [48, -15.09],
+                [45, -15.09],
+                [45, -15.87],
+                [44, -15.87],
+                [44, -16.65]
+              ]
+            ]
+          ]
+        }
+      }
+    ]
+  }
+}

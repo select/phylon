@@ -1,0 +1,110 @@
+{
+  "schemaVersion": 1,
+  "taxid": 2066581,
+  "scientificName": "Pectinator spekei",
+  "primarySource": "phylacine-1.2",
+  "geometryKind": "expert_polygon",
+  "bbox": [38, 3.86, 52, 16.86],
+  "centroid": [45.07, 10.16],
+  "summary": {
+    "areaKm2": 770868,
+    "bbox": [38, 3.86, 52, 16.86],
+    "centroid": [45.07, 10.16],
+    "realms": ["terrestrial"],
+    "realm": "terrestrial",
+    "iucnStatus": null,
+    "quality": "expert"
+  },
+  "provenance": {
+    "sources": [
+      {
+        "sourceId": "phylacine-1.2",
+        "role": "range",
+        "sourceName": "PHYLACINE 1.2.1 (Current Mammal Ranges)",
+        "shortLabel": "PHYLACINE 1.2",
+        "sourceUrl": "https://github.com/MegaPast2Future/PHYLACINE_1.2/blob/master/Data/Ranges/Current/Pectinator_spekei.tif",
+        "license": "CC-BY-4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+        "datasetVersion": "1.2.1",
+        "fetchedAt": "2026-12-14",
+        "matchMethod": "exact_binomial",
+        "externalTaxonKey": "Pectinator_spekei",
+        "matchedName": "Pectinator spekei",
+        "granularity": "96.5 km Behrmann equal-area grid vectorized to WGS84",
+        "citation": "Faurby, S., Davis, M., Pedersen, R. Ø., Schowanek, S. D., Antonelli, A., & Svenning, J.-C. (2018). PHYLACINE 1.2: The Phylogenetic Atlas of Mammal Macroecology. Ecology, 99(11), 2626. [Pectinator spekei; key: Pectinator_spekei]"
+      }
+    ],
+    "method": "96.5 km Behrmann equal-area grid vectorized to WGS84",
+    "updated": "2026-12-14"
+  },
+  "range": {
+    "type": "FeatureCollection",
+    "features": [
+      {
+        "type": "Feature",
+        "properties": {
+          "presence": "native",
+          "origin": "native",
+          "sourceId": "phylacine-1.2",
+          "geometryKind": "expert_polygon"
+        },
+        "geometry": {
+          "type": "Polygon",
+          "coordinates": [
+            [
+              [38, 15.3],
+              [39, 15.3],
+              [39, 12.98],
+              [40, 12.98],
+              [40, 11.44],
+              [41, 11.44],
+              [41, 9.91],
+              [42, 9.91],
+              [42, 9.15],
+              [43, 9.15],
+              [43, 8.39],
+              [45, 8.39],
+              [45, 7.63],
+              [46, 7.63],
+              [46, 6.88],
+              [45, 6.88],
+              [45, 6.12],
+              [44, 6.12],
+              [44, 5.37],
+              [42, 5.37],
+              [42, 3.86],
+              [44, 3.86],
+              [44, 4.61],
+              [46, 4.61],
+              [46, 5.37],
+              [47, 5.37],
+              [47, 6.12],
+              [48, 6.12],
+              [48, 6.88],
+              [49, 6.88],
+              [49, 7.63],
+              [51, 7.63],
+              [51, 9.91],
+              [52, 9.91],
+              [52, 12.21],
+              [50, 12.21],
+              [50, 11.44],
+              [45, 11.44],
+              [45, 10.68],
+              [44, 10.68],
+              [44, 12.98],
+              [43, 12.98],
+              [43, 13.75],
+              [42, 13.75],
+              [42, 15.3],
+              [40, 15.3],
+              [40, 16.86],
+              [38, 16.86],
+              [38, 15.3]
+            ]
+          ]
+        }
+      }
+    ]
+  }
+}

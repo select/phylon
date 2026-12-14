@@ -1,0 +1,92 @@
+{
+  "schemaVersion": 1,
+  "taxid": 62620,
+  "scientificName": "Lepus othus",
+  "primarySource": "phylacine-1.2",
+  "geometryKind": "expert_polygon",
+  "bbox": [-169, 53.24, -155, 66.8],
+  "centroid": [-162.2, 60.9],
+  "summary": {
+    "areaKm2": 547776,
+    "bbox": [-169, 53.24, -155, 66.8],
+    "centroid": [-162.2, 60.9],
+    "realms": ["terrestrial"],
+    "realm": "terrestrial",
+    "iucnStatus": null,
+    "quality": "expert"
+  },
+  "provenance": {
+    "sources": [
+      {
+        "sourceId": "phylacine-1.2",
+        "role": "range",
+        "sourceName": "PHYLACINE 1.2.1 (Current Mammal Ranges)",
+        "shortLabel": "PHYLACINE 1.2",
+        "sourceUrl": "https://github.com/MegaPast2Future/PHYLACINE_1.2/blob/master/Data/Ranges/Current/Lepus_othus.tif",
+        "license": "CC-BY-4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+        "datasetVersion": "1.2.1",
+        "fetchedAt": "2026-12-14",
+        "matchMethod": "exact_binomial",
+        "externalTaxonKey": "Lepus_othus",
+        "matchedName": "Lepus othus",
+        "granularity": "96.5 km Behrmann equal-area grid vectorized to WGS84",
+        "citation": "Faurby, S., Davis, M., Pedersen, R. Ø., Schowanek, S. D., Antonelli, A., & Svenning, J.-C. (2018). PHYLACINE 1.2: The Phylogenetic Atlas of Mammal Macroecology. Ecology, 99(11), 2626. [Lepus othus; key: Lepus_othus]"
+      }
+    ],
+    "method": "96.5 km Behrmann equal-area grid vectorized to WGS84",
+    "updated": "2026-12-14"
+  },
+  "range": {
+    "type": "FeatureCollection",
+    "features": [
+      {
+        "type": "Feature",
+        "properties": {
+          "presence": "native",
+          "origin": "native",
+          "sourceId": "phylacine-1.2",
+          "geometryKind": "expert_polygon"
+        },
+        "geometry": {
+          "type": "Polygon",
+          "coordinates": [
+            [
+              [-169, 64.96],
+              [-168, 64.96],
+              [-168, 63.24],
+              [-166, 63.24],
+              [-166, 61.62],
+              [-167, 61.62],
+              [-167, 60.08],
+              [-166, 60.08],
+              [-166, 58.61],
+              [-163, 58.61],
+              [-163, 57.19],
+              [-161, 57.19],
+              [-161, 55.83],
+              [-164, 55.83],
+              [-164, 53.24],
+              [-163, 53.24],
+              [-163, 54.52],
+              [-158, 54.52],
+              [-158, 55.83],
+              [-156, 55.83],
+              [-156, 57.19],
+              [-155, 57.19],
+              [-155, 58.61],
+              [-156, 58.61],
+              [-156, 60.08],
+              [-161, 60.08],
+              [-161, 61.62],
+              [-160, 61.62],
+              [-160, 66.8],
+              [-169, 66.8],
+              [-169, 64.96]
+            ]
+          ]
+        }
+      }
+    ]
+  }
+}

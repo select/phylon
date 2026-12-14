@@ -1,0 +1,105 @@
+{
+  "schemaVersion": 1,
+  "taxid": 268767,
+  "scientificName": "Sorex cylindricauda",
+  "primarySource": "phylacine-1.2",
+  "geometryKind": "expert_polygon",
+  "bbox": [98, 24.91, 111, 37.2],
+  "centroid": [103.99, 30.88],
+  "summary": {
+    "areaKm2": 612241,
+    "bbox": [98, 24.91, 111, 37.2],
+    "centroid": [103.99, 30.88],
+    "realms": ["terrestrial"],
+    "realm": "terrestrial",
+    "iucnStatus": null,
+    "quality": "expert"
+  },
+  "provenance": {
+    "sources": [
+      {
+        "sourceId": "phylacine-1.2",
+        "role": "range",
+        "sourceName": "PHYLACINE 1.2.1 (Current Mammal Ranges)",
+        "shortLabel": "PHYLACINE 1.2",
+        "sourceUrl": "https://github.com/MegaPast2Future/PHYLACINE_1.2/blob/master/Data/Ranges/Current/Sorex_cylindricauda.tif",
+        "license": "CC-BY-4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+        "datasetVersion": "1.2.1",
+        "fetchedAt": "2026-12-14",
+        "matchMethod": "exact_binomial",
+        "externalTaxonKey": "Sorex_cylindricauda",
+        "matchedName": "Sorex cylindricauda",
+        "granularity": "96.5 km Behrmann equal-area grid vectorized to WGS84",
+        "citation": "Faurby, S., Davis, M., Pedersen, R. Ø., Schowanek, S. D., Antonelli, A., & Svenning, J.-C. (2018). PHYLACINE 1.2: The Phylogenetic Atlas of Mammal Macroecology. Ecology, 99(11), 2626. [Sorex cylindricauda; key: Sorex_cylindricauda]"
+      }
+    ],
+    "method": "96.5 km Behrmann equal-area grid vectorized to WGS84",
+    "updated": "2026-12-14"
+  },
+  "range": {
+    "type": "FeatureCollection",
+    "features": [
+      {
+        "type": "Feature",
+        "properties": {
+          "presence": "native",
+          "origin": "native",
+          "sourceId": "phylacine-1.2",
+          "geometryKind": "expert_polygon"
+        },
+        "geometry": {
+          "type": "Polygon",
+          "coordinates": [
+            [
+              [98, 25.74],
+              [99, 25.74],
+              [99, 24.91],
+              [101, 24.91],
+              [101, 25.74],
+              [102, 25.74],
+              [102, 26.57],
+              [103, 26.57],
+              [103, 27.42],
+              [104, 27.42],
+              [104, 30.86],
+              [105, 30.86],
+              [105, 31.74],
+              [107, 31.74],
+              [107, 30.86],
+              [110, 30.86],
+              [110, 32.62],
+              [111, 32.62],
+              [111, 34.42],
+              [108, 34.42],
+              [108, 35.34],
+              [107, 35.34],
+              [107, 36.26],
+              [106, 36.26],
+              [106, 37.2],
+              [105, 37.2],
+              [105, 34.42],
+              [104, 34.42],
+              [104, 33.52],
+              [103, 33.52],
+              [103, 32.62],
+              [101, 32.62],
+              [101, 29.99],
+              [100, 29.99],
+              [100, 29.12],
+              [98, 29.12],
+              [98, 25.74]
+            ],
+            [
+              [105, 34.42],
+              [106, 34.42],
+              [106, 33.52],
+              [105, 33.52],
+              [105, 34.42]
+            ]
+          ]
+        }
+      }
+    ]
+  }
+}

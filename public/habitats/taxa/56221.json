@@ -1,0 +1,121 @@
+{
+  "schemaVersion": 1,
+  "taxid": 56221,
+  "scientificName": "Eligmodontia typus",
+  "primarySource": "phylacine-1.2",
+  "geometryKind": "expert_polygon",
+  "bbox": [-73, -52.9, -61, -25.51],
+  "centroid": [-67.61, -41.21],
+  "summary": {
+    "areaKm2": 1383367,
+    "bbox": [-73, -52.9, -61, -25.51],
+    "centroid": [-67.61, -41.21],
+    "realms": ["terrestrial"],
+    "realm": "terrestrial",
+    "iucnStatus": null,
+    "quality": "expert"
+  },
+  "provenance": {
+    "sources": [
+      {
+        "sourceId": "phylacine-1.2",
+        "role": "range",
+        "sourceName": "PHYLACINE 1.2.1 (Current Mammal Ranges)",
+        "shortLabel": "PHYLACINE 1.2",
+        "sourceUrl": "https://github.com/MegaPast2Future/PHYLACINE_1.2/blob/master/Data/Ranges/Current/Eligmodontia_typus.tif",
+        "license": "CC-BY-4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+        "datasetVersion": "1.2.1",
+        "fetchedAt": "2026-12-14",
+        "matchMethod": "exact_binomial",
+        "externalTaxonKey": "Eligmodontia_typus",
+        "matchedName": "Eligmodontia typus",
+        "granularity": "96.5 km Behrmann equal-area grid vectorized to WGS84",
+        "citation": "Faurby, S., Davis, M., Pedersen, R. Ø., Schowanek, S. D., Antonelli, A., & Svenning, J.-C. (2018). PHYLACINE 1.2: The Phylogenetic Atlas of Mammal Macroecology. Ecology, 99(11), 2626. [Eligmodontia typus; key: Eligmodontia_typus]"
+      }
+    ],
+    "method": "96.5 km Behrmann equal-area grid vectorized to WGS84",
+    "updated": "2026-12-14"
+  },
+  "range": {
+    "type": "FeatureCollection",
+    "features": [
+      {
+        "type": "Feature",
+        "properties": {
+          "presence": "native",
+          "origin": "native",
+          "sourceId": "phylacine-1.2",
+          "geometryKind": "expert_polygon"
+        },
+        "geometry": {
+          "type": "Polygon",
+          "coordinates": [
+            [
+              [-73, -51.67],
+              [-70, -51.67],
+              [-70, -52.9],
+              [-68, -52.9],
+              [-68, -50.48],
+              [-67, -50.48],
+              [-67, -49.31],
+              [-66, -49.31],
+              [-66, -48.17],
+              [-65, -48.17],
+              [-65, -45.97],
+              [-66, -45.97],
+              [-66, -44.9],
+              [-65, -44.9],
+              [-65, -43.85],
+              [-64, -43.85],
+              [-64, -42.82],
+              [-63, -42.82],
+              [-63, -41.8],
+              [-62, -41.8],
+              [-62, -38.85],
+              [-61, -38.85],
+              [-61, -37.89],
+              [-62, -37.89],
+              [-62, -36.94],
+              [-64, -36.94],
+              [-64, -34.17],
+              [-65, -34.17],
+              [-65, -25.51],
+              [-66, -25.51],
+              [-66, -28.03],
+              [-67, -28.03],
+              [-67, -31.49],
+              [-68, -31.49],
+              [-68, -33.27],
+              [-69, -33.27],
+              [-69, -34.17],
+              [-70, -34.17],
+              [-70, -36.01],
+              [-71, -36.01],
+              [-71, -38.85],
+              [-72, -38.85],
+              [-72, -41.8],
+              [-71, -41.8],
+              [-71, -42.82],
+              [-70, -42.82],
+              [-70, -43.85],
+              [-71, -43.85],
+              [-71, -44.9],
+              [-72, -44.9],
+              [-72, -47.06],
+              [-73, -47.06],
+              [-73, -51.67]
+            ],
+            [
+              [-65, -41.8],
+              [-65, -40.8],
+              [-64, -40.8],
+              [-64, -41.8],
+              [-65, -41.8]
+            ]
+          ]
+        }
+      }
+    ]
+  }
+}

@@ -92,6 +92,7 @@ interface TreeNodeData {
 }
 
 const INITIAL_LIMIT = 35
+const PHYLO_EXTRA_LIMIT = 2
 const MAJOR_RANKS = MAJOR_TAXON_RANKS
 const simplified = useLocalStorage('tree-of-life-tree-simplified', true, { initOnMounted: true })
 const sharedSimplified = useTreeSimplified()
@@ -263,11 +264,13 @@ async function expandForSearch(q: string) {
     for (const id of matchTaxids) searchMatchTaxids.add(id)
     for (const id of res.expandTaxids) expanded.add(id)
 
-    const importantSet = new Set([...res.expandTaxids, ...matchTaxids])
-    for (const parentId of res.expandTaxids) {
-      const kids = childrenCache.get(parentId) ?? []
-      if (kids.slice(INITIAL_LIMIT).some(k => importantSet.has(k.taxid))) {
-        showAllChildren.add(parentId)
+    if (!isPhyloLike.value) {
+      const importantSet = new Set([...res.expandTaxids, ...matchTaxids])
+      for (const parentId of res.expandTaxids) {
+        const kids = childrenCache.get(parentId) ?? []
+        if (kids.slice(INITIAL_LIMIT).some(k => importantSet.has(k.taxid))) {
+          showAllChildren.add(parentId)
+        }
       }
     }
   } catch {
@@ -306,12 +309,13 @@ async function expandToTaxon(taxid: number, expandSelf: boolean) {
       expanded.add(taxid)
     }
 
-    const limit = isPhyloLike.value ? 8 : INITIAL_LIMIT
-    const pathSet = new Set([...ancestorIds, taxid])
-    for (const parentId of ancestorIds) {
-      const kids = childrenCache.get(parentId) ?? []
-      if (kids.slice(limit).some(k => pathSet.has(k.taxid))) {
-        showAllChildren.add(parentId)
+    if (!isPhyloLike.value) {
+      const pathSet = new Set([...ancestorIds, taxid])
+      for (const parentId of ancestorIds) {
+        const kids = childrenCache.get(parentId) ?? []
+        if (kids.slice(INITIAL_LIMIT).some(k => pathSet.has(k.taxid))) {
+          showAllChildren.add(parentId)
+        }
       }
     }
 
@@ -415,12 +419,35 @@ function buildTreeData(taxid: number, ancestorGray = false): TreeNodeData {
     const allKids = childrenCache.get(taxid) ?? []
     const showAll = showAllChildren.has(taxid)
     const showcaseSet = !showAll ? showcaseOnlyNodes.get(taxid) : undefined
-    const limit = isPhyloLike.value ? 8 : INITIAL_LIMIT
-    const visibleKids = showAll
-      ? allKids
-      : showcaseSet
-        ? allKids.filter(k => showcaseSet.has(k.taxid))
-        : allKids.slice(0, limit)
+    let visibleKids = allKids
+    if (!showAll) {
+      if (showcaseSet) {
+        visibleKids = allKids.filter(k => showcaseSet.has(k.taxid))
+      } else if (isPhyloLike.value) {
+        const isImportant = (k: (typeof allKids)[number]) =>
+          expanded.has(k.taxid) ||
+          k.taxid === props.activeCladeTaxid ||
+          k.taxid === selectedSpecies.value?.species_taxid ||
+          searchMatchTaxids.has(k.taxid)
+        const extraCount = allKids.filter(k => !isImportant(k)).length
+        if (extraCount <= 3) {
+          visibleKids = allKids
+        } else {
+          let extraUsed = 0
+          visibleKids = allKids.filter(k => {
+            if (isImportant(k)) return true
+            if (extraUsed < PHYLO_EXTRA_LIMIT) {
+              extraUsed++
+              return true
+            }
+            return false
+          })
+        }
+      } else {
+        visibleKids =
+          allKids.length <= INITIAL_LIMIT + 1 ? allKids : allKids.slice(0, INITIAL_LIMIT)
+      }
+    }
     node.children = visibleKids.map(k => buildTreeData(k.taxid, selfGray))
     const hiddenCount = allKids.length - visibleKids.length
     if (!showAll && hiddenCount > 0) {

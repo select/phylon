@@ -1,0 +1,72 @@
+{
+  "schemaVersion": 1,
+  "taxid": 498355,
+  "scientificName": "Oreoryzomys balneator",
+  "primarySource": "phylacine-1.2",
+  "geometryKind": "expert_polygon",
+  "bbox": [-80, -5.91, -77, -1.4],
+  "centroid": [-78.6, -3.51],
+  "summary": {
+    "areaKm2": 92783,
+    "bbox": [-80, -5.91, -77, -1.4],
+    "centroid": [-78.6, -3.51],
+    "realms": ["terrestrial"],
+    "realm": "terrestrial",
+    "iucnStatus": null,
+    "quality": "expert"
+  },
+  "provenance": {
+    "sources": [
+      {
+        "sourceId": "phylacine-1.2",
+        "role": "range",
+        "sourceName": "PHYLACINE 1.2.1 (Current Mammal Ranges)",
+        "shortLabel": "PHYLACINE 1.2",
+        "sourceUrl": "https://github.com/MegaPast2Future/PHYLACINE_1.2/blob/master/Data/Ranges/Current/Oreoryzomys_balneator.tif",
+        "license": "CC-BY-4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+        "datasetVersion": "1.2.1",
+        "fetchedAt": "2026-12-14",
+        "matchMethod": "exact_binomial",
+        "externalTaxonKey": "Oreoryzomys_balneator",
+        "matchedName": "Oreoryzomys balneator",
+        "granularity": "96.5 km Behrmann equal-area grid vectorized to WGS84",
+        "citation": "Faurby, S., Davis, M., Pedersen, R. Ø., Schowanek, S. D., Antonelli, A., & Svenning, J.-C. (2018). PHYLACINE 1.2: The Phylogenetic Atlas of Mammal Macroecology. Ecology, 99(11), 2626. [Oreoryzomys balneator; key: Oreoryzomys_balneator]"
+      }
+    ],
+    "method": "96.5 km Behrmann equal-area grid vectorized to WGS84",
+    "updated": "2026-12-14"
+  },
+  "range": {
+    "type": "FeatureCollection",
+    "features": [
+      {
+        "type": "Feature",
+        "properties": {
+          "presence": "native",
+          "origin": "native",
+          "sourceId": "phylacine-1.2",
+          "geometryKind": "expert_polygon"
+        },
+        "geometry": {
+          "type": "Polygon",
+          "coordinates": [
+            [
+              [-80, -5.91],
+              [-79, -5.91],
+              [-79, -5.16],
+              [-78, -5.16],
+              [-78, -2.9],
+              [-77, -2.9],
+              [-77, -1.4],
+              [-79, -1.4],
+              [-79, -3.65],
+              [-80, -3.65],
+              [-80, -5.91]
+            ]
+          ]
+        }
+      }
+    ]
+  }
+}

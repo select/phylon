@@ -1,0 +1,113 @@
+{
+  "schemaVersion": 1,
+  "taxid": 99830,
+  "scientificName": "Spermophilus alashanicus",
+  "primarySource": "phylacine-1.2",
+  "geometryKind": "expert_polygon",
+  "bbox": [98, 32.62, 114, 45.19],
+  "centroid": [107.86, 37.44],
+  "summary": {
+    "areaKm2": 807302,
+    "bbox": [98, 32.62, 114, 45.19],
+    "centroid": [107.86, 37.44],
+    "realms": ["terrestrial"],
+    "realm": "terrestrial",
+    "iucnStatus": null,
+    "quality": "expert"
+  },
+  "provenance": {
+    "sources": [
+      {
+        "sourceId": "phylacine-1.2",
+        "role": "range",
+        "sourceName": "PHYLACINE 1.2.1 (Current Mammal Ranges)",
+        "shortLabel": "PHYLACINE 1.2",
+        "sourceUrl": "https://github.com/MegaPast2Future/PHYLACINE_1.2/blob/master/Data/Ranges/Current/Spermophilus_alashanicus.tif",
+        "license": "CC-BY-4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+        "datasetVersion": "1.2.1",
+        "fetchedAt": "2026-12-14",
+        "matchMethod": "exact_binomial",
+        "externalTaxonKey": "Spermophilus_alashanicus",
+        "matchedName": "Spermophilus alashanicus",
+        "granularity": "96.5 km Behrmann equal-area grid vectorized to WGS84",
+        "citation": "Faurby, S., Davis, M., Pedersen, R. Ø., Schowanek, S. D., Antonelli, A., & Svenning, J.-C. (2018). PHYLACINE 1.2: The Phylogenetic Atlas of Mammal Macroecology. Ecology, 99(11), 2626. [Spermophilus alashanicus; key: Spermophilus_alashanicus]"
+      }
+    ],
+    "method": "96.5 km Behrmann equal-area grid vectorized to WGS84",
+    "updated": "2026-12-14"
+  },
+  "range": {
+    "type": "FeatureCollection",
+    "features": [
+      {
+        "type": "Feature",
+        "properties": {
+          "presence": "native",
+          "origin": "native",
+          "sourceId": "phylacine-1.2",
+          "geometryKind": "expert_polygon"
+        },
+        "geometry": {
+          "type": "MultiPolygon",
+          "coordinates": [
+            [
+              [
+                [98, 44.14],
+                [101, 44.14],
+                [101, 43.1],
+                [102, 43.1],
+                [102, 42.08],
+                [105, 42.08],
+                [105, 44.14],
+                [104, 44.14],
+                [104, 45.19],
+                [98, 45.19],
+                [98, 44.14]
+              ]
+            ],
+            [
+              [
+                [101, 35.34],
+                [102, 35.34],
+                [102, 34.42],
+                [103, 34.42],
+                [103, 33.52],
+                [107, 33.52],
+                [107, 32.62],
+                [108, 32.62],
+                [108, 33.52],
+                [109, 33.52],
+                [109, 34.42],
+                [108, 34.42],
+                [108, 35.34],
+                [110, 35.34],
+                [110, 34.42],
+                [112, 34.42],
+                [112, 36.26],
+                [111, 36.26],
+                [111, 37.2],
+                [112, 37.2],
+                [112, 38.15],
+                [114, 38.15],
+                [114, 42.08],
+                [111, 42.08],
+                [111, 41.07],
+                [107, 41.07],
+                [107, 40.09],
+                [106, 40.09],
+                [106, 39.11],
+                [104, 39.11],
+                [104, 38.15],
+                [102, 38.15],
+                [102, 37.2],
+                [101, 37.2],
+                [101, 35.34]
+              ]
+            ]
+          ]
+        }
+      }
+    ]
+  }
+}

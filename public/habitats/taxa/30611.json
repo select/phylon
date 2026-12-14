@@ -1,0 +1,107 @@
+{
+  "schemaVersion": 1,
+  "taxid": 30611,
+  "scientificName": "Otolemur garnettii",
+  "primarySource": "phylacine-1.2",
+  "geometryKind": "expert_polygon",
+  "bbox": [34, -12, 45, 2.36],
+  "centroid": [38.23, -5.4],
+  "summary": {
+    "areaKm2": 900587,
+    "bbox": [34, -12, 45, 2.36],
+    "centroid": [38.23, -5.4],
+    "realms": ["terrestrial"],
+    "realm": "terrestrial",
+    "iucnStatus": null,
+    "quality": "expert"
+  },
+  "provenance": {
+    "sources": [
+      {
+        "sourceId": "phylacine-1.2",
+        "role": "range",
+        "sourceName": "PHYLACINE 1.2.1 (Current Mammal Ranges)",
+        "shortLabel": "PHYLACINE 1.2",
+        "sourceUrl": "https://github.com/MegaPast2Future/PHYLACINE_1.2/blob/master/Data/Ranges/Current/Otolemur_garnettii.tif",
+        "license": "CC-BY-4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+        "datasetVersion": "1.2.1",
+        "fetchedAt": "2026-12-14",
+        "matchMethod": "exact_binomial",
+        "externalTaxonKey": "Otolemur_garnettii",
+        "matchedName": "Otolemur garnettii",
+        "granularity": "96.5 km Behrmann equal-area grid vectorized to WGS84",
+        "citation": "Faurby, S., Davis, M., Pedersen, R. Ø., Schowanek, S. D., Antonelli, A., & Svenning, J.-C. (2018). PHYLACINE 1.2: The Phylogenetic Atlas of Mammal Macroecology. Ecology, 99(11), 2626. [Otolemur garnettii; key: Otolemur_garnettii]"
+      }
+    ],
+    "method": "96.5 km Behrmann equal-area grid vectorized to WGS84",
+    "updated": "2026-12-14"
+  },
+  "range": {
+    "type": "FeatureCollection",
+    "features": [
+      {
+        "type": "Feature",
+        "properties": {
+          "presence": "native",
+          "origin": "native",
+          "sourceId": "phylacine-1.2",
+          "geometryKind": "expert_polygon"
+        },
+        "geometry": {
+          "type": "Polygon",
+          "coordinates": [
+            [
+              [34, -12],
+              [39, -12],
+              [39, -11.23],
+              [41, -11.23],
+              [41, -9.7],
+              [40, -9.7],
+              [40, -3.65],
+              [41, -3.65],
+              [41, -2.15],
+              [42, -2.15],
+              [42, -1.4],
+              [43, -1.4],
+              [43, 0.1],
+              [44, 0.1],
+              [44, 0.85],
+              [45, 0.85],
+              [45, 2.36],
+              [43, 2.36],
+              [43, 1.6],
+              [42, 1.6],
+              [42, 0.1],
+              [41, 0.1],
+              [41, -0.65],
+              [39, -0.65],
+              [39, 0.85],
+              [36, 0.85],
+              [36, -2.9],
+              [35, -2.9],
+              [35, -3.65],
+              [36, -3.65],
+              [36, -4.41],
+              [37, -4.41],
+              [37, -5.16],
+              [36, -5.16],
+              [36, -5.91],
+              [35, -5.91],
+              [35, -6.67],
+              [34, -6.67],
+              [34, -12]
+            ],
+            [
+              [39, -0.65],
+              [39, -1.4],
+              [38, -1.4],
+              [38, -0.65],
+              [39, -0.65]
+            ]
+          ]
+        }
+      }
+    ]
+  }
+}

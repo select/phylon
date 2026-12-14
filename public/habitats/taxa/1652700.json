@@ -1,0 +1,118 @@
+{
+  "schemaVersion": 1,
+  "taxid": 1652700,
+  "scientificName": "Pygeretmus platyurus",
+  "primarySource": "phylacine-1.2",
+  "geometryKind": "expert_polygon",
+  "bbox": [51, 40.09, 86, 50.8],
+  "centroid": [64.58, 46.75],
+  "summary": {
+    "areaKm2": 1410064,
+    "bbox": [51, 40.09, 86, 50.8],
+    "centroid": [64.58, 46.75],
+    "realms": ["terrestrial"],
+    "realm": "terrestrial",
+    "iucnStatus": null,
+    "quality": "expert"
+  },
+  "provenance": {
+    "sources": [
+      {
+        "sourceId": "phylacine-1.2",
+        "role": "range",
+        "sourceName": "PHYLACINE 1.2.1 (Current Mammal Ranges)",
+        "shortLabel": "PHYLACINE 1.2",
+        "sourceUrl": "https://github.com/MegaPast2Future/PHYLACINE_1.2/blob/master/Data/Ranges/Current/Pygeretmus_platyurus.tif",
+        "license": "CC-BY-4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+        "datasetVersion": "1.2.1",
+        "fetchedAt": "2026-12-14",
+        "matchMethod": "exact_binomial",
+        "externalTaxonKey": "Pygeretmus_platyurus",
+        "matchedName": "Pygeretmus platyurus",
+        "granularity": "96.5 km Behrmann equal-area grid vectorized to WGS84",
+        "citation": "Faurby, S., Davis, M., Pedersen, R. Ø., Schowanek, S. D., Antonelli, A., & Svenning, J.-C. (2018). PHYLACINE 1.2: The Phylogenetic Atlas of Mammal Macroecology. Ecology, 99(11), 2626. [Pygeretmus platyurus; key: Pygeretmus_platyurus]"
+      }
+    ],
+    "method": "96.5 km Behrmann equal-area grid vectorized to WGS84",
+    "updated": "2026-12-14"
+  },
+  "range": {
+    "type": "FeatureCollection",
+    "features": [
+      {
+        "type": "Feature",
+        "properties": {
+          "presence": "native",
+          "origin": "native",
+          "sourceId": "phylacine-1.2",
+          "geometryKind": "expert_polygon"
+        },
+        "geometry": {
+          "type": "Polygon",
+          "coordinates": [
+            [
+              [51, 46.27],
+              [53, 46.27],
+              [53, 43.1],
+              [54, 43.1],
+              [54, 42.08],
+              [53, 42.08],
+              [53, 41.07],
+              [54, 41.07],
+              [54, 40.09],
+              [57, 40.09],
+              [57, 41.07],
+              [58, 41.07],
+              [58, 42.08],
+              [59, 42.08],
+              [59, 45.19],
+              [61, 45.19],
+              [61, 44.14],
+              [62, 44.14],
+              [62, 43.1],
+              [63, 43.1],
+              [63, 44.14],
+              [68, 44.14],
+              [68, 45.19],
+              [71, 45.19],
+              [71, 46.27],
+              [72, 46.27],
+              [72, 45.19],
+              [75, 45.19],
+              [75, 46.27],
+              [81, 46.27],
+              [81, 47.36],
+              [83, 47.36],
+              [83, 46.27],
+              [85, 46.27],
+              [85, 47.36],
+              [86, 47.36],
+              [86, 48.48],
+              [83, 48.48],
+              [83, 49.63],
+              [81, 49.63],
+              [81, 50.8],
+              [79, 50.8],
+              [79, 48.48],
+              [72, 48.48],
+              [72, 49.63],
+              [65, 49.63],
+              [65, 50.8],
+              [63, 50.8],
+              [63, 49.63],
+              [57, 49.63],
+              [57, 48.48],
+              [56, 48.48],
+              [56, 49.63],
+              [54, 49.63],
+              [54, 50.8],
+              [51, 50.8],
+              [51, 46.27]
+            ]
+          ]
+        }
+      }
+    ]
+  }
+}

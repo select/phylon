@@ -1,0 +1,100 @@
+{
+  "schemaVersion": 1,
+  "taxid": 3370885,
+  "scientificName": "Taphozous troughtoni",
+  "primarySource": "phylacine-1.2",
+  "geometryKind": "expert_polygon",
+  "bbox": [138, -25.51, 153, -15.09],
+  "centroid": [145.12, -21.13],
+  "summary": {
+    "areaKm2": 1002432,
+    "bbox": [138, -25.51, 153, -15.09],
+    "centroid": [145.12, -21.13],
+    "realms": ["terrestrial"],
+    "realm": "terrestrial",
+    "iucnStatus": null,
+    "quality": "expert"
+  },
+  "provenance": {
+    "sources": [
+      {
+        "sourceId": "phylacine-1.2",
+        "role": "range",
+        "sourceName": "PHYLACINE 1.2.1 (Current Mammal Ranges)",
+        "shortLabel": "PHYLACINE 1.2",
+        "sourceUrl": "https://github.com/MegaPast2Future/PHYLACINE_1.2/blob/master/Data/Ranges/Current/Taphozous_troughtoni.tif",
+        "license": "CC-BY-4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+        "datasetVersion": "1.2.1",
+        "fetchedAt": "2026-12-14",
+        "matchMethod": "exact_binomial",
+        "externalTaxonKey": "Taphozous_troughtoni",
+        "matchedName": "Taphozous troughtoni",
+        "granularity": "96.5 km Behrmann equal-area grid vectorized to WGS84",
+        "citation": "Faurby, S., Davis, M., Pedersen, R. Ø., Schowanek, S. D., Antonelli, A., & Svenning, J.-C. (2018). PHYLACINE 1.2: The Phylogenetic Atlas of Mammal Macroecology. Ecology, 99(11), 2626. [Taphozous troughtoni; key: Taphozous_troughtoni]"
+      }
+    ],
+    "method": "96.5 km Behrmann equal-area grid vectorized to WGS84",
+    "updated": "2026-12-14"
+  },
+  "range": {
+    "type": "FeatureCollection",
+    "features": [
+      {
+        "type": "Feature",
+        "properties": {
+          "presence": "native",
+          "origin": "native",
+          "sourceId": "phylacine-1.2",
+          "geometryKind": "expert_polygon"
+        },
+        "geometry": {
+          "type": "Polygon",
+          "coordinates": [
+            [
+              [138, -21.42],
+              [139, -21.42],
+              [139, -22.22],
+              [140, -22.22],
+              [140, -23.04],
+              [141, -23.04],
+              [141, -23.86],
+              [143, -23.86],
+              [143, -24.68],
+              [145, -24.68],
+              [145, -25.51],
+              [152, -25.51],
+              [152, -24.68],
+              [153, -24.68],
+              [153, -23.86],
+              [152, -23.86],
+              [152, -23.04],
+              [151, -23.04],
+              [151, -21.42],
+              [150, -21.42],
+              [150, -20.61],
+              [149, -20.61],
+              [149, -19.02],
+              [147, -19.02],
+              [147, -16.65],
+              [146, -16.65],
+              [146, -15.09],
+              [144, -15.09],
+              [144, -15.87],
+              [143, -15.87],
+              [143, -16.65],
+              [142, -16.65],
+              [142, -17.43],
+              [141, -17.43],
+              [141, -18.22],
+              [140, -18.22],
+              [140, -19.02],
+              [138, -19.02],
+              [138, -21.42]
+            ]
+          ]
+        }
+      }
+    ]
+  }
+}

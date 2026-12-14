@@ -1,0 +1,88 @@
+{
+  "schemaVersion": 1,
+  "taxid": 909363,
+  "scientificName": "Histiotus magellanicus",
+  "primarySource": "phylacine-1.2",
+  "geometryKind": "expert_polygon",
+  "bbox": [-76, -55.47, -65, -37.89],
+  "centroid": [-71.89, -47.68],
+  "summary": {
+    "areaKm2": 668473,
+    "bbox": [-76, -55.47, -65, -37.89],
+    "centroid": [-71.89, -47.68],
+    "realms": ["terrestrial"],
+    "realm": "terrestrial",
+    "iucnStatus": null,
+    "quality": "expert"
+  },
+  "provenance": {
+    "sources": [
+      {
+        "sourceId": "phylacine-1.2",
+        "role": "range",
+        "sourceName": "PHYLACINE 1.2.1 (Current Mammal Ranges)",
+        "shortLabel": "PHYLACINE 1.2",
+        "sourceUrl": "https://github.com/MegaPast2Future/PHYLACINE_1.2/blob/master/Data/Ranges/Current/Histiotus_magellanicus.tif",
+        "license": "CC-BY-4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+        "datasetVersion": "1.2.1",
+        "fetchedAt": "2026-12-14",
+        "matchMethod": "exact_binomial",
+        "externalTaxonKey": "Histiotus_magellanicus",
+        "matchedName": "Histiotus magellanicus",
+        "granularity": "96.5 km Behrmann equal-area grid vectorized to WGS84",
+        "citation": "Faurby, S., Davis, M., Pedersen, R. Ø., Schowanek, S. D., Antonelli, A., & Svenning, J.-C. (2018). PHYLACINE 1.2: The Phylogenetic Atlas of Mammal Macroecology. Ecology, 99(11), 2626. [Histiotus magellanicus; key: Histiotus_magellanicus]"
+      }
+    ],
+    "method": "96.5 km Behrmann equal-area grid vectorized to WGS84",
+    "updated": "2026-12-14"
+  },
+  "range": {
+    "type": "FeatureCollection",
+    "features": [
+      {
+        "type": "Feature",
+        "properties": {
+          "presence": "native",
+          "origin": "native",
+          "sourceId": "phylacine-1.2",
+          "geometryKind": "expert_polygon"
+        },
+        "geometry": {
+          "type": "Polygon",
+          "coordinates": [
+            [
+              [-76, -47.06],
+              [-75, -47.06],
+              [-75, -51.67],
+              [-74, -51.67],
+              [-74, -54.16],
+              [-71, -54.16],
+              [-71, -55.47],
+              [-65, -55.47],
+              [-65, -54.16],
+              [-66, -54.16],
+              [-66, -52.9],
+              [-68, -52.9],
+              [-68, -51.67],
+              [-71, -51.67],
+              [-71, -41.8],
+              [-70, -41.8],
+              [-70, -39.82],
+              [-71, -39.82],
+              [-71, -37.89],
+              [-74, -37.89],
+              [-74, -40.8],
+              [-75, -40.8],
+              [-75, -43.85],
+              [-74, -43.85],
+              [-74, -44.9],
+              [-76, -44.9],
+              [-76, -47.06]
+            ]
+          ]
+        }
+      }
+    ]
+  }
+}

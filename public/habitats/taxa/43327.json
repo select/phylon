@@ -1,0 +1,131 @@
+{
+  "schemaVersion": 1,
+  "taxid": 43327,
+  "scientificName": "Thrichomys apereoides",
+  "primarySource": "phylacine-1.2",
+  "geometryKind": "expert_polygon",
+  "bbox": [-49, -22.22, -34, -2.15],
+  "centroid": [-42.1, -10.96],
+  "summary": {
+    "areaKm2": 1633855,
+    "bbox": [-49, -22.22, -34, -2.15],
+    "centroid": [-42.1, -10.96],
+    "realms": ["terrestrial"],
+    "realm": "terrestrial",
+    "iucnStatus": null,
+    "quality": "expert"
+  },
+  "provenance": {
+    "sources": [
+      {
+        "sourceId": "phylacine-1.2",
+        "role": "range",
+        "sourceName": "PHYLACINE 1.2.1 (Current Mammal Ranges)",
+        "shortLabel": "PHYLACINE 1.2",
+        "sourceUrl": "https://github.com/MegaPast2Future/PHYLACINE_1.2/blob/master/Data/Ranges/Current/Thrichomys_apereoides.tif",
+        "license": "CC-BY-4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+        "datasetVersion": "1.2.1",
+        "fetchedAt": "2026-12-14",
+        "matchMethod": "exact_binomial",
+        "externalTaxonKey": "Thrichomys_apereoides",
+        "matchedName": "Thrichomys apereoides",
+        "granularity": "96.5 km Behrmann equal-area grid vectorized to WGS84",
+        "citation": "Faurby, S., Davis, M., Pedersen, R. Ø., Schowanek, S. D., Antonelli, A., & Svenning, J.-C. (2018). PHYLACINE 1.2: The Phylogenetic Atlas of Mammal Macroecology. Ecology, 99(11), 2626. [Thrichomys apereoides; key: Thrichomys_apereoides]"
+      }
+    ],
+    "method": "96.5 km Behrmann equal-area grid vectorized to WGS84",
+    "updated": "2026-12-14"
+  },
+  "range": {
+    "type": "FeatureCollection",
+    "features": [
+      {
+        "type": "Feature",
+        "properties": {
+          "presence": "native",
+          "origin": "native",
+          "sourceId": "phylacine-1.2",
+          "geometryKind": "expert_polygon"
+        },
+        "geometry": {
+          "type": "Polygon",
+          "coordinates": [
+            [
+              [-49, -19.81],
+              [-48, -19.81],
+              [-48, -21.42],
+              [-47, -21.42],
+              [-47, -22.22],
+              [-45, -22.22],
+              [-45, -19.81],
+              [-44, -19.81],
+              [-44, -18.22],
+              [-43, -18.22],
+              [-43, -17.43],
+              [-42, -17.43],
+              [-42, -15.09],
+              [-41, -15.09],
+              [-41, -14.31],
+              [-40, -14.31],
+              [-40, -13.54],
+              [-39, -13.54],
+              [-39, -12.77],
+              [-38, -12.77],
+              [-38, -11.23],
+              [-37, -11.23],
+              [-37, -10.47],
+              [-36, -10.47],
+              [-36, -8.94],
+              [-35, -8.94],
+              [-35, -6.67],
+              [-34, -6.67],
+              [-34, -5.91],
+              [-35, -5.91],
+              [-35, -4.41],
+              [-37, -4.41],
+              [-37, -3.65],
+              [-38, -3.65],
+              [-38, -2.9],
+              [-39, -2.9],
+              [-39, -2.15],
+              [-42, -2.15],
+              [-42, -4.41],
+              [-43, -4.41],
+              [-43, -5.16],
+              [-44, -5.16],
+              [-44, -5.91],
+              [-46, -5.91],
+              [-46, -10.47],
+              [-47, -10.47],
+              [-47, -12],
+              [-46, -12],
+              [-46, -12.77],
+              [-47, -12.77],
+              [-47, -13.54],
+              [-46, -13.54],
+              [-46, -14.31],
+              [-47, -14.31],
+              [-47, -15.87],
+              [-48, -15.87],
+              [-48, -18.22],
+              [-49, -18.22],
+              [-49, -19.81]
+            ],
+            [
+              [-42, -12.77],
+              [-42, -9.7],
+              [-41, -9.7],
+              [-41, -10.47],
+              [-40, -10.47],
+              [-40, -11.23],
+              [-41, -11.23],
+              [-41, -12.77],
+              [-42, -12.77]
+            ]
+          ]
+        }
+      }
+    ]
+  }
+}

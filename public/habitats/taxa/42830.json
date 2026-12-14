@@ -1,0 +1,102 @@
+{
+  "schemaVersion": 1,
+  "taxid": 42830,
+  "scientificName": "Trinomys iheringi",
+  "primarySource": "phylacine-1.2",
+  "geometryKind": "expert_polygon",
+  "bbox": [-51, -25.51, -37, -11.23],
+  "centroid": [-43.42, -19.05],
+  "summary": {
+    "areaKm2": 1002679,
+    "bbox": [-51, -25.51, -37, -11.23],
+    "centroid": [-43.42, -19.05],
+    "realms": ["terrestrial"],
+    "realm": "terrestrial",
+    "iucnStatus": null,
+    "quality": "expert"
+  },
+  "provenance": {
+    "sources": [
+      {
+        "sourceId": "phylacine-1.2",
+        "role": "range",
+        "sourceName": "PHYLACINE 1.2.1 (Current Mammal Ranges)",
+        "shortLabel": "PHYLACINE 1.2",
+        "sourceUrl": "https://github.com/MegaPast2Future/PHYLACINE_1.2/blob/master/Data/Ranges/Current/Trinomys_iheringi.tif",
+        "license": "CC-BY-4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+        "datasetVersion": "1.2.1",
+        "fetchedAt": "2026-12-14",
+        "matchMethod": "exact_binomial",
+        "externalTaxonKey": "Trinomys_iheringi",
+        "matchedName": "Trinomys iheringi",
+        "granularity": "96.5 km Behrmann equal-area grid vectorized to WGS84",
+        "citation": "Faurby, S., Davis, M., Pedersen, R. Ø., Schowanek, S. D., Antonelli, A., & Svenning, J.-C. (2018). PHYLACINE 1.2: The Phylogenetic Atlas of Mammal Macroecology. Ecology, 99(11), 2626. [Trinomys iheringi; key: Trinomys_iheringi]"
+      }
+    ],
+    "method": "96.5 km Behrmann equal-area grid vectorized to WGS84",
+    "updated": "2026-12-14"
+  },
+  "range": {
+    "type": "FeatureCollection",
+    "features": [
+      {
+        "type": "Feature",
+        "properties": {
+          "presence": "native",
+          "origin": "native",
+          "sourceId": "phylacine-1.2",
+          "geometryKind": "expert_polygon"
+        },
+        "geometry": {
+          "type": "Polygon",
+          "coordinates": [
+            [
+              [-51, -24.68],
+              [-50, -24.68],
+              [-50, -25.51],
+              [-47, -25.51],
+              [-47, -24.68],
+              [-46, -24.68],
+              [-46, -23.86],
+              [-44, -23.86],
+              [-44, -23.04],
+              [-41, -23.04],
+              [-41, -22.22],
+              [-40, -22.22],
+              [-40, -19.81],
+              [-39, -19.81],
+              [-39, -16.65],
+              [-38, -16.65],
+              [-38, -15.09],
+              [-39, -15.09],
+              [-39, -14.31],
+              [-38, -14.31],
+              [-38, -12.77],
+              [-37, -12.77],
+              [-37, -11.23],
+              [-41, -11.23],
+              [-41, -12],
+              [-42, -12],
+              [-42, -13.54],
+              [-43, -13.54],
+              [-43, -16.65],
+              [-44, -16.65],
+              [-44, -18.22],
+              [-45, -18.22],
+              [-45, -19.02],
+              [-46, -19.02],
+              [-46, -19.81],
+              [-48, -19.81],
+              [-48, -20.61],
+              [-49, -20.61],
+              [-49, -21.42],
+              [-51, -21.42],
+              [-51, -24.68]
+            ]
+          ]
+        }
+      }
+    ]
+  }
+}

@@ -1,0 +1,117 @@
+{
+  "schemaVersion": 1,
+  "taxid": 68408,
+  "scientificName": "Moschus berezovskii",
+  "primarySource": "phylacine-1.2",
+  "geometryKind": "expert_polygon",
+  "bbox": [98, 20.83, 115, 36.26],
+  "centroid": [105.96, 28.28],
+  "summary": {
+    "areaKm2": 1976729,
+    "bbox": [98, 20.83, 115, 36.26],
+    "centroid": [105.96, 28.28],
+    "realms": ["terrestrial"],
+    "realm": "terrestrial",
+    "iucnStatus": null,
+    "quality": "expert"
+  },
+  "provenance": {
+    "sources": [
+      {
+        "sourceId": "phylacine-1.2",
+        "role": "range",
+        "sourceName": "PHYLACINE 1.2.1 (Current Mammal Ranges)",
+        "shortLabel": "PHYLACINE 1.2",
+        "sourceUrl": "https://github.com/MegaPast2Future/PHYLACINE_1.2/blob/master/Data/Ranges/Current/Moschus_berezovskii.tif",
+        "license": "CC-BY-4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+        "datasetVersion": "1.2.1",
+        "fetchedAt": "2026-12-14",
+        "matchMethod": "exact_binomial",
+        "externalTaxonKey": "Moschus_berezovskii",
+        "matchedName": "Moschus berezovskii",
+        "granularity": "96.5 km Behrmann equal-area grid vectorized to WGS84",
+        "citation": "Faurby, S., Davis, M., Pedersen, R. Ø., Schowanek, S. D., Antonelli, A., & Svenning, J.-C. (2018). PHYLACINE 1.2: The Phylogenetic Atlas of Mammal Macroecology. Ecology, 99(11), 2626. [Moschus berezovskii; key: Moschus_berezovskii]"
+      }
+    ],
+    "method": "96.5 km Behrmann equal-area grid vectorized to WGS84",
+    "updated": "2026-12-14"
+  },
+  "range": {
+    "type": "FeatureCollection",
+    "features": [
+      {
+        "type": "Feature",
+        "properties": {
+          "presence": "native",
+          "origin": "native",
+          "sourceId": "phylacine-1.2",
+          "geometryKind": "expert_polygon"
+        },
+        "geometry": {
+          "type": "Polygon",
+          "coordinates": [
+            [
+              [98, 24.08],
+              [99, 24.08],
+              [99, 22.45],
+              [100, 22.45],
+              [100, 21.64],
+              [102, 21.64],
+              [102, 22.45],
+              [105, 22.45],
+              [105, 21.64],
+              [106, 21.64],
+              [106, 20.83],
+              [107, 20.83],
+              [107, 21.64],
+              [111, 21.64],
+              [111, 22.45],
+              [113, 22.45],
+              [113, 23.26],
+              [115, 23.26],
+              [115, 27.42],
+              [113, 27.42],
+              [113, 26.57],
+              [112, 26.57],
+              [112, 28.27],
+              [111, 28.27],
+              [111, 29.12],
+              [112, 29.12],
+              [112, 32.62],
+              [113, 32.62],
+              [113, 34.42],
+              [108, 34.42],
+              [108, 35.34],
+              [107, 35.34],
+              [107, 36.26],
+              [102, 36.26],
+              [102, 35.34],
+              [101, 35.34],
+              [101, 34.42],
+              [100, 34.42],
+              [100, 30.86],
+              [99, 30.86],
+              [99, 29.12],
+              [98, 29.12],
+              [98, 24.08]
+            ],
+            [
+              [104, 29.12],
+              [104, 30.86],
+              [106, 30.86],
+              [106, 31.74],
+              [107, 31.74],
+              [107, 29.12],
+              [106, 29.12],
+              [106, 28.27],
+              [105, 28.27],
+              [105, 29.12],
+              [104, 29.12]
+            ]
+          ]
+        }
+      }
+    ]
+  }
+}

@@ -1,0 +1,124 @@
+{
+  "schemaVersion": 1,
+  "taxid": 980894,
+  "scientificName": "Euchoreutes naso",
+  "primarySource": "phylacine-1.2",
+  "geometryKind": "expert_polygon",
+  "bbox": [75, 35.34, 109, 46.27],
+  "centroid": [92.2, 40.32],
+  "summary": {
+    "areaKm2": 2219782,
+    "bbox": [75, 35.34, 109, 46.27],
+    "centroid": [92.2, 40.32],
+    "realms": ["terrestrial"],
+    "realm": "terrestrial",
+    "iucnStatus": null,
+    "quality": "expert"
+  },
+  "provenance": {
+    "sources": [
+      {
+        "sourceId": "phylacine-1.2",
+        "role": "range",
+        "sourceName": "PHYLACINE 1.2.1 (Current Mammal Ranges)",
+        "shortLabel": "PHYLACINE 1.2",
+        "sourceUrl": "https://github.com/MegaPast2Future/PHYLACINE_1.2/blob/master/Data/Ranges/Current/Euchoreutes_naso.tif",
+        "license": "CC-BY-4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+        "datasetVersion": "1.2.1",
+        "fetchedAt": "2026-12-14",
+        "matchMethod": "exact_binomial",
+        "externalTaxonKey": "Euchoreutes_naso",
+        "matchedName": "Euchoreutes naso",
+        "granularity": "96.5 km Behrmann equal-area grid vectorized to WGS84",
+        "citation": "Faurby, S., Davis, M., Pedersen, R. Ø., Schowanek, S. D., Antonelli, A., & Svenning, J.-C. (2018). PHYLACINE 1.2: The Phylogenetic Atlas of Mammal Macroecology. Ecology, 99(11), 2626. [Euchoreutes naso; key: Euchoreutes_naso]"
+      }
+    ],
+    "method": "96.5 km Behrmann equal-area grid vectorized to WGS84",
+    "updated": "2026-12-14"
+  },
+  "range": {
+    "type": "FeatureCollection",
+    "features": [
+      {
+        "type": "Feature",
+        "properties": {
+          "presence": "native",
+          "origin": "native",
+          "sourceId": "phylacine-1.2",
+          "geometryKind": "expert_polygon"
+        },
+        "geometry": {
+          "type": "Polygon",
+          "coordinates": [
+            [
+              [75, 38.15],
+              [76, 38.15],
+              [76, 36.26],
+              [80, 36.26],
+              [80, 35.34],
+              [81, 35.34],
+              [81, 36.26],
+              [85, 36.26],
+              [85, 37.2],
+              [89, 37.2],
+              [89, 36.26],
+              [91, 36.26],
+              [91, 35.34],
+              [94, 35.34],
+              [94, 38.15],
+              [93, 38.15],
+              [93, 39.11],
+              [95, 39.11],
+              [95, 38.15],
+              [98, 38.15],
+              [98, 36.26],
+              [99, 36.26],
+              [99, 35.34],
+              [103, 35.34],
+              [103, 36.26],
+              [104, 36.26],
+              [104, 37.2],
+              [107, 37.2],
+              [107, 38.15],
+              [108, 38.15],
+              [108, 39.11],
+              [109, 39.11],
+              [109, 41.07],
+              [108, 41.07],
+              [108, 42.08],
+              [107, 42.08],
+              [107, 43.1],
+              [102, 43.1],
+              [102, 44.14],
+              [99, 44.14],
+              [99, 45.19],
+              [97, 45.19],
+              [97, 46.27],
+              [94, 46.27],
+              [94, 44.14],
+              [91, 44.14],
+              [91, 45.19],
+              [87, 45.19],
+              [87, 42.08],
+              [83, 42.08],
+              [83, 44.14],
+              [84, 44.14],
+              [84, 46.27],
+              [82, 46.27],
+              [82, 45.19],
+              [81, 45.19],
+              [81, 44.14],
+              [80, 44.14],
+              [80, 41.07],
+              [76, 41.07],
+              [76, 40.09],
+              [75, 40.09],
+              [75, 38.15]
+            ]
+          ]
+        }
+      }
+    ]
+  }
+}

@@ -1,0 +1,92 @@
+{
+  "schemaVersion": 1,
+  "taxid": 89108,
+  "scientificName": "Thomasomys daphne",
+  "primarySource": "phylacine-1.2",
+  "geometryKind": "expert_polygon",
+  "bbox": [-73, -18.22, -64, -11.23],
+  "centroid": [-68.42, -14.99],
+  "summary": {
+    "areaKm2": 269057,
+    "bbox": [-73, -18.22, -64, -11.23],
+    "centroid": [-68.42, -14.99],
+    "realms": ["terrestrial"],
+    "realm": "terrestrial",
+    "iucnStatus": null,
+    "quality": "expert"
+  },
+  "provenance": {
+    "sources": [
+      {
+        "sourceId": "phylacine-1.2",
+        "role": "range",
+        "sourceName": "PHYLACINE 1.2.1 (Current Mammal Ranges)",
+        "shortLabel": "PHYLACINE 1.2",
+        "sourceUrl": "https://github.com/MegaPast2Future/PHYLACINE_1.2/blob/master/Data/Ranges/Current/Thomasomys_daphne.tif",
+        "license": "CC-BY-4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+        "datasetVersion": "1.2.1",
+        "fetchedAt": "2026-12-14",
+        "matchMethod": "exact_binomial",
+        "externalTaxonKey": "Thomasomys_daphne",
+        "matchedName": "Thomasomys daphne",
+        "granularity": "96.5 km Behrmann equal-area grid vectorized to WGS84",
+        "citation": "Faurby, S., Davis, M., Pedersen, R. Ø., Schowanek, S. D., Antonelli, A., & Svenning, J.-C. (2018). PHYLACINE 1.2: The Phylogenetic Atlas of Mammal Macroecology. Ecology, 99(11), 2626. [Thomasomys daphne; key: Thomasomys_daphne]"
+      }
+    ],
+    "method": "96.5 km Behrmann equal-area grid vectorized to WGS84",
+    "updated": "2026-12-14"
+  },
+  "range": {
+    "type": "FeatureCollection",
+    "features": [
+      {
+        "type": "Feature",
+        "properties": {
+          "presence": "native",
+          "origin": "native",
+          "sourceId": "phylacine-1.2",
+          "geometryKind": "expert_polygon"
+        },
+        "geometry": {
+          "type": "Polygon",
+          "coordinates": [
+            [
+              [-73, -12.77],
+              [-72, -12.77],
+              [-72, -13.54],
+              [-71, -13.54],
+              [-71, -14.31],
+              [-70, -14.31],
+              [-70, -15.87],
+              [-69, -15.87],
+              [-69, -16.65],
+              [-68, -16.65],
+              [-68, -17.43],
+              [-67, -17.43],
+              [-67, -18.22],
+              [-64, -18.22],
+              [-64, -16.65],
+              [-65, -16.65],
+              [-65, -15.87],
+              [-66, -15.87],
+              [-66, -15.09],
+              [-67, -15.09],
+              [-67, -14.31],
+              [-68, -14.31],
+              [-68, -13.54],
+              [-69, -13.54],
+              [-69, -12.77],
+              [-70, -12.77],
+              [-70, -12],
+              [-71, -12],
+              [-71, -11.23],
+              [-73, -11.23],
+              [-73, -12.77]
+            ]
+          ]
+        }
+      }
+    ]
+  }
+}

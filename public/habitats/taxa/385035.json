@@ -1,0 +1,79 @@
+{
+  "schemaVersion": 1,
+  "taxid": 385035,
+  "scientificName": "Myotis martiniquensis",
+  "primarySource": "phylacine-1.2",
+  "geometryKind": "expert_polygon",
+  "bbox": [-62, 12.21, -59, 16.86],
+  "centroid": [-61.17, 15.05],
+  "summary": {
+    "areaKm2": 74190,
+    "bbox": [-62, 12.21, -59, 16.86],
+    "centroid": [-61.17, 15.05],
+    "realms": ["terrestrial"],
+    "realm": "terrestrial",
+    "iucnStatus": null,
+    "quality": "expert"
+  },
+  "provenance": {
+    "sources": [
+      {
+        "sourceId": "phylacine-1.2",
+        "role": "range",
+        "sourceName": "PHYLACINE 1.2.1 (Current Mammal Ranges)",
+        "shortLabel": "PHYLACINE 1.2",
+        "sourceUrl": "https://github.com/MegaPast2Future/PHYLACINE_1.2/blob/master/Data/Ranges/Current/Myotis_martiniquensis.tif",
+        "license": "CC-BY-4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+        "datasetVersion": "1.2.1",
+        "fetchedAt": "2026-12-14",
+        "matchMethod": "exact_binomial",
+        "externalTaxonKey": "Myotis_martiniquensis",
+        "matchedName": "Myotis martiniquensis",
+        "granularity": "96.5 km Behrmann equal-area grid vectorized to WGS84",
+        "citation": "Faurby, S., Davis, M., Pedersen, R. Ø., Schowanek, S. D., Antonelli, A., & Svenning, J.-C. (2018). PHYLACINE 1.2: The Phylogenetic Atlas of Mammal Macroecology. Ecology, 99(11), 2626. [Myotis martiniquensis; key: Myotis_martiniquensis]"
+      }
+    ],
+    "method": "96.5 km Behrmann equal-area grid vectorized to WGS84",
+    "updated": "2026-12-14"
+  },
+  "range": {
+    "type": "FeatureCollection",
+    "features": [
+      {
+        "type": "Feature",
+        "properties": {
+          "presence": "native",
+          "origin": "native",
+          "sourceId": "phylacine-1.2",
+          "geometryKind": "expert_polygon"
+        },
+        "geometry": {
+          "type": "MultiPolygon",
+          "coordinates": [
+            [
+              [
+                [-62, 13.75],
+                [-60, 13.75],
+                [-60, 15.3],
+                [-61, 15.3],
+                [-61, 16.86],
+                [-62, 16.86],
+                [-62, 13.75]
+              ]
+            ],
+            [
+              [
+                [-60, 12.21],
+                [-59, 12.21],
+                [-59, 13.75],
+                [-60, 13.75],
+                [-60, 12.21]
+              ]
+            ]
+          ]
+        }
+      }
+    ]
+  }
+}

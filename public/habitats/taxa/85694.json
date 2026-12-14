@@ -1,0 +1,124 @@
+{
+  "schemaVersion": 1,
+  "taxid": 85694,
+  "scientificName": "Didelphis aurita",
+  "primarySource": "phylacine-1.2",
+  "geometryKind": "expert_polygon",
+  "bbox": [-57, -30.62, -35, -8.18],
+  "centroid": [-47, -21.09],
+  "summary": {
+    "areaKm2": 1913152,
+    "bbox": [-57, -30.62, -35, -8.18],
+    "centroid": [-47, -21.09],
+    "realms": ["terrestrial"],
+    "realm": "terrestrial",
+    "iucnStatus": null,
+    "quality": "expert"
+  },
+  "provenance": {
+    "sources": [
+      {
+        "sourceId": "phylacine-1.2",
+        "role": "range",
+        "sourceName": "PHYLACINE 1.2.1 (Current Mammal Ranges)",
+        "shortLabel": "PHYLACINE 1.2",
+        "sourceUrl": "https://github.com/MegaPast2Future/PHYLACINE_1.2/blob/master/Data/Ranges/Current/Didelphis_aurita.tif",
+        "license": "CC-BY-4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+        "datasetVersion": "1.2.1",
+        "fetchedAt": "2026-12-14",
+        "matchMethod": "exact_binomial",
+        "externalTaxonKey": "Didelphis_aurita",
+        "matchedName": "Didelphis aurita",
+        "granularity": "96.5 km Behrmann equal-area grid vectorized to WGS84",
+        "citation": "Faurby, S., Davis, M., Pedersen, R. Ø., Schowanek, S. D., Antonelli, A., & Svenning, J.-C. (2018). PHYLACINE 1.2: The Phylogenetic Atlas of Mammal Macroecology. Ecology, 99(11), 2626. [Didelphis aurita; key: Didelphis_aurita]"
+      }
+    ],
+    "method": "96.5 km Behrmann equal-area grid vectorized to WGS84",
+    "updated": "2026-12-14"
+  },
+  "range": {
+    "type": "FeatureCollection",
+    "features": [
+      {
+        "type": "Feature",
+        "properties": {
+          "presence": "native",
+          "origin": "native",
+          "sourceId": "phylacine-1.2",
+          "geometryKind": "expert_polygon"
+        },
+        "geometry": {
+          "type": "Polygon",
+          "coordinates": [
+            [
+              [-57, -24.68],
+              [-56, -24.68],
+              [-56, -27.19],
+              [-55, -27.19],
+              [-55, -28.89],
+              [-53, -28.89],
+              [-53, -29.75],
+              [-51, -29.75],
+              [-51, -30.62],
+              [-49, -30.62],
+              [-49, -29.75],
+              [-48, -29.75],
+              [-48, -25.51],
+              [-47, -25.51],
+              [-47, -24.68],
+              [-46, -24.68],
+              [-46, -23.86],
+              [-44, -23.86],
+              [-44, -23.04],
+              [-41, -23.04],
+              [-41, -22.22],
+              [-40, -22.22],
+              [-40, -19.81],
+              [-39, -19.81],
+              [-39, -16.65],
+              [-38, -16.65],
+              [-38, -15.09],
+              [-39, -15.09],
+              [-39, -14.31],
+              [-38, -14.31],
+              [-38, -12.77],
+              [-37, -12.77],
+              [-37, -11.23],
+              [-36, -11.23],
+              [-36, -10.47],
+              [-35, -10.47],
+              [-35, -8.18],
+              [-38, -8.18],
+              [-38, -9.7],
+              [-39, -9.7],
+              [-39, -12],
+              [-40, -12],
+              [-40, -13.54],
+              [-41, -13.54],
+              [-41, -14.31],
+              [-42, -14.31],
+              [-42, -15.09],
+              [-43, -15.09],
+              [-43, -15.87],
+              [-44, -15.87],
+              [-44, -17.43],
+              [-45, -17.43],
+              [-45, -18.22],
+              [-51, -18.22],
+              [-51, -19.02],
+              [-52, -19.02],
+              [-52, -19.81],
+              [-54, -19.81],
+              [-54, -20.61],
+              [-56, -20.61],
+              [-56, -21.42],
+              [-57, -21.42],
+              [-57, -24.68]
+            ]
+          ]
+        }
+      }
+    ]
+  }
+}

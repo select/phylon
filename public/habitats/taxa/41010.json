@@ -1,0 +1,116 @@
+{
+  "schemaVersion": 1,
+  "taxid": 41010,
+  "scientificName": "Cynictis penicillata",
+  "primarySource": "phylacine-1.2",
+  "geometryKind": "expert_polygon",
+  "bbox": [12, -35.09, 32, -15.87],
+  "centroid": [22.13, -25.29],
+  "summary": {
+    "areaKm2": 2729582,
+    "bbox": [12, -35.09, 32, -15.87],
+    "centroid": [22.13, -25.29],
+    "realms": ["terrestrial"],
+    "realm": "terrestrial",
+    "iucnStatus": null,
+    "quality": "expert"
+  },
+  "provenance": {
+    "sources": [
+      {
+        "sourceId": "phylacine-1.2",
+        "role": "range",
+        "sourceName": "PHYLACINE 1.2.1 (Current Mammal Ranges)",
+        "shortLabel": "PHYLACINE 1.2",
+        "sourceUrl": "https://github.com/MegaPast2Future/PHYLACINE_1.2/blob/master/Data/Ranges/Current/Cynictis_penicillata.tif",
+        "license": "CC-BY-4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+        "datasetVersion": "1.2.1",
+        "fetchedAt": "2026-12-14",
+        "matchMethod": "exact_binomial",
+        "externalTaxonKey": "Cynictis_penicillata",
+        "matchedName": "Cynictis penicillata",
+        "granularity": "96.5 km Behrmann equal-area grid vectorized to WGS84",
+        "citation": "Faurby, S., Davis, M., Pedersen, R. Ø., Schowanek, S. D., Antonelli, A., & Svenning, J.-C. (2018). PHYLACINE 1.2: The Phylogenetic Atlas of Mammal Macroecology. Ecology, 99(11), 2626. [Cynictis penicillata; key: Cynictis_penicillata]"
+      }
+    ],
+    "method": "96.5 km Behrmann equal-area grid vectorized to WGS84",
+    "updated": "2026-12-14"
+  },
+  "range": {
+    "type": "FeatureCollection",
+    "features": [
+      {
+        "type": "Feature",
+        "properties": {
+          "presence": "native",
+          "origin": "native",
+          "sourceId": "phylacine-1.2",
+          "geometryKind": "expert_polygon"
+        },
+        "geometry": {
+          "type": "Polygon",
+          "coordinates": [
+            [
+              [12, -19.81],
+              [13, -19.81],
+              [13, -20.61],
+              [14, -20.61],
+              [14, -22.22],
+              [15, -22.22],
+              [15, -27.19],
+              [16, -27.19],
+              [16, -29.75],
+              [17, -29.75],
+              [17, -31.49],
+              [18, -31.49],
+              [18, -32.38],
+              [17, -32.38],
+              [17, -33.27],
+              [18, -33.27],
+              [18, -34.17],
+              [19, -34.17],
+              [19, -35.09],
+              [21, -35.09],
+              [21, -34.17],
+              [28, -34.17],
+              [28, -33.27],
+              [29, -33.27],
+              [29, -31.49],
+              [28, -31.49],
+              [28, -28.89],
+              [29, -28.89],
+              [29, -29.75],
+              [31, -29.75],
+              [31, -28.89],
+              [32, -28.89],
+              [32, -24.68],
+              [31, -24.68],
+              [31, -22.22],
+              [29, -22.22],
+              [29, -23.04],
+              [28, -23.04],
+              [28, -19.81],
+              [27, -19.81],
+              [27, -18.22],
+              [26, -18.22],
+              [26, -17.43],
+              [24, -17.43],
+              [24, -18.22],
+              [22, -18.22],
+              [22, -17.43],
+              [19, -17.43],
+              [19, -16.65],
+              [17, -16.65],
+              [17, -15.87],
+              [16, -15.87],
+              [16, -16.65],
+              [12, -16.65],
+              [12, -19.81]
+            ]
+          ]
+        }
+      }
+    ]
+  }
+}

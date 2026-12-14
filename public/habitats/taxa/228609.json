@@ -1,0 +1,100 @@
+{
+  "schemaVersion": 1,
+  "taxid": 228609,
+  "scientificName": "Ochotona pusilla",
+  "primarySource": "phylacine-1.2",
+  "geometryKind": "expert_polygon",
+  "bbox": [48, 45.19, 87, 54.52],
+  "centroid": [66.71, 50.25],
+  "summary": {
+    "areaKm2": 1958821,
+    "bbox": [48, 45.19, 87, 54.52],
+    "centroid": [66.71, 50.25],
+    "realms": ["terrestrial"],
+    "realm": "terrestrial",
+    "iucnStatus": null,
+    "quality": "expert"
+  },
+  "provenance": {
+    "sources": [
+      {
+        "sourceId": "phylacine-1.2",
+        "role": "range",
+        "sourceName": "PHYLACINE 1.2.1 (Current Mammal Ranges)",
+        "shortLabel": "PHYLACINE 1.2",
+        "sourceUrl": "https://github.com/MegaPast2Future/PHYLACINE_1.2/blob/master/Data/Ranges/Current/Ochotona_pusilla.tif",
+        "license": "CC-BY-4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+        "datasetVersion": "1.2.1",
+        "fetchedAt": "2026-12-14",
+        "matchMethod": "exact_binomial",
+        "externalTaxonKey": "Ochotona_pusilla",
+        "matchedName": "Ochotona pusilla",
+        "granularity": "96.5 km Behrmann equal-area grid vectorized to WGS84",
+        "citation": "Faurby, S., Davis, M., Pedersen, R. Ø., Schowanek, S. D., Antonelli, A., & Svenning, J.-C. (2018). PHYLACINE 1.2: The Phylogenetic Atlas of Mammal Macroecology. Ecology, 99(11), 2626. [Ochotona pusilla; key: Ochotona_pusilla]"
+      }
+    ],
+    "method": "96.5 km Behrmann equal-area grid vectorized to WGS84",
+    "updated": "2026-12-14"
+  },
+  "range": {
+    "type": "FeatureCollection",
+    "features": [
+      {
+        "type": "Feature",
+        "properties": {
+          "presence": "native",
+          "origin": "native",
+          "sourceId": "phylacine-1.2",
+          "geometryKind": "expert_polygon"
+        },
+        "geometry": {
+          "type": "Polygon",
+          "coordinates": [
+            [
+              [48, 49.63],
+              [51, 49.63],
+              [51, 48.48],
+              [57, 48.48],
+              [57, 47.36],
+              [59, 47.36],
+              [59, 46.27],
+              [65, 46.27],
+              [65, 47.36],
+              [69, 47.36],
+              [69, 46.27],
+              [80, 46.27],
+              [80, 45.19],
+              [82, 45.19],
+              [82, 46.27],
+              [83, 46.27],
+              [83, 45.19],
+              [84, 45.19],
+              [84, 46.27],
+              [86, 46.27],
+              [86, 47.36],
+              [87, 47.36],
+              [87, 48.48],
+              [86, 48.48],
+              [86, 49.63],
+              [84, 49.63],
+              [84, 50.8],
+              [83, 50.8],
+              [83, 52.01],
+              [81, 52.01],
+              [81, 50.8],
+              [80, 50.8],
+              [80, 52.01],
+              [77, 52.01],
+              [77, 53.24],
+              [69, 53.24],
+              [69, 54.52],
+              [48, 54.52],
+              [48, 49.63]
+            ]
+          ]
+        }
+      }
+    ]
+  }
+}

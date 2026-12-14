@@ -1,0 +1,104 @@
+{
+  "schemaVersion": 1,
+  "taxid": 37173,
+  "scientificName": "Naemorhedus caudatus",
+  "primarySource": "phylacine-1.2",
+  "geometryKind": "expert_polygon",
+  "bbox": [123, 35.34, 138, 48.48],
+  "centroid": [129.4, 42.18],
+  "summary": {
+    "areaKm2": 566397,
+    "bbox": [123, 35.34, 138, 48.48],
+    "centroid": [129.4, 42.18],
+    "realms": ["terrestrial"],
+    "realm": "terrestrial",
+    "iucnStatus": null,
+    "quality": "expert"
+  },
+  "provenance": {
+    "sources": [
+      {
+        "sourceId": "phylacine-1.2",
+        "role": "range",
+        "sourceName": "PHYLACINE 1.2.1 (Current Mammal Ranges)",
+        "shortLabel": "PHYLACINE 1.2",
+        "sourceUrl": "https://github.com/MegaPast2Future/PHYLACINE_1.2/blob/master/Data/Ranges/Current/Naemorhedus_caudatus.tif",
+        "license": "CC-BY-4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+        "datasetVersion": "1.2.1",
+        "fetchedAt": "2026-12-14",
+        "matchMethod": "exact_binomial",
+        "externalTaxonKey": "Naemorhedus_caudatus",
+        "matchedName": "Naemorhedus caudatus",
+        "granularity": "96.5 km Behrmann equal-area grid vectorized to WGS84",
+        "citation": "Faurby, S., Davis, M., Pedersen, R. Ø., Schowanek, S. D., Antonelli, A., & Svenning, J.-C. (2018). PHYLACINE 1.2: The Phylogenetic Atlas of Mammal Macroecology. Ecology, 99(11), 2626. [Naemorhedus caudatus; key: Naemorhedus_caudatus]"
+      }
+    ],
+    "method": "96.5 km Behrmann equal-area grid vectorized to WGS84",
+    "updated": "2026-12-14"
+  },
+  "range": {
+    "type": "FeatureCollection",
+    "features": [
+      {
+        "type": "Feature",
+        "properties": {
+          "presence": "native",
+          "origin": "native",
+          "sourceId": "phylacine-1.2",
+          "geometryKind": "expert_polygon"
+        },
+        "geometry": {
+          "type": "Polygon",
+          "coordinates": [
+            [
+              [123, 39.11],
+              [125, 39.11],
+              [125, 40.09],
+              [126, 40.09],
+              [126, 39.11],
+              [127, 39.11],
+              [127, 36.26],
+              [128, 36.26],
+              [128, 35.34],
+              [130, 35.34],
+              [130, 38.15],
+              [129, 38.15],
+              [129, 40.09],
+              [130, 40.09],
+              [130, 41.07],
+              [131, 41.07],
+              [131, 42.08],
+              [132, 42.08],
+              [132, 43.1],
+              [133, 43.1],
+              [133, 42.08],
+              [135, 42.08],
+              [135, 43.1],
+              [136, 43.1],
+              [136, 44.14],
+              [138, 44.14],
+              [138, 46.27],
+              [136, 46.27],
+              [136, 45.19],
+              [135, 45.19],
+              [135, 44.14],
+              [130, 44.14],
+              [130, 48.48],
+              [128, 48.48],
+              [128, 46.27],
+              [127, 46.27],
+              [127, 43.1],
+              [126, 43.1],
+              [126, 42.08],
+              [124, 42.08],
+              [124, 41.07],
+              [123, 41.07],
+              [123, 39.11]
+            ]
+          ]
+        }
+      }
+    ]
+  }
+}

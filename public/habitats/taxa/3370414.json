@@ -1,0 +1,115 @@
+{
+  "schemaVersion": 1,
+  "taxid": 3370414,
+  "scientificName": "Nycteris gambiensis",
+  "primarySource": "phylacine-1.2",
+  "geometryKind": "expert_polygon",
+  "bbox": [-17, 3.11, 15, 15.3],
+  "centroid": [-4.88, 10.36],
+  "summary": {
+    "areaKm2": 2218645,
+    "bbox": [-17, 3.11, 15, 15.3],
+    "centroid": [-4.88, 10.36],
+    "realms": ["terrestrial"],
+    "realm": "terrestrial",
+    "iucnStatus": null,
+    "quality": "expert"
+  },
+  "provenance": {
+    "sources": [
+      {
+        "sourceId": "phylacine-1.2",
+        "role": "range",
+        "sourceName": "PHYLACINE 1.2.1 (Current Mammal Ranges)",
+        "shortLabel": "PHYLACINE 1.2",
+        "sourceUrl": "https://github.com/MegaPast2Future/PHYLACINE_1.2/blob/master/Data/Ranges/Current/Nycteris_gambiensis.tif",
+        "license": "CC-BY-4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+        "datasetVersion": "1.2.1",
+        "fetchedAt": "2026-12-14",
+        "matchMethod": "exact_binomial",
+        "externalTaxonKey": "Nycteris_gambiensis",
+        "matchedName": "Nycteris gambiensis",
+        "granularity": "96.5 km Behrmann equal-area grid vectorized to WGS84",
+        "citation": "Faurby, S., Davis, M., Pedersen, R. Ø., Schowanek, S. D., Antonelli, A., & Svenning, J.-C. (2018). PHYLACINE 1.2: The Phylogenetic Atlas of Mammal Macroecology. Ecology, 99(11), 2626. [Nycteris gambiensis; key: Nycteris_gambiensis]"
+      }
+    ],
+    "method": "96.5 km Behrmann equal-area grid vectorized to WGS84",
+    "updated": "2026-12-14"
+  },
+  "range": {
+    "type": "FeatureCollection",
+    "features": [
+      {
+        "type": "Feature",
+        "properties": {
+          "presence": "native",
+          "origin": "native",
+          "sourceId": "phylacine-1.2",
+          "geometryKind": "expert_polygon"
+        },
+        "geometry": {
+          "type": "MultiPolygon",
+          "coordinates": [
+            [
+              [
+                [-17, 11.44],
+                [-16, 11.44],
+                [-16, 10.68],
+                [-15, 10.68],
+                [-15, 9.15],
+                [-14, 9.15],
+                [-14, 8.39],
+                [-12, 8.39],
+                [-12, 7.63],
+                [-11, 7.63],
+                [-11, 6.88],
+                [-10, 6.88],
+                [-10, 6.12],
+                [-8, 6.12],
+                [-8, 5.37],
+                [-4, 5.37],
+                [-4, 4.61],
+                [0, 4.61],
+                [0, 5.37],
+                [1, 5.37],
+                [1, 6.12],
+                [2, 6.12],
+                [2, 6.88],
+                [4, 6.88],
+                [4, 7.63],
+                [7, 7.63],
+                [7, 8.39],
+                [8, 8.39],
+                [8, 11.44],
+                [7, 11.44],
+                [7, 12.21],
+                [4, 12.21],
+                [4, 12.98],
+                [1, 12.98],
+                [1, 13.75],
+                [-2, 13.75],
+                [-2, 14.52],
+                [-7, 14.52],
+                [-7, 15.3],
+                [-16, 15.3],
+                [-16, 14.52],
+                [-17, 14.52],
+                [-17, 11.44]
+              ]
+            ],
+            [
+              [
+                [14, 3.11],
+                [15, 3.11],
+                [15, 3.86],
+                [14, 3.86],
+                [14, 3.11]
+              ]
+            ]
+          ]
+        }
+      }
+    ]
+  }
+}

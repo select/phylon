@@ -1,0 +1,86 @@
+{
+  "schemaVersion": 1,
+  "taxid": 174884,
+  "scientificName": "Ochotona rutila",
+  "primarySource": "phylacine-1.2",
+  "geometryKind": "expert_polygon",
+  "bbox": [66, 37.2, 79, 44.14],
+  "centroid": [72.46, 40.51],
+  "summary": {
+    "areaKm2": 455241,
+    "bbox": [66, 37.2, 79, 44.14],
+    "centroid": [72.46, 40.51],
+    "realms": ["terrestrial"],
+    "realm": "terrestrial",
+    "iucnStatus": null,
+    "quality": "expert"
+  },
+  "provenance": {
+    "sources": [
+      {
+        "sourceId": "phylacine-1.2",
+        "role": "range",
+        "sourceName": "PHYLACINE 1.2.1 (Current Mammal Ranges)",
+        "shortLabel": "PHYLACINE 1.2",
+        "sourceUrl": "https://github.com/MegaPast2Future/PHYLACINE_1.2/blob/master/Data/Ranges/Current/Ochotona_rutila.tif",
+        "license": "CC-BY-4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+        "datasetVersion": "1.2.1",
+        "fetchedAt": "2026-12-14",
+        "matchMethod": "exact_binomial",
+        "externalTaxonKey": "Ochotona_rutila",
+        "matchedName": "Ochotona rutila",
+        "granularity": "96.5 km Behrmann equal-area grid vectorized to WGS84",
+        "citation": "Faurby, S., Davis, M., Pedersen, R. Ø., Schowanek, S. D., Antonelli, A., & Svenning, J.-C. (2018). PHYLACINE 1.2: The Phylogenetic Atlas of Mammal Macroecology. Ecology, 99(11), 2626. [Ochotona rutila; key: Ochotona_rutila]"
+      }
+    ],
+    "method": "96.5 km Behrmann equal-area grid vectorized to WGS84",
+    "updated": "2026-12-14"
+  },
+  "range": {
+    "type": "FeatureCollection",
+    "features": [
+      {
+        "type": "Feature",
+        "properties": {
+          "presence": "native",
+          "origin": "native",
+          "sourceId": "phylacine-1.2",
+          "geometryKind": "expert_polygon"
+        },
+        "geometry": {
+          "type": "Polygon",
+          "coordinates": [
+            [
+              [66, 37.2],
+              [68, 37.2],
+              [68, 38.15],
+              [71, 38.15],
+              [71, 37.2],
+              [73, 37.2],
+              [73, 38.15],
+              [76, 38.15],
+              [76, 42.08],
+              [79, 42.08],
+              [79, 44.14],
+              [77, 44.14],
+              [77, 43.1],
+              [76, 43.1],
+              [76, 44.14],
+              [75, 44.14],
+              [75, 43.1],
+              [70, 43.1],
+              [70, 42.08],
+              [69, 42.08],
+              [69, 40.09],
+              [67, 40.09],
+              [67, 39.11],
+              [66, 39.11],
+              [66, 37.2]
+            ]
+          ]
+        }
+      }
+    ]
+  }
+}

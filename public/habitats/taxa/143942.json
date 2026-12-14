@@ -1,0 +1,98 @@
+{
+  "schemaVersion": 1,
+  "taxid": 143942,
+  "scientificName": "Chalinolobus tuberculatus",
+  "primarySource": "phylacine-1.2",
+  "geometryKind": "expert_polygon",
+  "bbox": [166, -47.06, 179, -34.17],
+  "centroid": [172.72, -40.64],
+  "summary": {
+    "areaKm2": 427149,
+    "bbox": [166, -47.06, 179, -34.17],
+    "centroid": [172.72, -40.64],
+    "realms": ["terrestrial"],
+    "realm": "terrestrial",
+    "iucnStatus": null,
+    "quality": "expert"
+  },
+  "provenance": {
+    "sources": [
+      {
+        "sourceId": "phylacine-1.2",
+        "role": "range",
+        "sourceName": "PHYLACINE 1.2.1 (Current Mammal Ranges)",
+        "shortLabel": "PHYLACINE 1.2",
+        "sourceUrl": "https://github.com/MegaPast2Future/PHYLACINE_1.2/blob/master/Data/Ranges/Current/Chalinolobus_tuberculatus.tif",
+        "license": "CC-BY-4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+        "datasetVersion": "1.2.1",
+        "fetchedAt": "2026-12-14",
+        "matchMethod": "exact_binomial",
+        "externalTaxonKey": "Chalinolobus_tuberculatus",
+        "matchedName": "Chalinolobus tuberculatus",
+        "granularity": "96.5 km Behrmann equal-area grid vectorized to WGS84",
+        "citation": "Faurby, S., Davis, M., Pedersen, R. Ø., Schowanek, S. D., Antonelli, A., & Svenning, J.-C. (2018). PHYLACINE 1.2: The Phylogenetic Atlas of Mammal Macroecology. Ecology, 99(11), 2626. [Chalinolobus tuberculatus; key: Chalinolobus_tuberculatus]"
+      }
+    ],
+    "method": "96.5 km Behrmann equal-area grid vectorized to WGS84",
+    "updated": "2026-12-14"
+  },
+  "range": {
+    "type": "FeatureCollection",
+    "features": [
+      {
+        "type": "Feature",
+        "properties": {
+          "presence": "native",
+          "origin": "native",
+          "sourceId": "phylacine-1.2",
+          "geometryKind": "expert_polygon"
+        },
+        "geometry": {
+          "type": "Polygon",
+          "coordinates": [
+            [
+              [166, -45.97],
+              [167, -45.97],
+              [167, -47.06],
+              [169, -47.06],
+              [169, -44.9],
+              [172, -44.9],
+              [172, -42.82],
+              [173, -42.82],
+              [173, -40.8],
+              [175, -40.8],
+              [175, -39.82],
+              [176, -39.82],
+              [176, -40.8],
+              [177, -40.8],
+              [177, -39.82],
+              [178, -39.82],
+              [178, -38.85],
+              [179, -38.85],
+              [179, -36.94],
+              [176, -36.94],
+              [176, -35.09],
+              [175, -35.09],
+              [175, -34.17],
+              [173, -34.17],
+              [173, -36.94],
+              [174, -36.94],
+              [174, -39.82],
+              [172, -39.82],
+              [172, -40.8],
+              [171, -40.8],
+              [171, -41.8],
+              [170, -41.8],
+              [170, -42.82],
+              [168, -42.82],
+              [168, -43.85],
+              [166, -43.85],
+              [166, -45.97]
+            ]
+          ]
+        }
+      }
+    ]
+  }
+}

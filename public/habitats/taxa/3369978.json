@@ -1,0 +1,130 @@
+{
+  "schemaVersion": 1,
+  "taxid": 3369978,
+  "scientificName": "Eumops trumbulli",
+  "primarySource": "phylacine-1.2",
+  "geometryKind": "expert_polygon",
+  "bbox": [-76, -12.77, -47, 7.63],
+  "centroid": [-62.46, -2.09],
+  "summary": {
+    "areaKm2": 5254573,
+    "bbox": [-76, -12.77, -47, 7.63],
+    "centroid": [-62.46, -2.09],
+    "realms": ["terrestrial"],
+    "realm": "terrestrial",
+    "iucnStatus": null,
+    "quality": "expert"
+  },
+  "provenance": {
+    "sources": [
+      {
+        "sourceId": "phylacine-1.2",
+        "role": "range",
+        "sourceName": "PHYLACINE 1.2.1 (Current Mammal Ranges)",
+        "shortLabel": "PHYLACINE 1.2",
+        "sourceUrl": "https://github.com/MegaPast2Future/PHYLACINE_1.2/blob/master/Data/Ranges/Current/Eumops_trumbulli.tif",
+        "license": "CC-BY-4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+        "datasetVersion": "1.2.1",
+        "fetchedAt": "2026-12-14",
+        "matchMethod": "exact_binomial",
+        "externalTaxonKey": "Eumops_trumbulli",
+        "matchedName": "Eumops trumbulli",
+        "granularity": "96.5 km Behrmann equal-area grid vectorized to WGS84",
+        "citation": "Faurby, S., Davis, M., Pedersen, R. Ø., Schowanek, S. D., Antonelli, A., & Svenning, J.-C. (2018). PHYLACINE 1.2: The Phylogenetic Atlas of Mammal Macroecology. Ecology, 99(11), 2626. [Eumops trumbulli; key: Eumops_trumbulli]"
+      }
+    ],
+    "method": "96.5 km Behrmann equal-area grid vectorized to WGS84",
+    "updated": "2026-12-14"
+  },
+  "range": {
+    "type": "FeatureCollection",
+    "features": [
+      {
+        "type": "Feature",
+        "properties": {
+          "presence": "native",
+          "origin": "native",
+          "sourceId": "phylacine-1.2",
+          "geometryKind": "expert_polygon"
+        },
+        "geometry": {
+          "type": "Polygon",
+          "coordinates": [
+            [
+              [-76, -2.9],
+              [-75, -2.9],
+              [-75, -6.67],
+              [-74, -6.67],
+              [-74, -8.18],
+              [-73, -8.18],
+              [-73, -9.7],
+              [-72, -9.7],
+              [-72, -10.47],
+              [-71, -10.47],
+              [-71, -12],
+              [-69, -12],
+              [-69, -12.77],
+              [-63, -12.77],
+              [-63, -12],
+              [-61, -12],
+              [-61, -11.23],
+              [-60, -11.23],
+              [-60, -10.47],
+              [-58, -10.47],
+              [-58, -9.7],
+              [-56, -9.7],
+              [-56, -8.94],
+              [-55, -8.94],
+              [-55, -8.18],
+              [-54, -8.18],
+              [-54, -7.43],
+              [-53, -7.43],
+              [-53, -6.67],
+              [-51, -6.67],
+              [-51, -5.91],
+              [-50, -5.91],
+              [-50, -5.16],
+              [-49, -5.16],
+              [-49, -4.41],
+              [-48, -4.41],
+              [-48, -2.9],
+              [-47, -2.9],
+              [-47, 0.1],
+              [-50, 0.1],
+              [-50, 0.85],
+              [-49, 0.85],
+              [-49, 2.36],
+              [-50, 2.36],
+              [-50, 3.11],
+              [-51, 3.11],
+              [-51, 5.37],
+              [-52, 5.37],
+              [-52, 6.12],
+              [-57, 6.12],
+              [-57, 6.88],
+              [-58, 6.88],
+              [-58, 7.63],
+              [-64, 7.63],
+              [-64, 6.88],
+              [-69, 6.88],
+              [-69, 6.12],
+              [-71, 6.12],
+              [-71, 5.37],
+              [-72, 5.37],
+              [-72, 4.61],
+              [-73, 4.61],
+              [-73, 3.86],
+              [-74, 3.86],
+              [-74, 2.36],
+              [-75, 2.36],
+              [-75, 0.1],
+              [-76, 0.1],
+              [-76, -2.9]
+            ]
+          ]
+        }
+      }
+    ]
+  }
+}

@@ -1,0 +1,208 @@
+{
+  "schemaVersion": 1,
+  "taxid": 258940,
+  "scientificName": "Myotis siligorensis",
+  "primarySource": "phylacine-1.2",
+  "geometryKind": "expert_polygon",
+  "bbox": [77, 2.36, 121, 31.74],
+  "centroid": [102.03, 19.2],
+  "summary": {
+    "areaKm2": 2218712,
+    "bbox": [77, 2.36, 121, 31.74],
+    "centroid": [102.03, 19.2],
+    "realms": ["terrestrial"],
+    "realm": "terrestrial",
+    "iucnStatus": null,
+    "quality": "expert"
+  },
+  "provenance": {
+    "sources": [
+      {
+        "sourceId": "phylacine-1.2",
+        "role": "range",
+        "sourceName": "PHYLACINE 1.2.1 (Current Mammal Ranges)",
+        "shortLabel": "PHYLACINE 1.2",
+        "sourceUrl": "https://github.com/MegaPast2Future/PHYLACINE_1.2/blob/master/Data/Ranges/Current/Myotis_siligorensis.tif",
+        "license": "CC-BY-4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+        "datasetVersion": "1.2.1",
+        "fetchedAt": "2026-12-14",
+        "matchMethod": "exact_binomial",
+        "externalTaxonKey": "Myotis_siligorensis",
+        "matchedName": "Myotis siligorensis",
+        "granularity": "96.5 km Behrmann equal-area grid vectorized to WGS84",
+        "citation": "Faurby, S., Davis, M., Pedersen, R. Ø., Schowanek, S. D., Antonelli, A., & Svenning, J.-C. (2018). PHYLACINE 1.2: The Phylogenetic Atlas of Mammal Macroecology. Ecology, 99(11), 2626. [Myotis siligorensis; key: Myotis_siligorensis]"
+      }
+    ],
+    "method": "96.5 km Behrmann equal-area grid vectorized to WGS84",
+    "updated": "2026-12-14"
+  },
+  "range": {
+    "type": "FeatureCollection",
+    "features": [
+      {
+        "type": "Feature",
+        "properties": {
+          "presence": "native",
+          "origin": "native",
+          "sourceId": "phylacine-1.2",
+          "geometryKind": "expert_polygon"
+        },
+        "geometry": {
+          "type": "MultiPolygon",
+          "coordinates": [
+            [
+              [
+                [77, 29.12],
+                [78, 29.12],
+                [78, 28.27],
+                [81, 28.27],
+                [81, 30.86],
+                [80, 30.86],
+                [80, 31.74],
+                [78, 31.74],
+                [78, 30.86],
+                [77, 30.86],
+                [77, 29.12]
+              ]
+            ],
+            [
+              [
+                [84, 26.57],
+                [85, 26.57],
+                [85, 25.74],
+                [89, 25.74],
+                [89, 24.91],
+                [93, 24.91],
+                [93, 26.57],
+                [90, 26.57],
+                [90, 27.42],
+                [89, 27.42],
+                [89, 28.27],
+                [84, 28.27],
+                [84, 26.57]
+              ]
+            ],
+            [
+              [
+                [94, 24.91],
+                [96, 24.91],
+                [96, 25.74],
+                [97, 25.74],
+                [97, 24.08],
+                [96, 24.08],
+                [96, 18.44],
+                [97, 18.44],
+                [97, 16.86],
+                [98, 16.86],
+                [98, 14.52],
+                [100, 14.52],
+                [100, 13.75],
+                [101, 13.75],
+                [101, 12.21],
+                [103, 12.21],
+                [103, 15.3],
+                [102, 15.3],
+                [102, 16.86],
+                [103, 16.86],
+                [103, 17.65],
+                [104, 17.65],
+                [104, 16.86],
+                [105, 16.86],
+                [105, 15.3],
+                [106, 15.3],
+                [106, 14.52],
+                [107, 14.52],
+                [107, 10.68],
+                [110, 10.68],
+                [110, 15.3],
+                [109, 15.3],
+                [109, 16.86],
+                [108, 16.86],
+                [108, 17.65],
+                [107, 17.65],
+                [107, 18.44],
+                [106, 18.44],
+                [106, 19.23],
+                [107, 19.23],
+                [107, 20.03],
+                [108, 20.03],
+                [108, 21.64],
+                [107, 21.64],
+                [107, 23.26],
+                [104, 23.26],
+                [104, 22.45],
+                [102, 22.45],
+                [102, 23.26],
+                [101, 23.26],
+                [101, 24.08],
+                [100, 24.08],
+                [100, 24.91],
+                [99, 24.91],
+                [99, 28.27],
+                [97, 28.27],
+                [97, 27.42],
+                [95, 27.42],
+                [95, 25.74],
+                [94, 25.74],
+                [94, 24.91]
+              ]
+            ],
+            [
+              [
+                [99, 6.12],
+                [100, 6.12],
+                [100, 3.86],
+                [101, 3.86],
+                [101, 2.36],
+                [104, 2.36],
+                [104, 4.61],
+                [103, 4.61],
+                [103, 6.88],
+                [102, 6.88],
+                [102, 7.63],
+                [99, 7.63],
+                [99, 6.12]
+              ]
+            ],
+            [
+              [
+                [108, 17.65],
+                [111, 17.65],
+                [111, 19.23],
+                [112, 19.23],
+                [112, 20.03],
+                [108, 20.03],
+                [108, 17.65]
+              ]
+            ],
+            [
+              [
+                [116, 5.37],
+                [117, 5.37],
+                [117, 6.12],
+                [116, 6.12],
+                [116, 5.37]
+              ]
+            ],
+            [
+              [
+                [116, 24.91],
+                [117, 24.91],
+                [117, 24.08],
+                [120, 24.08],
+                [120, 25.74],
+                [121, 25.74],
+                [121, 26.57],
+                [119, 26.57],
+                [119, 27.42],
+                [116, 27.42],
+                [116, 24.91]
+              ]
+            ]
+          ]
+        }
+      }
+    ]
+  }
+}

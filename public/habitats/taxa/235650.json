@@ -1,0 +1,90 @@
+{
+  "schemaVersion": 1,
+  "taxid": 235650,
+  "scientificName": "Pronolagus saundersiae",
+  "primarySource": "phylacine-1.2",
+  "geometryKind": "expert_polygon",
+  "bbox": [18, -34.17, 32, -23.86],
+  "centroid": [25.89, -30.05],
+  "summary": {
+    "areaKm2": 760764,
+    "bbox": [18, -34.17, 32, -23.86],
+    "centroid": [25.89, -30.05],
+    "realms": ["terrestrial"],
+    "realm": "terrestrial",
+    "iucnStatus": null,
+    "quality": "expert"
+  },
+  "provenance": {
+    "sources": [
+      {
+        "sourceId": "phylacine-1.2",
+        "role": "range",
+        "sourceName": "PHYLACINE 1.2.1 (Current Mammal Ranges)",
+        "shortLabel": "PHYLACINE 1.2",
+        "sourceUrl": "https://github.com/MegaPast2Future/PHYLACINE_1.2/blob/master/Data/Ranges/Current/Pronolagus_saundersiae.tif",
+        "license": "CC-BY-4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+        "datasetVersion": "1.2.1",
+        "fetchedAt": "2026-12-14",
+        "matchMethod": "exact_binomial",
+        "externalTaxonKey": "Pronolagus_saundersiae",
+        "matchedName": "Pronolagus saundersiae",
+        "granularity": "96.5 km Behrmann equal-area grid vectorized to WGS84",
+        "citation": "Faurby, S., Davis, M., Pedersen, R. Ø., Schowanek, S. D., Antonelli, A., & Svenning, J.-C. (2018). PHYLACINE 1.2: The Phylogenetic Atlas of Mammal Macroecology. Ecology, 99(11), 2626. [Pronolagus saundersiae; key: Pronolagus_saundersiae]"
+      }
+    ],
+    "method": "96.5 km Behrmann equal-area grid vectorized to WGS84",
+    "updated": "2026-12-14"
+  },
+  "range": {
+    "type": "FeatureCollection",
+    "features": [
+      {
+        "type": "Feature",
+        "properties": {
+          "presence": "native",
+          "origin": "native",
+          "sourceId": "phylacine-1.2",
+          "geometryKind": "expert_polygon"
+        },
+        "geometry": {
+          "type": "Polygon",
+          "coordinates": [
+            [
+              [18, -33.27],
+              [19, -33.27],
+              [19, -34.17],
+              [27, -34.17],
+              [27, -33.27],
+              [28, -33.27],
+              [28, -32.38],
+              [29, -32.38],
+              [29, -30.62],
+              [30, -30.62],
+              [30, -29.75],
+              [31, -29.75],
+              [31, -28.89],
+              [32, -28.89],
+              [32, -23.86],
+              [29, -23.86],
+              [29, -24.68],
+              [28, -24.68],
+              [28, -26.34],
+              [27, -26.34],
+              [27, -28.03],
+              [26, -28.03],
+              [26, -28.89],
+              [25, -28.89],
+              [25, -29.75],
+              [21, -29.75],
+              [21, -30.62],
+              [18, -30.62],
+              [18, -33.27]
+            ]
+          ]
+        }
+      }
+    ]
+  }
+}

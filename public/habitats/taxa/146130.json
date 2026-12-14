@@ -1,0 +1,124 @@
+{
+  "schemaVersion": 1,
+  "taxid": 146130,
+  "scientificName": "Rhizomys sinensis",
+  "primarySource": "phylacine-1.2",
+  "geometryKind": "expert_polygon",
+  "bbox": [96, 20.03, 121, 36.26],
+  "centroid": [108.16, 26.83],
+  "summary": {
+    "areaKm2": 2544347,
+    "bbox": [96, 20.03, 121, 36.26],
+    "centroid": [108.16, 26.83],
+    "realms": ["terrestrial"],
+    "realm": "terrestrial",
+    "iucnStatus": null,
+    "quality": "expert"
+  },
+  "provenance": {
+    "sources": [
+      {
+        "sourceId": "phylacine-1.2",
+        "role": "range",
+        "sourceName": "PHYLACINE 1.2.1 (Current Mammal Ranges)",
+        "shortLabel": "PHYLACINE 1.2",
+        "sourceUrl": "https://github.com/MegaPast2Future/PHYLACINE_1.2/blob/master/Data/Ranges/Current/Rhizomys_sinensis.tif",
+        "license": "CC-BY-4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+        "datasetVersion": "1.2.1",
+        "fetchedAt": "2026-12-14",
+        "matchMethod": "exact_binomial",
+        "externalTaxonKey": "Rhizomys_sinensis",
+        "matchedName": "Rhizomys sinensis",
+        "granularity": "96.5 km Behrmann equal-area grid vectorized to WGS84",
+        "citation": "Faurby, S., Davis, M., Pedersen, R. Ø., Schowanek, S. D., Antonelli, A., & Svenning, J.-C. (2018). PHYLACINE 1.2: The Phylogenetic Atlas of Mammal Macroecology. Ecology, 99(11), 2626. [Rhizomys sinensis; key: Rhizomys_sinensis]"
+      }
+    ],
+    "method": "96.5 km Behrmann equal-area grid vectorized to WGS84",
+    "updated": "2026-12-14"
+  },
+  "range": {
+    "type": "FeatureCollection",
+    "features": [
+      {
+        "type": "Feature",
+        "properties": {
+          "presence": "native",
+          "origin": "native",
+          "sourceId": "phylacine-1.2",
+          "geometryKind": "expert_polygon"
+        },
+        "geometry": {
+          "type": "Polygon",
+          "coordinates": [
+            [
+              [96, 25.74],
+              [97, 25.74],
+              [97, 23.26],
+              [98, 23.26],
+              [98, 22.45],
+              [99, 22.45],
+              [99, 20.83],
+              [102, 20.83],
+              [102, 21.64],
+              [103, 21.64],
+              [103, 20.83],
+              [109, 20.83],
+              [109, 20.03],
+              [111, 20.03],
+              [111, 20.83],
+              [113, 20.83],
+              [113, 21.64],
+              [115, 21.64],
+              [115, 22.45],
+              [117, 22.45],
+              [117, 23.26],
+              [119, 23.26],
+              [119, 24.08],
+              [120, 24.08],
+              [120, 25.74],
+              [121, 25.74],
+              [121, 28.27],
+              [118, 28.27],
+              [118, 29.12],
+              [117, 29.12],
+              [117, 31.74],
+              [115, 31.74],
+              [115, 30.86],
+              [114, 30.86],
+              [114, 29.99],
+              [111, 29.99],
+              [111, 31.74],
+              [110, 31.74],
+              [110, 33.52],
+              [109, 33.52],
+              [109, 34.42],
+              [108, 34.42],
+              [108, 36.26],
+              [106, 36.26],
+              [106, 35.34],
+              [105, 35.34],
+              [105, 34.42],
+              [104, 34.42],
+              [104, 35.34],
+              [103, 35.34],
+              [103, 34.42],
+              [102, 34.42],
+              [102, 32.62],
+              [103, 32.62],
+              [103, 31.74],
+              [102, 31.74],
+              [102, 29.12],
+              [100, 29.12],
+              [100, 28.27],
+              [99, 28.27],
+              [99, 27.42],
+              [96, 27.42],
+              [96, 25.74]
+            ]
+          ]
+        }
+      }
+    ]
+  }
+}

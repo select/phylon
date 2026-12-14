@@ -1,0 +1,95 @@
+{
+  "schemaVersion": 1,
+  "taxid": 65621,
+  "scientificName": "Bettongia lesueur",
+  "primarySource": "phylacine-1.2",
+  "geometryKind": "expert_polygon",
+  "bbox": [113, -33.27, 142, -19.81],
+  "centroid": [113.5, -25.1],
+  "summary": {
+    "areaKm2": 64943,
+    "bbox": [113, -33.27, 142, -19.81],
+    "centroid": [113.5, -25.1],
+    "realms": ["terrestrial"],
+    "realm": "terrestrial",
+    "iucnStatus": null,
+    "quality": "expert"
+  },
+  "provenance": {
+    "sources": [
+      {
+        "sourceId": "phylacine-1.2",
+        "role": "range",
+        "sourceName": "PHYLACINE 1.2.1 (Current Mammal Ranges)",
+        "shortLabel": "PHYLACINE 1.2",
+        "sourceUrl": "https://github.com/MegaPast2Future/PHYLACINE_1.2/blob/master/Data/Ranges/Current/Bettongia_lesueur.tif",
+        "license": "CC-BY-4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+        "datasetVersion": "1.2.1",
+        "fetchedAt": "2026-12-14",
+        "matchMethod": "exact_binomial",
+        "externalTaxonKey": "Bettongia_lesueur",
+        "matchedName": "Bettongia lesueur",
+        "granularity": "96.5 km Behrmann equal-area grid vectorized to WGS84",
+        "citation": "Faurby, S., Davis, M., Pedersen, R. Ø., Schowanek, S. D., Antonelli, A., & Svenning, J.-C. (2018). PHYLACINE 1.2: The Phylogenetic Atlas of Mammal Macroecology. Ecology, 99(11), 2626. [Bettongia lesueur; key: Bettongia_lesueur]"
+      }
+    ],
+    "method": "96.5 km Behrmann equal-area grid vectorized to WGS84",
+    "updated": "2026-12-14"
+  },
+  "range": {
+    "type": "FeatureCollection",
+    "features": [
+      {
+        "type": "Feature",
+        "properties": {
+          "presence": "native",
+          "origin": "native",
+          "sourceId": "phylacine-1.2",
+          "geometryKind": "expert_polygon"
+        },
+        "geometry": {
+          "type": "MultiPolygon",
+          "coordinates": [
+            [
+              [
+                [113, -26.34],
+                [114, -26.34],
+                [114, -23.86],
+                [113, -23.86],
+                [113, -26.34]
+              ]
+            ],
+            [
+              [
+                [115, -21.42],
+                [116, -21.42],
+                [116, -19.81],
+                [115, -19.81],
+                [115, -21.42]
+              ]
+            ],
+            [
+              [
+                [136, -30.62],
+                [137, -30.62],
+                [137, -29.75],
+                [136, -29.75],
+                [136, -30.62]
+              ]
+            ],
+            [
+              [
+                [141, -33.27],
+                [142, -33.27],
+                [142, -32.38],
+                [141, -32.38],
+                [141, -33.27]
+              ]
+            ]
+          ]
+        }
+      }
+    ]
+  }
+}

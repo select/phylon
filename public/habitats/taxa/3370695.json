@@ -1,0 +1,80 @@
+{
+  "schemaVersion": 1,
+  "taxid": 3370695,
+  "scientificName": "Reithrodontomys burti",
+  "primarySource": "phylacine-1.2",
+  "geometryKind": "expert_polygon",
+  "bbox": [-113, 24.08, -107, 29.99],
+  "centroid": [-109.85, 27.5],
+  "summary": {
+    "areaKm2": 167080,
+    "bbox": [-113, 24.08, -107, 29.99],
+    "centroid": [-109.85, 27.5],
+    "realms": ["terrestrial"],
+    "realm": "terrestrial",
+    "iucnStatus": null,
+    "quality": "expert"
+  },
+  "provenance": {
+    "sources": [
+      {
+        "sourceId": "phylacine-1.2",
+        "role": "range",
+        "sourceName": "PHYLACINE 1.2.1 (Current Mammal Ranges)",
+        "shortLabel": "PHYLACINE 1.2",
+        "sourceUrl": "https://github.com/MegaPast2Future/PHYLACINE_1.2/blob/master/Data/Ranges/Current/Reithrodontomys_burti.tif",
+        "license": "CC-BY-4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+        "datasetVersion": "1.2.1",
+        "fetchedAt": "2026-12-14",
+        "matchMethod": "exact_binomial",
+        "externalTaxonKey": "Reithrodontomys_burti",
+        "matchedName": "Reithrodontomys burti",
+        "granularity": "96.5 km Behrmann equal-area grid vectorized to WGS84",
+        "citation": "Faurby, S., Davis, M., Pedersen, R. Ø., Schowanek, S. D., Antonelli, A., & Svenning, J.-C. (2018). PHYLACINE 1.2: The Phylogenetic Atlas of Mammal Macroecology. Ecology, 99(11), 2626. [Reithrodontomys burti; key: Reithrodontomys_burti]"
+      }
+    ],
+    "method": "96.5 km Behrmann equal-area grid vectorized to WGS84",
+    "updated": "2026-12-14"
+  },
+  "range": {
+    "type": "FeatureCollection",
+    "features": [
+      {
+        "type": "Feature",
+        "properties": {
+          "presence": "native",
+          "origin": "native",
+          "sourceId": "phylacine-1.2",
+          "geometryKind": "expert_polygon"
+        },
+        "geometry": {
+          "type": "Polygon",
+          "coordinates": [
+            [
+              [-113, 28.27],
+              [-112, 28.27],
+              [-112, 27.42],
+              [-110, 27.42],
+              [-110, 25.74],
+              [-109, 25.74],
+              [-109, 24.91],
+              [-108, 24.91],
+              [-108, 24.08],
+              [-107, 24.08],
+              [-107, 26.57],
+              [-108, 26.57],
+              [-108, 27.42],
+              [-109, 27.42],
+              [-109, 29.12],
+              [-110, 29.12],
+              [-110, 29.99],
+              [-113, 29.99],
+              [-113, 28.27]
+            ]
+          ]
+        }
+      }
+    ]
+  }
+}

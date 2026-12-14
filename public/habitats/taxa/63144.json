@@ -1,0 +1,92 @@
+{
+  "schemaVersion": 1,
+  "taxid": 63144,
+  "scientificName": "Myoictis wallacei",
+  "primarySource": "phylacine-1.2",
+  "geometryKind": "expert_polygon",
+  "bbox": [134, -9.7, 148, -5.16],
+  "centroid": [141.7, -8.31],
+  "summary": {
+    "areaKm2": 176002,
+    "bbox": [134, -9.7, 148, -5.16],
+    "centroid": [141.7, -8.31],
+    "realms": ["terrestrial"],
+    "realm": "terrestrial",
+    "iucnStatus": null,
+    "quality": "expert"
+  },
+  "provenance": {
+    "sources": [
+      {
+        "sourceId": "phylacine-1.2",
+        "role": "range",
+        "sourceName": "PHYLACINE 1.2.1 (Current Mammal Ranges)",
+        "shortLabel": "PHYLACINE 1.2",
+        "sourceUrl": "https://github.com/MegaPast2Future/PHYLACINE_1.2/blob/master/Data/Ranges/Current/Myoictis_wallacei.tif",
+        "license": "CC-BY-4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+        "datasetVersion": "1.2.1",
+        "fetchedAt": "2026-12-14",
+        "matchMethod": "exact_binomial",
+        "externalTaxonKey": "Myoictis_wallacei",
+        "matchedName": "Myoictis wallacei",
+        "granularity": "96.5 km Behrmann equal-area grid vectorized to WGS84",
+        "citation": "Faurby, S., Davis, M., Pedersen, R. Ø., Schowanek, S. D., Antonelli, A., & Svenning, J.-C. (2018). PHYLACINE 1.2: The Phylogenetic Atlas of Mammal Macroecology. Ecology, 99(11), 2626. [Myoictis wallacei; key: Myoictis_wallacei]"
+      }
+    ],
+    "method": "96.5 km Behrmann equal-area grid vectorized to WGS84",
+    "updated": "2026-12-14"
+  },
+  "range": {
+    "type": "FeatureCollection",
+    "features": [
+      {
+        "type": "Feature",
+        "properties": {
+          "presence": "native",
+          "origin": "native",
+          "sourceId": "phylacine-1.2",
+          "geometryKind": "expert_polygon"
+        },
+        "geometry": {
+          "type": "MultiPolygon",
+          "coordinates": [
+            [
+              [
+                [134, -6.67],
+                [135, -6.67],
+                [135, -5.16],
+                [134, -5.16],
+                [134, -6.67]
+              ]
+            ],
+            [
+              [
+                [139, -8.18],
+                [140, -8.18],
+                [140, -9.7],
+                [144, -9.7],
+                [144, -7.43],
+                [142, -7.43],
+                [142, -6.67],
+                [140, -6.67],
+                [140, -7.43],
+                [139, -7.43],
+                [139, -8.18]
+              ]
+            ],
+            [
+              [
+                [146, -8.94],
+                [148, -8.94],
+                [148, -8.18],
+                [146, -8.18],
+                [146, -8.94]
+              ]
+            ]
+          ]
+        }
+      }
+    ]
+  }
+}

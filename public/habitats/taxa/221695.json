@@ -1,0 +1,145 @@
+{
+  "schemaVersion": 1,
+  "taxid": 221695,
+  "scientificName": "Eliomys melanurus",
+  "primarySource": "phylacine-1.2",
+  "geometryKind": "expert_polygon",
+  "bbox": [19, 16.86, 45, 37.2],
+  "centroid": [36.3, 32.2],
+  "summary": {
+    "areaKm2": 528736,
+    "bbox": [19, 16.86, 45, 37.2],
+    "centroid": [36.3, 32.2],
+    "realms": ["terrestrial"],
+    "realm": "terrestrial",
+    "iucnStatus": null,
+    "quality": "expert"
+  },
+  "provenance": {
+    "sources": [
+      {
+        "sourceId": "phylacine-1.2",
+        "role": "range",
+        "sourceName": "PHYLACINE 1.2.1 (Current Mammal Ranges)",
+        "shortLabel": "PHYLACINE 1.2",
+        "sourceUrl": "https://github.com/MegaPast2Future/PHYLACINE_1.2/blob/master/Data/Ranges/Current/Eliomys_melanurus.tif",
+        "license": "CC-BY-4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+        "datasetVersion": "1.2.1",
+        "fetchedAt": "2026-12-14",
+        "matchMethod": "exact_binomial",
+        "externalTaxonKey": "Eliomys_melanurus",
+        "matchedName": "Eliomys melanurus",
+        "granularity": "96.5 km Behrmann equal-area grid vectorized to WGS84",
+        "citation": "Faurby, S., Davis, M., Pedersen, R. Ø., Schowanek, S. D., Antonelli, A., & Svenning, J.-C. (2018). PHYLACINE 1.2: The Phylogenetic Atlas of Mammal Macroecology. Ecology, 99(11), 2626. [Eliomys melanurus; key: Eliomys_melanurus]"
+      }
+    ],
+    "method": "96.5 km Behrmann equal-area grid vectorized to WGS84",
+    "updated": "2026-12-14"
+  },
+  "range": {
+    "type": "FeatureCollection",
+    "features": [
+      {
+        "type": "Feature",
+        "properties": {
+          "presence": "native",
+          "origin": "native",
+          "sourceId": "phylacine-1.2",
+          "geometryKind": "expert_polygon"
+        },
+        "geometry": {
+          "type": "MultiPolygon",
+          "coordinates": [
+            [
+              [
+                [19, 30.86],
+                [22, 30.86],
+                [22, 31.74],
+                [24, 31.74],
+                [24, 32.62],
+                [23, 32.62],
+                [23, 33.52],
+                [21, 33.52],
+                [21, 32.62],
+                [19, 32.62],
+                [19, 30.86]
+              ]
+            ],
+            [
+              [
+                [24, 30.86],
+                [25, 30.86],
+                [25, 29.99],
+                [28, 29.99],
+                [28, 31.74],
+                [24, 31.74],
+                [24, 30.86]
+              ]
+            ],
+            [
+              [
+                [33, 27.42],
+                [35, 27.42],
+                [35, 29.12],
+                [36, 29.12],
+                [36, 30.86],
+                [38, 30.86],
+                [38, 31.74],
+                [39, 31.74],
+                [39, 32.62],
+                [37, 32.62],
+                [37, 33.52],
+                [39, 33.52],
+                [39, 35.34],
+                [40, 35.34],
+                [40, 37.2],
+                [38, 37.2],
+                [38, 35.34],
+                [37, 35.34],
+                [37, 34.42],
+                [35, 34.42],
+                [35, 32.62],
+                [36, 32.62],
+                [36, 31.74],
+                [34, 31.74],
+                [34, 30.86],
+                [33, 30.86],
+                [33, 27.42]
+              ]
+            ],
+            [
+              [
+                [38, 25.74],
+                [39, 25.74],
+                [39, 27.42],
+                [38, 27.42],
+                [38, 25.74]
+              ]
+            ],
+            [
+              [
+                [42, 17.65],
+                [43, 17.65],
+                [43, 16.86],
+                [44, 16.86],
+                [44, 19.23],
+                [42, 19.23],
+                [42, 17.65]
+              ]
+            ],
+            [
+              [
+                [43, 33.52],
+                [45, 33.52],
+                [45, 35.34],
+                [43, 35.34],
+                [43, 33.52]
+              ]
+            ]
+          ]
+        }
+      }
+    ]
+  }
+}

@@ -1,0 +1,114 @@
+{
+  "schemaVersion": 1,
+  "taxid": 214442,
+  "scientificName": "Crocidura flavescens",
+  "primarySource": "phylacine-1.2",
+  "geometryKind": "expert_polygon",
+  "bbox": [16, -35.09, 35, -23.86],
+  "centroid": [26.48, -30],
+  "summary": {
+    "areaKm2": 667951,
+    "bbox": [16, -35.09, 35, -23.86],
+    "centroid": [26.48, -30],
+    "realms": ["terrestrial"],
+    "realm": "terrestrial",
+    "iucnStatus": null,
+    "quality": "expert"
+  },
+  "provenance": {
+    "sources": [
+      {
+        "sourceId": "phylacine-1.2",
+        "role": "range",
+        "sourceName": "PHYLACINE 1.2.1 (Current Mammal Ranges)",
+        "shortLabel": "PHYLACINE 1.2",
+        "sourceUrl": "https://github.com/MegaPast2Future/PHYLACINE_1.2/blob/master/Data/Ranges/Current/Crocidura_flavescens.tif",
+        "license": "CC-BY-4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+        "datasetVersion": "1.2.1",
+        "fetchedAt": "2026-12-14",
+        "matchMethod": "exact_binomial",
+        "externalTaxonKey": "Crocidura_flavescens",
+        "matchedName": "Crocidura flavescens",
+        "granularity": "96.5 km Behrmann equal-area grid vectorized to WGS84",
+        "citation": "Faurby, S., Davis, M., Pedersen, R. Ø., Schowanek, S. D., Antonelli, A., & Svenning, J.-C. (2018). PHYLACINE 1.2: The Phylogenetic Atlas of Mammal Macroecology. Ecology, 99(11), 2626. [Crocidura flavescens; key: Crocidura_flavescens]"
+      }
+    ],
+    "method": "96.5 km Behrmann equal-area grid vectorized to WGS84",
+    "updated": "2026-12-14"
+  },
+  "range": {
+    "type": "FeatureCollection",
+    "features": [
+      {
+        "type": "Feature",
+        "properties": {
+          "presence": "native",
+          "origin": "native",
+          "sourceId": "phylacine-1.2",
+          "geometryKind": "expert_polygon"
+        },
+        "geometry": {
+          "type": "Polygon",
+          "coordinates": [
+            [
+              [16, -29.75],
+              [17, -29.75],
+              [17, -31.49],
+              [18, -31.49],
+              [18, -32.38],
+              [17, -32.38],
+              [17, -33.27],
+              [18, -33.27],
+              [18, -34.17],
+              [19, -34.17],
+              [19, -35.09],
+              [22, -35.09],
+              [22, -34.17],
+              [28, -34.17],
+              [28, -33.27],
+              [29, -33.27],
+              [29, -32.38],
+              [30, -32.38],
+              [30, -31.49],
+              [31, -31.49],
+              [31, -29.75],
+              [32, -29.75],
+              [32, -28.89],
+              [33, -28.89],
+              [33, -25.51],
+              [35, -25.51],
+              [35, -23.86],
+              [33, -23.86],
+              [33, -24.68],
+              [32, -24.68],
+              [32, -23.86],
+              [30, -23.86],
+              [30, -25.51],
+              [29, -25.51],
+              [29, -26.34],
+              [30, -26.34],
+              [30, -27.19],
+              [29, -27.19],
+              [29, -28.03],
+              [28, -28.03],
+              [28, -28.89],
+              [27, -28.89],
+              [27, -32.38],
+              [23, -32.38],
+              [23, -33.27],
+              [20, -33.27],
+              [20, -32.38],
+              [19, -32.38],
+              [19, -29.75],
+              [18, -29.75],
+              [18, -28.03],
+              [16, -28.03],
+              [16, -29.75]
+            ]
+          ]
+        }
+      }
+    ]
+  }
+}

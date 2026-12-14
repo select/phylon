@@ -1,0 +1,76 @@
+{
+  "schemaVersion": 1,
+  "taxid": 118864,
+  "scientificName": "Graomys domorum",
+  "primarySource": "phylacine-1.2",
+  "geometryKind": "expert_polygon",
+  "bbox": [-66, -27.19, -63, -17.43],
+  "centroid": [-64.38, -21.8],
+  "summary": {
+    "areaKm2": 232231,
+    "bbox": [-66, -27.19, -63, -17.43],
+    "centroid": [-64.38, -21.8],
+    "realms": ["terrestrial"],
+    "realm": "terrestrial",
+    "iucnStatus": null,
+    "quality": "expert"
+  },
+  "provenance": {
+    "sources": [
+      {
+        "sourceId": "phylacine-1.2",
+        "role": "range",
+        "sourceName": "PHYLACINE 1.2.1 (Current Mammal Ranges)",
+        "shortLabel": "PHYLACINE 1.2",
+        "sourceUrl": "https://github.com/MegaPast2Future/PHYLACINE_1.2/blob/master/Data/Ranges/Current/Graomys_domorum.tif",
+        "license": "CC-BY-4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+        "datasetVersion": "1.2.1",
+        "fetchedAt": "2026-12-14",
+        "matchMethod": "exact_binomial",
+        "externalTaxonKey": "Graomys_domorum",
+        "matchedName": "Graomys domorum",
+        "granularity": "96.5 km Behrmann equal-area grid vectorized to WGS84",
+        "citation": "Faurby, S., Davis, M., Pedersen, R. Ø., Schowanek, S. D., Antonelli, A., & Svenning, J.-C. (2018). PHYLACINE 1.2: The Phylogenetic Atlas of Mammal Macroecology. Ecology, 99(11), 2626. [Graomys domorum; key: Graomys_domorum]"
+      }
+    ],
+    "method": "96.5 km Behrmann equal-area grid vectorized to WGS84",
+    "updated": "2026-12-14"
+  },
+  "range": {
+    "type": "FeatureCollection",
+    "features": [
+      {
+        "type": "Feature",
+        "properties": {
+          "presence": "native",
+          "origin": "native",
+          "sourceId": "phylacine-1.2",
+          "geometryKind": "expert_polygon"
+        },
+        "geometry": {
+          "type": "Polygon",
+          "coordinates": [
+            [
+              [-66, -27.19],
+              [-65, -27.19],
+              [-65, -25.51],
+              [-64, -25.51],
+              [-64, -24.68],
+              [-63, -24.68],
+              [-63, -17.43],
+              [-65, -17.43],
+              [-65, -18.22],
+              [-66, -18.22],
+              [-66, -19.81],
+              [-65, -19.81],
+              [-65, -23.86],
+              [-66, -23.86],
+              [-66, -27.19]
+            ]
+          ]
+        }
+      }
+    ]
+  }
+}

@@ -1,0 +1,107 @@
+{
+  "schemaVersion": 1,
+  "taxid": 157669,
+  "scientificName": "Procapra gutturosa",
+  "primarySource": "phylacine-1.2",
+  "geometryKind": "expert_polygon",
+  "bbox": [94, 41.07, 120, 50.8],
+  "centroid": [110.13, 45.64],
+  "summary": {
+    "areaKm2": 1039143,
+    "bbox": [94, 41.07, 120, 50.8],
+    "centroid": [110.13, 45.64],
+    "realms": ["terrestrial"],
+    "realm": "terrestrial",
+    "iucnStatus": null,
+    "quality": "expert"
+  },
+  "provenance": {
+    "sources": [
+      {
+        "sourceId": "phylacine-1.2",
+        "role": "range",
+        "sourceName": "PHYLACINE 1.2.1 (Current Mammal Ranges)",
+        "shortLabel": "PHYLACINE 1.2",
+        "sourceUrl": "https://github.com/MegaPast2Future/PHYLACINE_1.2/blob/master/Data/Ranges/Current/Procapra_gutturosa.tif",
+        "license": "CC-BY-4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+        "datasetVersion": "1.2.1",
+        "fetchedAt": "2026-12-14",
+        "matchMethod": "exact_binomial",
+        "externalTaxonKey": "Procapra_gutturosa",
+        "matchedName": "Procapra gutturosa",
+        "granularity": "96.5 km Behrmann equal-area grid vectorized to WGS84",
+        "citation": "Faurby, S., Davis, M., Pedersen, R. Ø., Schowanek, S. D., Antonelli, A., & Svenning, J.-C. (2018). PHYLACINE 1.2: The Phylogenetic Atlas of Mammal Macroecology. Ecology, 99(11), 2626. [Procapra gutturosa; key: Procapra_gutturosa]"
+      }
+    ],
+    "method": "96.5 km Behrmann equal-area grid vectorized to WGS84",
+    "updated": "2026-12-14"
+  },
+  "range": {
+    "type": "FeatureCollection",
+    "features": [
+      {
+        "type": "Feature",
+        "properties": {
+          "presence": "native",
+          "origin": "native",
+          "sourceId": "phylacine-1.2",
+          "geometryKind": "expert_polygon"
+        },
+        "geometry": {
+          "type": "MultiPolygon",
+          "coordinates": [
+            [
+              [
+                [94, 46.27],
+                [96, 46.27],
+                [96, 48.48],
+                [94, 48.48],
+                [94, 46.27]
+              ]
+            ],
+            [
+              [
+                [99, 42.08],
+                [101, 42.08],
+                [101, 43.1],
+                [102, 43.1],
+                [102, 42.08],
+                [104, 42.08],
+                [104, 41.07],
+                [107, 41.07],
+                [107, 42.08],
+                [113, 42.08],
+                [113, 43.1],
+                [115, 43.1],
+                [115, 44.14],
+                [117, 44.14],
+                [117, 45.19],
+                [120, 45.19],
+                [120, 48.48],
+                [119, 48.48],
+                [119, 49.63],
+                [117, 49.63],
+                [117, 50.8],
+                [112, 50.8],
+                [112, 48.48],
+                [111, 48.48],
+                [111, 47.36],
+                [108, 47.36],
+                [108, 48.48],
+                [106, 48.48],
+                [106, 47.36],
+                [104, 47.36],
+                [104, 46.27],
+                [101, 46.27],
+                [101, 45.19],
+                [99, 45.19],
+                [99, 42.08]
+              ]
+            ]
+          ]
+        }
+      }
+    ]
+  }
+}

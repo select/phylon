@@ -1,0 +1,217 @@
+{
+  "schemaVersion": 1,
+  "taxid": 9901,
+  "scientificName": "Bison bison",
+  "primarySource": "phylacine-1.2",
+  "geometryKind": "expert_polygon",
+  "bbox": [-152, 30.86, -105, 64.96],
+  "centroid": [-112.66, 58.59],
+  "summary": {
+    "areaKm2": 760983,
+    "bbox": [-152, 30.86, -105, 64.96],
+    "centroid": [-112.66, 58.59],
+    "realms": ["terrestrial"],
+    "realm": "terrestrial",
+    "iucnStatus": null,
+    "quality": "expert"
+  },
+  "provenance": {
+    "sources": [
+      {
+        "sourceId": "phylacine-1.2",
+        "role": "range",
+        "sourceName": "PHYLACINE 1.2.1 (Current Mammal Ranges)",
+        "shortLabel": "PHYLACINE 1.2",
+        "sourceUrl": "https://github.com/MegaPast2Future/PHYLACINE_1.2/blob/master/Data/Ranges/Current/Bison_bison.tif",
+        "license": "CC-BY-4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+        "datasetVersion": "1.2.1",
+        "fetchedAt": "2026-12-14",
+        "matchMethod": "exact_binomial",
+        "externalTaxonKey": "Bison_bison",
+        "matchedName": "Bison bison",
+        "granularity": "96.5 km Behrmann equal-area grid vectorized to WGS84",
+        "citation": "Faurby, S., Davis, M., Pedersen, R. Ø., Schowanek, S. D., Antonelli, A., & Svenning, J.-C. (2018). PHYLACINE 1.2: The Phylogenetic Atlas of Mammal Macroecology. Ecology, 99(11), 2626. [Bison bison; key: Bison_bison]"
+      }
+    ],
+    "method": "96.5 km Behrmann equal-area grid vectorized to WGS84",
+    "updated": "2026-12-14"
+  },
+  "range": {
+    "type": "FeatureCollection",
+    "features": [
+      {
+        "type": "Feature",
+        "properties": {
+          "presence": "native",
+          "origin": "native",
+          "sourceId": "phylacine-1.2",
+          "geometryKind": "expert_polygon"
+        },
+        "geometry": {
+          "type": "MultiPolygon",
+          "coordinates": [
+            [
+              [
+                [-152, 61.62],
+                [-149, 61.62],
+                [-149, 64.96],
+                [-151, 64.96],
+                [-151, 63.24],
+                [-152, 63.24],
+                [-152, 61.62]
+              ]
+            ],
+            [
+              [
+                [-147, 63.24],
+                [-146, 63.24],
+                [-146, 61.62],
+                [-144, 61.62],
+                [-144, 64.96],
+                [-147, 64.96],
+                [-147, 63.24]
+              ]
+            ],
+            [
+              [
+                [-143, 60.08],
+                [-141, 60.08],
+                [-141, 61.62],
+                [-143, 61.62],
+                [-143, 60.08]
+              ]
+            ],
+            [
+              [
+                [-137, 60.08],
+                [-135, 60.08],
+                [-135, 63.24],
+                [-137, 63.24],
+                [-137, 60.08]
+              ]
+            ],
+            [
+              [
+                [-127, 57.19],
+                [-125, 57.19],
+                [-125, 60.08],
+                [-127, 60.08],
+                [-127, 57.19]
+              ]
+            ],
+            [
+              [
+                [-125, 60.08],
+                [-123, 60.08],
+                [-123, 63.24],
+                [-125, 63.24],
+                [-125, 60.08]
+              ]
+            ],
+            [
+              [
+                [-124, 53.24],
+                [-120, 53.24],
+                [-120, 55.83],
+                [-119, 55.83],
+                [-119, 58.61],
+                [-121, 58.61],
+                [-121, 55.83],
+                [-124, 55.83],
+                [-124, 53.24]
+              ]
+            ],
+            [
+              [
+                [-119, 60.08],
+                [-117, 60.08],
+                [-117, 63.24],
+                [-119, 63.24],
+                [-119, 60.08]
+              ]
+            ],
+            [
+              [
+                [-116, 57.19],
+                [-111, 57.19],
+                [-111, 54.52],
+                [-109, 54.52],
+                [-109, 57.19],
+                [-110, 57.19],
+                [-110, 60.08],
+                [-112, 60.08],
+                [-112, 61.62],
+                [-116, 61.62],
+                [-116, 57.19]
+              ]
+            ],
+            [
+              [
+                [-113, 46.27],
+                [-111, 46.27],
+                [-111, 48.48],
+                [-113, 48.48],
+                [-113, 46.27]
+              ]
+            ],
+            [
+              [
+                [-112, 35.34],
+                [-111, 35.34],
+                [-111, 37.2],
+                [-112, 37.2],
+                [-112, 35.34]
+              ]
+            ],
+            [
+              [
+                [-112, 39.11],
+                [-111, 39.11],
+                [-111, 41.07],
+                [-112, 41.07],
+                [-112, 39.11]
+              ]
+            ],
+            [
+              [
+                [-112, 43.1],
+                [-109, 43.1],
+                [-109, 45.19],
+                [-112, 45.19],
+                [-112, 43.1]
+              ]
+            ],
+            [
+              [
+                [-111, 37.2],
+                [-109, 37.2],
+                [-109, 39.11],
+                [-111, 39.11],
+                [-111, 37.2]
+              ]
+            ],
+            [
+              [
+                [-109, 30.86],
+                [-107, 30.86],
+                [-107, 31.74],
+                [-109, 31.74],
+                [-109, 30.86]
+              ]
+            ],
+            [
+              [
+                [-107, 52.01],
+                [-105, 52.01],
+                [-105, 53.24],
+                [-107, 53.24],
+                [-107, 52.01]
+              ]
+            ]
+          ]
+        }
+      }
+    ]
+  }
+}

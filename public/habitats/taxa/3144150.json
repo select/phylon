@@ -1,0 +1,74 @@
+{
+  "schemaVersion": 1,
+  "taxid": 3144150,
+  "scientificName": "Thomasomys ischyrus",
+  "primarySource": "phylacine-1.2",
+  "geometryKind": "expert_polygon",
+  "bbox": [-79, -11.23, -75, -4.41],
+  "centroid": [-77, -7.82],
+  "summary": {
+    "areaKm2": 166983,
+    "bbox": [-79, -11.23, -75, -4.41],
+    "centroid": [-77, -7.82],
+    "realms": ["terrestrial"],
+    "realm": "terrestrial",
+    "iucnStatus": null,
+    "quality": "expert"
+  },
+  "provenance": {
+    "sources": [
+      {
+        "sourceId": "phylacine-1.2",
+        "role": "range",
+        "sourceName": "PHYLACINE 1.2.1 (Current Mammal Ranges)",
+        "shortLabel": "PHYLACINE 1.2",
+        "sourceUrl": "https://github.com/MegaPast2Future/PHYLACINE_1.2/blob/master/Data/Ranges/Current/Thomasomys_ischyrus.tif",
+        "license": "CC-BY-4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+        "datasetVersion": "1.2.1",
+        "fetchedAt": "2026-12-14",
+        "matchMethod": "exact_binomial",
+        "externalTaxonKey": "Thomasomys_ischyrus",
+        "matchedName": "Thomasomys ischyrus",
+        "granularity": "96.5 km Behrmann equal-area grid vectorized to WGS84",
+        "citation": "Faurby, S., Davis, M., Pedersen, R. Ø., Schowanek, S. D., Antonelli, A., & Svenning, J.-C. (2018). PHYLACINE 1.2: The Phylogenetic Atlas of Mammal Macroecology. Ecology, 99(11), 2626. [Thomasomys ischyrus; key: Thomasomys_ischyrus]"
+      }
+    ],
+    "method": "96.5 km Behrmann equal-area grid vectorized to WGS84",
+    "updated": "2026-12-14"
+  },
+  "range": {
+    "type": "FeatureCollection",
+    "features": [
+      {
+        "type": "Feature",
+        "properties": {
+          "presence": "native",
+          "origin": "native",
+          "sourceId": "phylacine-1.2",
+          "geometryKind": "expert_polygon"
+        },
+        "geometry": {
+          "type": "Polygon",
+          "coordinates": [
+            [
+              [-79, -6.67],
+              [-78, -6.67],
+              [-78, -8.94],
+              [-77, -8.94],
+              [-77, -11.23],
+              [-75, -11.23],
+              [-75, -8.94],
+              [-76, -8.94],
+              [-76, -6.67],
+              [-77, -6.67],
+              [-77, -4.41],
+              [-79, -4.41],
+              [-79, -6.67]
+            ]
+          ]
+        }
+      }
+    ]
+  }
+}

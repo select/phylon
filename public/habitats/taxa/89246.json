@@ -1,0 +1,104 @@
+{
+  "schemaVersion": 1,
+  "taxid": 89246,
+  "scientificName": "Sigmodon fulviventer",
+  "primarySource": "phylacine-1.2",
+  "geometryKind": "expert_polygon",
+  "bbox": [-112, 18.44, -100, 35.34],
+  "centroid": [-105.7, 27.34],
+  "summary": {
+    "areaKm2": 807736,
+    "bbox": [-112, 18.44, -100, 35.34],
+    "centroid": [-105.7, 27.34],
+    "realms": ["terrestrial"],
+    "realm": "terrestrial",
+    "iucnStatus": null,
+    "quality": "expert"
+  },
+  "provenance": {
+    "sources": [
+      {
+        "sourceId": "phylacine-1.2",
+        "role": "range",
+        "sourceName": "PHYLACINE 1.2.1 (Current Mammal Ranges)",
+        "shortLabel": "PHYLACINE 1.2",
+        "sourceUrl": "https://github.com/MegaPast2Future/PHYLACINE_1.2/blob/master/Data/Ranges/Current/Sigmodon_fulviventer.tif",
+        "license": "CC-BY-4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+        "datasetVersion": "1.2.1",
+        "fetchedAt": "2026-12-14",
+        "matchMethod": "exact_binomial",
+        "externalTaxonKey": "Sigmodon_fulviventer",
+        "matchedName": "Sigmodon fulviventer",
+        "granularity": "96.5 km Behrmann equal-area grid vectorized to WGS84",
+        "citation": "Faurby, S., Davis, M., Pedersen, R. Ø., Schowanek, S. D., Antonelli, A., & Svenning, J.-C. (2018). PHYLACINE 1.2: The Phylogenetic Atlas of Mammal Macroecology. Ecology, 99(11), 2626. [Sigmodon fulviventer; key: Sigmodon_fulviventer]"
+      }
+    ],
+    "method": "96.5 km Behrmann equal-area grid vectorized to WGS84",
+    "updated": "2026-12-14"
+  },
+  "range": {
+    "type": "FeatureCollection",
+    "features": [
+      {
+        "type": "Feature",
+        "properties": {
+          "presence": "native",
+          "origin": "native",
+          "sourceId": "phylacine-1.2",
+          "geometryKind": "expert_polygon"
+        },
+        "geometry": {
+          "type": "Polygon",
+          "coordinates": [
+            [
+              [-112, 29.99],
+              [-110, 29.99],
+              [-110, 29.12],
+              [-109, 29.12],
+              [-109, 28.27],
+              [-108, 28.27],
+              [-108, 26.57],
+              [-107, 26.57],
+              [-107, 24.91],
+              [-106, 24.91],
+              [-106, 24.08],
+              [-105, 24.08],
+              [-105, 20.03],
+              [-104, 20.03],
+              [-104, 19.23],
+              [-103, 19.23],
+              [-103, 18.44],
+              [-101, 18.44],
+              [-101, 20.03],
+              [-100, 20.03],
+              [-100, 22.45],
+              [-101, 22.45],
+              [-101, 23.26],
+              [-102, 23.26],
+              [-102, 24.08],
+              [-103, 24.08],
+              [-103, 26.57],
+              [-104, 26.57],
+              [-104, 29.12],
+              [-105, 29.12],
+              [-105, 29.99],
+              [-103, 29.99],
+              [-103, 30.86],
+              [-106, 30.86],
+              [-106, 33.52],
+              [-105, 33.52],
+              [-105, 35.34],
+              [-108, 35.34],
+              [-108, 33.52],
+              [-111, 33.52],
+              [-111, 31.74],
+              [-112, 31.74],
+              [-112, 29.99]
+            ]
+          ]
+        }
+      }
+    ]
+  }
+}

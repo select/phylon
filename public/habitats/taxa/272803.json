@@ -1,0 +1,74 @@
+{
+  "schemaVersion": 1,
+  "taxid": 272803,
+  "scientificName": "Plecotus christii",
+  "primarySource": "phylacine-1.2",
+  "geometryKind": "expert_polygon",
+  "bbox": [30, 22.45, 35, 29.99],
+  "centroid": [32.36, 26.67],
+  "summary": {
+    "areaKm2": 269111,
+    "bbox": [30, 22.45, 35, 29.99],
+    "centroid": [32.36, 26.67],
+    "realms": ["terrestrial"],
+    "realm": "terrestrial",
+    "iucnStatus": null,
+    "quality": "expert"
+  },
+  "provenance": {
+    "sources": [
+      {
+        "sourceId": "phylacine-1.2",
+        "role": "range",
+        "sourceName": "PHYLACINE 1.2.1 (Current Mammal Ranges)",
+        "shortLabel": "PHYLACINE 1.2",
+        "sourceUrl": "https://github.com/MegaPast2Future/PHYLACINE_1.2/blob/master/Data/Ranges/Current/Plecotus_christii.tif",
+        "license": "CC-BY-4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+        "datasetVersion": "1.2.1",
+        "fetchedAt": "2026-12-14",
+        "matchMethod": "exact_binomial",
+        "externalTaxonKey": "Plecotus_christii",
+        "matchedName": "Plecotus christii",
+        "granularity": "96.5 km Behrmann equal-area grid vectorized to WGS84",
+        "citation": "Faurby, S., Davis, M., Pedersen, R. Ø., Schowanek, S. D., Antonelli, A., & Svenning, J.-C. (2018). PHYLACINE 1.2: The Phylogenetic Atlas of Mammal Macroecology. Ecology, 99(11), 2626. [Plecotus christii; key: Plecotus_christii]"
+      }
+    ],
+    "method": "96.5 km Behrmann equal-area grid vectorized to WGS84",
+    "updated": "2026-12-14"
+  },
+  "range": {
+    "type": "FeatureCollection",
+    "features": [
+      {
+        "type": "Feature",
+        "properties": {
+          "presence": "native",
+          "origin": "native",
+          "sourceId": "phylacine-1.2",
+          "geometryKind": "expert_polygon"
+        },
+        "geometry": {
+          "type": "Polygon",
+          "coordinates": [
+            [
+              [30, 25.74],
+              [31, 25.74],
+              [31, 24.91],
+              [32, 24.91],
+              [32, 22.45],
+              [34, 22.45],
+              [34, 27.42],
+              [35, 27.42],
+              [35, 29.12],
+              [32, 29.12],
+              [32, 29.99],
+              [30, 29.99],
+              [30, 25.74]
+            ]
+          ]
+        }
+      }
+    ]
+  }
+}

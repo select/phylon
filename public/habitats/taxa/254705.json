@@ -1,0 +1,173 @@
+{
+  "schemaVersion": 1,
+  "taxid": 254705,
+  "scientificName": "Hylopetes alboniger",
+  "primarySource": "phylacine-1.2",
+  "geometryKind": "expert_polygon",
+  "bbox": [87, 10.68, 120, 31.74],
+  "centroid": [101.81, 23.02],
+  "summary": {
+    "areaKm2": 2108265,
+    "bbox": [87, 10.68, 120, 31.74],
+    "centroid": [101.81, 23.02],
+    "realms": ["terrestrial"],
+    "realm": "terrestrial",
+    "iucnStatus": null,
+    "quality": "expert"
+  },
+  "provenance": {
+    "sources": [
+      {
+        "sourceId": "phylacine-1.2",
+        "role": "range",
+        "sourceName": "PHYLACINE 1.2.1 (Current Mammal Ranges)",
+        "shortLabel": "PHYLACINE 1.2",
+        "sourceUrl": "https://github.com/MegaPast2Future/PHYLACINE_1.2/blob/master/Data/Ranges/Current/Hylopetes_alboniger.tif",
+        "license": "CC-BY-4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+        "datasetVersion": "1.2.1",
+        "fetchedAt": "2026-12-14",
+        "matchMethod": "exact_binomial",
+        "externalTaxonKey": "Hylopetes_alboniger",
+        "matchedName": "Hylopetes alboniger",
+        "granularity": "96.5 km Behrmann equal-area grid vectorized to WGS84",
+        "citation": "Faurby, S., Davis, M., Pedersen, R. Ø., Schowanek, S. D., Antonelli, A., & Svenning, J.-C. (2018). PHYLACINE 1.2: The Phylogenetic Atlas of Mammal Macroecology. Ecology, 99(11), 2626. [Hylopetes alboniger; key: Hylopetes_alboniger]"
+      }
+    ],
+    "method": "96.5 km Behrmann equal-area grid vectorized to WGS84",
+    "updated": "2026-12-14"
+  },
+  "range": {
+    "type": "FeatureCollection",
+    "features": [
+      {
+        "type": "Feature",
+        "properties": {
+          "presence": "native",
+          "origin": "native",
+          "sourceId": "phylacine-1.2",
+          "geometryKind": "expert_polygon"
+        },
+        "geometry": {
+          "type": "MultiPolygon",
+          "coordinates": [
+            [
+              [
+                [87, 26.57],
+                [88, 26.57],
+                [88, 25.74],
+                [90, 25.74],
+                [90, 26.57],
+                [93, 26.57],
+                [93, 27.42],
+                [92, 27.42],
+                [92, 28.27],
+                [88, 28.27],
+                [88, 27.42],
+                [87, 27.42],
+                [87, 26.57]
+              ]
+            ],
+            [
+              [
+                [92, 21.64],
+                [94, 21.64],
+                [94, 22.45],
+                [95, 22.45],
+                [95, 24.08],
+                [96, 24.08],
+                [96, 24.91],
+                [97, 24.91],
+                [97, 24.08],
+                [98, 24.08],
+                [98, 22.45],
+                [97, 22.45],
+                [97, 17.65],
+                [99, 17.65],
+                [99, 18.44],
+                [100, 18.44],
+                [100, 16.08],
+                [101, 16.08],
+                [101, 15.3],
+                [103, 15.3],
+                [103, 17.65],
+                [104, 17.65],
+                [104, 16.86],
+                [105, 16.86],
+                [105, 16.08],
+                [106, 16.08],
+                [106, 15.3],
+                [105, 15.3],
+                [105, 14.52],
+                [106, 14.52],
+                [106, 13.75],
+                [107, 13.75],
+                [107, 10.68],
+                [109, 10.68],
+                [109, 16.86],
+                [108, 16.86],
+                [108, 17.65],
+                [107, 17.65],
+                [107, 18.44],
+                [106, 18.44],
+                [106, 19.23],
+                [107, 19.23],
+                [107, 20.03],
+                [106, 20.03],
+                [106, 21.64],
+                [105, 21.64],
+                [105, 26.57],
+                [104, 26.57],
+                [104, 27.42],
+                [107, 27.42],
+                [107, 28.27],
+                [108, 28.27],
+                [108, 31.74],
+                [103, 31.74],
+                [103, 30.86],
+                [101, 30.86],
+                [101, 29.99],
+                [99, 29.99],
+                [99, 29.12],
+                [96, 29.12],
+                [96, 28.27],
+                [95, 28.27],
+                [95, 26.57],
+                [94, 26.57],
+                [94, 25.74],
+                [92, 25.74],
+                [92, 24.91],
+                [93, 24.91],
+                [93, 22.45],
+                [92, 22.45],
+                [92, 21.64]
+              ]
+            ],
+            [
+              [
+                [108, 17.65],
+                [111, 17.65],
+                [111, 20.03],
+                [108, 20.03],
+                [108, 17.65]
+              ]
+            ],
+            [
+              [
+                [116, 26.57],
+                [120, 26.57],
+                [120, 29.12],
+                [118, 29.12],
+                [118, 28.27],
+                [117, 28.27],
+                [117, 27.42],
+                [116, 27.42],
+                [116, 26.57]
+              ]
+            ]
+          ]
+        }
+      }
+    ]
+  }
+}

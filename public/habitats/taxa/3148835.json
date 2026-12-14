@@ -1,0 +1,99 @@
+{
+  "schemaVersion": 1,
+  "taxid": 3148835,
+  "scientificName": "Pelomys minor",
+  "primarySource": "phylacine-1.2",
+  "geometryKind": "expert_polygon",
+  "bbox": [15, -12.77, 26, -2.9],
+  "centroid": [19, -9.51],
+  "summary": {
+    "areaKm2": 529017,
+    "bbox": [15, -12.77, 26, -2.9],
+    "centroid": [19, -9.51],
+    "realms": ["terrestrial"],
+    "realm": "terrestrial",
+    "iucnStatus": null,
+    "quality": "expert"
+  },
+  "provenance": {
+    "sources": [
+      {
+        "sourceId": "phylacine-1.2",
+        "role": "range",
+        "sourceName": "PHYLACINE 1.2.1 (Current Mammal Ranges)",
+        "shortLabel": "PHYLACINE 1.2",
+        "sourceUrl": "https://github.com/MegaPast2Future/PHYLACINE_1.2/blob/master/Data/Ranges/Current/Pelomys_minor.tif",
+        "license": "CC-BY-4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+        "datasetVersion": "1.2.1",
+        "fetchedAt": "2026-12-14",
+        "matchMethod": "exact_binomial",
+        "externalTaxonKey": "Pelomys_minor",
+        "matchedName": "Pelomys minor",
+        "granularity": "96.5 km Behrmann equal-area grid vectorized to WGS84",
+        "citation": "Faurby, S., Davis, M., Pedersen, R. Ø., Schowanek, S. D., Antonelli, A., & Svenning, J.-C. (2018). PHYLACINE 1.2: The Phylogenetic Atlas of Mammal Macroecology. Ecology, 99(11), 2626. [Pelomys minor; key: Pelomys_minor]"
+      }
+    ],
+    "method": "96.5 km Behrmann equal-area grid vectorized to WGS84",
+    "updated": "2026-12-14"
+  },
+  "range": {
+    "type": "FeatureCollection",
+    "features": [
+      {
+        "type": "Feature",
+        "properties": {
+          "presence": "native",
+          "origin": "native",
+          "sourceId": "phylacine-1.2",
+          "geometryKind": "expert_polygon"
+        },
+        "geometry": {
+          "type": "MultiPolygon",
+          "coordinates": [
+            [
+              [
+                [15, -9.7],
+                [16, -9.7],
+                [16, -11.23],
+                [17, -11.23],
+                [17, -12],
+                [18, -12],
+                [18, -12.77],
+                [20, -12.77],
+                [20, -12],
+                [21, -12],
+                [21, -11.23],
+                [23, -11.23],
+                [23, -9.7],
+                [22, -9.7],
+                [22, -7.43],
+                [21, -7.43],
+                [21, -6.67],
+                [17, -6.67],
+                [17, -7.43],
+                [16, -7.43],
+                [16, -8.18],
+                [15, -8.18],
+                [15, -9.7]
+              ]
+            ],
+            [
+              [
+                [22, -5.91],
+                [26, -5.91],
+                [26, -4.41],
+                [25, -4.41],
+                [25, -2.9],
+                [23, -2.9],
+                [23, -3.65],
+                [22, -3.65],
+                [22, -5.91]
+              ]
+            ]
+          ]
+        }
+      }
+    ]
+  }
+}

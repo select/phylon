@@ -1,0 +1,107 @@
+{
+  "schemaVersion": 1,
+  "taxid": 100488,
+  "scientificName": "Miopithecus ogouensis",
+  "primarySource": "phylacine-1.2",
+  "geometryKind": "expert_polygon",
+  "bbox": [8, -5.91, 16, 6.88],
+  "centroid": [12.13, 0.08],
+  "summary": {
+    "areaKm2": 723802,
+    "bbox": [8, -5.91, 16, 6.88],
+    "centroid": [12.13, 0.08],
+    "realms": ["terrestrial"],
+    "realm": "terrestrial",
+    "iucnStatus": null,
+    "quality": "expert"
+  },
+  "provenance": {
+    "sources": [
+      {
+        "sourceId": "phylacine-1.2",
+        "role": "range",
+        "sourceName": "PHYLACINE 1.2.1 (Current Mammal Ranges)",
+        "shortLabel": "PHYLACINE 1.2",
+        "sourceUrl": "https://github.com/MegaPast2Future/PHYLACINE_1.2/blob/master/Data/Ranges/Current/Miopithecus_ogouensis.tif",
+        "license": "CC-BY-4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+        "datasetVersion": "1.2.1",
+        "fetchedAt": "2026-12-14",
+        "matchMethod": "exact_binomial",
+        "externalTaxonKey": "Miopithecus_ogouensis",
+        "matchedName": "Miopithecus ogouensis",
+        "granularity": "96.5 km Behrmann equal-area grid vectorized to WGS84",
+        "citation": "Faurby, S., Davis, M., Pedersen, R. Ø., Schowanek, S. D., Antonelli, A., & Svenning, J.-C. (2018). PHYLACINE 1.2: The Phylogenetic Atlas of Mammal Macroecology. Ecology, 99(11), 2626. [Miopithecus ogouensis; key: Miopithecus_ogouensis]"
+      }
+    ],
+    "method": "96.5 km Behrmann equal-area grid vectorized to WGS84",
+    "updated": "2026-12-14"
+  },
+  "range": {
+    "type": "FeatureCollection",
+    "features": [
+      {
+        "type": "Feature",
+        "properties": {
+          "presence": "native",
+          "origin": "native",
+          "sourceId": "phylacine-1.2",
+          "geometryKind": "expert_polygon"
+        },
+        "geometry": {
+          "type": "MultiPolygon",
+          "coordinates": [
+            [
+              [
+                [8, -1.4],
+                [9, -1.4],
+                [9, -2.9],
+                [10, -2.9],
+                [10, -4.41],
+                [11, -4.41],
+                [11, -5.16],
+                [12, -5.16],
+                [12, -5.91],
+                [13, -5.91],
+                [13, -5.16],
+                [14, -5.16],
+                [14, -4.41],
+                [13, -4.41],
+                [13, -3.65],
+                [14, -3.65],
+                [14, -2.9],
+                [15, -2.9],
+                [15, 0.85],
+                [16, 0.85],
+                [16, 3.86],
+                [15, 3.86],
+                [15, 4.61],
+                [13, 4.61],
+                [13, 3.86],
+                [12, 3.86],
+                [12, 4.61],
+                [10, 4.61],
+                [10, 3.86],
+                [9, 3.86],
+                [9, 0.1],
+                [8, 0.1],
+                [8, -1.4]
+              ]
+            ],
+            [
+              [
+                [12, 5.37],
+                [14, 5.37],
+                [14, 6.12],
+                [13, 6.12],
+                [13, 6.88],
+                [12, 6.88],
+                [12, 5.37]
+              ]
+            ]
+          ]
+        }
+      }
+    ]
+  }
+}

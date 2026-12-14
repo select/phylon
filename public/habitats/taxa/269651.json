@@ -1,0 +1,86 @@
+{
+  "schemaVersion": 1,
+  "taxid": 269651,
+  "scientificName": "Microtus daghestanicus",
+  "primarySource": "phylacine-1.2",
+  "geometryKind": "expert_polygon",
+  "bbox": [38, 38.15, 50, 45.19],
+  "centroid": [43.98, 41.71],
+  "summary": {
+    "areaKm2": 408524,
+    "bbox": [38, 38.15, 50, 45.19],
+    "centroid": [43.98, 41.71],
+    "realms": ["terrestrial"],
+    "realm": "terrestrial",
+    "iucnStatus": null,
+    "quality": "expert"
+  },
+  "provenance": {
+    "sources": [
+      {
+        "sourceId": "phylacine-1.2",
+        "role": "range",
+        "sourceName": "PHYLACINE 1.2.1 (Current Mammal Ranges)",
+        "shortLabel": "PHYLACINE 1.2",
+        "sourceUrl": "https://github.com/MegaPast2Future/PHYLACINE_1.2/blob/master/Data/Ranges/Current/Microtus_daghestanicus.tif",
+        "license": "CC-BY-4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+        "datasetVersion": "1.2.1",
+        "fetchedAt": "2026-12-14",
+        "matchMethod": "exact_binomial",
+        "externalTaxonKey": "Microtus_daghestanicus",
+        "matchedName": "Microtus daghestanicus",
+        "granularity": "96.5 km Behrmann equal-area grid vectorized to WGS84",
+        "citation": "Faurby, S., Davis, M., Pedersen, R. Ø., Schowanek, S. D., Antonelli, A., & Svenning, J.-C. (2018). PHYLACINE 1.2: The Phylogenetic Atlas of Mammal Macroecology. Ecology, 99(11), 2626. [Microtus daghestanicus; key: Microtus_daghestanicus]"
+      }
+    ],
+    "method": "96.5 km Behrmann equal-area grid vectorized to WGS84",
+    "updated": "2026-12-14"
+  },
+  "range": {
+    "type": "FeatureCollection",
+    "features": [
+      {
+        "type": "Feature",
+        "properties": {
+          "presence": "native",
+          "origin": "native",
+          "sourceId": "phylacine-1.2",
+          "geometryKind": "expert_polygon"
+        },
+        "geometry": {
+          "type": "Polygon",
+          "coordinates": [
+            [
+              [38, 44.14],
+              [39, 44.14],
+              [39, 43.1],
+              [40, 43.1],
+              [40, 42.08],
+              [41, 42.08],
+              [41, 39.11],
+              [45, 39.11],
+              [45, 38.15],
+              [47, 38.15],
+              [47, 39.11],
+              [48, 39.11],
+              [48, 40.09],
+              [50, 40.09],
+              [50, 41.07],
+              [49, 41.07],
+              [49, 42.08],
+              [48, 42.08],
+              [48, 43.1],
+              [45, 43.1],
+              [45, 44.14],
+              [42, 44.14],
+              [42, 45.19],
+              [38, 45.19],
+              [38, 44.14]
+            ]
+          ]
+        }
+      }
+    ]
+  }
+}

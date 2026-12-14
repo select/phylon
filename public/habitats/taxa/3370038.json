@@ -1,0 +1,90 @@
+{
+  "schemaVersion": 1,
+  "taxid": 3370038,
+  "scientificName": "Graphiurus christyi",
+  "primarySource": "phylacine-1.2",
+  "geometryKind": "expert_polygon",
+  "bbox": [21, -3.65, 32, 4.61],
+  "centroid": [26.93, 1.35],
+  "summary": {
+    "areaKm2": 603592,
+    "bbox": [21, -3.65, 32, 4.61],
+    "centroid": [26.93, 1.35],
+    "realms": ["terrestrial"],
+    "realm": "terrestrial",
+    "iucnStatus": null,
+    "quality": "expert"
+  },
+  "provenance": {
+    "sources": [
+      {
+        "sourceId": "phylacine-1.2",
+        "role": "range",
+        "sourceName": "PHYLACINE 1.2.1 (Current Mammal Ranges)",
+        "shortLabel": "PHYLACINE 1.2",
+        "sourceUrl": "https://github.com/MegaPast2Future/PHYLACINE_1.2/blob/master/Data/Ranges/Current/Graphiurus_christyi.tif",
+        "license": "CC-BY-4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+        "datasetVersion": "1.2.1",
+        "fetchedAt": "2026-12-14",
+        "matchMethod": "exact_binomial",
+        "externalTaxonKey": "Graphiurus_christyi",
+        "matchedName": "Graphiurus christyi",
+        "granularity": "96.5 km Behrmann equal-area grid vectorized to WGS84",
+        "citation": "Faurby, S., Davis, M., Pedersen, R. Ø., Schowanek, S. D., Antonelli, A., & Svenning, J.-C. (2018). PHYLACINE 1.2: The Phylogenetic Atlas of Mammal Macroecology. Ecology, 99(11), 2626. [Graphiurus christyi; key: Graphiurus_christyi]"
+      }
+    ],
+    "method": "96.5 km Behrmann equal-area grid vectorized to WGS84",
+    "updated": "2026-12-14"
+  },
+  "range": {
+    "type": "FeatureCollection",
+    "features": [
+      {
+        "type": "Feature",
+        "properties": {
+          "presence": "native",
+          "origin": "native",
+          "sourceId": "phylacine-1.2",
+          "geometryKind": "expert_polygon"
+        },
+        "geometry": {
+          "type": "Polygon",
+          "coordinates": [
+            [
+              [21, 1.6],
+              [23, 1.6],
+              [23, 0.85],
+              [24, 0.85],
+              [24, 0.1],
+              [25, 0.1],
+              [25, -0.65],
+              [27, -0.65],
+              [27, -3.65],
+              [29, -3.65],
+              [29, -2.9],
+              [30, -2.9],
+              [30, 0.1],
+              [31, 0.1],
+              [31, 1.6],
+              [32, 1.6],
+              [32, 2.36],
+              [31, 2.36],
+              [31, 3.11],
+              [30, 3.11],
+              [30, 3.86],
+              [29, 3.86],
+              [29, 4.61],
+              [24, 4.61],
+              [24, 3.86],
+              [22, 3.86],
+              [22, 3.11],
+              [21, 3.11],
+              [21, 1.6]
+            ]
+          ]
+        }
+      }
+    ]
+  }
+}

@@ -1,0 +1,85 @@
+{
+  "schemaVersion": 1,
+  "taxid": 159334,
+  "scientificName": "Myotis schaubi",
+  "primarySource": "phylacine-1.2",
+  "geometryKind": "expert_polygon",
+  "bbox": [43, 30.86, 51, 41.07],
+  "centroid": [46.73, 38.62],
+  "summary": {
+    "areaKm2": 269404,
+    "bbox": [43, 30.86, 51, 41.07],
+    "centroid": [46.73, 38.62],
+    "realms": ["terrestrial"],
+    "realm": "terrestrial",
+    "iucnStatus": null,
+    "quality": "expert"
+  },
+  "provenance": {
+    "sources": [
+      {
+        "sourceId": "phylacine-1.2",
+        "role": "range",
+        "sourceName": "PHYLACINE 1.2.1 (Current Mammal Ranges)",
+        "shortLabel": "PHYLACINE 1.2",
+        "sourceUrl": "https://github.com/MegaPast2Future/PHYLACINE_1.2/blob/master/Data/Ranges/Current/Myotis_schaubi.tif",
+        "license": "CC-BY-4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+        "datasetVersion": "1.2.1",
+        "fetchedAt": "2026-12-14",
+        "matchMethod": "exact_binomial",
+        "externalTaxonKey": "Myotis_schaubi",
+        "matchedName": "Myotis schaubi",
+        "granularity": "96.5 km Behrmann equal-area grid vectorized to WGS84",
+        "citation": "Faurby, S., Davis, M., Pedersen, R. Ø., Schowanek, S. D., Antonelli, A., & Svenning, J.-C. (2018). PHYLACINE 1.2: The Phylogenetic Atlas of Mammal Macroecology. Ecology, 99(11), 2626. [Myotis schaubi; key: Myotis_schaubi]"
+      }
+    ],
+    "method": "96.5 km Behrmann equal-area grid vectorized to WGS84",
+    "updated": "2026-12-14"
+  },
+  "range": {
+    "type": "FeatureCollection",
+    "features": [
+      {
+        "type": "Feature",
+        "properties": {
+          "presence": "native",
+          "origin": "native",
+          "sourceId": "phylacine-1.2",
+          "geometryKind": "expert_polygon"
+        },
+        "geometry": {
+          "type": "MultiPolygon",
+          "coordinates": [
+            [
+              [
+                [43, 38.15],
+                [44, 38.15],
+                [44, 37.2],
+                [47, 37.2],
+                [47, 36.26],
+                [50, 36.26],
+                [50, 40.09],
+                [46, 40.09],
+                [46, 41.07],
+                [44, 41.07],
+                [44, 40.09],
+                [43, 40.09],
+                [43, 38.15]
+              ]
+            ],
+            [
+              [
+                [49, 30.86],
+                [51, 30.86],
+                [51, 32.62],
+                [49, 32.62],
+                [49, 30.86]
+              ]
+            ]
+          ]
+        }
+      }
+    ]
+  }
+}

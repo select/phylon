@@ -1,0 +1,78 @@
+{
+  "schemaVersion": 1,
+  "taxid": 3370981,
+  "scientificName": "Ammodorcas clarkei",
+  "primarySource": "phylacine-1.2",
+  "geometryKind": "expert_polygon",
+  "bbox": [43, 3.86, 49, 8.39],
+  "centroid": [46.35, 6.38],
+  "summary": {
+    "areaKm2": 241284,
+    "bbox": [43, 3.86, 49, 8.39],
+    "centroid": [46.35, 6.38],
+    "realms": ["terrestrial"],
+    "realm": "terrestrial",
+    "iucnStatus": null,
+    "quality": "expert"
+  },
+  "provenance": {
+    "sources": [
+      {
+        "sourceId": "phylacine-1.2",
+        "role": "range",
+        "sourceName": "PHYLACINE 1.2.1 (Current Mammal Ranges)",
+        "shortLabel": "PHYLACINE 1.2",
+        "sourceUrl": "https://github.com/MegaPast2Future/PHYLACINE_1.2/blob/master/Data/Ranges/Current/Ammodorcas_clarkei.tif",
+        "license": "CC-BY-4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+        "datasetVersion": "1.2.1",
+        "fetchedAt": "2026-12-14",
+        "matchMethod": "exact_binomial",
+        "externalTaxonKey": "Ammodorcas_clarkei",
+        "matchedName": "Ammodorcas clarkei",
+        "granularity": "96.5 km Behrmann equal-area grid vectorized to WGS84",
+        "citation": "Faurby, S., Davis, M., Pedersen, R. Ø., Schowanek, S. D., Antonelli, A., & Svenning, J.-C. (2018). PHYLACINE 1.2: The Phylogenetic Atlas of Mammal Macroecology. Ecology, 99(11), 2626. [Ammodorcas clarkei; key: Ammodorcas_clarkei]"
+      }
+    ],
+    "method": "96.5 km Behrmann equal-area grid vectorized to WGS84",
+    "updated": "2026-12-14"
+  },
+  "range": {
+    "type": "FeatureCollection",
+    "features": [
+      {
+        "type": "Feature",
+        "properties": {
+          "presence": "native",
+          "origin": "native",
+          "sourceId": "phylacine-1.2",
+          "geometryKind": "expert_polygon"
+        },
+        "geometry": {
+          "type": "Polygon",
+          "coordinates": [
+            [
+              [43, 6.88],
+              [44, 6.88],
+              [44, 4.61],
+              [45, 4.61],
+              [45, 3.86],
+              [46, 3.86],
+              [46, 4.61],
+              [49, 4.61],
+              [49, 8.39],
+              [47, 8.39],
+              [47, 7.63],
+              [46, 7.63],
+              [46, 8.39],
+              [44, 8.39],
+              [44, 7.63],
+              [43, 7.63],
+              [43, 6.88]
+            ]
+          ]
+        }
+      }
+    ]
+  }
+}

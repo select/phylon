@@ -1,0 +1,141 @@
+{
+  "schemaVersion": 1,
+  "taxid": 41807,
+  "scientificName": "Sus barbatus",
+  "primarySource": "phylacine-1.2",
+  "geometryKind": "expert_polygon",
+  "bbox": [100, -4.41, 121, 6.88],
+  "centroid": [114.66, 1.19],
+  "summary": {
+    "areaKm2": 1179001,
+    "bbox": [100, -4.41, 121, 6.88],
+    "centroid": [114.66, 1.19],
+    "realms": ["terrestrial"],
+    "realm": "terrestrial",
+    "iucnStatus": null,
+    "quality": "expert"
+  },
+  "provenance": {
+    "sources": [
+      {
+        "sourceId": "phylacine-1.2",
+        "role": "range",
+        "sourceName": "PHYLACINE 1.2.1 (Current Mammal Ranges)",
+        "shortLabel": "PHYLACINE 1.2",
+        "sourceUrl": "https://github.com/MegaPast2Future/PHYLACINE_1.2/blob/master/Data/Ranges/Current/Sus_barbatus.tif",
+        "license": "CC-BY-4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+        "datasetVersion": "1.2.1",
+        "fetchedAt": "2026-12-14",
+        "matchMethod": "exact_binomial",
+        "externalTaxonKey": "Sus_barbatus",
+        "matchedName": "Sus barbatus",
+        "granularity": "96.5 km Behrmann equal-area grid vectorized to WGS84",
+        "citation": "Faurby, S., Davis, M., Pedersen, R. Ø., Schowanek, S. D., Antonelli, A., & Svenning, J.-C. (2018). PHYLACINE 1.2: The Phylogenetic Atlas of Mammal Macroecology. Ecology, 99(11), 2626. [Sus barbatus; key: Sus_barbatus]"
+      }
+    ],
+    "method": "96.5 km Behrmann equal-area grid vectorized to WGS84",
+    "updated": "2026-12-14"
+  },
+  "range": {
+    "type": "FeatureCollection",
+    "features": [
+      {
+        "type": "Feature",
+        "properties": {
+          "presence": "native",
+          "origin": "native",
+          "sourceId": "phylacine-1.2",
+          "geometryKind": "expert_polygon"
+        },
+        "geometry": {
+          "type": "MultiPolygon",
+          "coordinates": [
+            [
+              [
+                [100, -2.15],
+                [101, -2.15],
+                [101, -3.65],
+                [103, -3.65],
+                [103, -2.9],
+                [104, -2.9],
+                [104, -3.65],
+                [107, -3.65],
+                [107, -1.4],
+                [105, -1.4],
+                [105, -0.65],
+                [103, -0.65],
+                [103, 0.85],
+                [102, 0.85],
+                [102, 2.36],
+                [100, 2.36],
+                [100, -2.15]
+              ]
+            ],
+            [
+              [
+                [102, 2.36],
+                [103, 2.36],
+                [103, 1.6],
+                [104, 1.6],
+                [104, 3.86],
+                [102, 3.86],
+                [102, 2.36]
+              ]
+            ],
+            [
+              [
+                [108, -2.15],
+                [109, -2.15],
+                [109, -1.4],
+                [108, -1.4],
+                [108, -2.15]
+              ]
+            ],
+            [
+              [
+                [109, -0.65],
+                [110, -0.65],
+                [110, -2.9],
+                [113, -2.9],
+                [113, -2.15],
+                [115, -2.15],
+                [115, -4.41],
+                [117, -4.41],
+                [117, -1.4],
+                [118, -1.4],
+                [118, 0.85],
+                [119, 0.85],
+                [119, 1.6],
+                [118, 1.6],
+                [118, 4.61],
+                [119, 4.61],
+                [119, 3.86],
+                [120, 3.86],
+                [120, 4.61],
+                [121, 4.61],
+                [121, 5.37],
+                [118, 5.37],
+                [118, 6.88],
+                [116, 6.88],
+                [116, 6.12],
+                [115, 6.12],
+                [115, 5.37],
+                [114, 5.37],
+                [114, 4.61],
+                [113, 4.61],
+                [113, 3.11],
+                [112, 3.11],
+                [112, 1.6],
+                [110, 1.6],
+                [110, 2.36],
+                [109, 2.36],
+                [109, -0.65]
+              ]
+            ]
+          ]
+        }
+      }
+    ]
+  }
+}

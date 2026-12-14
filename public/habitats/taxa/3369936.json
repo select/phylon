@@ -1,0 +1,105 @@
+{
+  "schemaVersion": 1,
+  "taxid": 3369936,
+  "scientificName": "Dicrostonyx nelsoni",
+  "primarySource": "phylacine-1.2",
+  "geometryKind": "expert_polygon",
+  "bbox": [-172, 53.24, -153, 66.8],
+  "centroid": [-161.29, 60.85],
+  "summary": {
+    "areaKm2": 752003,
+    "bbox": [-172, 53.24, -153, 66.8],
+    "centroid": [-161.29, 60.85],
+    "realms": ["terrestrial"],
+    "realm": "terrestrial",
+    "iucnStatus": null,
+    "quality": "expert"
+  },
+  "provenance": {
+    "sources": [
+      {
+        "sourceId": "phylacine-1.2",
+        "role": "range",
+        "sourceName": "PHYLACINE 1.2.1 (Current Mammal Ranges)",
+        "shortLabel": "PHYLACINE 1.2",
+        "sourceUrl": "https://github.com/MegaPast2Future/PHYLACINE_1.2/blob/master/Data/Ranges/Current/Dicrostonyx_nelsoni.tif",
+        "license": "CC-BY-4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+        "datasetVersion": "1.2.1",
+        "fetchedAt": "2026-12-14",
+        "matchMethod": "exact_binomial",
+        "externalTaxonKey": "Dicrostonyx_nelsoni",
+        "matchedName": "Dicrostonyx nelsoni",
+        "granularity": "96.5 km Behrmann equal-area grid vectorized to WGS84",
+        "citation": "Faurby, S., Davis, M., Pedersen, R. Ø., Schowanek, S. D., Antonelli, A., & Svenning, J.-C. (2018). PHYLACINE 1.2: The Phylogenetic Atlas of Mammal Macroecology. Ecology, 99(11), 2626. [Dicrostonyx nelsoni; key: Dicrostonyx_nelsoni]"
+      }
+    ],
+    "method": "96.5 km Behrmann equal-area grid vectorized to WGS84",
+    "updated": "2026-12-14"
+  },
+  "range": {
+    "type": "FeatureCollection",
+    "features": [
+      {
+        "type": "Feature",
+        "properties": {
+          "presence": "native",
+          "origin": "native",
+          "sourceId": "phylacine-1.2",
+          "geometryKind": "expert_polygon"
+        },
+        "geometry": {
+          "type": "MultiPolygon",
+          "coordinates": [
+            [
+              [
+                [-172, 61.62],
+                [-168, 61.62],
+                [-168, 63.24],
+                [-171, 63.24],
+                [-171, 64.96],
+                [-172, 64.96],
+                [-172, 61.62]
+              ]
+            ],
+            [
+              [
+                [-169, 64.96],
+                [-168, 64.96],
+                [-168, 63.24],
+                [-166, 63.24],
+                [-166, 61.62],
+                [-167, 61.62],
+                [-167, 60.08],
+                [-166, 60.08],
+                [-166, 58.61],
+                [-163, 58.61],
+                [-163, 57.19],
+                [-161, 57.19],
+                [-161, 55.83],
+                [-165, 55.83],
+                [-165, 53.24],
+                [-163, 53.24],
+                [-163, 54.52],
+                [-158, 54.52],
+                [-158, 55.83],
+                [-155, 55.83],
+                [-155, 57.19],
+                [-153, 57.19],
+                [-153, 60.08],
+                [-157, 60.08],
+                [-157, 61.62],
+                [-159, 61.62],
+                [-159, 63.24],
+                [-158, 63.24],
+                [-158, 66.8],
+                [-169, 66.8],
+                [-169, 64.96]
+              ]
+            ]
+          ]
+        }
+      }
+    ]
+  }
+}

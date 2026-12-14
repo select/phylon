@@ -1,0 +1,117 @@
+{
+  "schemaVersion": 1,
+  "taxid": 62902,
+  "scientificName": "Sorex alpinus",
+  "primarySource": "phylacine-1.2",
+  "geometryKind": "expert_polygon",
+  "bbox": [5, 41.07, 27, 52.01],
+  "centroid": [15.73, 46.87],
+  "summary": {
+    "areaKm2": 965056,
+    "bbox": [5, 41.07, 27, 52.01],
+    "centroid": [15.73, 46.87],
+    "realms": ["terrestrial"],
+    "realm": "terrestrial",
+    "iucnStatus": null,
+    "quality": "expert"
+  },
+  "provenance": {
+    "sources": [
+      {
+        "sourceId": "phylacine-1.2",
+        "role": "range",
+        "sourceName": "PHYLACINE 1.2.1 (Current Mammal Ranges)",
+        "shortLabel": "PHYLACINE 1.2",
+        "sourceUrl": "https://github.com/MegaPast2Future/PHYLACINE_1.2/blob/master/Data/Ranges/Current/Sorex_alpinus.tif",
+        "license": "CC-BY-4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+        "datasetVersion": "1.2.1",
+        "fetchedAt": "2026-12-14",
+        "matchMethod": "exact_binomial",
+        "externalTaxonKey": "Sorex_alpinus",
+        "matchedName": "Sorex alpinus",
+        "granularity": "96.5 km Behrmann equal-area grid vectorized to WGS84",
+        "citation": "Faurby, S., Davis, M., Pedersen, R. Ø., Schowanek, S. D., Antonelli, A., & Svenning, J.-C. (2018). PHYLACINE 1.2: The Phylogenetic Atlas of Mammal Macroecology. Ecology, 99(11), 2626. [Sorex alpinus; key: Sorex_alpinus]"
+      }
+    ],
+    "method": "96.5 km Behrmann equal-area grid vectorized to WGS84",
+    "updated": "2026-12-14"
+  },
+  "range": {
+    "type": "FeatureCollection",
+    "features": [
+      {
+        "type": "Feature",
+        "properties": {
+          "presence": "native",
+          "origin": "native",
+          "sourceId": "phylacine-1.2",
+          "geometryKind": "expert_polygon"
+        },
+        "geometry": {
+          "type": "Polygon",
+          "coordinates": [
+            [
+              [5, 44.14],
+              [6, 44.14],
+              [6, 43.1],
+              [8, 43.1],
+              [8, 45.19],
+              [13, 45.19],
+              [13, 44.14],
+              [15, 44.14],
+              [15, 43.1],
+              [17, 43.1],
+              [17, 42.08],
+              [19, 42.08],
+              [19, 41.07],
+              [21, 41.07],
+              [21, 44.14],
+              [18, 44.14],
+              [18, 45.19],
+              [17, 45.19],
+              [17, 48.48],
+              [18, 48.48],
+              [18, 47.36],
+              [22, 47.36],
+              [22, 44.14],
+              [27, 44.14],
+              [27, 47.36],
+              [26, 47.36],
+              [26, 48.48],
+              [24, 48.48],
+              [24, 49.63],
+              [19, 49.63],
+              [19, 50.8],
+              [15, 50.8],
+              [15, 52.01],
+              [14, 52.01],
+              [14, 49.63],
+              [13, 49.63],
+              [13, 50.8],
+              [11, 50.8],
+              [11, 52.01],
+              [10, 52.01],
+              [10, 50.8],
+              [9, 50.8],
+              [9, 49.63],
+              [8, 49.63],
+              [8, 48.48],
+              [7, 48.48],
+              [7, 47.36],
+              [5, 47.36],
+              [5, 44.14]
+            ],
+            [
+              [9, 49.63],
+              [11, 49.63],
+              [11, 48.48],
+              [9, 48.48],
+              [9, 49.63]
+            ]
+          ]
+        }
+      }
+    ]
+  }
+}

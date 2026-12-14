@@ -1,0 +1,137 @@
+{
+  "schemaVersion": 1,
+  "taxid": 867816,
+  "scientificName": "Cynopterus titthaecheilus",
+  "primarySource": "phylacine-1.2",
+  "geometryKind": "expert_polygon",
+  "bbox": [95, -10.47, 128, 6.12],
+  "centroid": [104.13, -2.5],
+  "summary": {
+    "areaKm2": 1067250,
+    "bbox": [95, -10.47, 128, 6.12],
+    "centroid": [104.13, -2.5],
+    "realms": ["terrestrial"],
+    "realm": "terrestrial",
+    "iucnStatus": null,
+    "quality": "expert"
+  },
+  "provenance": {
+    "sources": [
+      {
+        "sourceId": "phylacine-1.2",
+        "role": "range",
+        "sourceName": "PHYLACINE 1.2.1 (Current Mammal Ranges)",
+        "shortLabel": "PHYLACINE 1.2",
+        "sourceUrl": "https://github.com/MegaPast2Future/PHYLACINE_1.2/blob/master/Data/Ranges/Current/Cynopterus_titthaecheilus.tif",
+        "license": "CC-BY-4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+        "datasetVersion": "1.2.1",
+        "fetchedAt": "2026-12-14",
+        "matchMethod": "exact_binomial",
+        "externalTaxonKey": "Cynopterus_titthaecheilus",
+        "matchedName": "Cynopterus titthaecheilus",
+        "granularity": "96.5 km Behrmann equal-area grid vectorized to WGS84",
+        "citation": "Faurby, S., Davis, M., Pedersen, R. Ø., Schowanek, S. D., Antonelli, A., & Svenning, J.-C. (2018). PHYLACINE 1.2: The Phylogenetic Atlas of Mammal Macroecology. Ecology, 99(11), 2626. [Cynopterus titthaecheilus; key: Cynopterus_titthaecheilus]"
+      }
+    ],
+    "method": "96.5 km Behrmann equal-area grid vectorized to WGS84",
+    "updated": "2026-12-14"
+  },
+  "range": {
+    "type": "FeatureCollection",
+    "features": [
+      {
+        "type": "Feature",
+        "properties": {
+          "presence": "native",
+          "origin": "native",
+          "sourceId": "phylacine-1.2",
+          "geometryKind": "expert_polygon"
+        },
+        "geometry": {
+          "type": "MultiPolygon",
+          "coordinates": [
+            [
+              [
+                [95, 3.86],
+                [96, 3.86],
+                [96, 3.11],
+                [97, 3.11],
+                [97, 0.1],
+                [99, 0.1],
+                [99, -0.65],
+                [100, -0.65],
+                [100, -2.9],
+                [101, -2.9],
+                [101, -3.65],
+                [102, -3.65],
+                [102, -5.16],
+                [103, -5.16],
+                [103, -5.91],
+                [105, -5.91],
+                [105, -7.43],
+                [107, -7.43],
+                [107, -8.18],
+                [110, -8.18],
+                [110, -8.94],
+                [117, -8.94],
+                [117, -7.43],
+                [113, -7.43],
+                [113, -6.67],
+                [112, -6.67],
+                [112, -5.91],
+                [110, -5.91],
+                [110, -6.67],
+                [109, -6.67],
+                [109, -5.91],
+                [108, -5.91],
+                [108, -5.16],
+                [106, -5.16],
+                [106, -3.65],
+                [107, -3.65],
+                [107, -2.9],
+                [106, -2.9],
+                [106, -2.15],
+                [105, -2.15],
+                [105, -0.65],
+                [104, -0.65],
+                [104, 0.85],
+                [103, 0.85],
+                [103, 1.6],
+                [102, 1.6],
+                [102, 2.36],
+                [101, 2.36],
+                [101, 3.11],
+                [100, 3.11],
+                [100, 3.86],
+                [99, 3.86],
+                [99, 4.61],
+                [98, 4.61],
+                [98, 5.37],
+                [96, 5.37],
+                [96, 6.12],
+                [95, 6.12],
+                [95, 3.86]
+              ]
+            ],
+            [
+              [
+                [123, -10.47],
+                [125, -10.47],
+                [125, -9.7],
+                [127, -9.7],
+                [127, -8.94],
+                [128, -8.94],
+                [128, -8.18],
+                [124, -8.18],
+                [124, -8.94],
+                [123, -8.94],
+                [123, -10.47]
+              ]
+            ]
+          ]
+        }
+      }
+    ]
+  }
+}

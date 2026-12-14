@@ -1,0 +1,110 @@
+{
+  "schemaVersion": 1,
+  "taxid": 1156415,
+  "scientificName": "Hapalomys delacouri",
+  "primarySource": "phylacine-1.2",
+  "geometryKind": "expert_polygon",
+  "bbox": [100, 10.68, 112, 24.91],
+  "centroid": [105.37, 21.9],
+  "summary": {
+    "areaKm2": 696387,
+    "bbox": [100, 10.68, 112, 24.91],
+    "centroid": [105.37, 21.9],
+    "realms": ["terrestrial"],
+    "realm": "terrestrial",
+    "iucnStatus": null,
+    "quality": "expert"
+  },
+  "provenance": {
+    "sources": [
+      {
+        "sourceId": "phylacine-1.2",
+        "role": "range",
+        "sourceName": "PHYLACINE 1.2.1 (Current Mammal Ranges)",
+        "shortLabel": "PHYLACINE 1.2",
+        "sourceUrl": "https://github.com/MegaPast2Future/PHYLACINE_1.2/blob/master/Data/Ranges/Current/Hapalomys_delacouri.tif",
+        "license": "CC-BY-4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+        "datasetVersion": "1.2.1",
+        "fetchedAt": "2026-12-14",
+        "matchMethod": "exact_binomial",
+        "externalTaxonKey": "Hapalomys_delacouri",
+        "matchedName": "Hapalomys delacouri",
+        "granularity": "96.5 km Behrmann equal-area grid vectorized to WGS84",
+        "citation": "Faurby, S., Davis, M., Pedersen, R. Ø., Schowanek, S. D., Antonelli, A., & Svenning, J.-C. (2018). PHYLACINE 1.2: The Phylogenetic Atlas of Mammal Macroecology. Ecology, 99(11), 2626. [Hapalomys delacouri; key: Hapalomys_delacouri]"
+      }
+    ],
+    "method": "96.5 km Behrmann equal-area grid vectorized to WGS84",
+    "updated": "2026-12-14"
+  },
+  "range": {
+    "type": "FeatureCollection",
+    "features": [
+      {
+        "type": "Feature",
+        "properties": {
+          "presence": "native",
+          "origin": "native",
+          "sourceId": "phylacine-1.2",
+          "geometryKind": "expert_polygon"
+        },
+        "geometry": {
+          "type": "MultiPolygon",
+          "coordinates": [
+            [
+              [
+                [100, 20.83],
+                [101, 20.83],
+                [101, 20.03],
+                [102, 20.03],
+                [102, 18.44],
+                [103, 18.44],
+                [103, 17.65],
+                [105, 17.65],
+                [105, 16.86],
+                [106, 16.86],
+                [106, 20.83],
+                [105, 20.83],
+                [105, 22.45],
+                [106, 22.45],
+                [106, 21.64],
+                [107, 21.64],
+                [107, 20.83],
+                [110, 20.83],
+                [110, 22.45],
+                [111, 22.45],
+                [111, 23.26],
+                [112, 23.26],
+                [112, 24.91],
+                [106, 24.91],
+                [106, 24.08],
+                [100, 24.08],
+                [100, 20.83]
+              ]
+            ],
+            [
+              [
+                [107, 10.68],
+                [108, 10.68],
+                [108, 12.21],
+                [107, 12.21],
+                [107, 10.68]
+              ]
+            ],
+            [
+              [
+                [108, 17.65],
+                [111, 17.65],
+                [111, 19.23],
+                [112, 19.23],
+                [112, 20.03],
+                [108, 20.03],
+                [108, 17.65]
+              ]
+            ]
+          ]
+        }
+      }
+    ]
+  }
+}

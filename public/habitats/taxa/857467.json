@@ -1,0 +1,103 @@
+{
+  "schemaVersion": 1,
+  "taxid": 857467,
+  "scientificName": "Leopoldamys neilli",
+  "primarySource": "phylacine-1.2",
+  "geometryKind": "expert_polygon",
+  "bbox": [98, 13.75, 106, 21.64],
+  "centroid": [100.55, 16.28],
+  "summary": {
+    "areaKm2": 278508,
+    "bbox": [98, 13.75, 106, 21.64],
+    "centroid": [100.55, 16.28],
+    "realms": ["terrestrial"],
+    "realm": "terrestrial",
+    "iucnStatus": null,
+    "quality": "expert"
+  },
+  "provenance": {
+    "sources": [
+      {
+        "sourceId": "phylacine-1.2",
+        "role": "range",
+        "sourceName": "PHYLACINE 1.2.1 (Current Mammal Ranges)",
+        "shortLabel": "PHYLACINE 1.2",
+        "sourceUrl": "https://github.com/MegaPast2Future/PHYLACINE_1.2/blob/master/Data/Ranges/Current/Leopoldamys_neilli.tif",
+        "license": "CC-BY-4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+        "datasetVersion": "1.2.1",
+        "fetchedAt": "2026-12-14",
+        "matchMethod": "exact_binomial",
+        "externalTaxonKey": "Leopoldamys_neilli",
+        "matchedName": "Leopoldamys neilli",
+        "granularity": "96.5 km Behrmann equal-area grid vectorized to WGS84",
+        "citation": "Faurby, S., Davis, M., Pedersen, R. Ø., Schowanek, S. D., Antonelli, A., & Svenning, J.-C. (2018). PHYLACINE 1.2: The Phylogenetic Atlas of Mammal Macroecology. Ecology, 99(11), 2626. [Leopoldamys neilli; key: Leopoldamys_neilli]"
+      }
+    ],
+    "method": "96.5 km Behrmann equal-area grid vectorized to WGS84",
+    "updated": "2026-12-14"
+  },
+  "range": {
+    "type": "FeatureCollection",
+    "features": [
+      {
+        "type": "Feature",
+        "properties": {
+          "presence": "native",
+          "origin": "native",
+          "sourceId": "phylacine-1.2",
+          "geometryKind": "expert_polygon"
+        },
+        "geometry": {
+          "type": "MultiPolygon",
+          "coordinates": [
+            [
+              [
+                [98, 13.75],
+                [102, 13.75],
+                [102, 16.08],
+                [103, 16.08],
+                [103, 17.65],
+                [101, 17.65],
+                [101, 20.03],
+                [100, 20.03],
+                [100, 18.44],
+                [99, 18.44],
+                [99, 14.52],
+                [98, 14.52],
+                [98, 13.75]
+              ]
+            ],
+            [
+              [
+                [99, 20.03],
+                [100, 20.03],
+                [100, 20.83],
+                [99, 20.83],
+                [99, 20.03]
+              ]
+            ],
+            [
+              [
+                [104, 16.86],
+                [106, 16.86],
+                [106, 19.23],
+                [104, 19.23],
+                [104, 16.86]
+              ]
+            ],
+            [
+              [
+                [104, 20.83],
+                [105, 20.83],
+                [105, 21.64],
+                [104, 21.64],
+                [104, 20.83]
+              ]
+            ]
+          ]
+        }
+      }
+    ]
+  }
+}

@@ -1,0 +1,92 @@
+{
+  "schemaVersion": 1,
+  "taxid": 59936,
+  "scientificName": "Phyllotis limatus",
+  "primarySource": "phylacine-1.2",
+  "geometryKind": "expert_polygon",
+  "bbox": [-78, -23.04, -68, -10.47],
+  "centroid": [-72.8, -16.45],
+  "summary": {
+    "areaKm2": 399092,
+    "bbox": [-78, -23.04, -68, -10.47],
+    "centroid": [-72.8, -16.45],
+    "realms": ["terrestrial"],
+    "realm": "terrestrial",
+    "iucnStatus": null,
+    "quality": "expert"
+  },
+  "provenance": {
+    "sources": [
+      {
+        "sourceId": "phylacine-1.2",
+        "role": "range",
+        "sourceName": "PHYLACINE 1.2.1 (Current Mammal Ranges)",
+        "shortLabel": "PHYLACINE 1.2",
+        "sourceUrl": "https://github.com/MegaPast2Future/PHYLACINE_1.2/blob/master/Data/Ranges/Current/Phyllotis_limatus.tif",
+        "license": "CC-BY-4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+        "datasetVersion": "1.2.1",
+        "fetchedAt": "2026-12-14",
+        "matchMethod": "exact_binomial",
+        "externalTaxonKey": "Phyllotis_limatus",
+        "matchedName": "Phyllotis limatus",
+        "granularity": "96.5 km Behrmann equal-area grid vectorized to WGS84",
+        "citation": "Faurby, S., Davis, M., Pedersen, R. Ø., Schowanek, S. D., Antonelli, A., & Svenning, J.-C. (2018). PHYLACINE 1.2: The Phylogenetic Atlas of Mammal Macroecology. Ecology, 99(11), 2626. [Phyllotis limatus; key: Phyllotis_limatus]"
+      }
+    ],
+    "method": "96.5 km Behrmann equal-area grid vectorized to WGS84",
+    "updated": "2026-12-14"
+  },
+  "range": {
+    "type": "FeatureCollection",
+    "features": [
+      {
+        "type": "Feature",
+        "properties": {
+          "presence": "native",
+          "origin": "native",
+          "sourceId": "phylacine-1.2",
+          "geometryKind": "expert_polygon"
+        },
+        "geometry": {
+          "type": "Polygon",
+          "coordinates": [
+            [
+              [-78, -12.77],
+              [-77, -12.77],
+              [-77, -15.09],
+              [-76, -15.09],
+              [-76, -15.87],
+              [-75, -15.87],
+              [-75, -16.65],
+              [-73, -16.65],
+              [-73, -17.43],
+              [-72, -17.43],
+              [-72, -18.22],
+              [-71, -18.22],
+              [-71, -20.61],
+              [-70, -20.61],
+              [-70, -23.04],
+              [-68, -23.04],
+              [-68, -20.61],
+              [-69, -20.61],
+              [-69, -17.43],
+              [-70, -17.43],
+              [-70, -15.87],
+              [-71, -15.87],
+              [-71, -15.09],
+              [-74, -15.09],
+              [-74, -13.54],
+              [-75, -13.54],
+              [-75, -12],
+              [-76, -12],
+              [-76, -10.47],
+              [-78, -10.47],
+              [-78, -12.77]
+            ]
+          ]
+        }
+      }
+    ]
+  }
+}

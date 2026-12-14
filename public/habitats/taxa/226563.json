@@ -1,0 +1,141 @@
+{
+  "schemaVersion": 1,
+  "taxid": 226563,
+  "scientificName": "Nannosciurus melanotis",
+  "primarySource": "phylacine-1.2",
+  "geometryKind": "expert_polygon",
+  "bbox": [95, -8.18, 118, 6.12],
+  "centroid": [102.28, -1.25],
+  "summary": {
+    "areaKm2": 1587381,
+    "bbox": [95, -8.18, 118, 6.12],
+    "centroid": [102.28, -1.25],
+    "realms": ["terrestrial"],
+    "realm": "terrestrial",
+    "iucnStatus": null,
+    "quality": "expert"
+  },
+  "provenance": {
+    "sources": [
+      {
+        "sourceId": "phylacine-1.2",
+        "role": "range",
+        "sourceName": "PHYLACINE 1.2.1 (Current Mammal Ranges)",
+        "shortLabel": "PHYLACINE 1.2",
+        "sourceUrl": "https://github.com/MegaPast2Future/PHYLACINE_1.2/blob/master/Data/Ranges/Current/Nannosciurus_melanotis.tif",
+        "license": "CC-BY-4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+        "datasetVersion": "1.2.1",
+        "fetchedAt": "2026-12-14",
+        "matchMethod": "exact_binomial",
+        "externalTaxonKey": "Nannosciurus_melanotis",
+        "matchedName": "Nannosciurus melanotis",
+        "granularity": "96.5 km Behrmann equal-area grid vectorized to WGS84",
+        "citation": "Faurby, S., Davis, M., Pedersen, R. Ø., Schowanek, S. D., Antonelli, A., & Svenning, J.-C. (2018). PHYLACINE 1.2: The Phylogenetic Atlas of Mammal Macroecology. Ecology, 99(11), 2626. [Nannosciurus melanotis; key: Nannosciurus_melanotis]"
+      }
+    ],
+    "method": "96.5 km Behrmann equal-area grid vectorized to WGS84",
+    "updated": "2026-12-14"
+  },
+  "range": {
+    "type": "FeatureCollection",
+    "features": [
+      {
+        "type": "Feature",
+        "properties": {
+          "presence": "native",
+          "origin": "native",
+          "sourceId": "phylacine-1.2",
+          "geometryKind": "expert_polygon"
+        },
+        "geometry": {
+          "type": "MultiPolygon",
+          "coordinates": [
+            [
+              [
+                [95, 3.86],
+                [96, 3.86],
+                [96, 3.11],
+                [97, 3.11],
+                [97, 1.6],
+                [98, 1.6],
+                [98, 0.1],
+                [99, 0.1],
+                [99, -0.65],
+                [100, -0.65],
+                [100, -2.9],
+                [101, -2.9],
+                [101, -3.65],
+                [102, -3.65],
+                [102, -5.16],
+                [103, -5.16],
+                [103, -5.91],
+                [105, -5.91],
+                [105, -7.43],
+                [107, -7.43],
+                [107, -8.18],
+                [109, -8.18],
+                [109, -5.91],
+                [108, -5.91],
+                [108, -5.16],
+                [106, -5.16],
+                [106, -3.65],
+                [107, -3.65],
+                [107, -1.4],
+                [105, -1.4],
+                [105, 0.1],
+                [104, 0.1],
+                [104, 0.85],
+                [103, 0.85],
+                [103, 1.6],
+                [102, 1.6],
+                [102, 2.36],
+                [101, 2.36],
+                [101, 3.11],
+                [100, 3.11],
+                [100, 3.86],
+                [99, 3.86],
+                [99, 4.61],
+                [98, 4.61],
+                [98, 5.37],
+                [96, 5.37],
+                [96, 6.12],
+                [95, 6.12],
+                [95, 3.86]
+              ]
+            ],
+            [
+              [
+                [108, 0.1],
+                [109, 0.1],
+                [109, -2.15],
+                [110, -2.15],
+                [110, -3.65],
+                [114, -3.65],
+                [114, -4.41],
+                [117, -4.41],
+                [117, -1.4],
+                [118, -1.4],
+                [118, 2.36],
+                [117, 2.36],
+                [117, 3.11],
+                [116, 3.11],
+                [116, 4.61],
+                [113, 4.61],
+                [113, 3.86],
+                [112, 3.86],
+                [112, 3.11],
+                [111, 3.11],
+                [111, 2.36],
+                [109, 2.36],
+                [109, 1.6],
+                [108, 1.6],
+                [108, 0.1]
+              ]
+            ]
+          ]
+        }
+      }
+    ]
+  }
+}

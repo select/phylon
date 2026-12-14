@@ -1,0 +1,85 @@
+{
+  "schemaVersion": 1,
+  "taxid": 258927,
+  "scientificName": "Laephotis namibensis",
+  "primarySource": "phylacine-1.2",
+  "geometryKind": "expert_polygon",
+  "bbox": [14, -33.27, 20, -23.04],
+  "centroid": [15.83, -24.75],
+  "summary": {
+    "areaKm2": 120697,
+    "bbox": [14, -33.27, 20, -23.04],
+    "centroid": [15.83, -24.75],
+    "realms": ["terrestrial"],
+    "realm": "terrestrial",
+    "iucnStatus": null,
+    "quality": "expert"
+  },
+  "provenance": {
+    "sources": [
+      {
+        "sourceId": "phylacine-1.2",
+        "role": "range",
+        "sourceName": "PHYLACINE 1.2.1 (Current Mammal Ranges)",
+        "shortLabel": "PHYLACINE 1.2",
+        "sourceUrl": "https://github.com/MegaPast2Future/PHYLACINE_1.2/blob/master/Data/Ranges/Current/Laephotis_namibensis.tif",
+        "license": "CC-BY-4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+        "datasetVersion": "1.2.1",
+        "fetchedAt": "2026-12-14",
+        "matchMethod": "exact_binomial",
+        "externalTaxonKey": "Laephotis_namibensis",
+        "matchedName": "Laephotis namibensis",
+        "granularity": "96.5 km Behrmann equal-area grid vectorized to WGS84",
+        "citation": "Faurby, S., Davis, M., Pedersen, R. Ø., Schowanek, S. D., Antonelli, A., & Svenning, J.-C. (2018). PHYLACINE 1.2: The Phylogenetic Atlas of Mammal Macroecology. Ecology, 99(11), 2626. [Laephotis namibensis; key: Laephotis_namibensis]"
+      }
+    ],
+    "method": "96.5 km Behrmann equal-area grid vectorized to WGS84",
+    "updated": "2026-12-14"
+  },
+  "range": {
+    "type": "FeatureCollection",
+    "features": [
+      {
+        "type": "Feature",
+        "properties": {
+          "presence": "native",
+          "origin": "native",
+          "sourceId": "phylacine-1.2",
+          "geometryKind": "expert_polygon"
+        },
+        "geometry": {
+          "type": "MultiPolygon",
+          "coordinates": [
+            [
+              [
+                [14, -23.86],
+                [15, -23.86],
+                [15, -24.68],
+                [16, -24.68],
+                [16, -25.51],
+                [15, -25.51],
+                [15, -27.19],
+                [16, -27.19],
+                [16, -26.34],
+                [17, -26.34],
+                [17, -23.04],
+                [14, -23.04],
+                [14, -23.86]
+              ]
+            ],
+            [
+              [
+                [18, -33.27],
+                [20, -33.27],
+                [20, -31.49],
+                [18, -31.49],
+                [18, -33.27]
+              ]
+            ]
+          ]
+        }
+      }
+    ]
+  }
+}

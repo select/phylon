@@ -1,0 +1,92 @@
+{
+  "schemaVersion": 1,
+  "taxid": 867827,
+  "scientificName": "Hipposideros halophyllus",
+  "primarySource": "phylacine-1.2",
+  "geometryKind": "expert_polygon",
+  "bbox": [98, 7.63, 102, 20.03],
+  "centroid": [100.1, 14.07],
+  "summary": {
+    "areaKm2": 157832,
+    "bbox": [98, 7.63, 102, 20.03],
+    "centroid": [100.1, 14.07],
+    "realms": ["terrestrial"],
+    "realm": "terrestrial",
+    "iucnStatus": null,
+    "quality": "expert"
+  },
+  "provenance": {
+    "sources": [
+      {
+        "sourceId": "phylacine-1.2",
+        "role": "range",
+        "sourceName": "PHYLACINE 1.2.1 (Current Mammal Ranges)",
+        "shortLabel": "PHYLACINE 1.2",
+        "sourceUrl": "https://github.com/MegaPast2Future/PHYLACINE_1.2/blob/master/Data/Ranges/Current/Hipposideros_halophyllus.tif",
+        "license": "CC-BY-4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+        "datasetVersion": "1.2.1",
+        "fetchedAt": "2026-12-14",
+        "matchMethod": "exact_binomial",
+        "externalTaxonKey": "Hipposideros_halophyllus",
+        "matchedName": "Hipposideros halophyllus",
+        "granularity": "96.5 km Behrmann equal-area grid vectorized to WGS84",
+        "citation": "Faurby, S., Davis, M., Pedersen, R. Ø., Schowanek, S. D., Antonelli, A., & Svenning, J.-C. (2018). PHYLACINE 1.2: The Phylogenetic Atlas of Mammal Macroecology. Ecology, 99(11), 2626. [Hipposideros halophyllus; key: Hipposideros_halophyllus]"
+      }
+    ],
+    "method": "96.5 km Behrmann equal-area grid vectorized to WGS84",
+    "updated": "2026-12-14"
+  },
+  "range": {
+    "type": "FeatureCollection",
+    "features": [
+      {
+        "type": "Feature",
+        "properties": {
+          "presence": "native",
+          "origin": "native",
+          "sourceId": "phylacine-1.2",
+          "geometryKind": "expert_polygon"
+        },
+        "geometry": {
+          "type": "MultiPolygon",
+          "coordinates": [
+            [
+              [
+                [98, 17.65],
+                [99, 17.65],
+                [99, 18.44],
+                [100, 18.44],
+                [100, 20.03],
+                [98, 20.03],
+                [98, 17.65]
+              ]
+            ],
+            [
+              [
+                [99, 7.63],
+                [101, 7.63],
+                [101, 8.39],
+                [99, 8.39],
+                [99, 7.63]
+              ]
+            ],
+            [
+              [
+                [99, 11.44],
+                [100, 11.44],
+                [100, 13.75],
+                [102, 13.75],
+                [102, 15.3],
+                [100, 15.3],
+                [100, 16.08],
+                [99, 16.08],
+                [99, 11.44]
+              ]
+            ]
+          ]
+        }
+      }
+    ]
+  }
+}

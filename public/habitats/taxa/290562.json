@@ -1,0 +1,85 @@
+{
+  "schemaVersion": 1,
+  "taxid": 290562,
+  "scientificName": "Natalus major",
+  "primarySource": "phylacine-1.2",
+  "geometryKind": "expert_polygon",
+  "bbox": [-82, 16.86, -68, 20.03],
+  "centroid": [-71.5, 18.68],
+  "summary": {
+    "areaKm2": 204196,
+    "bbox": [-82, 16.86, -68, 20.03],
+    "centroid": [-71.5, 18.68],
+    "realms": ["terrestrial"],
+    "realm": "terrestrial",
+    "iucnStatus": null,
+    "quality": "expert"
+  },
+  "provenance": {
+    "sources": [
+      {
+        "sourceId": "phylacine-1.2",
+        "role": "range",
+        "sourceName": "PHYLACINE 1.2.1 (Current Mammal Ranges)",
+        "shortLabel": "PHYLACINE 1.2",
+        "sourceUrl": "https://github.com/MegaPast2Future/PHYLACINE_1.2/blob/master/Data/Ranges/Current/Natalus_major.tif",
+        "license": "CC-BY-4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+        "datasetVersion": "1.2.1",
+        "fetchedAt": "2026-12-14",
+        "matchMethod": "exact_binomial",
+        "externalTaxonKey": "Natalus_major",
+        "matchedName": "Natalus major",
+        "granularity": "96.5 km Behrmann equal-area grid vectorized to WGS84",
+        "citation": "Faurby, S., Davis, M., Pedersen, R. Ø., Schowanek, S. D., Antonelli, A., & Svenning, J.-C. (2018). PHYLACINE 1.2: The Phylogenetic Atlas of Mammal Macroecology. Ecology, 99(11), 2626. [Natalus major; key: Natalus_major]"
+      }
+    ],
+    "method": "96.5 km Behrmann equal-area grid vectorized to WGS84",
+    "updated": "2026-12-14"
+  },
+  "range": {
+    "type": "FeatureCollection",
+    "features": [
+      {
+        "type": "Feature",
+        "properties": {
+          "presence": "native",
+          "origin": "native",
+          "sourceId": "phylacine-1.2",
+          "geometryKind": "expert_polygon"
+        },
+        "geometry": {
+          "type": "MultiPolygon",
+          "coordinates": [
+            [
+              [
+                [-82, 18.44],
+                [-81, 18.44],
+                [-81, 20.03],
+                [-82, 20.03],
+                [-82, 18.44]
+              ]
+            ],
+            [
+              [
+                [-75, 17.65],
+                [-72, 17.65],
+                [-72, 16.86],
+                [-71, 16.86],
+                [-71, 17.65],
+                [-68, 17.65],
+                [-68, 19.23],
+                [-69, 19.23],
+                [-69, 20.03],
+                [-74, 20.03],
+                [-74, 19.23],
+                [-75, 19.23],
+                [-75, 17.65]
+              ]
+            ]
+          ]
+        }
+      }
+    ]
+  }
+}

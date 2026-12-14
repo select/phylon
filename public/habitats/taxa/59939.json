@@ -1,0 +1,100 @@
+{
+  "schemaVersion": 1,
+  "taxid": 59939,
+  "scientificName": "Phyllotis osilae",
+  "primarySource": "phylacine-1.2",
+  "geometryKind": "expert_polygon",
+  "bbox": [-73, -29.75, -64, -11.23],
+  "centroid": [-67.33, -19.64],
+  "summary": {
+    "areaKm2": 724235,
+    "bbox": [-73, -29.75, -64, -11.23],
+    "centroid": [-67.33, -19.64],
+    "realms": ["terrestrial"],
+    "realm": "terrestrial",
+    "iucnStatus": null,
+    "quality": "expert"
+  },
+  "provenance": {
+    "sources": [
+      {
+        "sourceId": "phylacine-1.2",
+        "role": "range",
+        "sourceName": "PHYLACINE 1.2.1 (Current Mammal Ranges)",
+        "shortLabel": "PHYLACINE 1.2",
+        "sourceUrl": "https://github.com/MegaPast2Future/PHYLACINE_1.2/blob/master/Data/Ranges/Current/Phyllotis_osilae.tif",
+        "license": "CC-BY-4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+        "datasetVersion": "1.2.1",
+        "fetchedAt": "2026-12-14",
+        "matchMethod": "exact_binomial",
+        "externalTaxonKey": "Phyllotis_osilae",
+        "matchedName": "Phyllotis osilae",
+        "granularity": "96.5 km Behrmann equal-area grid vectorized to WGS84",
+        "citation": "Faurby, S., Davis, M., Pedersen, R. Ø., Schowanek, S. D., Antonelli, A., & Svenning, J.-C. (2018). PHYLACINE 1.2: The Phylogenetic Atlas of Mammal Macroecology. Ecology, 99(11), 2626. [Phyllotis osilae; key: Phyllotis_osilae]"
+      }
+    ],
+    "method": "96.5 km Behrmann equal-area grid vectorized to WGS84",
+    "updated": "2026-12-14"
+  },
+  "range": {
+    "type": "FeatureCollection",
+    "features": [
+      {
+        "type": "Feature",
+        "properties": {
+          "presence": "native",
+          "origin": "native",
+          "sourceId": "phylacine-1.2",
+          "geometryKind": "expert_polygon"
+        },
+        "geometry": {
+          "type": "Polygon",
+          "coordinates": [
+            [
+              [-73, -13.54],
+              [-72, -13.54],
+              [-72, -15.09],
+              [-71, -15.09],
+              [-71, -16.65],
+              [-70, -16.65],
+              [-70, -19.02],
+              [-69, -19.02],
+              [-69, -22.22],
+              [-68, -22.22],
+              [-68, -23.04],
+              [-66, -23.04],
+              [-66, -26.34],
+              [-67, -26.34],
+              [-67, -28.89],
+              [-66, -28.89],
+              [-66, -29.75],
+              [-65, -29.75],
+              [-65, -27.19],
+              [-64, -27.19],
+              [-64, -25.51],
+              [-65, -25.51],
+              [-65, -24.68],
+              [-64, -24.68],
+              [-64, -16.65],
+              [-66, -16.65],
+              [-66, -15.87],
+              [-68, -15.87],
+              [-68, -14.31],
+              [-69, -14.31],
+              [-69, -13.54],
+              [-70, -13.54],
+              [-70, -12.77],
+              [-71, -12.77],
+              [-71, -12],
+              [-72, -12],
+              [-72, -11.23],
+              [-73, -11.23],
+              [-73, -13.54]
+            ]
+          ]
+        }
+      }
+    ]
+  }
+}

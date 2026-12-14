@@ -1,0 +1,199 @@
+{
+  "schemaVersion": 1,
+  "taxid": 29073,
+  "scientificName": "Ursus maritimus",
+  "primarySource": "phylacine-1.2",
+  "geometryKind": "expert_polygon",
+  "bbox": [-178, 45.19, 179, 73.43],
+  "centroid": [66.37, 63.75],
+  "summary": {
+    "areaKm2": 16622992,
+    "bbox": [-178, 45.19, 179, 73.43],
+    "centroid": [66.37, 63.75],
+    "realms": ["terrestrial"],
+    "realm": "terrestrial",
+    "iucnStatus": "VU",
+    "quality": "expert"
+  },
+  "provenance": {
+    "sources": [
+      {
+        "sourceId": "phylacine-1.2",
+        "role": "range",
+        "sourceName": "PHYLACINE 1.2.1 (Current Mammal Ranges)",
+        "shortLabel": "PHYLACINE 1.2",
+        "sourceUrl": "https://github.com/MegaPast2Future/PHYLACINE_1.2/blob/master/Data/Ranges/Current/Ursus_maritimus.tif",
+        "license": "CC-BY-4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+        "datasetVersion": "1.2.1",
+        "fetchedAt": "2026-12-14",
+        "matchMethod": "exact_binomial",
+        "externalTaxonKey": "Ursus_maritimus",
+        "matchedName": "Ursus maritimus",
+        "granularity": "96.5 km Behrmann equal-area grid vectorized to WGS84",
+        "citation": "Faurby, S., Davis, M., Pedersen, R. Ø., Schowanek, S. D., Antonelli, A., & Svenning, J.-C. (2018). PHYLACINE 1.2: The Phylogenetic Atlas of Mammal Macroecology. Ecology, 99(11), 2626. [Ursus maritimus; key: Ursus_maritimus]"
+      },
+      {
+        "sourceId": "wikidata",
+        "role": "metadata",
+        "sourceName": "Wikidata Knowledge Graph",
+        "shortLabel": "Wikidata",
+        "sourceUrl": "https://www.wikidata.org/wiki/Q33609",
+        "license": "CC0-1.0",
+        "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "datasetVersion": "SPARQL live",
+        "fetchedAt": "2026-12-14",
+        "matchMethod": "ncbi_taxid",
+        "externalTaxonKey": "Q33609",
+        "matchedName": "Ursus maritimus",
+        "granularity": "Entity statements (P685 → P141, P2974, P9714, P183)",
+        "citation": "Wikidata Contributors. Q33609 (Ursus maritimus). https://www.wikidata.org/wiki/Q33609"
+      }
+    ],
+    "method": "96.5 km Behrmann equal-area grid vectorized to WGS84",
+    "updated": "2026-12-14"
+  },
+  "range": {
+    "type": "FeatureCollection",
+    "features": [
+      {
+        "type": "Feature",
+        "properties": {
+          "presence": "native",
+          "origin": "native",
+          "sourceId": "phylacine-1.2",
+          "geometryKind": "expert_polygon"
+        },
+        "geometry": {
+          "type": "MultiPolygon",
+          "coordinates": [
+            [
+              [
+                [-178, 57.19],
+                [-173, 57.19],
+                [-173, 58.61],
+                [-178, 58.61],
+                [-178, 57.19]
+              ]
+            ],
+            [
+              [
+                [-167, 58.61],
+                [-98, 58.61],
+                [-98, 63.24],
+                [-101, 63.24],
+                [-101, 64.96],
+                [-111, 64.96],
+                [-111, 66.8],
+                [-160, 66.8],
+                [-160, 60.08],
+                [-167, 60.08],
+                [-167, 58.61]
+              ]
+            ],
+            [
+              [
+                [-98, 54.52],
+                [-89, 54.52],
+                [-89, 53.24],
+                [-88, 53.24],
+                [-88, 52.01],
+                [-86, 52.01],
+                [-86, 50.8],
+                [-85, 50.8],
+                [-85, 49.63],
+                [-83, 49.63],
+                [-83, 48.48],
+                [-76, 48.48],
+                [-76, 49.63],
+                [-75, 49.63],
+                [-75, 52.01],
+                [-74, 52.01],
+                [-74, 53.24],
+                [-73, 53.24],
+                [-73, 54.52],
+                [-71, 54.52],
+                [-71, 53.24],
+                [-65, 53.24],
+                [-65, 52.01],
+                [-61, 52.01],
+                [-61, 50.8],
+                [-60, 50.8],
+                [-60, 46.27],
+                [-55, 46.27],
+                [-55, 45.19],
+                [-52, 45.19],
+                [-52, 48.48],
+                [-51, 48.48],
+                [-51, 52.01],
+                [-50, 52.01],
+                [-50, 54.52],
+                [-49, 54.52],
+                [-49, 55.83],
+                [-41, 55.83],
+                [-41, 57.19],
+                [-38, 57.19],
+                [-38, 58.61],
+                [-98, 58.61],
+                [-98, 54.52]
+              ]
+            ],
+            [
+              [
+                [-37, 58.61],
+                [179, 58.61],
+                [179, 60.08],
+                [175, 60.08],
+                [175, 61.62],
+                [172, 61.62],
+                [172, 63.24],
+                [171, 63.24],
+                [171, 64.96],
+                [166, 64.96],
+                [166, 66.8],
+                [125, 66.8],
+                [125, 68.79],
+                [111, 68.79],
+                [111, 70.97],
+                [87, 70.97],
+                [87, 68.79],
+                [78, 68.79],
+                [78, 66.8],
+                [72, 66.8],
+                [72, 64.96],
+                [44, 64.96],
+                [44, 66.8],
+                [45, 66.8],
+                [45, 68.79],
+                [48, 68.79],
+                [48, 70.97],
+                [41, 70.97],
+                [41, 68.79],
+                [31, 68.79],
+                [31, 70.97],
+                [10, 70.97],
+                [10, 73.43],
+                [-1, 73.43],
+                [-1, 70.97],
+                [-9, 70.97],
+                [-9, 68.79],
+                [-14, 68.79],
+                [-14, 66.8],
+                [-22, 66.8],
+                [-22, 64.96],
+                [-28, 64.96],
+                [-28, 63.24],
+                [-33, 63.24],
+                [-33, 61.62],
+                [-35, 61.62],
+                [-35, 60.08],
+                [-37, 60.08],
+                [-37, 58.61]
+              ]
+            ]
+          ]
+        }
+      }
+    ]
+  }
+}

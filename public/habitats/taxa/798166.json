@@ -1,0 +1,106 @@
+{
+  "schemaVersion": 1,
+  "taxid": 798166,
+  "scientificName": "Neodon irene",
+  "primarySource": "phylacine-1.2",
+  "geometryKind": "expert_polygon",
+  "bbox": [93, 24.08, 106, 40.09],
+  "centroid": [100.08, 32.09],
+  "summary": {
+    "areaKm2": 1002307,
+    "bbox": [93, 24.08, 106, 40.09],
+    "centroid": [100.08, 32.09],
+    "realms": ["terrestrial"],
+    "realm": "terrestrial",
+    "iucnStatus": null,
+    "quality": "expert"
+  },
+  "provenance": {
+    "sources": [
+      {
+        "sourceId": "phylacine-1.2",
+        "role": "range",
+        "sourceName": "PHYLACINE 1.2.1 (Current Mammal Ranges)",
+        "shortLabel": "PHYLACINE 1.2",
+        "sourceUrl": "https://github.com/MegaPast2Future/PHYLACINE_1.2/blob/master/Data/Ranges/Current/Neodon_irene.tif",
+        "license": "CC-BY-4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+        "datasetVersion": "1.2.1",
+        "fetchedAt": "2026-12-14",
+        "matchMethod": "exact_binomial",
+        "externalTaxonKey": "Neodon_irene",
+        "matchedName": "Neodon irene",
+        "granularity": "96.5 km Behrmann equal-area grid vectorized to WGS84",
+        "citation": "Faurby, S., Davis, M., Pedersen, R. Ø., Schowanek, S. D., Antonelli, A., & Svenning, J.-C. (2018). PHYLACINE 1.2: The Phylogenetic Atlas of Mammal Macroecology. Ecology, 99(11), 2626. [Neodon irene; key: Neodon_irene]"
+      }
+    ],
+    "method": "96.5 km Behrmann equal-area grid vectorized to WGS84",
+    "updated": "2026-12-14"
+  },
+  "range": {
+    "type": "FeatureCollection",
+    "features": [
+      {
+        "type": "Feature",
+        "properties": {
+          "presence": "native",
+          "origin": "native",
+          "sourceId": "phylacine-1.2",
+          "geometryKind": "expert_polygon"
+        },
+        "geometry": {
+          "type": "Polygon",
+          "coordinates": [
+            [
+              [93, 32.62],
+              [94, 32.62],
+              [94, 31.74],
+              [96, 31.74],
+              [96, 29.99],
+              [97, 29.99],
+              [97, 27.42],
+              [98, 27.42],
+              [98, 24.08],
+              [99, 24.08],
+              [99, 24.91],
+              [100, 24.91],
+              [100, 24.08],
+              [101, 24.08],
+              [101, 25.74],
+              [102, 25.74],
+              [102, 27.42],
+              [103, 27.42],
+              [103, 29.99],
+              [104, 29.99],
+              [104, 30.86],
+              [105, 30.86],
+              [105, 31.74],
+              [106, 31.74],
+              [106, 33.52],
+              [105, 33.52],
+              [105, 34.42],
+              [104, 34.42],
+              [104, 35.34],
+              [103, 35.34],
+              [103, 38.15],
+              [101, 38.15],
+              [101, 39.11],
+              [100, 39.11],
+              [100, 40.09],
+              [99, 40.09],
+              [99, 38.15],
+              [98, 38.15],
+              [98, 36.26],
+              [96, 36.26],
+              [96, 35.34],
+              [97, 35.34],
+              [97, 33.52],
+              [93, 33.52],
+              [93, 32.62]
+            ]
+          ]
+        }
+      }
+    ]
+  }
+}

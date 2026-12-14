@@ -1,0 +1,937 @@
+{
+  "schemaVersion": 1,
+  "taxid": 3988,
+  "scientificName": "Ricinus communis",
+  "primarySource": "kew-wcvp-tdwg",
+  "geometryKind": "region_polygon",
+  "bbox": [-124.38, -40.71, 177.93, 59.23],
+  "centroid": [41.58, 8.23],
+  "summary": {
+    "areaKm2": 1749002,
+    "introducedAreaKm2": 55122097,
+    "bbox": [-124.38, -40.71, 177.93, 59.23],
+    "centroid": [41.58, 8.23],
+    "realms": ["terrestrial"],
+    "realm": "terrestrial",
+    "regions": ["Eritrea", "Ethiopia", "Somalia"],
+    "introducedRegions": [
+      "Alabama",
+      "Albania",
+      "Algeria",
+      "Andaman Is.",
+      "Angola",
+      "Argentina Northeast",
+      "Argentina Northwest",
+      "Arizona",
+      "Arkansas",
+      "Aruba",
+      "Ascension",
+      "Assam",
+      "Azores",
+      "Bahamas",
+      "Bangladesh",
+      "Belize",
+      "Benin",
+      "Bermuda",
+      "Bismarck Archipelago",
+      "Botswana",
+      "Brazil West-Central",
+      "Bulgaria",
+      "Burkina",
+      "Burundi",
+      "C. American Pacific Is.",
+      "California",
+      "Cambodia",
+      "Canary Is.",
+      "Cape Provinces",
+      "Caprivi Strip",
+      "Caroline Is.",
+      "Cayman Is.",
+      "Central African Republic",
+      "Central European Russia",
+      "Chad",
+      "Chagos Archipelago",
+      "Chile Central",
+      "Chile North",
+      "China North-Central",
+      "China South-Central",
+      "China Southeast",
+      "Christmas I.",
+      "Cocos (Keeling) I.",
+      "Colombia",
+      "Comoros",
+      "Cook Is.",
+      "Costa Rica",
+      "Cuba",
+      "Djibouti",
+      "Dominican Republic",
+      "East Aegean Is.",
+      "East Himalaya",
+      "Easter Is.",
+      "Egypt",
+      "El Salvador",
+      "Fiji",
+      "Florida",
+      "France",
+      "Gabon",
+      "Galápagos",
+      "Gambia, The",
+      "Georgia",
+      "Germany",
+      "Gilbert Is.",
+      "Great Britain",
+      "Greece",
+      "Guinea",
+      "Guinea-Bissau",
+      "Gulf States",
+      "Gulf of Guinea Is.",
+      "Hainan",
+      "Haiti",
+      "Hawaii",
+      "Honduras",
+      "Illinois",
+      "India",
+      "Iran",
+      "Italy",
+      "Jamaica",
+      "Juan Fernández Is.",
+      "Kazan-retto",
+      "Kentucky",
+      "Kenya",
+      "Kermadec Is.",
+      "Korea",
+      "KwaZulu-Natal",
+      "Lebanon-Syria",
+      "Leeward Is. AB Ant",
+      "Lesotho",
+      "Libya",
+      "Louisiana",
+      "Madagascar",
+      "Madeira",
+      "Malawi",
+      "Maldives",
+      "Mali",
+      "Marianas",
+      "Marquesas",
+      "Marshall Is.",
+      "Maryland",
+      "Mauritania",
+      "Mexico Central",
+      "Mexico Gulf",
+      "Mexico Northeast",
+      "Mexico Northwest",
+      "Mexico Southeast",
+      "Mexico Southwest",
+      "Mississippi",
+      "Missouri",
+      "Morocco",
+      "Mozambique",
+      "Mozambique Channel Is.",
+      "Myanmar",
+      "Namibia",
+      "Nauru",
+      "Netherlands Antilles",
+      "New Caledonia",
+      "New South Wales",
+      "New York",
+      "New Zealand North",
+      "Nicaragua",
+      "Nicobar Is.",
+      "Niue",
+      "Norfolk Is.",
+      "Northern Provinces",
+      "Ogasawara-shoto",
+      "Oman",
+      "Pakistan",
+      "Palestine",
+      "Paraguay",
+      "Pitcairn Is.",
+      "Portugal",
+      "Puerto Rico",
+      "Queensland",
+      "Romania",
+      "Rwanda",
+      "Samoa",
+      "Selvagens",
+      "Senegal",
+      "Sicilia",
+      "Society Is.",
+      "Socotra",
+      "South China Sea",
+      "South European Russia",
+      "Southwest Caribbean",
+      "Spain",
+      "Sri Lanka",
+      "St.Helena",
+      "Sudan",
+      "Sulawesi",
+      "Swaziland",
+      "Tadzhikistan",
+      "Tanzania",
+      "Tennessee",
+      "Texas",
+      "Thailand",
+      "Tibet",
+      "Togo",
+      "Tonga",
+      "Trinidad-Tobago",
+      "Tuamotu",
+      "Tubuai Is.",
+      "Tunisia",
+      "Uganda",
+      "Uruguay",
+      "Vanuatu",
+      "Venezuela",
+      "Venezuelan Antilles",
+      "Wake I.",
+      "Wallis-Futuna Is.",
+      "West Himalaya",
+      "Western Sahara",
+      "Windward Is.",
+      "Zambia",
+      "Zaïre",
+      "Zimbabwe"
+    ],
+    "tdwgRegions": [
+      "AGE",
+      "AGW",
+      "ALA",
+      "ALB",
+      "ALG",
+      "AND",
+      "ANG",
+      "ARI",
+      "ARK",
+      "ARU",
+      "ASC",
+      "ASS",
+      "AZO",
+      "BAH",
+      "BAN",
+      "BEN",
+      "BER",
+      "BIS",
+      "BKN",
+      "BLZ",
+      "BOT",
+      "BUL",
+      "BUR",
+      "BZC",
+      "CAF",
+      "CAL",
+      "CAY",
+      "CBD",
+      "CGS",
+      "CHA",
+      "CHC",
+      "CHH",
+      "CHN",
+      "CHS",
+      "CHT",
+      "CKI",
+      "CLC",
+      "CLM",
+      "CLN",
+      "CNY",
+      "COM",
+      "COO",
+      "COS",
+      "CPI",
+      "CPP",
+      "CPV",
+      "CRL",
+      "CUB",
+      "DJI",
+      "DOM",
+      "EAI",
+      "EAS",
+      "EGY",
+      "EHM",
+      "ELS",
+      "ERI",
+      "ETH",
+      "FIJ",
+      "FLA",
+      "FRA",
+      "GAB",
+      "GAL",
+      "GAM",
+      "GEO",
+      "GER",
+      "GGI",
+      "GIL",
+      "GNB",
+      "GRB",
+      "GRC",
+      "GST",
+      "GUI",
+      "HAI",
+      "HAW",
+      "HON",
+      "ILL",
+      "IND",
+      "IRN",
+      "ITA",
+      "JAM",
+      "JNF",
+      "KEN",
+      "KER",
+      "KOR",
+      "KTY",
+      "KZN",
+      "LBS",
+      "LBY",
+      "LEE",
+      "LES",
+      "LOU",
+      "MCI",
+      "MDG",
+      "MDR",
+      "MDV",
+      "MLI",
+      "MLW",
+      "MOR",
+      "MOZ",
+      "MRN",
+      "MRQ",
+      "MRS",
+      "MRY",
+      "MSI",
+      "MSO",
+      "MTN",
+      "MXC",
+      "MXE",
+      "MXG",
+      "MXN",
+      "MXS",
+      "MXT",
+      "MYA",
+      "NAM",
+      "NAT",
+      "NCB",
+      "NFK",
+      "NIC",
+      "NLA",
+      "NRU",
+      "NSW",
+      "NUE",
+      "NWC",
+      "NWY",
+      "NZN",
+      "OGA",
+      "OMA",
+      "PAK",
+      "PAL",
+      "PAR",
+      "PIT",
+      "POR",
+      "PUE",
+      "QLD",
+      "ROM",
+      "RUC",
+      "RUS",
+      "RWA",
+      "SAM",
+      "SCI",
+      "SCS",
+      "SEL",
+      "SEN",
+      "SIC",
+      "SOC",
+      "SOM",
+      "SPA",
+      "SRL",
+      "STH",
+      "SUD",
+      "SUL",
+      "SWC",
+      "SWZ",
+      "TAN",
+      "TEN",
+      "TEX",
+      "THA",
+      "TOG",
+      "TON",
+      "TRT",
+      "TUA",
+      "TUB",
+      "TUN",
+      "TVL",
+      "TZK",
+      "UGA",
+      "URU",
+      "VAN",
+      "VEN",
+      "VNA",
+      "WAK",
+      "WAL",
+      "WHM",
+      "WIN",
+      "WSA",
+      "XMS",
+      "ZAI",
+      "ZAM",
+      "ZIM"
+    ],
+    "iucnStatus": null,
+    "quality": "expert"
+  },
+  "provenance": {
+    "sources": [
+      {
+        "sourceId": "kew-wcvp-tdwg",
+        "role": "range",
+        "sourceName": "Kew World Checklist of Vascular Plants + TDWG WGSRPD Level 3",
+        "shortLabel": "Kew WCVP + TDWG",
+        "sourceUrl": "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:178867",
+        "license": "CC-BY-3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/3.0/",
+        "datasetVersion": "WCVP / WGSRPD Level 3",
+        "fetchedAt": "2026-12-14",
+        "matchMethod": "exact_binomial",
+        "externalTaxonKey": "178867",
+        "matchedName": "Ricinus communis",
+        "granularity": "TDWG Level 3 botanical countries",
+        "citation": "Govaerts, R., Nic Lughadha, E., Black, N., Turner, R., & Paton, A. (2021). The World Checklist of Vascular Plants. Scientific Data, 8, 215; Brummitt, R. K. (2001). World Geographical Scheme for Recording Plant Distributions (TDWG Level 3). [Ricinus communis; key: 178867]",
+        "notes": "3 native, 176 introduced TDWG L3 regions"
+      }
+    ],
+    "method": "TDWG Level 3 botanical countries",
+    "updated": "2026-12-14"
+  },
+  "range": {
+    "type": "FeatureCollection",
+    "features": [
+      {
+        "type": "Feature",
+        "properties": {
+          "presence": "native",
+          "origin": "native",
+          "sourceId": "kew-wcvp-tdwg",
+          "geometryKind": "region_polygon"
+        },
+        "geometry": {
+          "type": "Polygon",
+          "coordinates": [
+            [
+              [33.05, 7.79],
+              [38.12, 3.61],
+              [41.84, 3.95],
+              [41, -0.87],
+              [48, 4.52],
+              [51.12, 11.5],
+              [41.79, 11.01],
+              [38.6, 17.99],
+              [33.05, 7.79]
+            ]
+          ]
+        }
+      },
+      {
+        "type": "Feature",
+        "properties": {
+          "presence": "introduced",
+          "origin": "introduced",
+          "sourceId": "kew-wcvp-tdwg",
+          "geometryKind": "region_polygon"
+        },
+        "geometry": {
+          "type": "MultiPolygon",
+          "coordinates": [
+            [
+              [
+                [-9.49, 38.79],
+                [-6.05, 36.19],
+                [-1.33, 37.56],
+                [6.64, 43.19],
+                [7.58, 48.12],
+                [13.83, 48.77],
+                [13.72, 54.17],
+                [8.4, 55.06],
+                [9.83, 53.54],
+                [6.69, 52.55],
+                [6.37, 49.48],
+                [-3.54, 48.83],
+                [-1.25, 44.66],
+                [-9.17, 43.19],
+                [-9.49, 38.79]
+              ]
+            ],
+            [
+              [
+                [-6.24, 56.72],
+                [-3.02, 54.97],
+                [-4.78, 50.59],
+                [0.97, 50.93],
+                [-1.77, 57.46],
+                [-5, 58.62],
+                [-6.24, 56.72]
+              ]
+            ],
+            [
+              [
+                [-17.54, 14.76],
+                [-9.33, 7.43],
+                [-6.65, 10.67],
+                [-0.62, 10.91],
+                [1.2, 6.1],
+                [3.85, 10.59],
+                [0.17, 14.52],
+                [3.52, 15.36],
+                [4.25, 19.15],
+                [13.54, 23.17],
+                [15.75, 19.93],
+                [13.46, 14.43],
+                [14.73, 4.62],
+                [18.09, 2.22],
+                [15.89, -3.94],
+                [12.57, -5.03],
+                [16.58, -5.9],
+                [12.24, -6.1],
+                [13.85, -11.01],
+                [11.75, -17.25],
+                [18.44, -33.71],
+                [25.02, -33.97],
+                [30.18, -31.09],
+                [36.11, -18.81],
+                [40.68, -15.25],
+                [38.78, -6.05],
+                [41.32, -1.96],
+                [40.99, 2.83],
+                [33.05, 7.79],
+                [38.26, 17.53],
+                [32.6, 31.06],
+                [21.62, 32.93],
+                [19.62, 30.42],
+                [15.76, 31.39],
+                [10.01, 34.17],
+                [10.13, 37.14],
+                [-4.72, 35.22],
+                [-13.17, 27.67],
+                [-8.68, 27.67],
+                [-14.48, 26.17],
+                [-17.54, 14.76]
+              ],
+              [
+                [19.67, -28.5],
+                [20, -22],
+                [20.39, -25.04],
+                [20, -24.77],
+                [19.67, -28.5]
+              ],
+              [
+                [24.34, -29.65],
+                [29.63, -27.51],
+                [26.85, -30.68],
+                [24.34, -29.65]
+              ]
+            ],
+            [
+              [
+                [6.62, 45.11],
+                [16.22, 38.91],
+                [18.51, 40.14],
+                [12.42, 44.2],
+                [12.13, 47],
+                [6.62, 45.11]
+              ]
+            ],
+            [
+              [
+                [12.42, 37.8],
+                [15.08, 36.65],
+                [15.53, 38.14],
+                [12.42, 37.8]
+              ]
+            ],
+            [
+              [
+                [19.28, 42.19],
+                [21.7, 36.82],
+                [23.51, 37.43],
+                [22.59, 40.48],
+                [26.11, 40.74],
+                [29.61, 44.84],
+                [26.83, 48.24],
+                [23.16, 48.11],
+                [21.18, 46.3],
+                [22.72, 41.14],
+                [19.28, 42.19]
+              ]
+            ],
+            [
+              [
+                [8.7, -0.59],
+                [11.14, -3.93],
+                [14.19, 1.39],
+                [8.7, -0.59]
+              ]
+            ],
+            [
+              [
+                [30.78, 54.79],
+                [31.59, 52.32],
+                [39.82, 49.55],
+                [38.23, 47.13],
+                [47.08, 44.78],
+                [47.3, 50.03],
+                [50.36, 51.32],
+                [45.64, 56.5],
+                [47.22, 59.23],
+                [37.09, 58.87],
+                [30.78, 54.79]
+              ]
+            ],
+            [
+              [
+                [34.22, 31.32],
+                [36.74, 29.86],
+                [41.29, 36.36],
+                [35.92, 35.93],
+                [34.22, 31.32]
+              ]
+            ],
+            [
+              [
+                [41.81, 10.99],
+                [43.38, 12],
+                [42.46, 12.53],
+                [41.81, 10.99]
+              ]
+            ],
+            [
+              [
+                [43.24, -22.28],
+                [45.21, -25.59],
+                [47.13, -24.93],
+                [49.57, -12.65],
+                [43.94, -17.48],
+                [43.24, -22.28]
+              ]
+            ],
+            [
+              [
+                [44.03, 39.39],
+                [48.03, 30.49],
+                [53.75, 26.71],
+                [60.46, 25.26],
+                [63.34, 27.12],
+                [60.87, 29.86],
+                [61.16, 36.65],
+                [44.03, 39.39]
+              ]
+            ],
+            [
+              [
+                [51.58, 24.12],
+                [55.14, 22.63],
+                [55, 20],
+                [52, 19],
+                [53.11, 16.64],
+                [59.81, 22.23],
+                [56.47, 26.09],
+                [51.58, 24.12]
+              ]
+            ],
+            [
+              [
+                [60.87, 29.86],
+                [61.86, 26.23],
+                [72.11, 21.2],
+                [77.54, 8.07],
+                [80.05, 15.05],
+                [88.56, 23.65],
+                [92.04, 21.66],
+                [98.14, 28.16],
+                [97.82, 25.25],
+                [101.78, 21.14],
+                [105.87, 22.91],
+                [110.28, 20.25],
+                [116.48, 22.94],
+                [121.56, 29.29],
+                [120.24, 35.96],
+                [121.95, 37],
+                [118.11, 38.15],
+                [117.71, 42.61],
+                [106.5, 36.33],
+                [97.52, 41.95],
+                [93.87, 39.29],
+                [102.68, 36.79],
+                [98.42, 31.86],
+                [90.42, 33.08],
+                [89.86, 36.3],
+                [78.74, 34.07],
+                [74.82, 37.02],
+                [66.26, 29.85],
+                [60.87, 29.86]
+              ],
+              [
+                [79.99, 28.76],
+                [88.56, 28.09],
+                [88.01, 26.36],
+                [79.99, 28.76]
+              ]
+            ],
+            [
+              [
+                [67.38, 39.21],
+                [74.92, 37.24],
+                [69.4, 40.8],
+                [67.38, 39.21]
+              ]
+            ],
+            [
+              [
+                [108.69, 18.51],
+                [110.48, 19.17],
+                [109.61, 19.99],
+                [108.69, 18.51]
+              ]
+            ],
+            [
+              [
+                [124.32, 39.91],
+                [128.33, 34.95],
+                [130.42, 42.31],
+                [124.32, 39.91]
+              ]
+            ],
+            [
+              [
+                [79.7, 8.08],
+                [81.66, 6.44],
+                [80.27, 9.78],
+                [79.7, 8.08]
+              ]
+            ],
+            [
+              [
+                [92.21, 21.14],
+                [94.25, 15.96],
+                [97.74, 16.56],
+                [98.23, 8.42],
+                [100.75, 6.5],
+                [99.15, 9.76],
+                [100.98, 13.46],
+                [104.88, 10.53],
+                [107.56, 12.37],
+                [104.81, 17.38],
+                [101.16, 17.46],
+                [98.7, 27.54],
+                [95.14, 26.61],
+                [92.21, 21.14]
+              ]
+            ],
+            [
+              [
+                [118.76, -2.77],
+                [120.46, -5.62],
+                [122.82, -0.91],
+                [120.02, -0.08],
+                [124.9, 0.98],
+                [119.78, 0.23],
+                [118.76, -2.77]
+              ]
+            ],
+            [
+              [
+                [141, -34.02],
+                [149.98, -37.51],
+                [153.34, -29.32],
+                [141, -29],
+                [141, -34.02]
+              ]
+            ],
+            [
+              [
+                [148.32, -5.68],
+                [150.47, -6.28],
+                [152.41, -4.69],
+                [148.32, -5.68]
+              ]
+            ],
+            [
+              [
+                [150.73, -2.74],
+                [152.97, -4.77],
+                [153.01, -4.09],
+                [150.73, -2.74]
+              ]
+            ],
+            [
+              [
+                [138, -16.55],
+                [138, -26],
+                [141, -26],
+                [141, -29],
+                [153.1, -28.36],
+                [142.79, -11.09],
+                [140.84, -17.45],
+                [138, -16.55]
+              ]
+            ],
+            [
+              [
+                [172.72, -34.5],
+                [173.75, -39.29],
+                [176.83, -40.18],
+                [177.93, -38.72],
+                [172.72, -34.5]
+              ]
+            ],
+            [
+              [
+                [163.99, -20.09],
+                [165.26, -21.56],
+                [166.95, -22.09],
+                [163.99, -20.09]
+              ]
+            ],
+            [
+              [
+                [-124.38, 40.45],
+                [-110.32, 23.57],
+                [-114.71, 30.93],
+                [-113.09, 31.23],
+                [-103.97, 18.88],
+                [-92.77, 15.17],
+                [-89.15, 17.82],
+                [-89.22, 15.89],
+                [-86.77, 21.15],
+                [-93.45, 18.44],
+                [-97.78, 22.27],
+                [-97.77, 27.46],
+                [-89.4, 29.09],
+                [-91.17, 32.65],
+                [-103.04, 36.5],
+                [-103.07, 32],
+                [-108.21, 31.33],
+                [-109.05, 37],
+                [-114.04, 37],
+                [-114.62, 34.88],
+                [-120, 39.01],
+                [-120, 42],
+                [-124.38, 40.45]
+              ]
+            ],
+            [
+              [
+                [-95.76, 40.6],
+                [-94.48, 33.65],
+                [-91.18, 33.01],
+                [-89.58, 36.54],
+                [-81.97, 37.54],
+                [-87.11, 37.79],
+                [-87.53, 41.76],
+                [-90.64, 42.51],
+                [-95.76, 40.6]
+              ]
+            ],
+            [
+              [
+                [-88.49, 31.9],
+                [-82.63, 28.88],
+                [-80.92, 25.25],
+                [-82.87, 34.47],
+                [-88.19, 35],
+                [-88.49, 31.9]
+              ]
+            ],
+            [
+              [
+                [-91.65, 31],
+                [-88.09, 34.91],
+                [-90.3, 35],
+                [-91.65, 31]
+              ]
+            ],
+            [
+              [
+                [-90.31, 35.01],
+                [-82.63, 36.06],
+                [-89.56, 36.5],
+                [-90.31, 35.01]
+              ]
+            ],
+            [
+              [
+                [-90.1, 13.75],
+                [-83.62, 9.04],
+                [-83.42, 14.81],
+                [-87.92, 15.86],
+                [-90.1, 13.75]
+              ]
+            ],
+            [
+              [
+                [-84.95, 21.86],
+                [-74.13, 20.19],
+                [-80.03, 22.95],
+                [-84.95, 21.86]
+              ]
+            ],
+            [
+              [
+                [-79.76, 42.52],
+                [-73.9, 40.99],
+                [-73.36, 45.01],
+                [-79.76, 42.52]
+              ]
+            ],
+            [
+              [
+                [-79.49, 39.2],
+                [-75.86, 37.93],
+                [-75.77, 39.72],
+                [-79.49, 39.2]
+              ]
+            ],
+            [
+              [
+                [-74.45, 18.34],
+                [-68.9, 18.4],
+                [-73.15, 19.92],
+                [-74.45, 18.34]
+              ]
+            ],
+            [
+              [
+                [-79.05, 1.63],
+                [-70.32, -3.8],
+                [-70.04, 0.59],
+                [-64.26, 1.48],
+                [-59.8, 8.29],
+                [-74.16, 11.33],
+                [-79.05, 1.63]
+              ]
+            ],
+            [
+              [
+                [-73.68, -37.34],
+                [-71.51, -39.62],
+                [-70.4, -36.08],
+                [-63.39, -40.71],
+                [-58.3, -38.48],
+                [-56.66, -36.9],
+                [-58.38, -34.06],
+                [-53.52, -33.14],
+                [-56.63, -30.23],
+                [-53.84, -27.17],
+                [-54.63, -23.8],
+                [-47.95, -18.49],
+                [-46.06, -12.95],
+                [-49.36, -13.16],
+                [-50.23, -9.84],
+                [-61.61, -8.77],
+                [-58.12, -19.74],
+                [-67.18, -22.82],
+                [-69.07, -18.04],
+                [-73.68, -37.34]
+              ]
+            ]
+          ]
+        }
+      }
+    ]
+  }
+}

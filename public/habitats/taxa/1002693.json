@@ -1,0 +1,72 @@
+{
+  "schemaVersion": 1,
+  "taxid": 1002693,
+  "scientificName": "Callosciurus orestes",
+  "primarySource": "phylacine-1.2",
+  "geometryKind": "expert_polygon",
+  "bbox": [114, 1.6, 117, 6.88],
+  "centroid": [115.57, 4.04],
+  "summary": {
+    "areaKm2": 139332,
+    "bbox": [114, 1.6, 117, 6.88],
+    "centroid": [115.57, 4.04],
+    "realms": ["terrestrial"],
+    "realm": "terrestrial",
+    "iucnStatus": null,
+    "quality": "expert"
+  },
+  "provenance": {
+    "sources": [
+      {
+        "sourceId": "phylacine-1.2",
+        "role": "range",
+        "sourceName": "PHYLACINE 1.2.1 (Current Mammal Ranges)",
+        "shortLabel": "PHYLACINE 1.2",
+        "sourceUrl": "https://github.com/MegaPast2Future/PHYLACINE_1.2/blob/master/Data/Ranges/Current/Callosciurus_orestes.tif",
+        "license": "CC-BY-4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+        "datasetVersion": "1.2.1",
+        "fetchedAt": "2026-12-14",
+        "matchMethod": "exact_binomial",
+        "externalTaxonKey": "Callosciurus_orestes",
+        "matchedName": "Callosciurus orestes",
+        "granularity": "96.5 km Behrmann equal-area grid vectorized to WGS84",
+        "citation": "Faurby, S., Davis, M., Pedersen, R. Ø., Schowanek, S. D., Antonelli, A., & Svenning, J.-C. (2018). PHYLACINE 1.2: The Phylogenetic Atlas of Mammal Macroecology. Ecology, 99(11), 2626. [Callosciurus orestes; key: Callosciurus_orestes]"
+      }
+    ],
+    "method": "96.5 km Behrmann equal-area grid vectorized to WGS84",
+    "updated": "2026-12-14"
+  },
+  "range": {
+    "type": "FeatureCollection",
+    "features": [
+      {
+        "type": "Feature",
+        "properties": {
+          "presence": "native",
+          "origin": "native",
+          "sourceId": "phylacine-1.2",
+          "geometryKind": "expert_polygon"
+        },
+        "geometry": {
+          "type": "Polygon",
+          "coordinates": [
+            [
+              [114, 1.6],
+              [116, 1.6],
+              [116, 3.11],
+              [117, 3.11],
+              [117, 6.88],
+              [116, 6.88],
+              [116, 6.12],
+              [115, 6.12],
+              [115, 4.61],
+              [114, 4.61],
+              [114, 1.6]
+            ]
+          ]
+        }
+      }
+    ]
+  }
+}

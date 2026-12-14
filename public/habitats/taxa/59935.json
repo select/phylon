@@ -1,0 +1,80 @@
+{
+  "schemaVersion": 1,
+  "taxid": 59935,
+  "scientificName": "Phyllotis andium",
+  "primarySource": "phylacine-1.2",
+  "geometryKind": "expert_polygon",
+  "bbox": [-80, -12, -76, -0.65],
+  "centroid": [-78.08, -6.8],
+  "summary": {
+    "areaKm2": 287674,
+    "bbox": [-80, -12, -76, -0.65],
+    "centroid": [-78.08, -6.8],
+    "realms": ["terrestrial"],
+    "realm": "terrestrial",
+    "iucnStatus": null,
+    "quality": "expert"
+  },
+  "provenance": {
+    "sources": [
+      {
+        "sourceId": "phylacine-1.2",
+        "role": "range",
+        "sourceName": "PHYLACINE 1.2.1 (Current Mammal Ranges)",
+        "shortLabel": "PHYLACINE 1.2",
+        "sourceUrl": "https://github.com/MegaPast2Future/PHYLACINE_1.2/blob/master/Data/Ranges/Current/Phyllotis_andium.tif",
+        "license": "CC-BY-4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+        "datasetVersion": "1.2.1",
+        "fetchedAt": "2026-12-14",
+        "matchMethod": "exact_binomial",
+        "externalTaxonKey": "Phyllotis_andium",
+        "matchedName": "Phyllotis andium",
+        "granularity": "96.5 km Behrmann equal-area grid vectorized to WGS84",
+        "citation": "Faurby, S., Davis, M., Pedersen, R. Ø., Schowanek, S. D., Antonelli, A., & Svenning, J.-C. (2018). PHYLACINE 1.2: The Phylogenetic Atlas of Mammal Macroecology. Ecology, 99(11), 2626. [Phyllotis andium; key: Phyllotis_andium]"
+      }
+    ],
+    "method": "96.5 km Behrmann equal-area grid vectorized to WGS84",
+    "updated": "2026-12-14"
+  },
+  "range": {
+    "type": "FeatureCollection",
+    "features": [
+      {
+        "type": "Feature",
+        "properties": {
+          "presence": "native",
+          "origin": "native",
+          "sourceId": "phylacine-1.2",
+          "geometryKind": "expert_polygon"
+        },
+        "geometry": {
+          "type": "Polygon",
+          "coordinates": [
+            [
+              [-80, -7.43],
+              [-79, -7.43],
+              [-79, -9.7],
+              [-78, -9.7],
+              [-78, -11.23],
+              [-77, -11.23],
+              [-77, -12],
+              [-76, -12],
+              [-76, -7.43],
+              [-77, -7.43],
+              [-77, -5.16],
+              [-79, -5.16],
+              [-79, -3.65],
+              [-78, -3.65],
+              [-78, -0.65],
+              [-79, -0.65],
+              [-79, -2.15],
+              [-80, -2.15],
+              [-80, -7.43]
+            ]
+          ]
+        }
+      }
+    ]
+  }
+}

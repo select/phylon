@@ -1,0 +1,78 @@
+{
+  "schemaVersion": 1,
+  "taxid": 218786,
+  "scientificName": "Handleyomys fuscatus",
+  "primarySource": "phylacine-1.2",
+  "geometryKind": "expert_polygon",
+  "bbox": [-78, 1.6, -73, 9.15],
+  "centroid": [-75.61, 5.49],
+  "summary": {
+    "areaKm2": 241437,
+    "bbox": [-78, 1.6, -73, 9.15],
+    "centroid": [-75.61, 5.49],
+    "realms": ["terrestrial"],
+    "realm": "terrestrial",
+    "iucnStatus": null,
+    "quality": "expert"
+  },
+  "provenance": {
+    "sources": [
+      {
+        "sourceId": "phylacine-1.2",
+        "role": "range",
+        "sourceName": "PHYLACINE 1.2.1 (Current Mammal Ranges)",
+        "shortLabel": "PHYLACINE 1.2",
+        "sourceUrl": "https://github.com/MegaPast2Future/PHYLACINE_1.2/blob/master/Data/Ranges/Current/Handleyomys_fuscatus.tif",
+        "license": "CC-BY-4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+        "datasetVersion": "1.2.1",
+        "fetchedAt": "2026-12-14",
+        "matchMethod": "exact_binomial",
+        "externalTaxonKey": "Handleyomys_fuscatus",
+        "matchedName": "Handleyomys fuscatus",
+        "granularity": "96.5 km Behrmann equal-area grid vectorized to WGS84",
+        "citation": "Faurby, S., Davis, M., Pedersen, R. Ø., Schowanek, S. D., Antonelli, A., & Svenning, J.-C. (2018). PHYLACINE 1.2: The Phylogenetic Atlas of Mammal Macroecology. Ecology, 99(11), 2626. [Handleyomys fuscatus; key: Handleyomys_fuscatus]"
+      }
+    ],
+    "method": "96.5 km Behrmann equal-area grid vectorized to WGS84",
+    "updated": "2026-12-14"
+  },
+  "range": {
+    "type": "FeatureCollection",
+    "features": [
+      {
+        "type": "Feature",
+        "properties": {
+          "presence": "native",
+          "origin": "native",
+          "sourceId": "phylacine-1.2",
+          "geometryKind": "expert_polygon"
+        },
+        "geometry": {
+          "type": "Polygon",
+          "coordinates": [
+            [
+              [-78, 1.6],
+              [-76, 1.6],
+              [-76, 2.36],
+              [-75, 2.36],
+              [-75, 4.61],
+              [-74, 4.61],
+              [-74, 7.63],
+              [-73, 7.63],
+              [-73, 9.15],
+              [-75, 9.15],
+              [-75, 7.63],
+              [-76, 7.63],
+              [-76, 8.39],
+              [-77, 8.39],
+              [-77, 3.11],
+              [-78, 3.11],
+              [-78, 1.6]
+            ]
+          ]
+        }
+      }
+    ]
+  }
+}

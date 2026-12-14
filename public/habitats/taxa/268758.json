@@ -1,0 +1,113 @@
+{
+  "schemaVersion": 1,
+  "taxid": 268758,
+  "scientificName": "Nectogale elegans",
+  "primarySource": "phylacine-1.2",
+  "geometryKind": "expert_polygon",
+  "bbox": [85, 24.08, 110, 35.34],
+  "centroid": [101.13, 29.94],
+  "summary": {
+    "areaKm2": 928482,
+    "bbox": [85, 24.08, 110, 35.34],
+    "centroid": [101.13, 29.94],
+    "realms": ["terrestrial"],
+    "realm": "terrestrial",
+    "iucnStatus": null,
+    "quality": "expert"
+  },
+  "provenance": {
+    "sources": [
+      {
+        "sourceId": "phylacine-1.2",
+        "role": "range",
+        "sourceName": "PHYLACINE 1.2.1 (Current Mammal Ranges)",
+        "shortLabel": "PHYLACINE 1.2",
+        "sourceUrl": "https://github.com/MegaPast2Future/PHYLACINE_1.2/blob/master/Data/Ranges/Current/Nectogale_elegans.tif",
+        "license": "CC-BY-4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+        "datasetVersion": "1.2.1",
+        "fetchedAt": "2026-12-14",
+        "matchMethod": "exact_binomial",
+        "externalTaxonKey": "Nectogale_elegans",
+        "matchedName": "Nectogale elegans",
+        "granularity": "96.5 km Behrmann equal-area grid vectorized to WGS84",
+        "citation": "Faurby, S., Davis, M., Pedersen, R. Ø., Schowanek, S. D., Antonelli, A., & Svenning, J.-C. (2018). PHYLACINE 1.2: The Phylogenetic Atlas of Mammal Macroecology. Ecology, 99(11), 2626. [Nectogale elegans; key: Nectogale_elegans]"
+      }
+    ],
+    "method": "96.5 km Behrmann equal-area grid vectorized to WGS84",
+    "updated": "2026-12-14"
+  },
+  "range": {
+    "type": "FeatureCollection",
+    "features": [
+      {
+        "type": "Feature",
+        "properties": {
+          "presence": "native",
+          "origin": "native",
+          "sourceId": "phylacine-1.2",
+          "geometryKind": "expert_polygon"
+        },
+        "geometry": {
+          "type": "MultiPolygon",
+          "coordinates": [
+            [
+              [
+                [85, 27.42],
+                [87, 27.42],
+                [87, 26.57],
+                [89, 26.57],
+                [89, 28.27],
+                [85, 28.27],
+                [85, 27.42]
+              ]
+            ],
+            [
+              [
+                [93, 28.27],
+                [95, 28.27],
+                [95, 29.12],
+                [96, 29.12],
+                [96, 28.27],
+                [97, 28.27],
+                [97, 26.57],
+                [98, 26.57],
+                [98, 24.08],
+                [102, 24.08],
+                [102, 25.74],
+                [103, 25.74],
+                [103, 27.42],
+                [104, 27.42],
+                [104, 29.12],
+                [105, 29.12],
+                [105, 30.86],
+                [106, 30.86],
+                [106, 31.74],
+                [108, 31.74],
+                [108, 32.62],
+                [109, 32.62],
+                [109, 33.52],
+                [110, 33.52],
+                [110, 35.34],
+                [108, 35.34],
+                [108, 34.42],
+                [102, 34.42],
+                [102, 31.74],
+                [101, 31.74],
+                [101, 30.86],
+                [98, 30.86],
+                [98, 32.62],
+                [95, 32.62],
+                [95, 31.74],
+                [94, 31.74],
+                [94, 29.99],
+                [93, 29.99],
+                [93, 28.27]
+              ]
+            ]
+          ]
+        }
+      }
+    ]
+  }
+}

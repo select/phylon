@@ -1,0 +1,98 @@
+{
+  "schemaVersion": 1,
+  "taxid": 1090896,
+  "scientificName": "Mico melanurus",
+  "primarySource": "phylacine-1.2",
+  "geometryKind": "expert_polygon",
+  "bbox": [-66, -20.61, -53, -7.43],
+  "centroid": [-59.94, -15.11],
+  "summary": {
+    "areaKm2": 1169342,
+    "bbox": [-66, -20.61, -53, -7.43],
+    "centroid": [-59.94, -15.11],
+    "realms": ["terrestrial"],
+    "realm": "terrestrial",
+    "iucnStatus": null,
+    "quality": "expert"
+  },
+  "provenance": {
+    "sources": [
+      {
+        "sourceId": "phylacine-1.2",
+        "role": "range",
+        "sourceName": "PHYLACINE 1.2.1 (Current Mammal Ranges)",
+        "shortLabel": "PHYLACINE 1.2",
+        "sourceUrl": "https://github.com/MegaPast2Future/PHYLACINE_1.2/blob/master/Data/Ranges/Current/Mico_melanurus.tif",
+        "license": "CC-BY-4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+        "datasetVersion": "1.2.1",
+        "fetchedAt": "2026-12-14",
+        "matchMethod": "exact_binomial",
+        "externalTaxonKey": "Mico_melanurus",
+        "matchedName": "Mico melanurus",
+        "granularity": "96.5 km Behrmann equal-area grid vectorized to WGS84",
+        "citation": "Faurby, S., Davis, M., Pedersen, R. Ø., Schowanek, S. D., Antonelli, A., & Svenning, J.-C. (2018). PHYLACINE 1.2: The Phylogenetic Atlas of Mammal Macroecology. Ecology, 99(11), 2626. [Mico melanurus; key: Mico_melanurus]"
+      }
+    ],
+    "method": "96.5 km Behrmann equal-area grid vectorized to WGS84",
+    "updated": "2026-12-14"
+  },
+  "range": {
+    "type": "FeatureCollection",
+    "features": [
+      {
+        "type": "Feature",
+        "properties": {
+          "presence": "native",
+          "origin": "native",
+          "sourceId": "phylacine-1.2",
+          "geometryKind": "expert_polygon"
+        },
+        "geometry": {
+          "type": "Polygon",
+          "coordinates": [
+            [
+              [-66, -14.31],
+              [-65, -14.31],
+              [-65, -18.22],
+              [-64, -18.22],
+              [-64, -19.02],
+              [-63, -19.02],
+              [-63, -19.81],
+              [-61, -19.81],
+              [-61, -20.61],
+              [-57, -20.61],
+              [-57, -19.02],
+              [-56, -19.02],
+              [-56, -18.22],
+              [-55, -18.22],
+              [-55, -19.02],
+              [-54, -19.02],
+              [-54, -18.22],
+              [-53, -18.22],
+              [-53, -15.87],
+              [-54, -15.87],
+              [-54, -15.09],
+              [-55, -15.09],
+              [-55, -13.54],
+              [-56, -13.54],
+              [-56, -12.77],
+              [-57, -12.77],
+              [-57, -11.23],
+              [-58, -11.23],
+              [-58, -7.43],
+              [-60, -7.43],
+              [-60, -12],
+              [-62, -12],
+              [-62, -11.23],
+              [-63, -11.23],
+              [-63, -10.47],
+              [-66, -10.47],
+              [-66, -14.31]
+            ]
+          ]
+        }
+      }
+    ]
+  }
+}

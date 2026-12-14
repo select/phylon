@@ -1,0 +1,120 @@
+{
+  "schemaVersion": 1,
+  "taxid": 99837,
+  "scientificName": "Spermophilus dauricus",
+  "primarySource": "phylacine-1.2",
+  "geometryKind": "expert_polygon",
+  "bbox": [109, 34.42, 128, 52.01],
+  "centroid": [118.41, 43.67],
+  "summary": {
+    "areaKm2": 1828828,
+    "bbox": [109, 34.42, 128, 52.01],
+    "centroid": [118.41, 43.67],
+    "realms": ["terrestrial"],
+    "realm": "terrestrial",
+    "iucnStatus": null,
+    "quality": "expert"
+  },
+  "provenance": {
+    "sources": [
+      {
+        "sourceId": "phylacine-1.2",
+        "role": "range",
+        "sourceName": "PHYLACINE 1.2.1 (Current Mammal Ranges)",
+        "shortLabel": "PHYLACINE 1.2",
+        "sourceUrl": "https://github.com/MegaPast2Future/PHYLACINE_1.2/blob/master/Data/Ranges/Current/Spermophilus_dauricus.tif",
+        "license": "CC-BY-4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+        "datasetVersion": "1.2.1",
+        "fetchedAt": "2026-12-14",
+        "matchMethod": "exact_binomial",
+        "externalTaxonKey": "Spermophilus_dauricus",
+        "matchedName": "Spermophilus dauricus",
+        "granularity": "96.5 km Behrmann equal-area grid vectorized to WGS84",
+        "citation": "Faurby, S., Davis, M., Pedersen, R. Ø., Schowanek, S. D., Antonelli, A., & Svenning, J.-C. (2018). PHYLACINE 1.2: The Phylogenetic Atlas of Mammal Macroecology. Ecology, 99(11), 2626. [Spermophilus dauricus; key: Spermophilus_dauricus]"
+      }
+    ],
+    "method": "96.5 km Behrmann equal-area grid vectorized to WGS84",
+    "updated": "2026-12-14"
+  },
+  "range": {
+    "type": "FeatureCollection",
+    "features": [
+      {
+        "type": "Feature",
+        "properties": {
+          "presence": "native",
+          "origin": "native",
+          "sourceId": "phylacine-1.2",
+          "geometryKind": "expert_polygon"
+        },
+        "geometry": {
+          "type": "Polygon",
+          "coordinates": [
+            [
+              [109, 46.27],
+              [111, 46.27],
+              [111, 45.19],
+              [112, 45.19],
+              [112, 44.14],
+              [114, 44.14],
+              [114, 40.09],
+              [112, 40.09],
+              [112, 39.11],
+              [111, 39.11],
+              [111, 35.34],
+              [110, 35.34],
+              [110, 34.42],
+              [116, 34.42],
+              [116, 35.34],
+              [117, 35.34],
+              [117, 36.26],
+              [119, 36.26],
+              [119, 37.2],
+              [120, 37.2],
+              [120, 39.11],
+              [121, 39.11],
+              [121, 38.15],
+              [123, 38.15],
+              [123, 39.11],
+              [124, 39.11],
+              [124, 40.09],
+              [126, 40.09],
+              [126, 41.07],
+              [127, 41.07],
+              [127, 42.08],
+              [128, 42.08],
+              [128, 45.19],
+              [127, 45.19],
+              [127, 46.27],
+              [128, 46.27],
+              [128, 48.48],
+              [127, 48.48],
+              [127, 49.63],
+              [125, 49.63],
+              [125, 48.48],
+              [123, 48.48],
+              [123, 47.36],
+              [121, 47.36],
+              [121, 50.8],
+              [119, 50.8],
+              [119, 52.01],
+              [115, 52.01],
+              [115, 50.8],
+              [114, 50.8],
+              [114, 52.01],
+              [113, 52.01],
+              [113, 50.8],
+              [112, 50.8],
+              [112, 48.48],
+              [110, 48.48],
+              [110, 47.36],
+              [109, 47.36],
+              [109, 46.27]
+            ]
+          ]
+        }
+      }
+    ]
+  }
+}

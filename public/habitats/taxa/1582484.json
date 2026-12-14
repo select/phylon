@@ -1,0 +1,100 @@
+{
+  "schemaVersion": 1,
+  "taxid": 1582484,
+  "scientificName": "Saccostomus mearnsi",
+  "primarySource": "phylacine-1.2",
+  "geometryKind": "expert_polygon",
+  "bbox": [34, -5.91, 47, 7.63],
+  "centroid": [38.6, 0.86],
+  "summary": {
+    "areaKm2": 993436,
+    "bbox": [34, -5.91, 47, 7.63],
+    "centroid": [38.6, 0.86],
+    "realms": ["terrestrial"],
+    "realm": "terrestrial",
+    "iucnStatus": null,
+    "quality": "expert"
+  },
+  "provenance": {
+    "sources": [
+      {
+        "sourceId": "phylacine-1.2",
+        "role": "range",
+        "sourceName": "PHYLACINE 1.2.1 (Current Mammal Ranges)",
+        "shortLabel": "PHYLACINE 1.2",
+        "sourceUrl": "https://github.com/MegaPast2Future/PHYLACINE_1.2/blob/master/Data/Ranges/Current/Saccostomus_mearnsi.tif",
+        "license": "CC-BY-4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+        "datasetVersion": "1.2.1",
+        "fetchedAt": "2026-12-14",
+        "matchMethod": "exact_binomial",
+        "externalTaxonKey": "Saccostomus_mearnsi",
+        "matchedName": "Saccostomus mearnsi",
+        "granularity": "96.5 km Behrmann equal-area grid vectorized to WGS84",
+        "citation": "Faurby, S., Davis, M., Pedersen, R. Ø., Schowanek, S. D., Antonelli, A., & Svenning, J.-C. (2018). PHYLACINE 1.2: The Phylogenetic Atlas of Mammal Macroecology. Ecology, 99(11), 2626. [Saccostomus mearnsi; key: Saccostomus_mearnsi]"
+      }
+    ],
+    "method": "96.5 km Behrmann equal-area grid vectorized to WGS84",
+    "updated": "2026-12-14"
+  },
+  "range": {
+    "type": "FeatureCollection",
+    "features": [
+      {
+        "type": "Feature",
+        "properties": {
+          "presence": "native",
+          "origin": "native",
+          "sourceId": "phylacine-1.2",
+          "geometryKind": "expert_polygon"
+        },
+        "geometry": {
+          "type": "Polygon",
+          "coordinates": [
+            [
+              [34, -0.65],
+              [35, -0.65],
+              [35, -4.41],
+              [36, -4.41],
+              [36, -5.91],
+              [39, -5.91],
+              [39, -5.16],
+              [40, -5.16],
+              [40, -2.15],
+              [39, -2.15],
+              [39, -0.65],
+              [41, -0.65],
+              [41, 0.1],
+              [43, 0.1],
+              [43, 0.85],
+              [45, 0.85],
+              [45, 1.6],
+              [46, 1.6],
+              [46, 2.36],
+              [47, 2.36],
+              [47, 4.61],
+              [46, 4.61],
+              [46, 3.86],
+              [43, 3.86],
+              [43, 3.11],
+              [40, 3.11],
+              [40, 3.86],
+              [39, 3.86],
+              [39, 4.61],
+              [38, 4.61],
+              [38, 6.12],
+              [37, 6.12],
+              [37, 6.88],
+              [36, 6.88],
+              [36, 7.63],
+              [35, 7.63],
+              [35, 4.61],
+              [34, 4.61],
+              [34, -0.65]
+            ]
+          ]
+        }
+      }
+    ]
+  }
+}

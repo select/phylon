@@ -1,0 +1,72 @@
+{
+  "schemaVersion": 1,
+  "taxid": 223568,
+  "scientificName": "Bettongia gaimardi",
+  "primarySource": "phylacine-1.2",
+  "geometryKind": "expert_polygon",
+  "bbox": [145, -43.85, 149, -39.82],
+  "centroid": [147.17, -41.41],
+  "summary": {
+    "areaKm2": 111356,
+    "bbox": [145, -43.85, 149, -39.82],
+    "centroid": [147.17, -41.41],
+    "realms": ["terrestrial"],
+    "realm": "terrestrial",
+    "iucnStatus": null,
+    "quality": "expert"
+  },
+  "provenance": {
+    "sources": [
+      {
+        "sourceId": "phylacine-1.2",
+        "role": "range",
+        "sourceName": "PHYLACINE 1.2.1 (Current Mammal Ranges)",
+        "shortLabel": "PHYLACINE 1.2",
+        "sourceUrl": "https://github.com/MegaPast2Future/PHYLACINE_1.2/blob/master/Data/Ranges/Current/Bettongia_gaimardi.tif",
+        "license": "CC-BY-4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+        "datasetVersion": "1.2.1",
+        "fetchedAt": "2026-12-14",
+        "matchMethod": "exact_binomial",
+        "externalTaxonKey": "Bettongia_gaimardi",
+        "matchedName": "Bettongia gaimardi",
+        "granularity": "96.5 km Behrmann equal-area grid vectorized to WGS84",
+        "citation": "Faurby, S., Davis, M., Pedersen, R. Ø., Schowanek, S. D., Antonelli, A., & Svenning, J.-C. (2018). PHYLACINE 1.2: The Phylogenetic Atlas of Mammal Macroecology. Ecology, 99(11), 2626. [Bettongia gaimardi; key: Bettongia_gaimardi]"
+      }
+    ],
+    "method": "96.5 km Behrmann equal-area grid vectorized to WGS84",
+    "updated": "2026-12-14"
+  },
+  "range": {
+    "type": "FeatureCollection",
+    "features": [
+      {
+        "type": "Feature",
+        "properties": {
+          "presence": "native",
+          "origin": "native",
+          "sourceId": "phylacine-1.2",
+          "geometryKind": "expert_polygon"
+        },
+        "geometry": {
+          "type": "Polygon",
+          "coordinates": [
+            [
+              [145, -41.8],
+              [146, -41.8],
+              [146, -42.82],
+              [147, -42.82],
+              [147, -43.85],
+              [148, -43.85],
+              [148, -42.82],
+              [149, -42.82],
+              [149, -39.82],
+              [145, -39.82],
+              [145, -41.8]
+            ]
+          ]
+        }
+      }
+    ]
+  }
+}

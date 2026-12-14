@@ -1,0 +1,90 @@
+{
+  "schemaVersion": 1,
+  "taxid": 204747,
+  "scientificName": "Arvicanthis ansorgei",
+  "primarySource": "phylacine-1.2",
+  "geometryKind": "expert_polygon",
+  "bbox": [-17, 8.39, 3, 16.86],
+  "centroid": [-7.53, 12.13],
+  "summary": {
+    "areaKm2": 984289,
+    "bbox": [-17, 8.39, 3, 16.86],
+    "centroid": [-7.53, 12.13],
+    "realms": ["terrestrial"],
+    "realm": "terrestrial",
+    "iucnStatus": null,
+    "quality": "expert"
+  },
+  "provenance": {
+    "sources": [
+      {
+        "sourceId": "phylacine-1.2",
+        "role": "range",
+        "sourceName": "PHYLACINE 1.2.1 (Current Mammal Ranges)",
+        "shortLabel": "PHYLACINE 1.2",
+        "sourceUrl": "https://github.com/MegaPast2Future/PHYLACINE_1.2/blob/master/Data/Ranges/Current/Arvicanthis_ansorgei.tif",
+        "license": "CC-BY-4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+        "datasetVersion": "1.2.1",
+        "fetchedAt": "2026-12-14",
+        "matchMethod": "exact_binomial",
+        "externalTaxonKey": "Arvicanthis_ansorgei",
+        "matchedName": "Arvicanthis ansorgei",
+        "granularity": "96.5 km Behrmann equal-area grid vectorized to WGS84",
+        "citation": "Faurby, S., Davis, M., Pedersen, R. Ø., Schowanek, S. D., Antonelli, A., & Svenning, J.-C. (2018). PHYLACINE 1.2: The Phylogenetic Atlas of Mammal Macroecology. Ecology, 99(11), 2626. [Arvicanthis ansorgei; key: Arvicanthis_ansorgei]"
+      }
+    ],
+    "method": "96.5 km Behrmann equal-area grid vectorized to WGS84",
+    "updated": "2026-12-14"
+  },
+  "range": {
+    "type": "FeatureCollection",
+    "features": [
+      {
+        "type": "Feature",
+        "properties": {
+          "presence": "native",
+          "origin": "native",
+          "sourceId": "phylacine-1.2",
+          "geometryKind": "expert_polygon"
+        },
+        "geometry": {
+          "type": "Polygon",
+          "coordinates": [
+            [
+              [-17, 11.44],
+              [-16, 11.44],
+              [-16, 10.68],
+              [-15, 10.68],
+              [-15, 9.15],
+              [-14, 9.15],
+              [-14, 8.39],
+              [-12, 8.39],
+              [-12, 9.15],
+              [-10, 9.15],
+              [-10, 9.91],
+              [-2, 9.91],
+              [-2, 10.68],
+              [3, 10.68],
+              [3, 12.98],
+              [-4, 12.98],
+              [-4, 13.75],
+              [-3, 13.75],
+              [-3, 15.3],
+              [-2, 15.3],
+              [-2, 16.86],
+              [-5, 16.86],
+              [-5, 16.08],
+              [-6, 16.08],
+              [-6, 14.52],
+              [-7, 14.52],
+              [-7, 13.75],
+              [-17, 13.75],
+              [-17, 11.44]
+            ]
+          ]
+        }
+      }
+    ]
+  }
+}

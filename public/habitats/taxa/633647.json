@@ -1,0 +1,82 @@
+{
+  "schemaVersion": 1,
+  "taxid": 633647,
+  "scientificName": "Myotis rosseti",
+  "primarySource": "phylacine-1.2",
+  "geometryKind": "expert_polygon",
+  "bbox": [99, 8.39, 108, 16.86],
+  "centroid": [103.89, 13.22],
+  "summary": {
+    "areaKm2": 658927,
+    "bbox": [99, 8.39, 108, 16.86],
+    "centroid": [103.89, 13.22],
+    "realms": ["terrestrial"],
+    "realm": "terrestrial",
+    "iucnStatus": null,
+    "quality": "expert"
+  },
+  "provenance": {
+    "sources": [
+      {
+        "sourceId": "phylacine-1.2",
+        "role": "range",
+        "sourceName": "PHYLACINE 1.2.1 (Current Mammal Ranges)",
+        "shortLabel": "PHYLACINE 1.2",
+        "sourceUrl": "https://github.com/MegaPast2Future/PHYLACINE_1.2/blob/master/Data/Ranges/Current/Myotis_rosseti.tif",
+        "license": "CC-BY-4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+        "datasetVersion": "1.2.1",
+        "fetchedAt": "2026-12-14",
+        "matchMethod": "exact_binomial",
+        "externalTaxonKey": "Myotis_rosseti",
+        "matchedName": "Myotis rosseti",
+        "granularity": "96.5 km Behrmann equal-area grid vectorized to WGS84",
+        "citation": "Faurby, S., Davis, M., Pedersen, R. Ø., Schowanek, S. D., Antonelli, A., & Svenning, J.-C. (2018). PHYLACINE 1.2: The Phylogenetic Atlas of Mammal Macroecology. Ecology, 99(11), 2626. [Myotis rosseti; key: Myotis_rosseti]"
+      }
+    ],
+    "method": "96.5 km Behrmann equal-area grid vectorized to WGS84",
+    "updated": "2026-12-14"
+  },
+  "range": {
+    "type": "FeatureCollection",
+    "features": [
+      {
+        "type": "Feature",
+        "properties": {
+          "presence": "native",
+          "origin": "native",
+          "sourceId": "phylacine-1.2",
+          "geometryKind": "expert_polygon"
+        },
+        "geometry": {
+          "type": "Polygon",
+          "coordinates": [
+            [
+              [99, 12.21],
+              [102, 12.21],
+              [102, 10.68],
+              [103, 10.68],
+              [103, 9.91],
+              [104, 9.91],
+              [104, 8.39],
+              [106, 8.39],
+              [106, 9.15],
+              [107, 9.15],
+              [107, 9.91],
+              [108, 9.91],
+              [108, 15.3],
+              [107, 15.3],
+              [107, 16.08],
+              [105, 16.08],
+              [105, 16.86],
+              [100, 16.86],
+              [100, 16.08],
+              [99, 16.08],
+              [99, 12.21]
+            ]
+          ]
+        }
+      }
+    ]
+  }
+}

@@ -1,0 +1,84 @@
+{
+  "schemaVersion": 1,
+  "taxid": 42416,
+  "scientificName": "Sigmodon mascotensis",
+  "primarySource": "phylacine-1.2",
+  "geometryKind": "expert_polygon",
+  "bbox": [-106, 15.3, -93, 20.83],
+  "centroid": [-99.91, 17.93],
+  "summary": {
+    "areaKm2": 427003,
+    "bbox": [-106, 15.3, -93, 20.83],
+    "centroid": [-99.91, 17.93],
+    "realms": ["terrestrial"],
+    "realm": "terrestrial",
+    "iucnStatus": null,
+    "quality": "expert"
+  },
+  "provenance": {
+    "sources": [
+      {
+        "sourceId": "phylacine-1.2",
+        "role": "range",
+        "sourceName": "PHYLACINE 1.2.1 (Current Mammal Ranges)",
+        "shortLabel": "PHYLACINE 1.2",
+        "sourceUrl": "https://github.com/MegaPast2Future/PHYLACINE_1.2/blob/master/Data/Ranges/Current/Sigmodon_mascotensis.tif",
+        "license": "CC-BY-4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+        "datasetVersion": "1.2.1",
+        "fetchedAt": "2026-12-14",
+        "matchMethod": "exact_binomial",
+        "externalTaxonKey": "Sigmodon_mascotensis",
+        "matchedName": "Sigmodon mascotensis",
+        "granularity": "96.5 km Behrmann equal-area grid vectorized to WGS84",
+        "citation": "Faurby, S., Davis, M., Pedersen, R. Ø., Schowanek, S. D., Antonelli, A., & Svenning, J.-C. (2018). PHYLACINE 1.2: The Phylogenetic Atlas of Mammal Macroecology. Ecology, 99(11), 2626. [Sigmodon mascotensis; key: Sigmodon_mascotensis]"
+      }
+    ],
+    "method": "96.5 km Behrmann equal-area grid vectorized to WGS84",
+    "updated": "2026-12-14"
+  },
+  "range": {
+    "type": "FeatureCollection",
+    "features": [
+      {
+        "type": "Feature",
+        "properties": {
+          "presence": "native",
+          "origin": "native",
+          "sourceId": "phylacine-1.2",
+          "geometryKind": "expert_polygon"
+        },
+        "geometry": {
+          "type": "Polygon",
+          "coordinates": [
+            [
+              [-106, 18.44],
+              [-104, 18.44],
+              [-104, 17.65],
+              [-102, 17.65],
+              [-102, 16.86],
+              [-101, 16.86],
+              [-101, 16.08],
+              [-99, 16.08],
+              [-99, 15.3],
+              [-93, 15.3],
+              [-93, 16.86],
+              [-94, 16.86],
+              [-94, 17.65],
+              [-98, 17.65],
+              [-98, 18.44],
+              [-99, 18.44],
+              [-99, 19.23],
+              [-100, 19.23],
+              [-100, 20.03],
+              [-101, 20.03],
+              [-101, 20.83],
+              [-106, 20.83],
+              [-106, 18.44]
+            ]
+          ]
+        }
+      }
+    ]
+  }
+}

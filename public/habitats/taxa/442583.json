@@ -1,0 +1,104 @@
+{
+  "schemaVersion": 1,
+  "taxid": 442583,
+  "scientificName": "Mammelomys lanosus",
+  "primarySource": "phylacine-1.2",
+  "geometryKind": "expert_polygon",
+  "bbox": [138, -8.18, 148, -2.15],
+  "centroid": [142.98, -5.42],
+  "summary": {
+    "areaKm2": 259626,
+    "bbox": [138, -8.18, 148, -2.15],
+    "centroid": [142.98, -5.42],
+    "realms": ["terrestrial"],
+    "realm": "terrestrial",
+    "iucnStatus": null,
+    "quality": "expert"
+  },
+  "provenance": {
+    "sources": [
+      {
+        "sourceId": "phylacine-1.2",
+        "role": "range",
+        "sourceName": "PHYLACINE 1.2.1 (Current Mammal Ranges)",
+        "shortLabel": "PHYLACINE 1.2",
+        "sourceUrl": "https://github.com/MegaPast2Future/PHYLACINE_1.2/blob/master/Data/Ranges/Current/Mammelomys_lanosus.tif",
+        "license": "CC-BY-4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+        "datasetVersion": "1.2.1",
+        "fetchedAt": "2026-12-14",
+        "matchMethod": "exact_binomial",
+        "externalTaxonKey": "Mammelomys_lanosus",
+        "matchedName": "Mammelomys lanosus",
+        "granularity": "96.5 km Behrmann equal-area grid vectorized to WGS84",
+        "citation": "Faurby, S., Davis, M., Pedersen, R. Ø., Schowanek, S. D., Antonelli, A., & Svenning, J.-C. (2018). PHYLACINE 1.2: The Phylogenetic Atlas of Mammal Macroecology. Ecology, 99(11), 2626. [Mammelomys lanosus; key: Mammelomys_lanosus]"
+      }
+    ],
+    "method": "96.5 km Behrmann equal-area grid vectorized to WGS84",
+    "updated": "2026-12-14"
+  },
+  "range": {
+    "type": "FeatureCollection",
+    "features": [
+      {
+        "type": "Feature",
+        "properties": {
+          "presence": "native",
+          "origin": "native",
+          "sourceId": "phylacine-1.2",
+          "geometryKind": "expert_polygon"
+        },
+        "geometry": {
+          "type": "MultiPolygon",
+          "coordinates": [
+            [
+              [
+                [138, -5.16],
+                [141, -5.16],
+                [141, -5.91],
+                [144, -5.91],
+                [144, -6.67],
+                [145, -6.67],
+                [145, -7.43],
+                [146, -7.43],
+                [146, -8.18],
+                [148, -8.18],
+                [148, -6.67],
+                [147, -6.67],
+                [147, -5.91],
+                [146, -5.91],
+                [146, -5.16],
+                [145, -5.16],
+                [145, -4.41],
+                [141, -4.41],
+                [141, -3.65],
+                [140, -3.65],
+                [140, -2.9],
+                [138, -2.9],
+                [138, -5.16]
+              ]
+            ],
+            [
+              [
+                [140, -2.9],
+                [141, -2.9],
+                [141, -2.15],
+                [140, -2.15],
+                [140, -2.9]
+              ]
+            ],
+            [
+              [
+                [141, -3.65],
+                [143, -3.65],
+                [143, -2.9],
+                [141, -2.9],
+                [141, -3.65]
+              ]
+            ]
+          ]
+        }
+      }
+    ]
+  }
+}

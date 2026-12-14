@@ -1,0 +1,128 @@
+{
+  "schemaVersion": 1,
+  "taxid": 30531,
+  "scientificName": "Axis axis",
+  "primarySource": "phylacine-1.2",
+  "geometryKind": "expert_polygon",
+  "bbox": [70, 5.37, 93, 29.99],
+  "centroid": [79.76, 20.07],
+  "summary": {
+    "areaKm2": 2980769,
+    "bbox": [70, 5.37, 93, 29.99],
+    "centroid": [79.76, 20.07],
+    "realms": ["terrestrial"],
+    "realm": "terrestrial",
+    "iucnStatus": null,
+    "quality": "expert"
+  },
+  "provenance": {
+    "sources": [
+      {
+        "sourceId": "phylacine-1.2",
+        "role": "range",
+        "sourceName": "PHYLACINE 1.2.1 (Current Mammal Ranges)",
+        "shortLabel": "PHYLACINE 1.2",
+        "sourceUrl": "https://github.com/MegaPast2Future/PHYLACINE_1.2/blob/master/Data/Ranges/Current/Axis_axis.tif",
+        "license": "CC-BY-4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+        "datasetVersion": "1.2.1",
+        "fetchedAt": "2026-12-14",
+        "matchMethod": "exact_binomial",
+        "externalTaxonKey": "Axis_axis",
+        "matchedName": "Axis axis",
+        "granularity": "96.5 km Behrmann equal-area grid vectorized to WGS84",
+        "citation": "Faurby, S., Davis, M., Pedersen, R. Ø., Schowanek, S. D., Antonelli, A., & Svenning, J.-C. (2018). PHYLACINE 1.2: The Phylogenetic Atlas of Mammal Macroecology. Ecology, 99(11), 2626. [Axis axis; key: Axis_axis]"
+      }
+    ],
+    "method": "96.5 km Behrmann equal-area grid vectorized to WGS84",
+    "updated": "2026-12-14"
+  },
+  "range": {
+    "type": "FeatureCollection",
+    "features": [
+      {
+        "type": "Feature",
+        "properties": {
+          "presence": "native",
+          "origin": "native",
+          "sourceId": "phylacine-1.2",
+          "geometryKind": "expert_polygon"
+        },
+        "geometry": {
+          "type": "Polygon",
+          "coordinates": [
+            [
+              [70, 20.03],
+              [72, 20.03],
+              [72, 17.65],
+              [73, 17.65],
+              [73, 14.52],
+              [74, 14.52],
+              [74, 12.21],
+              [75, 12.21],
+              [75, 9.91],
+              [76, 9.91],
+              [76, 7.63],
+              [79, 7.63],
+              [79, 6.12],
+              [80, 6.12],
+              [80, 5.37],
+              [82, 5.37],
+              [82, 9.15],
+              [81, 9.15],
+              [81, 9.91],
+              [80, 9.91],
+              [80, 11.44],
+              [81, 11.44],
+              [81, 15.3],
+              [82, 15.3],
+              [82, 16.08],
+              [83, 16.08],
+              [83, 16.86],
+              [84, 16.86],
+              [84, 17.65],
+              [85, 17.65],
+              [85, 18.44],
+              [86, 18.44],
+              [86, 19.23],
+              [87, 19.23],
+              [87, 20.03],
+              [88, 20.03],
+              [88, 20.83],
+              [90, 20.83],
+              [90, 22.45],
+              [89, 22.45],
+              [89, 24.08],
+              [88, 24.08],
+              [88, 25.74],
+              [93, 25.74],
+              [93, 27.42],
+              [85, 27.42],
+              [85, 28.27],
+              [83, 28.27],
+              [83, 29.12],
+              [80, 29.12],
+              [80, 29.99],
+              [77, 29.99],
+              [77, 28.27],
+              [76, 28.27],
+              [76, 27.42],
+              [75, 27.42],
+              [75, 26.57],
+              [74, 26.57],
+              [74, 25.74],
+              [73, 25.74],
+              [73, 24.91],
+              [72, 24.91],
+              [72, 23.26],
+              [71, 23.26],
+              [71, 22.45],
+              [70, 22.45],
+              [70, 20.03]
+            ]
+          ]
+        }
+      }
+    ]
+  }
+}

@@ -1,0 +1,108 @@
+{
+  "schemaVersion": 1,
+  "taxid": 476203,
+  "scientificName": "Thylamys karimii",
+  "primarySource": "phylacine-1.2",
+  "geometryKind": "expert_polygon",
+  "bbox": [-61, -18.22, -38, -6.67],
+  "centroid": [-48.76, -12.53],
+  "summary": {
+    "areaKm2": 1801297,
+    "bbox": [-61, -18.22, -38, -6.67],
+    "centroid": [-48.76, -12.53],
+    "realms": ["terrestrial"],
+    "realm": "terrestrial",
+    "iucnStatus": null,
+    "quality": "expert"
+  },
+  "provenance": {
+    "sources": [
+      {
+        "sourceId": "phylacine-1.2",
+        "role": "range",
+        "sourceName": "PHYLACINE 1.2.1 (Current Mammal Ranges)",
+        "shortLabel": "PHYLACINE 1.2",
+        "sourceUrl": "https://github.com/MegaPast2Future/PHYLACINE_1.2/blob/master/Data/Ranges/Current/Thylamys_karimii.tif",
+        "license": "CC-BY-4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+        "datasetVersion": "1.2.1",
+        "fetchedAt": "2026-12-14",
+        "matchMethod": "exact_binomial",
+        "externalTaxonKey": "Thylamys_karimii",
+        "matchedName": "Thylamys karimii",
+        "granularity": "96.5 km Behrmann equal-area grid vectorized to WGS84",
+        "citation": "Faurby, S., Davis, M., Pedersen, R. Ø., Schowanek, S. D., Antonelli, A., & Svenning, J.-C. (2018). PHYLACINE 1.2: The Phylogenetic Atlas of Mammal Macroecology. Ecology, 99(11), 2626. [Thylamys karimii; key: Thylamys_karimii]"
+      }
+    ],
+    "method": "96.5 km Behrmann equal-area grid vectorized to WGS84",
+    "updated": "2026-12-14"
+  },
+  "range": {
+    "type": "FeatureCollection",
+    "features": [
+      {
+        "type": "Feature",
+        "properties": {
+          "presence": "native",
+          "origin": "native",
+          "sourceId": "phylacine-1.2",
+          "geometryKind": "expert_polygon"
+        },
+        "geometry": {
+          "type": "Polygon",
+          "coordinates": [
+            [
+              [-61, -14.31],
+              [-60, -14.31],
+              [-60, -15.09],
+              [-58, -15.09],
+              [-58, -15.87],
+              [-54, -15.87],
+              [-54, -16.65],
+              [-53, -16.65],
+              [-53, -17.43],
+              [-50, -17.43],
+              [-50, -18.22],
+              [-44, -18.22],
+              [-44, -15.87],
+              [-45, -15.87],
+              [-45, -15.09],
+              [-44, -15.09],
+              [-44, -14.31],
+              [-43, -14.31],
+              [-43, -12.77],
+              [-42, -12.77],
+              [-42, -12],
+              [-40, -12],
+              [-40, -11.23],
+              [-39, -11.23],
+              [-39, -10.47],
+              [-38, -10.47],
+              [-38, -7.43],
+              [-39, -7.43],
+              [-39, -6.67],
+              [-43, -6.67],
+              [-43, -7.43],
+              [-44, -7.43],
+              [-44, -8.18],
+              [-50, -8.18],
+              [-50, -8.94],
+              [-52, -8.94],
+              [-52, -9.7],
+              [-53, -9.7],
+              [-53, -10.47],
+              [-54, -10.47],
+              [-54, -11.23],
+              [-56, -11.23],
+              [-56, -12],
+              [-58, -12],
+              [-58, -11.23],
+              [-61, -11.23],
+              [-61, -14.31]
+            ]
+          ]
+        }
+      }
+    ]
+  }
+}

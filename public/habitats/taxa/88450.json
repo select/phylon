@@ -1,0 +1,127 @@
+{
+  "schemaVersion": 1,
+  "taxid": 88450,
+  "scientificName": "Microtus montanus",
+  "primarySource": "phylacine-1.2",
+  "geometryKind": "expert_polygon",
+  "bbox": [-124, 32.62, -104, 53.24],
+  "centroid": [-114.51, 42.36],
+  "summary": {
+    "areaKm2": 2061046,
+    "bbox": [-124, 32.62, -104, 53.24],
+    "centroid": [-114.51, 42.36],
+    "realms": ["terrestrial"],
+    "realm": "terrestrial",
+    "iucnStatus": null,
+    "quality": "expert"
+  },
+  "provenance": {
+    "sources": [
+      {
+        "sourceId": "phylacine-1.2",
+        "role": "range",
+        "sourceName": "PHYLACINE 1.2.1 (Current Mammal Ranges)",
+        "shortLabel": "PHYLACINE 1.2",
+        "sourceUrl": "https://github.com/MegaPast2Future/PHYLACINE_1.2/blob/master/Data/Ranges/Current/Microtus_montanus.tif",
+        "license": "CC-BY-4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+        "datasetVersion": "1.2.1",
+        "fetchedAt": "2026-12-14",
+        "matchMethod": "exact_binomial",
+        "externalTaxonKey": "Microtus_montanus",
+        "matchedName": "Microtus montanus",
+        "granularity": "96.5 km Behrmann equal-area grid vectorized to WGS84",
+        "citation": "Faurby, S., Davis, M., Pedersen, R. Ø., Schowanek, S. D., Antonelli, A., & Svenning, J.-C. (2018). PHYLACINE 1.2: The Phylogenetic Atlas of Mammal Macroecology. Ecology, 99(11), 2626. [Microtus montanus; key: Microtus_montanus]"
+      }
+    ],
+    "method": "96.5 km Behrmann equal-area grid vectorized to WGS84",
+    "updated": "2026-12-14"
+  },
+  "range": {
+    "type": "FeatureCollection",
+    "features": [
+      {
+        "type": "Feature",
+        "properties": {
+          "presence": "native",
+          "origin": "native",
+          "sourceId": "phylacine-1.2",
+          "geometryKind": "expert_polygon"
+        },
+        "geometry": {
+          "type": "MultiPolygon",
+          "coordinates": [
+            [
+              [
+                [-124, 41.07],
+                [-123, 41.07],
+                [-123, 39.11],
+                [-122, 39.11],
+                [-122, 38.15],
+                [-121, 38.15],
+                [-121, 36.26],
+                [-119, 36.26],
+                [-119, 35.34],
+                [-116, 35.34],
+                [-116, 36.26],
+                [-111, 36.26],
+                [-111, 37.2],
+                [-110, 37.2],
+                [-110, 36.26],
+                [-108, 36.26],
+                [-108, 35.34],
+                [-105, 35.34],
+                [-105, 36.26],
+                [-104, 36.26],
+                [-104, 37.2],
+                [-105, 37.2],
+                [-105, 38.15],
+                [-104, 38.15],
+                [-104, 43.1],
+                [-106, 43.1],
+                [-106, 45.19],
+                [-109, 45.19],
+                [-109, 46.27],
+                [-108, 46.27],
+                [-108, 47.36],
+                [-113, 47.36],
+                [-113, 48.48],
+                [-115, 48.48],
+                [-115, 46.27],
+                [-116, 46.27],
+                [-116, 48.48],
+                [-117, 48.48],
+                [-117, 49.63],
+                [-118, 49.63],
+                [-118, 50.8],
+                [-120, 50.8],
+                [-120, 52.01],
+                [-121, 52.01],
+                [-121, 53.24],
+                [-123, 53.24],
+                [-123, 50.8],
+                [-122, 50.8],
+                [-122, 49.63],
+                [-121, 49.63],
+                [-121, 47.36],
+                [-123, 47.36],
+                [-123, 43.1],
+                [-124, 43.1],
+                [-124, 41.07]
+              ]
+            ],
+            [
+              [
+                [-111, 32.62],
+                [-108, 32.62],
+                [-108, 34.42],
+                [-111, 34.42],
+                [-111, 32.62]
+              ]
+            ]
+          ]
+        }
+      }
+    ]
+  }
+}

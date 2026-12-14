@@ -1,0 +1,116 @@
+{
+  "schemaVersion": 1,
+  "taxid": 99871,
+  "scientificName": "Spermophilopsis leptodactylus",
+  "primarySource": "phylacine-1.2",
+  "geometryKind": "expert_polygon",
+  "bbox": [52, 33.52, 80, 47.36],
+  "centroid": [64.43, 40.59],
+  "summary": {
+    "areaKm2": 1763860,
+    "bbox": [52, 33.52, 80, 47.36],
+    "centroid": [64.43, 40.59],
+    "realms": ["terrestrial"],
+    "realm": "terrestrial",
+    "iucnStatus": null,
+    "quality": "expert"
+  },
+  "provenance": {
+    "sources": [
+      {
+        "sourceId": "phylacine-1.2",
+        "role": "range",
+        "sourceName": "PHYLACINE 1.2.1 (Current Mammal Ranges)",
+        "shortLabel": "PHYLACINE 1.2",
+        "sourceUrl": "https://github.com/MegaPast2Future/PHYLACINE_1.2/blob/master/Data/Ranges/Current/Spermophilopsis_leptodactylus.tif",
+        "license": "CC-BY-4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+        "datasetVersion": "1.2.1",
+        "fetchedAt": "2026-12-14",
+        "matchMethod": "exact_binomial",
+        "externalTaxonKey": "Spermophilopsis_leptodactylus",
+        "matchedName": "Spermophilopsis leptodactylus",
+        "granularity": "96.5 km Behrmann equal-area grid vectorized to WGS84",
+        "citation": "Faurby, S., Davis, M., Pedersen, R. Ø., Schowanek, S. D., Antonelli, A., & Svenning, J.-C. (2018). PHYLACINE 1.2: The Phylogenetic Atlas of Mammal Macroecology. Ecology, 99(11), 2626. [Spermophilopsis leptodactylus; key: Spermophilopsis_leptodactylus]"
+      }
+    ],
+    "method": "96.5 km Behrmann equal-area grid vectorized to WGS84",
+    "updated": "2026-12-14"
+  },
+  "range": {
+    "type": "FeatureCollection",
+    "features": [
+      {
+        "type": "Feature",
+        "properties": {
+          "presence": "native",
+          "origin": "native",
+          "sourceId": "phylacine-1.2",
+          "geometryKind": "expert_polygon"
+        },
+        "geometry": {
+          "type": "Polygon",
+          "coordinates": [
+            [
+              [52, 39.11],
+              [53, 39.11],
+              [53, 36.26],
+              [54, 36.26],
+              [54, 35.34],
+              [55, 35.34],
+              [55, 36.26],
+              [57, 36.26],
+              [57, 35.34],
+              [58, 35.34],
+              [58, 34.42],
+              [61, 34.42],
+              [61, 33.52],
+              [65, 33.52],
+              [65, 34.42],
+              [66, 34.42],
+              [66, 35.34],
+              [69, 35.34],
+              [69, 36.26],
+              [70, 36.26],
+              [70, 38.15],
+              [67, 38.15],
+              [67, 40.09],
+              [69, 40.09],
+              [69, 43.1],
+              [70, 43.1],
+              [70, 42.08],
+              [74, 42.08],
+              [74, 43.1],
+              [76, 43.1],
+              [76, 42.08],
+              [77, 42.08],
+              [77, 43.1],
+              [80, 43.1],
+              [80, 46.27],
+              [78, 46.27],
+              [78, 47.36],
+              [75, 47.36],
+              [75, 46.27],
+              [73, 46.27],
+              [73, 45.19],
+              [64, 45.19],
+              [64, 46.27],
+              [62, 46.27],
+              [62, 45.19],
+              [60, 45.19],
+              [60, 44.14],
+              [58, 44.14],
+              [58, 43.1],
+              [57, 43.1],
+              [57, 42.08],
+              [55, 42.08],
+              [55, 41.07],
+              [52, 41.07],
+              [52, 39.11]
+            ]
+          ]
+        }
+      }
+    ]
+  }
+}

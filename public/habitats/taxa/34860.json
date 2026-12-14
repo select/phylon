@@ -1,0 +1,74 @@
+{
+  "schemaVersion": 1,
+  "taxid": 34860,
+  "scientificName": "Cratogeomys goldmani",
+  "primarySource": "phylacine-1.2",
+  "geometryKind": "expert_polygon",
+  "bbox": [-106, 20.83, -99, 26.57],
+  "centroid": [-101.91, 23.93],
+  "summary": {
+    "areaKm2": 297025,
+    "bbox": [-106, 20.83, -99, 26.57],
+    "centroid": [-101.91, 23.93],
+    "realms": ["terrestrial"],
+    "realm": "terrestrial",
+    "iucnStatus": null,
+    "quality": "expert"
+  },
+  "provenance": {
+    "sources": [
+      {
+        "sourceId": "phylacine-1.2",
+        "role": "range",
+        "sourceName": "PHYLACINE 1.2.1 (Current Mammal Ranges)",
+        "shortLabel": "PHYLACINE 1.2",
+        "sourceUrl": "https://github.com/MegaPast2Future/PHYLACINE_1.2/blob/master/Data/Ranges/Current/Cratogeomys_goldmani.tif",
+        "license": "CC-BY-4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+        "datasetVersion": "1.2.1",
+        "fetchedAt": "2026-12-14",
+        "matchMethod": "exact_binomial",
+        "externalTaxonKey": "Cratogeomys_goldmani",
+        "matchedName": "Cratogeomys goldmani",
+        "granularity": "96.5 km Behrmann equal-area grid vectorized to WGS84",
+        "citation": "Faurby, S., Davis, M., Pedersen, R. Ø., Schowanek, S. D., Antonelli, A., & Svenning, J.-C. (2018). PHYLACINE 1.2: The Phylogenetic Atlas of Mammal Macroecology. Ecology, 99(11), 2626. [Cratogeomys goldmani; key: Cratogeomys_goldmani]"
+      }
+    ],
+    "method": "96.5 km Behrmann equal-area grid vectorized to WGS84",
+    "updated": "2026-12-14"
+  },
+  "range": {
+    "type": "FeatureCollection",
+    "features": [
+      {
+        "type": "Feature",
+        "properties": {
+          "presence": "native",
+          "origin": "native",
+          "sourceId": "phylacine-1.2",
+          "geometryKind": "expert_polygon"
+        },
+        "geometry": {
+          "type": "Polygon",
+          "coordinates": [
+            [
+              [-106, 24.91],
+              [-105, 24.91],
+              [-105, 24.08],
+              [-104, 24.08],
+              [-104, 22.45],
+              [-102, 22.45],
+              [-102, 20.83],
+              [-99, 20.83],
+              [-99, 25.74],
+              [-103, 25.74],
+              [-103, 26.57],
+              [-106, 26.57],
+              [-106, 24.91]
+            ]
+          ]
+        }
+      }
+    ]
+  }
+}

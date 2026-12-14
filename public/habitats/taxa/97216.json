@@ -1,0 +1,70 @@
+{
+  "schemaVersion": 1,
+  "taxid": 97216,
+  "scientificName": "Peromyscus polius",
+  "primarySource": "phylacine-1.2",
+  "geometryKind": "expert_polygon",
+  "bbox": [-109, 27.42, -106, 30.86],
+  "centroid": [-107.5, 28.99],
+  "summary": {
+    "areaKm2": 83589,
+    "bbox": [-109, 27.42, -106, 30.86],
+    "centroid": [-107.5, 28.99],
+    "realms": ["terrestrial"],
+    "realm": "terrestrial",
+    "iucnStatus": null,
+    "quality": "expert"
+  },
+  "provenance": {
+    "sources": [
+      {
+        "sourceId": "phylacine-1.2",
+        "role": "range",
+        "sourceName": "PHYLACINE 1.2.1 (Current Mammal Ranges)",
+        "shortLabel": "PHYLACINE 1.2",
+        "sourceUrl": "https://github.com/MegaPast2Future/PHYLACINE_1.2/blob/master/Data/Ranges/Current/Peromyscus_polius.tif",
+        "license": "CC-BY-4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+        "datasetVersion": "1.2.1",
+        "fetchedAt": "2026-12-14",
+        "matchMethod": "exact_binomial",
+        "externalTaxonKey": "Peromyscus_polius",
+        "matchedName": "Peromyscus polius",
+        "granularity": "96.5 km Behrmann equal-area grid vectorized to WGS84",
+        "citation": "Faurby, S., Davis, M., Pedersen, R. Ø., Schowanek, S. D., Antonelli, A., & Svenning, J.-C. (2018). PHYLACINE 1.2: The Phylogenetic Atlas of Mammal Macroecology. Ecology, 99(11), 2626. [Peromyscus polius; key: Peromyscus_polius]"
+      }
+    ],
+    "method": "96.5 km Behrmann equal-area grid vectorized to WGS84",
+    "updated": "2026-12-14"
+  },
+  "range": {
+    "type": "FeatureCollection",
+    "features": [
+      {
+        "type": "Feature",
+        "properties": {
+          "presence": "native",
+          "origin": "native",
+          "sourceId": "phylacine-1.2",
+          "geometryKind": "expert_polygon"
+        },
+        "geometry": {
+          "type": "Polygon",
+          "coordinates": [
+            [
+              [-109, 28.27],
+              [-108, 28.27],
+              [-108, 27.42],
+              [-106, 27.42],
+              [-106, 29.99],
+              [-108, 29.99],
+              [-108, 30.86],
+              [-109, 30.86],
+              [-109, 28.27]
+            ]
+          ]
+        }
+      }
+    ]
+  }
+}

@@ -1,0 +1,97 @@
+{
+  "schemaVersion": 1,
+  "taxid": 209855,
+  "scientificName": "Hylomyscus parvus",
+  "primarySource": "phylacine-1.2",
+  "geometryKind": "expert_polygon",
+  "bbox": [8, -0.65, 26, 6.88],
+  "centroid": [14.05, 3.16],
+  "summary": {
+    "areaKm2": 743094,
+    "bbox": [8, -0.65, 26, 6.88],
+    "centroid": [14.05, 3.16],
+    "realms": ["terrestrial"],
+    "realm": "terrestrial",
+    "iucnStatus": null,
+    "quality": "expert"
+  },
+  "provenance": {
+    "sources": [
+      {
+        "sourceId": "phylacine-1.2",
+        "role": "range",
+        "sourceName": "PHYLACINE 1.2.1 (Current Mammal Ranges)",
+        "shortLabel": "PHYLACINE 1.2",
+        "sourceUrl": "https://github.com/MegaPast2Future/PHYLACINE_1.2/blob/master/Data/Ranges/Current/Hylomyscus_parvus.tif",
+        "license": "CC-BY-4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+        "datasetVersion": "1.2.1",
+        "fetchedAt": "2026-12-14",
+        "matchMethod": "exact_binomial",
+        "externalTaxonKey": "Hylomyscus_parvus",
+        "matchedName": "Hylomyscus parvus",
+        "granularity": "96.5 km Behrmann equal-area grid vectorized to WGS84",
+        "citation": "Faurby, S., Davis, M., Pedersen, R. Ø., Schowanek, S. D., Antonelli, A., & Svenning, J.-C. (2018). PHYLACINE 1.2: The Phylogenetic Atlas of Mammal Macroecology. Ecology, 99(11), 2626. [Hylomyscus parvus; key: Hylomyscus_parvus]"
+      }
+    ],
+    "method": "96.5 km Behrmann equal-area grid vectorized to WGS84",
+    "updated": "2026-12-14"
+  },
+  "range": {
+    "type": "FeatureCollection",
+    "features": [
+      {
+        "type": "Feature",
+        "properties": {
+          "presence": "native",
+          "origin": "native",
+          "sourceId": "phylacine-1.2",
+          "geometryKind": "expert_polygon"
+        },
+        "geometry": {
+          "type": "MultiPolygon",
+          "coordinates": [
+            [
+              [
+                [8, 4.61],
+                [10, 4.61],
+                [10, 2.36],
+                [11, 2.36],
+                [11, 0.1],
+                [12, 0.1],
+                [12, -0.65],
+                [17, -0.65],
+                [17, 0.1],
+                [18, 0.1],
+                [18, 1.6],
+                [19, 1.6],
+                [19, 5.37],
+                [17, 5.37],
+                [17, 6.12],
+                [11, 6.12],
+                [11, 6.88],
+                [9, 6.88],
+                [9, 6.12],
+                [8, 6.12],
+                [8, 4.61]
+              ]
+            ],
+            [
+              [
+                [24, 0.1],
+                [25, 0.1],
+                [25, 0.85],
+                [26, 0.85],
+                [26, 1.6],
+                [25, 1.6],
+                [25, 2.36],
+                [24, 2.36],
+                [24, 0.1]
+              ]
+            ]
+          ]
+        }
+      }
+    ]
+  }
+}

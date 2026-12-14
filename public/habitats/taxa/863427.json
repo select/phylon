@@ -1,0 +1,79 @@
+{
+  "schemaVersion": 1,
+  "taxid": 863427,
+  "scientificName": "Rhipidomys cariri",
+  "primarySource": "phylacine-1.2",
+  "geometryKind": "expert_polygon",
+  "bbox": [-40, -8.18, -38, -3.65],
+  "centroid": [-39.17, -7.3],
+  "summary": {
+    "areaKm2": 37212,
+    "bbox": [-40, -8.18, -38, -3.65],
+    "centroid": [-39.17, -7.3],
+    "realms": ["terrestrial"],
+    "realm": "terrestrial",
+    "iucnStatus": null,
+    "quality": "expert"
+  },
+  "provenance": {
+    "sources": [
+      {
+        "sourceId": "phylacine-1.2",
+        "role": "range",
+        "sourceName": "PHYLACINE 1.2.1 (Current Mammal Ranges)",
+        "shortLabel": "PHYLACINE 1.2",
+        "sourceUrl": "https://github.com/MegaPast2Future/PHYLACINE_1.2/blob/master/Data/Ranges/Current/Rhipidomys_cariri.tif",
+        "license": "CC-BY-4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+        "datasetVersion": "1.2.1",
+        "fetchedAt": "2026-12-14",
+        "matchMethod": "exact_binomial",
+        "externalTaxonKey": "Rhipidomys_cariri",
+        "matchedName": "Rhipidomys cariri",
+        "granularity": "96.5 km Behrmann equal-area grid vectorized to WGS84",
+        "citation": "Faurby, S., Davis, M., Pedersen, R. Ø., Schowanek, S. D., Antonelli, A., & Svenning, J.-C. (2018). PHYLACINE 1.2: The Phylogenetic Atlas of Mammal Macroecology. Ecology, 99(11), 2626. [Rhipidomys cariri; key: Rhipidomys_cariri]"
+      }
+    ],
+    "method": "96.5 km Behrmann equal-area grid vectorized to WGS84",
+    "updated": "2026-12-14"
+  },
+  "range": {
+    "type": "FeatureCollection",
+    "features": [
+      {
+        "type": "Feature",
+        "properties": {
+          "presence": "native",
+          "origin": "native",
+          "sourceId": "phylacine-1.2",
+          "geometryKind": "expert_polygon"
+        },
+        "geometry": {
+          "type": "MultiPolygon",
+          "coordinates": [
+            [
+              [
+                [-40, -8.18],
+                [-39, -8.18],
+                [-39, -7.43],
+                [-38, -7.43],
+                [-38, -6.67],
+                [-40, -6.67],
+                [-40, -8.18]
+              ]
+            ],
+            [
+              [
+                [-39, -4.41],
+                [-38, -4.41],
+                [-38, -3.65],
+                [-39, -3.65],
+                [-39, -4.41]
+              ]
+            ]
+          ]
+        }
+      }
+    ]
+  }
+}

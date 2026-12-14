@@ -1,0 +1,122 @@
+{
+  "schemaVersion": 1,
+  "taxid": 126294,
+  "scientificName": "Marmosa lepida",
+  "primarySource": "phylacine-1.2",
+  "geometryKind": "expert_polygon",
+  "bbox": [-78, -17.43, -51, 6.12],
+  "centroid": [-66.12, -2.95],
+  "summary": {
+    "areaKm2": 4641742,
+    "bbox": [-78, -17.43, -51, 6.12],
+    "centroid": [-66.12, -2.95],
+    "realms": ["terrestrial"],
+    "realm": "terrestrial",
+    "iucnStatus": null,
+    "quality": "expert"
+  },
+  "provenance": {
+    "sources": [
+      {
+        "sourceId": "phylacine-1.2",
+        "role": "range",
+        "sourceName": "PHYLACINE 1.2.1 (Current Mammal Ranges)",
+        "shortLabel": "PHYLACINE 1.2",
+        "sourceUrl": "https://github.com/MegaPast2Future/PHYLACINE_1.2/blob/master/Data/Ranges/Current/Marmosa_lepida.tif",
+        "license": "CC-BY-4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+        "datasetVersion": "1.2.1",
+        "fetchedAt": "2026-12-14",
+        "matchMethod": "exact_binomial",
+        "externalTaxonKey": "Marmosa_lepida",
+        "matchedName": "Marmosa lepida",
+        "granularity": "96.5 km Behrmann equal-area grid vectorized to WGS84",
+        "citation": "Faurby, S., Davis, M., Pedersen, R. Ø., Schowanek, S. D., Antonelli, A., & Svenning, J.-C. (2018). PHYLACINE 1.2: The Phylogenetic Atlas of Mammal Macroecology. Ecology, 99(11), 2626. [Marmosa lepida; key: Marmosa_lepida]"
+      }
+    ],
+    "method": "96.5 km Behrmann equal-area grid vectorized to WGS84",
+    "updated": "2026-12-14"
+  },
+  "range": {
+    "type": "FeatureCollection",
+    "features": [
+      {
+        "type": "Feature",
+        "properties": {
+          "presence": "native",
+          "origin": "native",
+          "sourceId": "phylacine-1.2",
+          "geometryKind": "expert_polygon"
+        },
+        "geometry": {
+          "type": "Polygon",
+          "coordinates": [
+            [
+              [-78, -5.91],
+              [-77, -5.91],
+              [-77, -8.18],
+              [-76, -8.18],
+              [-76, -9.7],
+              [-75, -9.7],
+              [-75, -10.47],
+              [-74, -10.47],
+              [-74, -11.23],
+              [-73, -11.23],
+              [-73, -12.77],
+              [-71, -12.77],
+              [-71, -13.54],
+              [-70, -13.54],
+              [-70, -14.31],
+              [-69, -14.31],
+              [-69, -15.09],
+              [-67, -15.09],
+              [-67, -15.87],
+              [-66, -15.87],
+              [-66, -16.65],
+              [-65, -16.65],
+              [-65, -17.43],
+              [-62, -17.43],
+              [-62, -12],
+              [-63, -12],
+              [-63, -10.47],
+              [-64, -10.47],
+              [-64, -7.43],
+              [-63, -7.43],
+              [-63, -5.91],
+              [-62, -5.91],
+              [-62, -5.16],
+              [-60, -5.16],
+              [-60, -4.41],
+              [-58, -4.41],
+              [-58, -3.65],
+              [-56, -3.65],
+              [-56, -2.9],
+              [-55, -2.9],
+              [-55, -2.15],
+              [-54, -2.15],
+              [-54, -1.4],
+              [-53, -1.4],
+              [-53, -0.65],
+              [-52, -0.65],
+              [-52, 3.11],
+              [-51, 3.11],
+              [-51, 4.61],
+              [-52, 4.61],
+              [-52, 6.12],
+              [-63, 6.12],
+              [-63, 5.37],
+              [-74, 5.37],
+              [-74, 4.61],
+              [-75, 4.61],
+              [-75, 3.86],
+              [-76, 3.86],
+              [-76, 1.6],
+              [-78, 1.6],
+              [-78, -5.91]
+            ]
+          ]
+        }
+      }
+    ]
+  }
+}

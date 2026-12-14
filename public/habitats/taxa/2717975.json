@@ -1,0 +1,86 @@
+{
+  "schemaVersion": 1,
+  "taxid": 2717975,
+  "scientificName": "Chalinolobus dwyeri",
+  "primarySource": "phylacine-1.2",
+  "geometryKind": "expert_polygon",
+  "bbox": [147, -36.01, 154, -21.42],
+  "centroid": [150.42, -28.36],
+  "summary": {
+    "areaKm2": 788856,
+    "bbox": [147, -36.01, 154, -21.42],
+    "centroid": [150.42, -28.36],
+    "realms": ["terrestrial"],
+    "realm": "terrestrial",
+    "iucnStatus": null,
+    "quality": "expert"
+  },
+  "provenance": {
+    "sources": [
+      {
+        "sourceId": "phylacine-1.2",
+        "role": "range",
+        "sourceName": "PHYLACINE 1.2.1 (Current Mammal Ranges)",
+        "shortLabel": "PHYLACINE 1.2",
+        "sourceUrl": "https://github.com/MegaPast2Future/PHYLACINE_1.2/blob/master/Data/Ranges/Current/Chalinolobus_dwyeri.tif",
+        "license": "CC-BY-4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+        "datasetVersion": "1.2.1",
+        "fetchedAt": "2026-12-14",
+        "matchMethod": "exact_binomial",
+        "externalTaxonKey": "Chalinolobus_dwyeri",
+        "matchedName": "Chalinolobus dwyeri",
+        "granularity": "96.5 km Behrmann equal-area grid vectorized to WGS84",
+        "citation": "Faurby, S., Davis, M., Pedersen, R. Ø., Schowanek, S. D., Antonelli, A., & Svenning, J.-C. (2018). PHYLACINE 1.2: The Phylogenetic Atlas of Mammal Macroecology. Ecology, 99(11), 2626. [Chalinolobus dwyeri; key: Chalinolobus_dwyeri]"
+      }
+    ],
+    "method": "96.5 km Behrmann equal-area grid vectorized to WGS84",
+    "updated": "2026-12-14"
+  },
+  "range": {
+    "type": "FeatureCollection",
+    "features": [
+      {
+        "type": "Feature",
+        "properties": {
+          "presence": "native",
+          "origin": "native",
+          "sourceId": "phylacine-1.2",
+          "geometryKind": "expert_polygon"
+        },
+        "geometry": {
+          "type": "Polygon",
+          "coordinates": [
+            [
+              [147, -28.03],
+              [148, -28.03],
+              [148, -34.17],
+              [149, -34.17],
+              [149, -36.01],
+              [151, -36.01],
+              [151, -34.17],
+              [152, -34.17],
+              [152, -33.27],
+              [153, -33.27],
+              [153, -31.49],
+              [154, -31.49],
+              [154, -25.51],
+              [153, -25.51],
+              [153, -23.86],
+              [152, -23.86],
+              [152, -23.04],
+              [151, -23.04],
+              [151, -21.42],
+              [149, -21.42],
+              [149, -22.22],
+              [148, -22.22],
+              [148, -23.04],
+              [147, -23.04],
+              [147, -28.03]
+            ]
+          ]
+        }
+      }
+    ]
+  }
+}

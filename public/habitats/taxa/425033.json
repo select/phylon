@@ -1,0 +1,124 @@
+{
+  "schemaVersion": 1,
+  "taxid": 425033,
+  "scientificName": "Niviventer eha",
+  "primarySource": "phylacine-1.2",
+  "geometryKind": "expert_polygon",
+  "bbox": [83, 21.64, 105, 29.99],
+  "centroid": [97.06, 27.45],
+  "summary": {
+    "areaKm2": 473985,
+    "bbox": [83, 21.64, 105, 29.99],
+    "centroid": [97.06, 27.45],
+    "realms": ["terrestrial"],
+    "realm": "terrestrial",
+    "iucnStatus": null,
+    "quality": "expert"
+  },
+  "provenance": {
+    "sources": [
+      {
+        "sourceId": "phylacine-1.2",
+        "role": "range",
+        "sourceName": "PHYLACINE 1.2.1 (Current Mammal Ranges)",
+        "shortLabel": "PHYLACINE 1.2",
+        "sourceUrl": "https://github.com/MegaPast2Future/PHYLACINE_1.2/blob/master/Data/Ranges/Current/Niviventer_eha.tif",
+        "license": "CC-BY-4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+        "datasetVersion": "1.2.1",
+        "fetchedAt": "2026-12-14",
+        "matchMethod": "exact_binomial",
+        "externalTaxonKey": "Niviventer_eha",
+        "matchedName": "Niviventer eha",
+        "granularity": "96.5 km Behrmann equal-area grid vectorized to WGS84",
+        "citation": "Faurby, S., Davis, M., Pedersen, R. Ø., Schowanek, S. D., Antonelli, A., & Svenning, J.-C. (2018). PHYLACINE 1.2: The Phylogenetic Atlas of Mammal Macroecology. Ecology, 99(11), 2626. [Niviventer eha; key: Niviventer_eha]"
+      }
+    ],
+    "method": "96.5 km Behrmann equal-area grid vectorized to WGS84",
+    "updated": "2026-12-14"
+  },
+  "range": {
+    "type": "FeatureCollection",
+    "features": [
+      {
+        "type": "Feature",
+        "properties": {
+          "presence": "native",
+          "origin": "native",
+          "sourceId": "phylacine-1.2",
+          "geometryKind": "expert_polygon"
+        },
+        "geometry": {
+          "type": "MultiPolygon",
+          "coordinates": [
+            [
+              [
+                [83, 27.42],
+                [84, 27.42],
+                [84, 26.57],
+                [88, 26.57],
+                [88, 25.74],
+                [89, 25.74],
+                [89, 26.57],
+                [90, 26.57],
+                [90, 28.27],
+                [87, 28.27],
+                [87, 29.12],
+                [84, 29.12],
+                [84, 29.99],
+                [83, 29.99],
+                [83, 27.42]
+              ]
+            ],
+            [
+              [
+                [93, 28.27],
+                [95, 28.27],
+                [95, 26.57],
+                [97, 26.57],
+                [97, 24.08],
+                [99, 24.08],
+                [99, 24.91],
+                [100, 24.91],
+                [100, 28.27],
+                [99, 28.27],
+                [99, 29.12],
+                [97, 29.12],
+                [97, 29.99],
+                [93, 29.99],
+                [93, 28.27]
+              ]
+            ],
+            [
+              [
+                [99, 21.64],
+                [100, 21.64],
+                [100, 23.26],
+                [99, 23.26],
+                [99, 21.64]
+              ]
+            ],
+            [
+              [
+                [100, 23.26],
+                [101, 23.26],
+                [101, 24.08],
+                [100, 24.08],
+                [100, 23.26]
+              ]
+            ],
+            [
+              [
+                [104, 24.08],
+                [105, 24.08],
+                [105, 24.91],
+                [104, 24.91],
+                [104, 24.08]
+              ]
+            ]
+          ]
+        }
+      }
+    ]
+  }
+}

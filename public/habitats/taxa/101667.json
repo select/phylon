@@ -1,0 +1,141 @@
+{
+  "schemaVersion": 1,
+  "taxid": 101667,
+  "scientificName": "Idiurus macrotis",
+  "primarySource": "phylacine-1.2",
+  "geometryKind": "expert_polygon",
+  "bbox": [-9, -3.65, 30, 9.15],
+  "centroid": [26.87, 0.37],
+  "summary": {
+    "areaKm2": 1095364,
+    "bbox": [-9, -3.65, 30, 9.15],
+    "centroid": [26.87, 0.37],
+    "realms": ["terrestrial"],
+    "realm": "terrestrial",
+    "iucnStatus": null,
+    "quality": "expert"
+  },
+  "provenance": {
+    "sources": [
+      {
+        "sourceId": "phylacine-1.2",
+        "role": "range",
+        "sourceName": "PHYLACINE 1.2.1 (Current Mammal Ranges)",
+        "shortLabel": "PHYLACINE 1.2",
+        "sourceUrl": "https://github.com/MegaPast2Future/PHYLACINE_1.2/blob/master/Data/Ranges/Current/Idiurus_macrotis.tif",
+        "license": "CC-BY-4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+        "datasetVersion": "1.2.1",
+        "fetchedAt": "2026-12-14",
+        "matchMethod": "exact_binomial",
+        "externalTaxonKey": "Idiurus_macrotis",
+        "matchedName": "Idiurus macrotis",
+        "granularity": "96.5 km Behrmann equal-area grid vectorized to WGS84",
+        "citation": "Faurby, S., Davis, M., Pedersen, R. Ø., Schowanek, S. D., Antonelli, A., & Svenning, J.-C. (2018). PHYLACINE 1.2: The Phylogenetic Atlas of Mammal Macroecology. Ecology, 99(11), 2626. [Idiurus macrotis; key: Idiurus_macrotis]"
+      }
+    ],
+    "method": "96.5 km Behrmann equal-area grid vectorized to WGS84",
+    "updated": "2026-12-14"
+  },
+  "range": {
+    "type": "FeatureCollection",
+    "features": [
+      {
+        "type": "Feature",
+        "properties": {
+          "presence": "native",
+          "origin": "native",
+          "sourceId": "phylacine-1.2",
+          "geometryKind": "expert_polygon"
+        },
+        "geometry": {
+          "type": "MultiPolygon",
+          "coordinates": [
+            [
+              [
+                [-9, 5.37],
+                [-8, 5.37],
+                [-8, 4.61],
+                [-5, 4.61],
+                [-5, 5.37],
+                [-4, 5.37],
+                [-4, 4.61],
+                [0, 4.61],
+                [0, 7.63],
+                [-1, 7.63],
+                [-1, 8.39],
+                [-2, 8.39],
+                [-2, 9.15],
+                [-3, 9.15],
+                [-3, 8.39],
+                [-4, 8.39],
+                [-4, 7.63],
+                [-6, 7.63],
+                [-6, 8.39],
+                [-8, 8.39],
+                [-8, 7.63],
+                [-9, 7.63],
+                [-9, 5.37]
+              ]
+            ],
+            [
+              [
+                [6, 4.61],
+                [10, 4.61],
+                [10, 5.37],
+                [11, 5.37],
+                [11, 7.63],
+                [9, 7.63],
+                [9, 6.88],
+                [8, 6.88],
+                [8, 6.12],
+                [6, 6.12],
+                [6, 4.61]
+              ]
+            ],
+            [
+              [
+                [9, 0.85],
+                [11, 0.85],
+                [11, 1.6],
+                [12, 1.6],
+                [12, 2.36],
+                [13, 2.36],
+                [13, 5.37],
+                [11, 5.37],
+                [11, 4.61],
+                [10, 4.61],
+                [10, 3.86],
+                [9, 3.86],
+                [9, 0.85]
+              ]
+            ],
+            [
+              [
+                [23, 2.36],
+                [24, 2.36],
+                [24, 0.1],
+                [25, 0.1],
+                [25, -1.4],
+                [26, -1.4],
+                [26, -3.65],
+                [29, -3.65],
+                [29, -2.15],
+                [30, -2.15],
+                [30, 1.6],
+                [29, 1.6],
+                [29, 2.36],
+                [28, 2.36],
+                [28, 3.11],
+                [27, 3.11],
+                [27, 3.86],
+                [23, 3.86],
+                [23, 2.36]
+              ]
+            ]
+          ]
+        }
+      }
+    ]
+  }
+}

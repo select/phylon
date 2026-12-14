@@ -1,0 +1,128 @@
+{
+  "schemaVersion": 1,
+  "taxid": 269655,
+  "scientificName": "Microtus guentheri",
+  "primarySource": "phylacine-1.2",
+  "geometryKind": "expert_polygon",
+  "bbox": [20, 30.86, 42, 43.1],
+  "centroid": [31.45, 38.38],
+  "summary": {
+    "areaKm2": 1104643,
+    "bbox": [20, 30.86, 42, 43.1],
+    "centroid": [31.45, 38.38],
+    "realms": ["terrestrial"],
+    "realm": "terrestrial",
+    "iucnStatus": null,
+    "quality": "expert"
+  },
+  "provenance": {
+    "sources": [
+      {
+        "sourceId": "phylacine-1.2",
+        "role": "range",
+        "sourceName": "PHYLACINE 1.2.1 (Current Mammal Ranges)",
+        "shortLabel": "PHYLACINE 1.2",
+        "sourceUrl": "https://github.com/MegaPast2Future/PHYLACINE_1.2/blob/master/Data/Ranges/Current/Microtus_guentheri.tif",
+        "license": "CC-BY-4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+        "datasetVersion": "1.2.1",
+        "fetchedAt": "2026-12-14",
+        "matchMethod": "exact_binomial",
+        "externalTaxonKey": "Microtus_guentheri",
+        "matchedName": "Microtus guentheri",
+        "granularity": "96.5 km Behrmann equal-area grid vectorized to WGS84",
+        "citation": "Faurby, S., Davis, M., Pedersen, R. Ø., Schowanek, S. D., Antonelli, A., & Svenning, J.-C. (2018). PHYLACINE 1.2: The Phylogenetic Atlas of Mammal Macroecology. Ecology, 99(11), 2626. [Microtus guentheri; key: Microtus_guentheri]"
+      }
+    ],
+    "method": "96.5 km Behrmann equal-area grid vectorized to WGS84",
+    "updated": "2026-12-14"
+  },
+  "range": {
+    "type": "FeatureCollection",
+    "features": [
+      {
+        "type": "Feature",
+        "properties": {
+          "presence": "native",
+          "origin": "native",
+          "sourceId": "phylacine-1.2",
+          "geometryKind": "expert_polygon"
+        },
+        "geometry": {
+          "type": "MultiPolygon",
+          "coordinates": [
+            [
+              [
+                [20, 31.74],
+                [23, 31.74],
+                [23, 33.52],
+                [21, 33.52],
+                [21, 32.62],
+                [20, 32.62],
+                [20, 31.74]
+              ]
+            ],
+            [
+              [
+                [21, 38.15],
+                [22, 38.15],
+                [22, 37.2],
+                [25, 37.2],
+                [25, 38.15],
+                [26, 38.15],
+                [26, 37.2],
+                [27, 37.2],
+                [27, 36.26],
+                [29, 36.26],
+                [29, 35.34],
+                [31, 35.34],
+                [31, 36.26],
+                [32, 36.26],
+                [32, 35.34],
+                [35, 35.34],
+                [35, 32.62],
+                [34, 32.62],
+                [34, 30.86],
+                [36, 30.86],
+                [36, 32.62],
+                [37, 32.62],
+                [37, 35.34],
+                [38, 35.34],
+                [38, 36.26],
+                [41, 36.26],
+                [41, 37.2],
+                [42, 37.2],
+                [42, 39.11],
+                [38, 39.11],
+                [38, 40.09],
+                [37, 40.09],
+                [37, 42.08],
+                [33, 42.08],
+                [33, 41.07],
+                [29, 41.07],
+                [29, 42.08],
+                [28, 42.08],
+                [28, 43.1],
+                [26, 43.1],
+                [26, 41.07],
+                [24, 41.07],
+                [24, 42.08],
+                [21, 42.08],
+                [21, 38.15]
+              ],
+              [
+                [25, 38.15],
+                [24, 38.15],
+                [24, 40.09],
+                [26, 40.09],
+                [26, 39.11],
+                [25, 39.11],
+                [25, 38.15]
+              ]
+            ]
+          ]
+        }
+      }
+    ]
+  }
+}

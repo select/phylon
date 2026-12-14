@@ -1,0 +1,141 @@
+{
+  "schemaVersion": 1,
+  "taxid": 45474,
+  "scientificName": "Tamias striatus",
+  "primarySource": "phylacine-1.2",
+  "geometryKind": "expert_polygon",
+  "bbox": [-104, 29.12, -60, 52.01],
+  "centroid": [-84.16, 42.93],
+  "summary": {
+    "areaKm2": 5226173,
+    "bbox": [-104, 29.12, -60, 52.01],
+    "centroid": [-84.16, 42.93],
+    "realms": ["terrestrial"],
+    "realm": "terrestrial",
+    "iucnStatus": null,
+    "quality": "expert"
+  },
+  "provenance": {
+    "sources": [
+      {
+        "sourceId": "phylacine-1.2",
+        "role": "range",
+        "sourceName": "PHYLACINE 1.2.1 (Current Mammal Ranges)",
+        "shortLabel": "PHYLACINE 1.2",
+        "sourceUrl": "https://github.com/MegaPast2Future/PHYLACINE_1.2/blob/master/Data/Ranges/Current/Tamias_striatus.tif",
+        "license": "CC-BY-4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+        "datasetVersion": "1.2.1",
+        "fetchedAt": "2026-12-14",
+        "matchMethod": "exact_binomial",
+        "externalTaxonKey": "Tamias_striatus",
+        "matchedName": "Tamias striatus",
+        "granularity": "96.5 km Behrmann equal-area grid vectorized to WGS84",
+        "citation": "Faurby, S., Davis, M., Pedersen, R. Ø., Schowanek, S. D., Antonelli, A., & Svenning, J.-C. (2018). PHYLACINE 1.2: The Phylogenetic Atlas of Mammal Macroecology. Ecology, 99(11), 2626. [Tamias striatus; key: Tamias_striatus]"
+      }
+    ],
+    "method": "96.5 km Behrmann equal-area grid vectorized to WGS84",
+    "updated": "2026-12-14"
+  },
+  "range": {
+    "type": "FeatureCollection",
+    "features": [
+      {
+        "type": "Feature",
+        "properties": {
+          "presence": "native",
+          "origin": "native",
+          "sourceId": "phylacine-1.2",
+          "geometryKind": "expert_polygon"
+        },
+        "geometry": {
+          "type": "Polygon",
+          "coordinates": [
+            [
+              [-104, 47.36],
+              [-103, 47.36],
+              [-103, 46.27],
+              [-101, 46.27],
+              [-101, 45.19],
+              [-100, 45.19],
+              [-100, 43.1],
+              [-99, 43.1],
+              [-99, 40.09],
+              [-98, 40.09],
+              [-98, 38.15],
+              [-97, 38.15],
+              [-97, 36.26],
+              [-98, 36.26],
+              [-98, 34.42],
+              [-97, 34.42],
+              [-97, 33.52],
+              [-95, 33.52],
+              [-95, 32.62],
+              [-92, 32.62],
+              [-92, 29.12],
+              [-91, 29.12],
+              [-91, 29.99],
+              [-85, 29.99],
+              [-85, 30.86],
+              [-83, 30.86],
+              [-83, 31.74],
+              [-82, 31.74],
+              [-82, 33.52],
+              [-81, 33.52],
+              [-81, 34.42],
+              [-79, 34.42],
+              [-79, 35.34],
+              [-75, 35.34],
+              [-75, 38.15],
+              [-74, 38.15],
+              [-74, 39.11],
+              [-73, 39.11],
+              [-73, 40.09],
+              [-71, 40.09],
+              [-71, 41.07],
+              [-69, 41.07],
+              [-69, 42.08],
+              [-70, 42.08],
+              [-70, 43.1],
+              [-63, 43.1],
+              [-63, 44.14],
+              [-60, 44.14],
+              [-60, 45.19],
+              [-61, 45.19],
+              [-61, 46.27],
+              [-64, 46.27],
+              [-64, 49.63],
+              [-65, 49.63],
+              [-65, 50.8],
+              [-69, 50.8],
+              [-69, 52.01],
+              [-81, 52.01],
+              [-81, 50.8],
+              [-83, 50.8],
+              [-83, 49.63],
+              [-86, 49.63],
+              [-86, 50.8],
+              [-92, 50.8],
+              [-92, 49.63],
+              [-95, 49.63],
+              [-95, 50.8],
+              [-98, 50.8],
+              [-98, 52.01],
+              [-103, 52.01],
+              [-103, 50.8],
+              [-104, 50.8],
+              [-104, 47.36]
+            ],
+            [
+              [-83, 44.14],
+              [-83, 45.19],
+              [-82, 45.19],
+              [-82, 44.14],
+              [-83, 44.14]
+            ]
+          ]
+        }
+      }
+    ]
+  }
+}

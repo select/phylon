@@ -1,0 +1,86 @@
+{
+  "schemaVersion": 1,
+  "taxid": 99825,
+  "scientificName": "Cynomys leucurus",
+  "primarySource": "phylacine-1.2",
+  "geometryKind": "expert_polygon",
+  "bbox": [-113, 37.2, -104, 45.19],
+  "centroid": [-108.51, 40.96],
+  "summary": {
+    "areaKm2": 454948,
+    "bbox": [-113, 37.2, -104, 45.19],
+    "centroid": [-108.51, 40.96],
+    "realms": ["terrestrial"],
+    "realm": "terrestrial",
+    "iucnStatus": null,
+    "quality": "expert"
+  },
+  "provenance": {
+    "sources": [
+      {
+        "sourceId": "phylacine-1.2",
+        "role": "range",
+        "sourceName": "PHYLACINE 1.2.1 (Current Mammal Ranges)",
+        "shortLabel": "PHYLACINE 1.2",
+        "sourceUrl": "https://github.com/MegaPast2Future/PHYLACINE_1.2/blob/master/Data/Ranges/Current/Cynomys_leucurus.tif",
+        "license": "CC-BY-4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+        "datasetVersion": "1.2.1",
+        "fetchedAt": "2026-12-14",
+        "matchMethod": "exact_binomial",
+        "externalTaxonKey": "Cynomys_leucurus",
+        "matchedName": "Cynomys leucurus",
+        "granularity": "96.5 km Behrmann equal-area grid vectorized to WGS84",
+        "citation": "Faurby, S., Davis, M., Pedersen, R. Ø., Schowanek, S. D., Antonelli, A., & Svenning, J.-C. (2018). PHYLACINE 1.2: The Phylogenetic Atlas of Mammal Macroecology. Ecology, 99(11), 2626. [Cynomys leucurus; key: Cynomys_leucurus]"
+      }
+    ],
+    "method": "96.5 km Behrmann equal-area grid vectorized to WGS84",
+    "updated": "2026-12-14"
+  },
+  "range": {
+    "type": "FeatureCollection",
+    "features": [
+      {
+        "type": "Feature",
+        "properties": {
+          "presence": "native",
+          "origin": "native",
+          "sourceId": "phylacine-1.2",
+          "geometryKind": "expert_polygon"
+        },
+        "geometry": {
+          "type": "Polygon",
+          "coordinates": [
+            [
+              [-113, 38.15],
+              [-112, 38.15],
+              [-112, 37.2],
+              [-109, 37.2],
+              [-109, 38.15],
+              [-108, 38.15],
+              [-108, 37.2],
+              [-106, 37.2],
+              [-106, 39.11],
+              [-105, 39.11],
+              [-105, 40.09],
+              [-104, 40.09],
+              [-104, 41.07],
+              [-105, 41.07],
+              [-105, 43.1],
+              [-106, 43.1],
+              [-106, 45.19],
+              [-110, 45.19],
+              [-110, 44.14],
+              [-111, 44.14],
+              [-111, 42.08],
+              [-112, 42.08],
+              [-112, 39.11],
+              [-113, 39.11],
+              [-113, 38.15]
+            ]
+          ]
+        }
+      }
+    ]
+  }
+}

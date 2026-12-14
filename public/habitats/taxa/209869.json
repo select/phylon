@@ -1,0 +1,127 @@
+{
+  "schemaVersion": 1,
+  "taxid": 209869,
+  "scientificName": "Praomys tullbergi",
+  "primarySource": "phylacine-1.2",
+  "geometryKind": "expert_polygon",
+  "bbox": [-17, 1.6, 14, 13.75],
+  "centroid": [0.41, 6.18],
+  "summary": {
+    "areaKm2": 1392141,
+    "bbox": [-17, 1.6, 14, 13.75],
+    "centroid": [0.41, 6.18],
+    "realms": ["terrestrial"],
+    "realm": "terrestrial",
+    "iucnStatus": null,
+    "quality": "expert"
+  },
+  "provenance": {
+    "sources": [
+      {
+        "sourceId": "phylacine-1.2",
+        "role": "range",
+        "sourceName": "PHYLACINE 1.2.1 (Current Mammal Ranges)",
+        "shortLabel": "PHYLACINE 1.2",
+        "sourceUrl": "https://github.com/MegaPast2Future/PHYLACINE_1.2/blob/master/Data/Ranges/Current/Praomys_tullbergi.tif",
+        "license": "CC-BY-4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+        "datasetVersion": "1.2.1",
+        "fetchedAt": "2026-12-14",
+        "matchMethod": "exact_binomial",
+        "externalTaxonKey": "Praomys_tullbergi",
+        "matchedName": "Praomys tullbergi",
+        "granularity": "96.5 km Behrmann equal-area grid vectorized to WGS84",
+        "citation": "Faurby, S., Davis, M., Pedersen, R. Ø., Schowanek, S. D., Antonelli, A., & Svenning, J.-C. (2018). PHYLACINE 1.2: The Phylogenetic Atlas of Mammal Macroecology. Ecology, 99(11), 2626. [Praomys tullbergi; key: Praomys_tullbergi]"
+      }
+    ],
+    "method": "96.5 km Behrmann equal-area grid vectorized to WGS84",
+    "updated": "2026-12-14"
+  },
+  "range": {
+    "type": "FeatureCollection",
+    "features": [
+      {
+        "type": "Feature",
+        "properties": {
+          "presence": "native",
+          "origin": "native",
+          "sourceId": "phylacine-1.2",
+          "geometryKind": "expert_polygon"
+        },
+        "geometry": {
+          "type": "MultiPolygon",
+          "coordinates": [
+            [
+              [
+                [-17, 11.44],
+                [-14, 11.44],
+                [-14, 13.75],
+                [-17, 13.75],
+                [-17, 11.44]
+              ]
+            ],
+            [
+              [
+                [-14, 7.63],
+                [-13, 7.63],
+                [-13, 6.88],
+                [-12, 6.88],
+                [-12, 6.12],
+                [-11, 6.12],
+                [-11, 5.37],
+                [-10, 5.37],
+                [-10, 4.61],
+                [-9, 4.61],
+                [-9, 3.86],
+                [-6, 3.86],
+                [-6, 4.61],
+                [0, 4.61],
+                [0, 5.37],
+                [2, 5.37],
+                [2, 6.12],
+                [4, 6.12],
+                [4, 5.37],
+                [5, 5.37],
+                [5, 3.86],
+                [8, 3.86],
+                [8, 3.11],
+                [9, 3.11],
+                [9, 2.36],
+                [11, 2.36],
+                [11, 1.6],
+                [14, 1.6],
+                [14, 5.37],
+                [12, 5.37],
+                [12, 6.12],
+                [10, 6.12],
+                [10, 6.88],
+                [9, 6.88],
+                [9, 7.63],
+                [8, 7.63],
+                [8, 8.39],
+                [6, 8.39],
+                [6, 9.15],
+                [4, 9.15],
+                [4, 8.39],
+                [3, 8.39],
+                [3, 9.15],
+                [0, 9.15],
+                [0, 8.39],
+                [-1, 8.39],
+                [-1, 7.63],
+                [-6, 7.63],
+                [-6, 8.39],
+                [-9, 8.39],
+                [-9, 9.15],
+                [-10, 9.15],
+                [-10, 9.91],
+                [-14, 9.91],
+                [-14, 7.63]
+              ]
+            ]
+          ]
+        }
+      }
+    ]
+  }
+}

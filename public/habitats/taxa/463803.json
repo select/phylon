@@ -1,0 +1,120 @@
+{
+  "schemaVersion": 1,
+  "taxid": 463803,
+  "scientificName": "Diclidurus ingens",
+  "primarySource": "phylacine-1.2",
+  "geometryKind": "expert_polygon",
+  "bbox": [-76, -5.91, -57, 11.44],
+  "centroid": [-66.09, 1.42],
+  "summary": {
+    "areaKm2": 2478401,
+    "bbox": [-76, -5.91, -57, 11.44],
+    "centroid": [-66.09, 1.42],
+    "realms": ["terrestrial"],
+    "realm": "terrestrial",
+    "iucnStatus": null,
+    "quality": "expert"
+  },
+  "provenance": {
+    "sources": [
+      {
+        "sourceId": "phylacine-1.2",
+        "role": "range",
+        "sourceName": "PHYLACINE 1.2.1 (Current Mammal Ranges)",
+        "shortLabel": "PHYLACINE 1.2",
+        "sourceUrl": "https://github.com/MegaPast2Future/PHYLACINE_1.2/blob/master/Data/Ranges/Current/Diclidurus_ingens.tif",
+        "license": "CC-BY-4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+        "datasetVersion": "1.2.1",
+        "fetchedAt": "2026-12-14",
+        "matchMethod": "exact_binomial",
+        "externalTaxonKey": "Diclidurus_ingens",
+        "matchedName": "Diclidurus ingens",
+        "granularity": "96.5 km Behrmann equal-area grid vectorized to WGS84",
+        "citation": "Faurby, S., Davis, M., Pedersen, R. Ø., Schowanek, S. D., Antonelli, A., & Svenning, J.-C. (2018). PHYLACINE 1.2: The Phylogenetic Atlas of Mammal Macroecology. Ecology, 99(11), 2626. [Diclidurus ingens; key: Diclidurus_ingens]"
+      }
+    ],
+    "method": "96.5 km Behrmann equal-area grid vectorized to WGS84",
+    "updated": "2026-12-14"
+  },
+  "range": {
+    "type": "FeatureCollection",
+    "features": [
+      {
+        "type": "Feature",
+        "properties": {
+          "presence": "native",
+          "origin": "native",
+          "sourceId": "phylacine-1.2",
+          "geometryKind": "expert_polygon"
+        },
+        "geometry": {
+          "type": "Polygon",
+          "coordinates": [
+            [
+              [-76, -1.4],
+              [-75, -1.4],
+              [-75, -3.65],
+              [-74, -3.65],
+              [-74, -4.41],
+              [-73, -4.41],
+              [-73, -5.16],
+              [-72, -5.16],
+              [-72, -5.91],
+              [-64, -5.91],
+              [-64, -5.16],
+              [-62, -5.16],
+              [-62, -4.41],
+              [-61, -4.41],
+              [-61, -3.65],
+              [-60, -3.65],
+              [-60, -0.65],
+              [-59, -0.65],
+              [-59, 3.86],
+              [-58, 3.86],
+              [-58, 5.37],
+              [-57, 5.37],
+              [-57, 6.88],
+              [-58, 6.88],
+              [-58, 8.39],
+              [-59, 8.39],
+              [-59, 9.15],
+              [-62, 9.15],
+              [-62, 9.91],
+              [-61, 9.91],
+              [-61, 10.68],
+              [-62, 10.68],
+              [-62, 11.44],
+              [-63, 11.44],
+              [-63, 10.68],
+              [-65, 10.68],
+              [-65, 9.15],
+              [-64, 9.15],
+              [-64, 8.39],
+              [-65, 8.39],
+              [-65, 7.63],
+              [-67, 7.63],
+              [-67, 6.88],
+              [-68, 6.88],
+              [-68, 6.12],
+              [-69, 6.12],
+              [-69, 5.37],
+              [-71, 5.37],
+              [-71, 4.61],
+              [-72, 4.61],
+              [-72, 3.86],
+              [-73, 3.86],
+              [-73, 3.11],
+              [-74, 3.11],
+              [-74, 2.36],
+              [-75, 2.36],
+              [-75, 0.85],
+              [-76, 0.85],
+              [-76, -1.4]
+            ]
+          ]
+        }
+      }
+    ]
+  }
+}

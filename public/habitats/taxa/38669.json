@@ -1,0 +1,135 @@
+{
+  "schemaVersion": 1,
+  "taxid": 38669,
+  "scientificName": "Perognathus longimembris",
+  "primarySource": "phylacine-1.2",
+  "geometryKind": "expert_polygon",
+  "bbox": [-122, 26.57, -110, 43.1],
+  "centroid": [-116.36, 36.85],
+  "summary": {
+    "areaKm2": 1039672,
+    "bbox": [-122, 26.57, -110, 43.1],
+    "centroid": [-116.36, 36.85],
+    "realms": ["terrestrial"],
+    "realm": "terrestrial",
+    "iucnStatus": null,
+    "quality": "expert"
+  },
+  "provenance": {
+    "sources": [
+      {
+        "sourceId": "phylacine-1.2",
+        "role": "range",
+        "sourceName": "PHYLACINE 1.2.1 (Current Mammal Ranges)",
+        "shortLabel": "PHYLACINE 1.2",
+        "sourceUrl": "https://github.com/MegaPast2Future/PHYLACINE_1.2/blob/master/Data/Ranges/Current/Perognathus_longimembris.tif",
+        "license": "CC-BY-4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+        "datasetVersion": "1.2.1",
+        "fetchedAt": "2026-12-14",
+        "matchMethod": "exact_binomial",
+        "externalTaxonKey": "Perognathus_longimembris",
+        "matchedName": "Perognathus longimembris",
+        "granularity": "96.5 km Behrmann equal-area grid vectorized to WGS84",
+        "citation": "Faurby, S., Davis, M., Pedersen, R. Ø., Schowanek, S. D., Antonelli, A., & Svenning, J.-C. (2018). PHYLACINE 1.2: The Phylogenetic Atlas of Mammal Macroecology. Ecology, 99(11), 2626. [Perognathus longimembris; key: Perognathus_longimembris]"
+      }
+    ],
+    "method": "96.5 km Behrmann equal-area grid vectorized to WGS84",
+    "updated": "2026-12-14"
+  },
+  "range": {
+    "type": "FeatureCollection",
+    "features": [
+      {
+        "type": "Feature",
+        "properties": {
+          "presence": "native",
+          "origin": "native",
+          "sourceId": "phylacine-1.2",
+          "geometryKind": "expert_polygon"
+        },
+        "geometry": {
+          "type": "MultiPolygon",
+          "coordinates": [
+            [
+              [
+                [-122, 35.34],
+                [-121, 35.34],
+                [-121, 34.42],
+                [-120, 34.42],
+                [-120, 33.52],
+                [-119, 33.52],
+                [-119, 32.62],
+                [-118, 32.62],
+                [-118, 31.74],
+                [-117, 31.74],
+                [-117, 30.86],
+                [-116, 30.86],
+                [-116, 29.12],
+                [-114, 29.12],
+                [-114, 30.86],
+                [-113, 30.86],
+                [-113, 31.74],
+                [-111, 31.74],
+                [-111, 33.52],
+                [-112, 33.52],
+                [-112, 34.42],
+                [-113, 34.42],
+                [-113, 33.52],
+                [-114, 33.52],
+                [-114, 35.34],
+                [-111, 35.34],
+                [-111, 36.26],
+                [-110, 36.26],
+                [-110, 37.2],
+                [-111, 37.2],
+                [-111, 38.15],
+                [-112, 38.15],
+                [-112, 37.2],
+                [-113, 37.2],
+                [-113, 39.11],
+                [-112, 39.11],
+                [-112, 42.08],
+                [-115, 42.08],
+                [-115, 41.07],
+                [-116, 41.07],
+                [-116, 43.1],
+                [-120, 43.1],
+                [-120, 42.08],
+                [-121, 42.08],
+                [-121, 39.11],
+                [-122, 39.11],
+                [-122, 35.34]
+              ],
+              [
+                [-121, 39.11],
+                [-120, 39.11],
+                [-120, 38.15],
+                [-121, 38.15],
+                [-121, 39.11]
+              ]
+            ],
+            [
+              [
+                [-114, 26.57],
+                [-113, 26.57],
+                [-113, 28.27],
+                [-114, 28.27],
+                [-114, 26.57]
+              ]
+            ],
+            [
+              [
+                [-113, 28.27],
+                [-111, 28.27],
+                [-111, 29.12],
+                [-113, 29.12],
+                [-113, 28.27]
+              ]
+            ]
+          ]
+        }
+      }
+    ]
+  }
+}
