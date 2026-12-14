@@ -3,7 +3,7 @@ import { useHoverPreviews } from '~/composables/useHoverPreviews'
 import { hierarchy } from 'd3-hierarchy'
 import { computed, nextTick, onBeforeUnmount, ref } from '#imports'
 import { NuxtLink } from '#components'
-import { useElementSize } from '@vueuse/core'
+import { useElementSize, useMediaQuery } from '@vueuse/core'
 import EvolutionaryTimeline from '~/components/EvolutionaryTimeline.vue'
 import UnifiedPreviewTooltip from '~/components/UnifiedPreviewTooltip.vue'
 import { useGlossary } from '~/composables/useGlossary'
@@ -13,6 +13,7 @@ import { GEO_EONS, GEO_ERAS, GEO_PERIODS, type GeoSpan } from '~/utils/geology'
 import type { GeoSpanSelection } from '#shared/types/genomes'
 
 const hoverPreviews = useHoverPreviews()
+const isMobile = useMediaQuery('(max-width: 767px)')
 
 export interface PhyloTreeNodeData {
   id: string
@@ -260,8 +261,13 @@ const layout = computed(() => {
     if (estW > maxLeafTextW) maxLeafTextW = estW
   }
 
+  // Mobile: no domain strip/legend on the right, so give the time axis most of the width and only
+  // reserve room for short tip labels (longer ones may run to the screen edge).
+  if (isMobile.value) maxLeafTextW = Math.min(maxLeafTextW, 96)
+  const rightGap = isMobile.value ? 4 : 16
+
   const width = Math.max(320, Math.floor(containerWidth.value || 430))
-  const plotW = Math.max(160, Math.round(width - PAD_L - maxLeafTextW - 16))
+  const plotW = Math.max(160, Math.round(width - PAD_L - maxLeafTextW - rightGap))
   const tipX = PAD_L + plotW
   const maxAge = Math.max(ROOT_AGE_MYA, props.treeData.age_mya ?? ROOT_AGE_MYA)
 
@@ -505,21 +511,42 @@ function onSvgMouseMove(event: MouseEvent) {
   }
 }
 
-function onSvgClick() {
-  if (hoveredNode.value) {
-    emit('node-click', hoveredNode.value.data, hoveredNode.value.isGrayed)
+/**
+ * Resolve the click target from the click's own coordinates instead of the rAF-throttled hover
+ * state: on touch devices the emulated mousemove is processed after the click, so the hover state
+ * would still point at the previously tapped node (wrong select/deselect).
+ */
+function onSvgClick(event: MouseEvent) {
+  const svg = svgEl.value
+  if (!svg || !layout.value) return
+  const rect = svg.getBoundingClientRect()
+  const svgX = event.clientX - rect.left
+  const svgY = event.clientY - rect.top
+  const hit = findNodeAtSvgPoint(svgX, svgY)
+  const isTouch = (event as PointerEvent).pointerType === 'touch' || !hoverPreviews.value
+  if (isTouch) onHoverLeave()
+  if (hit) {
+    emit('node-click', hit.data, hit.isGrayed)
     return
   }
-  if (hoveredGeoSpan.value) {
+  const bgRow = layout.value.bgGeoRow
+  const span = bgRow.spans.find(e => svgX >= e.x && svgX <= e.x + e.w)
+  if (span) {
     emit('select-geo', {
-      label: hoveredGeoSpan.value.label,
-      kind: hoveredGeoSpan.value.kind,
-      startMya: hoveredGeoSpan.value.startMya,
-      endMya: hoveredGeoSpan.value.endMya,
-      color: hoveredGeoSpan.value.color,
-      wikipediaTitle: hoveredGeoSpan.value.label,
+      label: span.label,
+      kind: bgRow.kind,
+      startMya: span.startMya,
+      endMya: span.endMya,
+      color: span.color,
+      wikipediaTitle: span.label,
     })
   }
+}
+
+function onNodeGroupClick(n: PhyloNodeLayout, event: MouseEvent) {
+  // Touch taps never fire mouseleave, so clear the hover highlight to avoid a sticky overlay.
+  if ((event as PointerEvent).pointerType === 'touch' || !hoverPreviews.value) onHoverLeave()
+  emit('node-click', n.data, n.isGrayed)
 }
 
 function onDomainLegendClick(taxid: number, name: string) {
@@ -691,7 +718,7 @@ const selectedSpeciesNode = computed(() => {
         v-for="n in layout.nodes"
         :key="`node-${n.id}`"
         class="cursor-pointer"
-        @click.stop="emit('node-click', n.data, n.isGrayed)"
+        @click.stop="onNodeGroupClick(n, $event)"
       >
         <circle
           :cx="n.x"
@@ -835,8 +862,9 @@ const selectedSpeciesNode = computed(() => {
           </text>
         </g>
 
-        <!-- Domain color strip legend (compact 2x2 grid aligned on the right) -->
+        <!-- Domain color strip legend (compact 2x2 grid aligned on the right; hidden on mobile) -->
         <foreignObject
+          v-if="!isMobile"
           :x="layout.tipX + 16"
           y="2"
           :width="Math.max(124, layout.width - (layout.tipX + 16) - 8)"

@@ -452,6 +452,23 @@ function navigateFromRightPanel(payload: { taxid: number; name: string; speciesC
                     />
                   </button>
                 </template>
+
+                <div class="my-1 border-t border-theme-border" />
+                <a
+                  href="https://github.com/select/tree-of-life"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  role="menuitem"
+                  class="flex w-full items-center gap-2.5 rounded-md px-2 py-2 text-left transition-colors hover:bg-theme-hover"
+                  @click="mobileMenuOpen = false"
+                >
+                  <span class="i-mdi-github text-base text-theme-textmuted" aria-hidden="true" />
+                  <span class="flex-1">Source on GitHub</span>
+                  <span
+                    class="i-mdi-open-in-new text-sm text-theme-textmuted/70"
+                    aria-hidden="true"
+                  />
+                </a>
               </div>
             </Transition>
           </template>
@@ -470,6 +487,16 @@ function navigateFromRightPanel(payload: { taxid: number; name: string; speciesC
         </div>
 
         <div v-if="!isMobile" class="relative z-10 flex items-center gap-1">
+          <a
+            href="https://github.com/select/tree-of-life"
+            target="_blank"
+            rel="noopener noreferrer"
+            class="n-btn px-1.5"
+            title="Source on GitHub"
+            aria-label="Source on GitHub"
+          >
+            <span class="i-mdi-github text-base" aria-hidden="true" />
+          </a>
           <button
             v-if="isSpeciesPage"
             type="button"
