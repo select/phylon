@@ -15,6 +15,7 @@ import {
   useTreeViewMode,
   type TreeViewMode,
 } from '~/composables/useSpeciesTree'
+import { getBiomassByTaxid } from '~/utils/biomass'
 import { TAXON_ICON_BY_TAXID as DOMAIN_ICON_BY_TAXID } from '~/utils/format'
 import type { GeoSpanSelection, TaxonNode } from '#shared/types/genomes'
 
@@ -443,7 +444,9 @@ function buildTreeData(taxid: number, ancestorGray = false): TreeNodeData {
           expanded.has(k.taxid) ||
           k.taxid === props.activeCladeTaxid ||
           k.taxid === selectedSpecies.value?.species_taxid ||
-          searchMatchTaxids.has(k.taxid)
+          searchMatchTaxids.has(k.taxid) ||
+          (viewMode.value === 'biomass' &&
+            (getBiomassByTaxid(k.taxid) != null || (k.biomass_gtc ?? 0) > 0))
         const extraCount = allKids.filter(k => !isImportant(k)).length
         if (extraCount <= 3) {
           visibleKids = allKids
