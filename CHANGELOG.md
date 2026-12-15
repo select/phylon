@@ -1,5 +1,11 @@
 # Changelog
 
+## [0.8.6](https://github.com/select/phylon/compare/v0.8.5...v0.8.6) (2026-12-15)
+
+### Bug Fixes
+
+* **biomass:** show all biomass-bearing clades (e.g. Viridiplantae) without expanding more ([89abc32](https://github.com/select/phylon/commit/89abc329835dcf87bb85ba63891aa934b7daf25b))
+
 ## [0.8.5](https://github.com/select/phylon/compare/v0.8.4...v0.8.5) (2026-12-14)
 
 ## [0.8.4](https://github.com/select/phylon/compare/v0.8.3...v0.8.4) (2026-12-14)
